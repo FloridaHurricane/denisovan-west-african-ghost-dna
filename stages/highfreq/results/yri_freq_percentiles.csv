@@ -1,0 +1,7 @@
+bin_set,percentile,YRI_freq
+all_callable_bins,99.0,0.09722222222222222
+all_callable_bins,99.9,0.22685185185185186
+ghost_bins_fYRI>0,99.0,0.13013888888936317
+ghost_bins_fYRI>0,99.9,0.27314814814814814
+nonAfr<=1%_bins,99.0,0.06481481481481481
+nonAfr<=1%_bins,99.9,0.12962962962962962

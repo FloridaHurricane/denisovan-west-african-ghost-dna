@@ -1,0 +1,582 @@
+{
+ "note": "UNTESTED HYPOTHESIS WORK. Map pyrho_yri. Metric masked_archaic_plus_strict|blockrule_sim|catalog_metric; counts per genome (2.8 Gb, stratum-reweighted). GC tract 100 bp.",
+ "real_1000G_AFR": {
+  "verified_catalog": {
+   "deep": {
+    "den": 34,
+    "nea": 20,
+    "neither": 134,
+    "both": 15,
+    "all": 203
+   },
+   "ge34.15": {
+    "den": 12,
+    "nea": 4,
+    "neither": 70,
+    "both": 7,
+    "all": 93
+   },
+   "den_f1015": 8
+  },
+  "tier1_style_34kb": {
+   "deep_ge20": {
+    "nea": 30,
+    "den": 40,
+    "neither": 227,
+    "both": 15,
+    "total": 312,
+    "den_strict_specific_only": 32
+   },
+   "ge34.15": {
+    "nea": 9,
+    "den": 16,
+    "neither": 62,
+    "both": 5,
+    "total": 92,
+    "den_strict_specific_only": 13,
+    "den_f1015": 11
+   }
+  },
+  "dbo10_random_windows_M_simrule": {
+   "n": 156,
+   "p50": 13.34,
+   "p90": 20.94,
+   "p95": 24.37,
+   "p99": 31.34,
+   "max": 32.29,
+   "frac_ge20": 0.1282,
+   "frac_ge34.15": 0.0,
+   "windows_considered": 357,
+   "not_counted": {
+    "no_clean_cluster": 114,
+    "few_priv": 23,
+    "block_rule": 55,
+    "low_call": 9
+   }
+  }
+ },
+ "runs": {
+  "pyrho_yri_ragsdale_merger_with_stem_migration": {
+   "label": "Ragsdale 2023 merger, no GC",
+   "model": "ragsdale_merger_with_stem_migration",
+   "n_reps": 600,
+   "gc": null,
+   "source": "catalog/followup5/results/rescore_pyrho_yri_ragsdale_merger_with_stem_migration_600.json",
+   "masked_archaic_plus_strict|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 49.31,
+    "max_dbo10_africa_only_den_type_deep": 46.1,
+    "africa_only_ge34.15_windows": 113,
+    "africa_only_den_type_ge34.15_windows": 12,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 2,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 341.03,
+     "deep_nea": 300.19,
+     "deep_neither": 3220.41,
+     "deep_both": 730.02,
+     "deep_all": 4127.41,
+     "ge_all": 61.2,
+     "ge_den": 10.74,
+     "ge_nea": 2.69,
+     "ge_neither": 36.75,
+     "ge_both": 12.82,
+     "ge_den_f1015": 2.01,
+     "ge_den_f1015_cold": 0.22,
+     "n_ge_windows": 74.77,
+     "n_den_ge_windows": 10.96,
+     "n_den_ge_f_windows": 2.01,
+     "windows": 73350.91
+    },
+    "per_genome_se": {
+     "deep_den": 24.44,
+     "deep_nea": 24.03,
+     "deep_neither": 81.73,
+     "deep_both": 37.28,
+     "deep_all": 94.21,
+     "ge_all": 9.47,
+     "ge_den": 4.2,
+     "ge_nea": 1.84,
+     "ge_neither": 7.18,
+     "ge_both": 4.29,
+     "ge_den_f1015": 1.8,
+     "ge_den_f1015_cold": 0.22,
+     "n_ge_windows": 12.46,
+     "n_den_ge_windows": 4.22,
+     "n_den_ge_f_windows": 1.8,
+     "windows": 941.69
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.88,
+      9.44,
+      2.14
+     ],
+     "deep_neither_over_both": 4.411,
+     "fraction_deep_reaching_ge34.15": 0.0133,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.25,
+      3.42,
+      1.19
+     ]
+    }
+   },
+   "dbo10_M_strict_simrule": {
+    "n": 71435,
+    "p50": 14.73,
+    "p90": 20.39,
+    "p95": 22.53,
+    "p99": 27.71,
+    "max": 49.31,
+    "frac_ge20": 0.1139,
+    "frac_ge34.15": 0.00158,
+    "counted_fraction_of_nominal": 0.4063
+   }
+  },
+  "pyrho_yri_gcquarter_ragsdale_merger_with_stem_migration": {
+   "label": "Ragsdale 2023 merger, quarter GC 1.5e-8",
+   "model": "ragsdale_merger_with_stem_migration",
+   "n_reps": 600,
+   "gc": [
+    1.5e-08,
+    100.0
+   ],
+   "source": "catalog/followup6/results/rescore_pyrho_yri_gcquarter_ragsdale_merger_with_stem_migration_600.json",
+   "masked_archaic_plus_strict|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 45.2,
+    "max_dbo10_africa_only_den_type_deep": 40.23,
+    "africa_only_ge34.15_windows": 63,
+    "africa_only_den_type_ge34.15_windows": 5,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 2,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 314.66,
+     "deep_nea": 277.01,
+     "deep_neither": 3088.08,
+     "deep_both": 611.02,
+     "deep_all": 3911.57,
+     "ge_all": 24.99,
+     "ge_den": 4.18,
+     "ge_nea": 2.16,
+     "ge_neither": 9.78,
+     "ge_both": 9.54,
+     "ge_den_f1015": 2.01,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 32.45,
+     "n_den_ge_windows": 6.11,
+     "n_den_ge_f_windows": 2.01,
+     "windows": 75253.35
+    },
+    "per_genome_se": {
+     "deep_den": 23.49,
+     "deep_nea": 21.89,
+     "deep_neither": 77.85,
+     "deep_both": 35.25,
+     "deep_all": 89.93,
+     "ge_all": 5.72,
+     "ge_den": 2.66,
+     "ge_nea": 1.95,
+     "ge_neither": 3.31,
+     "ge_both": 3.43,
+     "ge_den_f1015": 1.8,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 7.57,
+     "n_den_ge_windows": 4.28,
+     "n_den_ge_f_windows": 1.8,
+     "windows": 970.65
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.88,
+      9.81,
+      1.94
+     ],
+     "deep_neither_over_both": 5.054,
+     "fraction_deep_reaching_ge34.15": 0.0058,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.52,
+      2.34,
+      2.28
+     ]
+    }
+   },
+   "dbo10_M_strict_simrule": {
+    "n": 71944,
+    "p50": 14.7,
+    "p90": 20.02,
+    "p95": 21.98,
+    "p99": 26.52,
+    "max": 45.2,
+    "frac_ge20": 0.1006,
+    "frac_ge34.15": 0.00088,
+    "counted_fraction_of_nominal": 0.4092
+   }
+  },
+  "pyrho_yri_gchalf_ragsdale_merger_with_stem_migration": {
+   "label": "Ragsdale 2023 merger, half GC 3.0e-8",
+   "model": "ragsdale_merger_with_stem_migration",
+   "n_reps": 600,
+   "gc": [
+    3e-08,
+    100.0
+   ],
+   "source": "catalog/followup6/results/rescore_pyrho_yri_gchalf_ragsdale_merger_with_stem_migration_600.json",
+   "masked_archaic_plus_strict|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 39.57,
+    "max_dbo10_africa_only_den_type_deep": 36.02,
+    "africa_only_ge34.15_windows": 21,
+    "africa_only_den_type_ge34.15_windows": 3,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 1,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 232.58,
+     "deep_nea": 256.08,
+     "deep_neither": 2681.3,
+     "deep_both": 523.87,
+     "deep_all": 3371.39,
+     "ge_all": 18.85,
+     "ge_den": 0.67,
+     "ge_nea": 0.45,
+     "ge_neither": 10.37,
+     "ge_both": 7.36,
+     "ge_den_f1015": 0.22,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 19.3,
+     "n_den_ge_windows": 0.67,
+     "n_den_ge_f_windows": 0.22,
+     "windows": 73835.46
+    },
+    "per_genome_se": {
+     "deep_den": 18.23,
+     "deep_nea": 21.53,
+     "deep_neither": 68.42,
+     "deep_both": 29.26,
+     "deep_all": 83.69,
+     "ge_all": 6.06,
+     "ge_den": 0.39,
+     "ge_nea": 0.32,
+     "ge_neither": 4.85,
+     "ge_both": 3.67,
+     "ge_den_f1015": 0.22,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 6.08,
+     "n_den_ge_windows": 0.39,
+     "n_den_ge_f_windows": 0.22,
+     "windows": 966.14
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.1,
+      11.53,
+      2.25
+     ],
+     "deep_neither_over_both": 5.118,
+     "fraction_deep_reaching_ge34.15": 0.0051,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.67,
+      15.48,
+      10.99
+     ]
+    }
+   },
+   "dbo10_M_strict_simrule": {
+    "n": 71811,
+    "p50": 14.59,
+    "p90": 19.59,
+    "p95": 21.3,
+    "p99": 25.24,
+    "max": 39.57,
+    "frac_ge20": 0.0851,
+    "frac_ge34.15": 0.00029,
+    "counted_fraction_of_nominal": 0.4085
+   }
+  },
+  "pyrho_yri_gc_ragsdale_merger_with_stem_migration": {
+   "label": "Ragsdale 2023 merger, full GC 5.9e-8",
+   "model": "ragsdale_merger_with_stem_migration",
+   "n_reps": 600,
+   "gc": [
+    5.9e-08,
+    100.0
+   ],
+   "source": "catalog/followup5/results/rescore_pyrho_yri_gc_ragsdale_merger_with_stem_migration_600.json",
+   "masked_archaic_plus_strict|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 37.24,
+    "max_dbo10_africa_only_den_type_deep": 34.48,
+    "africa_only_ge34.15_windows": 7,
+    "africa_only_den_type_ge34.15_windows": 1,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 177.26,
+     "deep_nea": 173.5,
+     "deep_neither": 2227.98,
+     "deep_both": 399.3,
+     "deep_all": 2775.66,
+     "ge_all": 4.31,
+     "ge_den": 0.22,
+     "ge_nea": 0.0,
+     "ge_neither": 3.86,
+     "ge_both": 2.07,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 6.38,
+     "n_den_ge_windows": 0.22,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 73793.27
+    },
+    "per_genome_se": {
+     "deep_den": 18.68,
+     "deep_nea": 18.99,
+     "deep_neither": 65.16,
+     "deep_both": 28.58,
+     "deep_all": 74.42,
+     "ge_all": 2.6,
+     "ge_den": 0.22,
+     "ge_nea": 0.0,
+     "ge_neither": 2.58,
+     "ge_both": 1.86,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 4.14,
+     "n_den_ge_windows": 0.22,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 945.36
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.98,
+      12.57,
+      2.25
+     ],
+     "deep_neither_over_both": 5.58,
+     "fraction_deep_reaching_ge34.15": 0.0014,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.0,
+      17.55,
+      9.41
+     ]
+    }
+   },
+   "dbo10_M_strict_simrule": {
+    "n": 71479,
+    "p50": 14.44,
+    "p90": 19.12,
+    "p95": 20.7,
+    "p99": 24.25,
+    "max": 37.24,
+    "frac_ge20": 0.068,
+    "frac_ge34.15": 0.0001,
+    "counted_fraction_of_nominal": 0.4066
+   }
+  },
+  "pyrho_yri_cousins2025_structured_split1.5Ma_merge290ka_80_20": {
+   "label": "Cousins 2025, no GC",
+   "model": "cousins2025_structured_split1.5Ma_merge290ka_80_20",
+   "n_reps": 600,
+   "gc": null,
+   "source": "catalog/followup5/results/rescore_pyrho_yri_cousins2025_structured_split1.5Ma_merge290ka_80_20_600.json",
+   "masked_archaic_plus_strict|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 71.44,
+    "max_dbo10_africa_only_den_type_deep": 42.59,
+    "africa_only_ge34.15_windows": 656,
+    "africa_only_den_type_ge34.15_windows": 20,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 5,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 138.86,
+     "deep_nea": 119.02,
+     "deep_neither": 5801.54,
+     "deep_both": 794.2,
+     "deep_all": 6469.28,
+     "ge_all": 375.63,
+     "ge_den": 11.26,
+     "ge_nea": 3.73,
+     "ge_neither": 333.35,
+     "ge_both": 29.97,
+     "ge_den_f1015": 4.25,
+     "ge_den_f1015_cold": 2.01,
+     "n_ge_windows": 564.99,
+     "n_den_ge_windows": 17.31,
+     "n_den_ge_f_windows": 4.25,
+     "windows": 72082.95
+    },
+    "per_genome_se": {
+     "deep_den": 15.27,
+     "deep_nea": 13.84,
+     "deep_neither": 117.41,
+     "deep_both": 39.45,
+     "deep_all": 125.54,
+     "ge_all": 26.17,
+     "ge_den": 4.15,
+     "ge_nea": 2.06,
+     "ge_neither": 24.19,
+     "ge_both": 6.67,
+     "ge_den_f1015": 2.54,
+     "ge_den_f1015_cold": 1.8,
+     "n_ge_windows": 43.31,
+     "n_den_ge_windows": 8.07,
+     "n_den_ge_f_windows": 2.54,
+     "windows": 902.84
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.86,
+      41.78,
+      5.72
+     ],
+     "deep_neither_over_both": 7.305,
+     "fraction_deep_reaching_ge34.15": 0.0548,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.33,
+      29.6,
+      2.66
+     ]
+    }
+   },
+   "dbo10_M_strict_simrule": {
+    "n": 69786,
+    "p50": 15.16,
+    "p90": 23.07,
+    "p95": 26.2,
+    "p99": 33.86,
+    "max": 71.44,
+    "frac_ge20": 0.1981,
+    "frac_ge34.15": 0.0094,
+    "counted_fraction_of_nominal": 0.397
+   }
+  },
+  "pyrho_yri_gcfull_cousins2025_structured_split1.5Ma_merge290ka_80_20": {
+   "label": "Cousins 2025, full GC 5.9e-8",
+   "model": "cousins2025_structured_split1.5Ma_merge290ka_80_20",
+   "n_reps": 600,
+   "gc": [
+    5.9e-08,
+    100.0
+   ],
+   "source": "catalog/followup6/results/rescore_pyrho_yri_gcfull_cousins2025_structured_split1.5Ma_merge290ka_80_20_600.json",
+   "masked_archaic_plus_strict|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 46.13,
+    "max_dbo10_africa_only_den_type_deep": 32.54,
+    "africa_only_ge34.15_windows": 136,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 71.0,
+     "deep_nea": 70.8,
+     "deep_neither": 5218.33,
+     "deep_both": 600.54,
+     "deep_all": 5704.03,
+     "ge_all": 71.48,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 62.79,
+     "ge_both": 8.69,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 96.07,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 71464.65
+    },
+    "per_genome_se": {
+     "deep_den": 10.41,
+     "deep_nea": 10.16,
+     "deep_neither": 107.8,
+     "deep_both": 32.18,
+     "deep_all": 115.8,
+     "ge_all": 10.46,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 9.86,
+     "ge_both": 3.8,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 15.25,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 888.54
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.0,
+      73.5,
+      8.46
+     ],
+     "deep_neither_over_both": 8.689,
+     "fraction_deep_reaching_ge34.15": 0.012,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   "dbo10_M_strict_simrule": {
+    "n": 70052,
+    "p50": 15.12,
+    "p90": 21.92,
+    "p95": 24.25,
+    "p99": 29.39,
+    "max": 46.13,
+    "frac_ge20": 0.1703,
+    "frac_ge34.15": 0.00194,
+    "counted_fraction_of_nominal": 0.3985
+   }
+  }
+ }
+}

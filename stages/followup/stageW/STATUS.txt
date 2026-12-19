@@ -1,0 +1,1 @@
+Stage W done 17 Dec 2026. 19.857 MB downloaded (bytes_W.log). Scratch deleted (BetaScan archive and tables re-downloadable from Zenodo 10.5281/zenodo.7842399; plot_W.py needs them). 30x read data NOT downloaded.

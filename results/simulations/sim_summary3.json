@@ -1,0 +1,1947 @@
+{
+ "note": "UNTESTED HYPOTHESIS WORK. Same metrics as followup2. Clusters = overlapping 34-kb windows merged; per-genome = clusters scaled to 2.8 Gb.",
+ "models": {
+  "panmictic_baseline_Z11": {
+   "reps_5Mb": 150,
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 22936,
+   "max_dbo10_africa_only": 31.12,
+   "max_dbo10_africa_only_den_type_deep": 31.12,
+   "africa_only_ge34.15_windows": 0,
+   "africa_only_ge34.15_clusters": 0,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 0,
+    "DenLean": 0,
+    "Nea": 0,
+    "NeaLean": 0,
+    "Both": 0,
+    "Neither": 0
+   },
+   "africa_only_den_type_ge34.15_windows": 0,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "den_type_hits_details": [],
+   "deep_africa_only_types_windows": {
+    "Den": 1,
+    "DenLean": 29,
+    "Nea": 2,
+    "NeaLean": 18,
+    "Both": 94,
+    "Neither": 1
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 451.7,
+    "deep_den_type": 100.8,
+    "deep_nea_type": 63.5,
+    "deep_neither": 3.7,
+    "deep_both": 313.6,
+    "ge34.15_all_types": 0.0,
+    "ge34.15_den_type": 0.0,
+    "ge34.15_nea_type": 0.0,
+    "ge34.15_neither": 0.0,
+    "ge34.15_both": 0.0,
+    "ge34.15_den_type_freq10to15": 0.0
+   },
+   "source": "followup2",
+   "label": "Plain shared ancestry (baseline)"
+  },
+  "ghost_split2Ma_mix5pct_200ka": {
+   "reps_5Mb": 150,
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 26071,
+   "max_dbo10_africa_only": 37.17,
+   "max_dbo10_africa_only_den_type_deep": 35.58,
+   "africa_only_ge34.15_windows": 16,
+   "africa_only_ge34.15_clusters": 14,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 0,
+    "DenLean": 2,
+    "Nea": 0,
+    "NeaLean": 1,
+    "Both": 13,
+    "Neither": 0
+   },
+   "africa_only_den_type_ge34.15_windows": 2,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "den_type_hits_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.1785,
+     "dbo10": 35.5818
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1884,
+     "dbo10": 34.7641
+    }
+   ],
+   "deep_africa_only_types_windows": {
+    "Den": 2,
+    "DenLean": 174,
+    "Nea": 7,
+    "NeaLean": 183,
+    "Both": 2914,
+    "Neither": 81
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 6118.9,
+    "deep_den_type": 556.3,
+    "deep_nea_type": 574.9,
+    "deep_neither": 250.1,
+    "deep_both": 5667.2,
+    "ge34.15_all_types": 52.3,
+    "ge34.15_den_type": 7.5,
+    "ge34.15_nea_type": 3.7,
+    "ge34.15_neither": 0.0,
+    "ge34.15_both": 41.1,
+    "ge34.15_den_type_freq10to15": 0.0
+   },
+   "source": "followup2",
+   "label": "Ghost to Africa: split 2 Ma, 5% at 200 ka (followup2)"
+  },
+  "cousins2025_structured_split1.5Ma_merge290ka_80_20": {
+   "reps_5Mb": 150,
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 28845,
+   "max_dbo10_africa_only": 34.34,
+   "max_dbo10_africa_only_den_type_deep": 30.96,
+   "africa_only_ge34.15_windows": 1,
+   "africa_only_ge34.15_clusters": 1,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 0,
+    "DenLean": 0,
+    "Nea": 0,
+    "NeaLean": 0,
+    "Both": 1,
+    "Neither": 0
+   },
+   "africa_only_den_type_ge34.15_windows": 0,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "den_type_hits_details": [],
+   "deep_africa_only_types_windows": {
+    "Den": 2,
+    "DenLean": 96,
+    "Nea": 1,
+    "NeaLean": 120,
+    "Both": 2144,
+    "Neither": 93
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 6089.1,
+    "deep_den_type": 339.7,
+    "deep_nea_type": 410.7,
+    "deep_neither": 306.1,
+    "deep_both": 5547.7,
+    "ge34.15_all_types": 3.7,
+    "ge34.15_den_type": 0.0,
+    "ge34.15_nea_type": 0.0,
+    "ge34.15_neither": 0.0,
+    "ge34.15_both": 3.7,
+    "ge34.15_den_type_freq10to15": 0.0
+   },
+   "source": "followup2",
+   "label": "Cousins et al. 2025 (followup2, 150 runs)"
+  },
+  "ghostboth_split2Ma_den5pct_350ka_afr2pct_150ka": {
+   "reps_5Mb": 150,
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 24858,
+   "max_dbo10_africa_only": 39.7,
+   "max_dbo10_africa_only_den_type_deep": 38.95,
+   "africa_only_ge34.15_windows": 21,
+   "africa_only_ge34.15_clusters": 17,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 0,
+    "DenLean": 3,
+    "Nea": 0,
+    "NeaLean": 2,
+    "Both": 16,
+    "Neither": 0
+   },
+   "africa_only_den_type_ge34.15_windows": 3,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "den_type_hits_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.0998,
+     "dbo10": 38.1797
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.084,
+     "dbo10": 38.9499
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0915,
+     "dbo10": 34.7253
+    }
+   ],
+   "deep_africa_only_types_windows": {
+    "Den": 8,
+    "DenLean": 197,
+    "Nea": 2,
+    "NeaLean": 96,
+    "Both": 1999,
+    "Neither": 23
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 3752.0,
+    "deep_den_type": 526.4,
+    "deep_nea_type": 317.3,
+    "deep_neither": 67.2,
+    "deep_both": 3449.6,
+    "ge34.15_all_types": 63.5,
+    "ge34.15_den_type": 7.5,
+    "ge34.15_nea_type": 7.5,
+    "ge34.15_neither": 0.0,
+    "ge34.15_both": 52.3,
+    "ge34.15_den_type_freq10to15": 0.0
+   },
+   "source": "followup3",
+   "label": "Ghost to both: split 2 Ma, 5% to Denisovan 350 ka, 2% to Africa 150 ka"
+  },
+  "ghostboth_split3Ma_den10pct_350ka_afr1pct_150ka": {
+   "reps_5Mb": 150,
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 24070,
+   "max_dbo10_africa_only": 50.92,
+   "max_dbo10_africa_only_den_type_deep": 42.88,
+   "africa_only_ge34.15_windows": 243,
+   "africa_only_ge34.15_clusters": 158,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 1,
+    "DenLean": 49,
+    "Nea": 0,
+    "NeaLean": 2,
+    "Both": 181,
+    "Neither": 10
+   },
+   "africa_only_den_type_ge34.15_windows": 50,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 16,
+   "den_type_hits_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.0688,
+     "dbo10": 36.6449
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1672,
+     "dbo10": 35.1656
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1566,
+     "dbo10": 38.6797
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.053,
+     "dbo10": 36.7374
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0514,
+     "dbo10": 40.0243
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1006,
+     "dbo10": 34.6182
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0953,
+     "dbo10": 40.5572
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0817,
+     "dbo10": 36.3377
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0862,
+     "dbo10": 35.1573
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0794,
+     "dbo10": 36.9442
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0772,
+     "dbo10": 38.4853
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0787,
+     "dbo10": 36.097
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1384,
+     "dbo10": 36.7343
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1384,
+     "dbo10": 39.6554
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0514,
+     "dbo10": 39.2209
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0514,
+     "dbo10": 36.2123
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1051,
+     "dbo10": 35.6452
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0681,
+     "dbo10": 36.0323
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1248,
+     "dbo10": 34.7421
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1157,
+     "dbo10": 36.4747
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0855,
+     "dbo10": 36.9793
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1346,
+     "dbo10": 37.9019
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1225,
+     "dbo10": 42.8811
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1036,
+     "dbo10": 37.7682
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1059,
+     "dbo10": 37.7681
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0537,
+     "dbo10": 35.9338
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2405,
+     "dbo10": 35.5462
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0885,
+     "dbo10": 37.2558
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.121,
+     "dbo10": 35.7064
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0938,
+     "dbo10": 35.583
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.056,
+     "dbo10": 35.0986
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.056,
+     "dbo10": 40.4219
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.177,
+     "dbo10": 35.4737
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0703,
+     "dbo10": 34.8999
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0779,
+     "dbo10": 37.1448
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1097,
+     "dbo10": 35.4931
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1142,
+     "dbo10": 39.3113
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1346,
+     "dbo10": 36.2277
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1316,
+     "dbo10": 35.654
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1604,
+     "dbo10": 35.1758
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0598,
+     "dbo10": 34.8057
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0598,
+     "dbo10": 39.1448
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1513,
+     "dbo10": 34.2715
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1127,
+     "dbo10": 35.8056
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0787,
+     "dbo10": 40.656
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1974,
+     "dbo10": 37.866
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0787,
+     "dbo10": 39.9511
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0847,
+     "dbo10": 39.204
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.056,
+     "dbo10": 37.8127
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2133,
+     "dbo10": 35.5651
+    }
+   ],
+   "deep_africa_only_types_windows": {
+    "Den": 13,
+    "DenLean": 262,
+    "Nea": 2,
+    "NeaLean": 108,
+    "Both": 1607,
+    "Neither": 31
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 2549.9,
+    "deep_den_type": 522.7,
+    "deep_nea_type": 347.2,
+    "deep_neither": 85.9,
+    "deep_both": 2288.5,
+    "ge34.15_all_types": 589.9,
+    "ge34.15_den_type": 130.7,
+    "ge34.15_nea_type": 7.5,
+    "ge34.15_neither": 29.9,
+    "ge34.15_both": 462.9,
+    "ge34.15_den_type_freq10to15": 44.8
+   },
+   "source": "followup3",
+   "label": "Ghost to both: split 3 Ma, 10% to Denisovan 350 ka, 1% to Africa 150 ka"
+  },
+  "ghostboth_split4Ma_den20pct_350ka_afr0.5pct_150ka": {
+   "reps_5Mb": 150,
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 23931,
+   "max_dbo10_africa_only": 57.77,
+   "max_dbo10_africa_only_den_type_deep": 51.12,
+   "africa_only_ge34.15_windows": 685,
+   "africa_only_ge34.15_clusters": 255,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 10,
+    "DenLean": 180,
+    "Nea": 0,
+    "NeaLean": 13,
+    "Both": 445,
+    "Neither": 37
+   },
+   "africa_only_den_type_ge34.15_windows": 190,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 45,
+   "den_type_hits_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.0598,
+     "dbo10": 41.5113
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0832,
+     "dbo10": 38.5271
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0696,
+     "dbo10": 40.253
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0703,
+     "dbo10": 41.0266
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1687,
+     "dbo10": 37.8405
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2716,
+     "dbo10": 41.0428
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2428,
+     "dbo10": 36.0508
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1233,
+     "dbo10": 42.0279
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1263,
+     "dbo10": 42.5543
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0628,
+     "dbo10": 42.7762
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0628,
+     "dbo10": 45.1413
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 42.2255
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0877,
+     "dbo10": 38.4154
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0628,
+     "dbo10": 47.0823
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.062,
+     "dbo10": 47.396
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1573,
+     "dbo10": 36.1739
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2005,
+     "dbo10": 36.5207
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0726,
+     "dbo10": 37.2306
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0628,
+     "dbo10": 38.8865
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0628,
+     "dbo10": 40.7685
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0628,
+     "dbo10": 43.3992
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0628,
+     "dbo10": 38.7929
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0628,
+     "dbo10": 36.2323
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0575,
+     "dbo10": 36.4818
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.053,
+     "dbo10": 51.1185
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0537,
+     "dbo10": 45.0676
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.084,
+     "dbo10": 42.6382
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1437,
+     "dbo10": 35.9537
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1437,
+     "dbo10": 38.5251
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1142,
+     "dbo10": 34.4226
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1505,
+     "dbo10": 38.7912
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2209,
+     "dbo10": 37.7651
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2368,
+     "dbo10": 42.8035
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0628,
+     "dbo10": 37.3968
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.053,
+     "dbo10": 39.1254
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1241,
+     "dbo10": 38.3291
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.118,
+     "dbo10": 40.8318
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1021,
+     "dbo10": 46.3932
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.053,
+     "dbo10": 45.7249
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1831,
+     "dbo10": 39.5592
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1914,
+     "dbo10": 50.5945
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0825,
+     "dbo10": 47.0881
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0877,
+     "dbo10": 44.7561
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0847,
+     "dbo10": 36.185
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0885,
+     "dbo10": 45.0632
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0908,
+     "dbo10": 39.2533
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1626,
+     "dbo10": 37.2319
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1921,
+     "dbo10": 39.0405
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1369,
+     "dbo10": 39.8201
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0802,
+     "dbo10": 38.1046
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0666,
+     "dbo10": 34.8573
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0537,
+     "dbo10": 35.6038
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0499,
+     "dbo10": 36.8698
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0968,
+     "dbo10": 34.7153
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0681,
+     "dbo10": 40.2279
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0681,
+     "dbo10": 35.2082
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.118,
+     "dbo10": 43.1976
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1732,
+     "dbo10": 40.5362
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1082,
+     "dbo10": 34.7708
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0522,
+     "dbo10": 50.523
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1157,
+     "dbo10": 34.5761
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1195,
+     "dbo10": 41.1083
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1112,
+     "dbo10": 44.1794
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1074,
+     "dbo10": 44.9995
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0567,
+     "dbo10": 38.5235
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.112,
+     "dbo10": 36.2289
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0953,
+     "dbo10": 39.4873
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0741,
+     "dbo10": 40.8597
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0666,
+     "dbo10": 43.2777
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2693,
+     "dbo10": 36.3897
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1225,
+     "dbo10": 37.2678
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1104,
+     "dbo10": 43.5229
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0673,
+     "dbo10": 44.4707
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0673,
+     "dbo10": 44.552
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0613,
+     "dbo10": 39.8951
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 38.7396
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2489,
+     "dbo10": 37.7664
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.27,
+     "dbo10": 34.8786
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2057,
+     "dbo10": 35.9142
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0537,
+     "dbo10": 39.6945
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0734,
+     "dbo10": 39.1063
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0552,
+     "dbo10": 36.883
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0567,
+     "dbo10": 38.9217
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0915,
+     "dbo10": 38.5273
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0711,
+     "dbo10": 40.9114
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0658,
+     "dbo10": 34.3607
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1483,
+     "dbo10": 39.0081
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1165,
+     "dbo10": 37.9089
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0726,
+     "dbo10": 36.0196
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2352,
+     "dbo10": 35.0374
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0552,
+     "dbo10": 38.2864
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0507,
+     "dbo10": 35.1166
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1861,
+     "dbo10": 38.189
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1974,
+     "dbo10": 38.6114
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2867,
+     "dbo10": 43.6697
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.267,
+     "dbo10": 34.3921
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.6698
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1082,
+     "dbo10": 37.2273
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1014,
+     "dbo10": 36.5625
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.205,
+     "dbo10": 40.7971
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0522,
+     "dbo10": 36.815
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1263,
+     "dbo10": 36.0668
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1278,
+     "dbo10": 43.1302
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.118,
+     "dbo10": 36.9007
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1172,
+     "dbo10": 42.3001
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1172,
+     "dbo10": 41.7077
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0968,
+     "dbo10": 36.5056
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0802,
+     "dbo10": 40.1783
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0711,
+     "dbo10": 38.803
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0575,
+     "dbo10": 35.6791
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0862,
+     "dbo10": 45.868
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2269,
+     "dbo10": 38.2054
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2451,
+     "dbo10": 42.245
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2307,
+     "dbo10": 40.7184
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2761,
+     "dbo10": 39.2641
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2466,
+     "dbo10": 36.1019
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0787,
+     "dbo10": 42.3763
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1021,
+     "dbo10": 37.2399
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1225,
+     "dbo10": 43.3859
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1551,
+     "dbo10": 40.2087
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1884,
+     "dbo10": 36.9997
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1596,
+     "dbo10": 34.6709
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1755,
+     "dbo10": 42.2443
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1672,
+     "dbo10": 41.3394
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1566,
+     "dbo10": 36.7552
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1074,
+     "dbo10": 39.8729
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1241,
+     "dbo10": 36.198
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1044,
+     "dbo10": 45.8713
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.149,
+     "dbo10": 36.5308
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0749,
+     "dbo10": 42.4356
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0764,
+     "dbo10": 46.6013
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0825,
+     "dbo10": 41.5092
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0946,
+     "dbo10": 36.8858
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1513,
+     "dbo10": 35.0747
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0598,
+     "dbo10": 42.9582
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0976,
+     "dbo10": 35.9179
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.09,
+     "dbo10": 34.6281
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0635,
+     "dbo10": 36.5641
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.09,
+     "dbo10": 37.1645
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0946,
+     "dbo10": 39.9651
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0961,
+     "dbo10": 34.2681
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1127,
+     "dbo10": 37.8712
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.121,
+     "dbo10": 46.0493
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2148,
+     "dbo10": 41.8593
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.205,
+     "dbo10": 35.342
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0598,
+     "dbo10": 35.5458
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1785,
+     "dbo10": 38.665
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1952,
+     "dbo10": 37.1332
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.152,
+     "dbo10": 35.6264
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.202,
+     "dbo10": 35.048
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1823,
+     "dbo10": 41.0813
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0862,
+     "dbo10": 42.9729
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.084,
+     "dbo10": 35.0419
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.059,
+     "dbo10": 36.5828
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.059,
+     "dbo10": 36.3408
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0658,
+     "dbo10": 41.077
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1082,
+     "dbo10": 37.3865
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0862,
+     "dbo10": 36.4888
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0832,
+     "dbo10": 39.3945
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.177,
+     "dbo10": 38.5895
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0893,
+     "dbo10": 43.0039
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0514,
+     "dbo10": 35.6349
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0507,
+     "dbo10": 36.3415
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1513,
+     "dbo10": 47.3695
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0764,
+     "dbo10": 36.3526
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0499,
+     "dbo10": 43.2464
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2398,
+     "dbo10": 39.8534
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0552,
+     "dbo10": 40.5222
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0552,
+     "dbo10": 43.1578
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1021,
+     "dbo10": 39.9567
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1097,
+     "dbo10": 44.8756
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.118,
+     "dbo10": 37.0598
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.118,
+     "dbo10": 34.3052
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0923,
+     "dbo10": 35.2227
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.18,
+     "dbo10": 35.9294
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2337,
+     "dbo10": 36.7037
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0537,
+     "dbo10": 36.3524
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1316,
+     "dbo10": 44.7897
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0522,
+     "dbo10": 34.4662
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0499,
+     "dbo10": 39.8666
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1135,
+     "dbo10": 43.0998
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1135,
+     "dbo10": 40.7614
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1664,
+     "dbo10": 34.3908
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1074,
+     "dbo10": 35.9705
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2927,
+     "dbo10": 35.2051
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1172,
+     "dbo10": 37.2557
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0666,
+     "dbo10": 37.7187
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0545,
+     "dbo10": 38.3228
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0961,
+     "dbo10": 36.593
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0961,
+     "dbo10": 39.5569
+    }
+   ],
+   "deep_africa_only_types_windows": {
+    "Den": 11,
+    "DenLean": 321,
+    "Nea": 1,
+    "NeaLean": 140,
+    "Both": 995,
+    "Neither": 48
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 1721.1,
+    "deep_den_type": 545.1,
+    "deep_nea_type": 462.9,
+    "deep_neither": 112.0,
+    "deep_both": 1444.8,
+    "ge34.15_all_types": 952.0,
+    "ge34.15_den_type": 369.6,
+    "ge34.15_nea_type": 48.5,
+    "ge34.15_neither": 89.6,
+    "ge34.15_both": 720.5,
+    "ge34.15_den_type_freq10to15": 104.5
+   },
+   "source": "followup3",
+   "label": "Ghost to both: split 4 Ma, 20% to Denisovan 350 ka, 0.5% to Africa 150 ka"
+  },
+  "ghostboth_split1.5Ma_den5pct_300ka_afr3pct_250ka": {
+   "reps_5Mb": 150,
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 24942,
+   "max_dbo10_africa_only": 33.48,
+   "max_dbo10_africa_only_den_type_deep": 28.33,
+   "africa_only_ge34.15_windows": 0,
+   "africa_only_ge34.15_clusters": 0,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 0,
+    "DenLean": 0,
+    "Nea": 0,
+    "NeaLean": 0,
+    "Both": 0,
+    "Neither": 0
+   },
+   "africa_only_den_type_ge34.15_windows": 0,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "den_type_hits_details": [],
+   "deep_africa_only_types_windows": {
+    "Den": 2,
+    "DenLean": 75,
+    "Nea": 5,
+    "NeaLean": 70,
+    "Both": 664,
+    "Neither": 21
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 2139.2,
+    "deep_den_type": 250.1,
+    "deep_nea_type": 242.7,
+    "deep_neither": 70.9,
+    "deep_both": 1765.9,
+    "ge34.15_all_types": 0.0,
+    "ge34.15_den_type": 0.0,
+    "ge34.15_nea_type": 0.0,
+    "ge34.15_neither": 0.0,
+    "ge34.15_both": 0.0,
+    "ge34.15_den_type_freq10to15": 0.0
+   },
+   "source": "followup3",
+   "label": "Ghost to both: split 1.5 Ma, 5% to Denisovan 300 ka, 3% to Africa 250 ka"
+  },
+  "ghost_split2Ma_mix0.1pct_200ka": {
+   "reps_5Mb": 150,
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 23435,
+   "max_dbo10_africa_only": 32.85,
+   "max_dbo10_africa_only_den_type_deep": 26.18,
+   "africa_only_ge34.15_windows": 0,
+   "africa_only_ge34.15_clusters": 0,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 0,
+    "DenLean": 0,
+    "Nea": 0,
+    "NeaLean": 0,
+    "Both": 0,
+    "Neither": 0
+   },
+   "africa_only_den_type_ge34.15_windows": 0,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "den_type_hits_details": [],
+   "deep_africa_only_types_windows": {
+    "Den": 1,
+    "DenLean": 26,
+    "Nea": 0,
+    "NeaLean": 29,
+    "Both": 184,
+    "Neither": 1
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 668.3,
+    "deep_den_type": 93.3,
+    "deep_nea_type": 104.5,
+    "deep_neither": 3.7,
+    "deep_both": 489.1,
+    "ge34.15_all_types": 0.0,
+    "ge34.15_den_type": 0.0,
+    "ge34.15_nea_type": 0.0,
+    "ge34.15_neither": 0.0,
+    "ge34.15_both": 0.0,
+    "ge34.15_den_type_freq10to15": 0.0
+   },
+   "source": "followup3",
+   "label": "Ghost to Africa: split 2 Ma, 0.1% at 200 ka"
+  },
+  "ghost_split2Ma_mix0.25pct_200ka": {
+   "reps_5Mb": 150,
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 23413,
+   "max_dbo10_africa_only": 38.21,
+   "max_dbo10_africa_only_den_type_deep": 31.6,
+   "africa_only_ge34.15_windows": 3,
+   "africa_only_ge34.15_clusters": 3,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 0,
+    "DenLean": 0,
+    "Nea": 0,
+    "NeaLean": 1,
+    "Both": 1,
+    "Neither": 1
+   },
+   "africa_only_den_type_ge34.15_windows": 0,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "den_type_hits_details": [],
+   "deep_africa_only_types_windows": {
+    "Den": 1,
+    "DenLean": 38,
+    "Nea": 0,
+    "NeaLean": 37,
+    "Both": 326,
+    "Neither": 5
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 929.6,
+    "deep_den_type": 123.2,
+    "deep_nea_type": 119.5,
+    "deep_neither": 18.7,
+    "deep_both": 761.6,
+    "ge34.15_all_types": 11.2,
+    "ge34.15_den_type": 0.0,
+    "ge34.15_nea_type": 3.7,
+    "ge34.15_neither": 3.7,
+    "ge34.15_both": 3.7,
+    "ge34.15_den_type_freq10to15": 0.0
+   },
+   "source": "followup3",
+   "label": "Ghost to Africa: split 2 Ma, 0.25% at 200 ka"
+  },
+  "ghost_split2Ma_mix0.5pct_200ka": {
+   "reps_5Mb": 150,
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 23541,
+   "max_dbo10_africa_only": 35.35,
+   "max_dbo10_africa_only_den_type_deep": 26.92,
+   "africa_only_ge34.15_windows": 1,
+   "africa_only_ge34.15_clusters": 1,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 0,
+    "DenLean": 0,
+    "Nea": 0,
+    "NeaLean": 0,
+    "Both": 1,
+    "Neither": 0
+   },
+   "africa_only_den_type_ge34.15_windows": 0,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "den_type_hits_details": [],
+   "deep_africa_only_types_windows": {
+    "Den": 1,
+    "DenLean": 51,
+    "Nea": 2,
+    "NeaLean": 48,
+    "Both": 435,
+    "Neither": 6
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 1228.3,
+    "deep_den_type": 149.3,
+    "deep_nea_type": 156.8,
+    "deep_neither": 18.7,
+    "deep_both": 1030.4,
+    "ge34.15_all_types": 3.7,
+    "ge34.15_den_type": 0.0,
+    "ge34.15_nea_type": 0.0,
+    "ge34.15_neither": 0.0,
+    "ge34.15_both": 3.7,
+    "ge34.15_den_type_freq10to15": 0.0
+   },
+   "source": "followup3",
+   "label": "Ghost to Africa: split 2 Ma, 0.5% at 200 ka"
+  },
+  "ghost_split4Ma_mix0.1pct_200ka": {
+   "reps_5Mb": 150,
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 23303,
+   "max_dbo10_africa_only": 54.04,
+   "max_dbo10_africa_only_den_type_deep": 43.38,
+   "africa_only_ge34.15_windows": 78,
+   "africa_only_ge34.15_clusters": 36,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 0,
+    "DenLean": 1,
+    "Nea": 0,
+    "NeaLean": 1,
+    "Both": 69,
+    "Neither": 7
+   },
+   "africa_only_den_type_ge34.15_windows": 1,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "den_type_hits_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.1755,
+     "dbo10": 43.3843
+    }
+   ],
+   "deep_africa_only_types_windows": {
+    "Den": 0,
+    "DenLean": 30,
+    "Nea": 0,
+    "NeaLean": 41,
+    "Both": 288,
+    "Neither": 17
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 735.5,
+    "deep_den_type": 108.3,
+    "deep_nea_type": 126.9,
+    "deep_neither": 33.6,
+    "deep_both": 586.1,
+    "ge34.15_all_types": 134.4,
+    "ge34.15_den_type": 3.7,
+    "ge34.15_nea_type": 3.7,
+    "ge34.15_neither": 18.7,
+    "ge34.15_both": 119.5,
+    "ge34.15_den_type_freq10to15": 0.0
+   },
+   "source": "followup3",
+   "label": "Ghost to Africa: split 4 Ma, 0.1% at 200 ka"
+  },
+  "ghost_split4Ma_mix0.25pct_200ka": {
+   "reps_5Mb": 150,
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 23522,
+   "max_dbo10_africa_only": 51.92,
+   "max_dbo10_africa_only_den_type_deep": 40.25,
+   "africa_only_ge34.15_windows": 132,
+   "africa_only_ge34.15_clusters": 68,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 0,
+    "DenLean": 5,
+    "Nea": 1,
+    "NeaLean": 2,
+    "Both": 115,
+    "Neither": 9
+   },
+   "africa_only_den_type_ge34.15_windows": 5,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 1,
+   "den_type_hits_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.1188,
+     "dbo10": 36.2464
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2035,
+     "dbo10": 36.8347
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1906,
+     "dbo10": 37.625
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2118,
+     "dbo10": 40.1757
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2549,
+     "dbo10": 40.2534
+    }
+   ],
+   "deep_africa_only_types_windows": {
+    "Den": 0,
+    "DenLean": 41,
+    "Nea": 3,
+    "NeaLean": 32,
+    "Both": 460,
+    "Neither": 14
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 1011.7,
+    "deep_den_type": 130.7,
+    "deep_nea_type": 119.5,
+    "deep_neither": 33.6,
+    "deep_both": 854.9,
+    "ge34.15_all_types": 253.9,
+    "ge34.15_den_type": 14.9,
+    "ge34.15_nea_type": 11.2,
+    "ge34.15_neither": 22.4,
+    "ge34.15_both": 235.2,
+    "ge34.15_den_type_freq10to15": 3.7
+   },
+   "source": "followup3",
+   "label": "Ghost to Africa: split 4 Ma, 0.25% at 200 ka"
+  },
+  "ghost_split4Ma_mix0.5pct_200ka": {
+   "reps_5Mb": 150,
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 24119,
+   "max_dbo10_africa_only": 54.8,
+   "max_dbo10_africa_only_den_type_deep": 45.26,
+   "africa_only_ge34.15_windows": 308,
+   "africa_only_ge34.15_clusters": 155,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 0,
+    "DenLean": 12,
+    "Nea": 1,
+    "NeaLean": 10,
+    "Both": 260,
+    "Neither": 25
+   },
+   "africa_only_den_type_ge34.15_windows": 12,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 3,
+   "den_type_hits_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.2557,
+     "dbo10": 35.3401
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1815,
+     "dbo10": 34.284
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.177,
+     "dbo10": 39.1479
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1868,
+     "dbo10": 45.2552
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1384,
+     "dbo10": 43.9012
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2965,
+     "dbo10": 35.6188
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2421,
+     "dbo10": 36.4497
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2027,
+     "dbo10": 42.5215
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2148,
+     "dbo10": 34.8483
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1785,
+     "dbo10": 39.2175
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1339,
+     "dbo10": 41.5768
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1301,
+     "dbo10": 37.6387
+    }
+   ],
+   "deep_africa_only_types_windows": {
+    "Den": 0,
+    "DenLean": 72,
+    "Nea": 1,
+    "NeaLean": 52,
+    "Both": 855,
+    "Neither": 58
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 1541.9,
+    "deep_den_type": 242.7,
+    "deep_nea_type": 164.3,
+    "deep_neither": 138.1,
+    "deep_both": 1400.0,
+    "ge34.15_all_types": 578.7,
+    "ge34.15_den_type": 41.1,
+    "ge34.15_nea_type": 37.3,
+    "ge34.15_neither": 78.4,
+    "ge34.15_both": 545.1,
+    "ge34.15_den_type_freq10to15": 7.5
+   },
+   "source": "followup3",
+   "label": "Ghost to Africa: split 4 Ma, 0.5% at 200 ka"
+  },
+  "cousins2025_x3": {
+   "reps_5Mb": 450,
+   "Mb_simulated": 2250.0,
+   "windows_evaluated": 86917,
+   "max_dbo10_africa_only": 36.08,
+   "max_dbo10_africa_only_den_type_deep": 33.0,
+   "africa_only_ge34.15_windows": 5,
+   "africa_only_ge34.15_clusters": 5,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 0,
+    "DenLean": 0,
+    "Nea": 0,
+    "NeaLean": 0,
+    "Both": 4,
+    "Neither": 1
+   },
+   "africa_only_den_type_ge34.15_windows": 0,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "den_type_hits_details": [],
+   "deep_africa_only_types_windows": {
+    "Den": 4,
+    "DenLean": 267,
+    "Nea": 5,
+    "NeaLean": 343,
+    "Both": 6378,
+    "Neither": 296
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 5939.7,
+    "deep_den_type": 309.9,
+    "deep_nea_type": 388.3,
+    "deep_neither": 318.6,
+    "deep_both": 5424.5,
+    "ge34.15_all_types": 6.2,
+    "ge34.15_den_type": 0.0,
+    "ge34.15_nea_type": 0.0,
+    "ge34.15_neither": 1.2,
+    "ge34.15_both": 5.0,
+    "ge34.15_den_type_freq10to15": 0.0
+   },
+   "source": "followup3",
+   "label": "Cousins et al. 2025 (450 runs)"
+  }
+ },
+ "real_catalog": {
+  "verified_denisovan_only": 34,
+  "verified_neanderthal_only": 20,
+  "verified_neither": 134,
+  "verified_both": 15,
+  "ge34.15": {
+   "denisovan_only": 12,
+   "neanderthal_only": 4,
+   "neither": 70,
+   "both": 7
+  },
+  "ge34.15_freq10to15": {
+   "denisovan_only": 8,
+   "neanderthal_only": 1,
+   "neither": 29,
+   "both": 5
+  }
+ }
+}

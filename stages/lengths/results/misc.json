@@ -1,0 +1,29 @@
+{
+ "N_haplotypes": {
+  "EUR": 182,
+  "EAS": 206,
+  "SAS": 204,
+  "OCN": 184,
+  "LWK": 198,
+  "YRI": 216
+ },
+ "spearman_freq_cM_YRIall": [
+  -0.001966240408825472,
+  0.6191735702288368
+ ],
+ "spearman_freq_cM_YRIonly": [
+  -0.15216499047735632,
+  4.699878911146002e-155
+ ],
+ "spearman_rate_cM": [
+  0.4435307953603834,
+  0.0
+ ],
+ "spearman_rate_bp": [
+  -0.2406642477340844,
+  0.0
+ ],
+ "n_blocks": 549,
+ "NBOOT": 1000,
+ "segs_below_cut_ourmap_YRI": 0.1279832235246248
+}

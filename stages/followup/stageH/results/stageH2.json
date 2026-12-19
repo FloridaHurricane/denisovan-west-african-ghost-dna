@@ -1,0 +1,220 @@
+{
+ "tiers": {
+  "E_like_base4": {
+   "gap": -0.232,
+   "ci": [
+    -0.39,
+    -0.052
+   ],
+   "p_two_sided": 0.009,
+   "balance_S_vs_ctrl": {
+    "log_recomb_cM_Mb": [
+     0.4725,
+     0.6114
+    ],
+    "B": [
+     0.9001,
+     0.8372
+    ],
+    "accessible_frac": [
+     0.8047,
+     0.7817
+    ],
+    "GC": [
+     0.4035,
+     0.4453
+    ],
+    "CpG_per_100bp": [
+     0.9591,
+     1.3353
+    ],
+    "vindija_called_per_bp": [
+     0.7001,
+     0.7018
+    ],
+    "AFR_pi_per_kb": [
+     1.7652,
+     1.4091
+    ]
+   }
+  },
+  "H2_new_only": {
+   "gap": -0.322,
+   "ci": [
+    -0.505,
+    -0.114
+   ],
+   "p_two_sided": 0.004,
+   "balance_S_vs_ctrl": {
+    "log_recomb_cM_Mb": [
+     0.4725,
+     0.4883
+    ],
+    "B": [
+     0.9001,
+     0.895
+    ],
+    "accessible_frac": [
+     0.8047,
+     0.8099
+    ],
+    "GC": [
+     0.4035,
+     0.4064
+    ],
+    "CpG_per_100bp": [
+     0.9591,
+     0.9259
+    ],
+    "vindija_called_per_bp": [
+     0.7001,
+     0.7033
+    ],
+    "AFR_pi_per_kb": [
+     1.7652,
+     1.1799
+    ]
+   }
+  },
+  "H2_full": {
+   "gap": -0.243,
+   "ci": [
+    -0.394,
+    -0.079
+   ],
+   "p_two_sided": 0.005,
+   "balance_S_vs_ctrl": {
+    "log_recomb_cM_Mb": [
+     0.4725,
+     0.4552
+    ],
+    "B": [
+     0.9001,
+     0.8895
+    ],
+    "accessible_frac": [
+     0.8047,
+     0.8113
+    ],
+    "GC": [
+     0.4035,
+     0.4094
+    ],
+    "CpG_per_100bp": [
+     0.9591,
+     0.9234
+    ],
+    "vindija_called_per_bp": [
+     0.7001,
+     0.7067
+    ],
+    "AFR_pi_per_kb": [
+     1.7652,
+     1.3252
+    ]
+   }
+  },
+  "H2_full_plus_pi": {
+   "gap": -0.156,
+   "ci": [
+    -0.303,
+    0.001
+   ],
+   "p_two_sided": 0.052,
+   "balance_S_vs_ctrl": {
+    "log_recomb_cM_Mb": [
+     0.4725,
+     0.479
+    ],
+    "B": [
+     0.9001,
+     0.8903
+    ],
+    "accessible_frac": [
+     0.8047,
+     0.8105
+    ],
+    "GC": [
+     0.4035,
+     0.4098
+    ],
+    "CpG_per_100bp": [
+     0.9591,
+     0.9266
+    ],
+    "vindija_called_per_bp": [
+     0.7001,
+     0.7073
+    ],
+    "AFR_pi_per_kb": [
+     1.7652,
+     1.3818
+    ]
+   }
+  }
+ },
+ "regression": {
+  "y": "per-unit (HI/MID)_S - (HI/MID)_ctrl, weighted by S MID count; X = standardized S-minus-control covariate differences",
+  "n_units": 487,
+  "n_blocks": 168,
+  "mean_weighted_y": -0.2624,
+  "coef": {
+   "log_recomb_cM_Mb": {
+    "beta": -0.0071,
+    "ci": [
+     -0.3439,
+     0.1396
+    ]
+   },
+   "B": {
+    "beta": -0.0345,
+    "ci": [
+     -0.1606,
+     0.2389
+    ]
+   },
+   "accessible_frac": {
+    "beta": -0.0099,
+    "ci": [
+     -0.2333,
+     0.0742
+    ]
+   },
+   "GC": {
+    "beta": -0.0985,
+    "ci": [
+     -0.2971,
+     0.0924
+    ]
+   },
+   "CpG_per_100bp": {
+    "beta": 0.062,
+    "ci": [
+     -0.1253,
+     0.2827
+    ]
+   },
+   "vindija_called_per_bp": {
+    "beta": -0.0911,
+    "ci": [
+     -0.4422,
+     0.098
+    ]
+   },
+   "AFR_pi_per_kb": {
+    "beta": 0.0177,
+    "ci": [
+     -1.1888,
+     0.0601
+    ]
+   }
+  },
+  "intercept_at_zero_difference": {
+   "beta": -0.378,
+   "ci": [
+    -0.598,
+    0.0869
+   ]
+  }
+ }
+}

@@ -1,0 +1,709 @@
+{
+ "status": "UNTESTED HYPOTHESIS. Free local Python simulation only, 0 MB downloaded, no paid APIs.",
+ "question": "Why does tuned Path 1 (2.75 Ma ghost, 1.5% into Africans at 250 ka, 5% into Denisovans at 350 ka, full GC 5.9e-8, 100 bp) match the real count (~12) but give unbroken stretches ~2x longer (~139-152 kb) than the real ~60 kb? Do earlier African mixing times close the gap?",
+ "method": "Same msprime Path 1 simulator and followup6 scoring pipeline as path1_gc_showdown (pyrho_yri local recombination maps of the same design.json 5-Mb segments, strict+archaic mask, simrule, stratum reweighting, seeds 9000+41*i, full GC 5.9e-8 with 100 bp tracts). New conditions use the first 36 design segments (reps 0-35). Unbroken length = same per-SNP consensus-marker tract definition, one value per stretch cluster. Counts are per 2.8 Gb genome, stratum-reweighted; +/- is 1 SE.",
+ "real_targets": {
+  "den_looking_ge34.15": 12,
+  "den_looking_f1015": 8,
+  "all_types_verified": 93,
+  "all_types_dense_baseline": 530.7,
+  "median_unbroken_kb_34_den_looking": 59.8,
+  "median_unbroken_kb_134_mystery": 60.3,
+  "pyrho_yri_tract_cM_per_Mb_median_34": 0.407,
+  "pyrho_yri_tract_cM_per_Mb_median_134": 0.411
+ },
+ "recombination_check": {
+  "note": "path1_gc_showdown did not use a constant recombination rate; it used the local pyrho_yri map of each real 5-Mb segment, the same map used to measure the real tract rates.",
+  "real_34_den_looking_median_cM_per_Mb": 0.407,
+  "real_134_mystery_median_cM_per_Mb": 0.411,
+  "genome_wide_pyrho_yri_mean_cM_per_Mb": 0.858,
+  "baseline_250ka_all120_simulated_all_type_tracts_median_cM_per_Mb": 0.271,
+  "constant_rate_condition": "Attempted at 250 ka, 1.5%, constant 4.11e-9 per bp (0.411 cM/Mb) but the run failed immediately (msprime needs sequence_length with a scalar rate). Not rerun, per wrap-up instruction. No empirical-rate condition result."
+ },
+ "conditions": {
+  "baseline_250ka_1.5pct": {
+   "afr_pulse_ka": 250,
+   "afr_pulse_fraction": 0.015,
+   "den_pulse": "5% at 350 ka",
+   "ghost_split_ma": 2.75,
+   "gene_conversion": "5.9e-8 initiation, 100 bp tract",
+   "recombination": "pyrho_yri local map",
+   "reps_used": {
+    "n_reps": 36,
+    "den_looking_ge34.15_per_genome": 13.6,
+    "den_looking_ge34.15_se": 13.6,
+    "den_looking_ge34.15_f1015_per_genome": 0.0,
+    "den_looking_f1015_se": 0.0,
+    "all_types_ge34.15_per_genome": 239.9,
+    "all_types_ge34.15_se": 68.8,
+    "ge_by_type": {
+     "ge_den": 13.6,
+     "ge_nea": 0.0,
+     "ge_neither": 239.9,
+     "ge_both": 0.0
+    },
+    "deep_ge28_den_looking_per_genome": 230.3,
+    "raw_den_looking_hit_windows": 0,
+    "raw_all_types_hit_windows": 1,
+    "tracts_den_looking": {
+     "n_tracts": 1,
+     "median_kb": 128.9,
+     "iqr_kb": [
+      128.9,
+      128.9
+     ],
+     "median_length_age_yr": 54614.0,
+     "lengths_kb": [
+      128.94
+     ]
+    },
+    "tracts_all_types": {
+     "n_tracts": 16,
+     "median_kb": 125.2,
+     "iqr_kb": [
+      93.0,
+      144.6
+     ],
+     "median_length_age_yr": 74468.0,
+     "lengths_kb": [
+      124.81,
+      136.41,
+      43.95,
+      143.54,
+      193.73,
+      125.55,
+      56.89,
+      107.83,
+      162.5,
+      96.39,
+      128.94,
+      106.99,
+      151.6,
+      66.37,
+      147.94,
+      82.98
+     ]
+    },
+    "tract_pyrho_cM_per_Mb_median_den": 0.412,
+    "tract_pyrho_cM_per_Mb_median_all": 0.323
+   },
+   "all120": {
+    "n_reps": 120,
+    "den_looking_ge34.15_per_genome": 12.36,
+    "den_looking_ge34.15_se": 6.91,
+    "den_looking_ge34.15_f1015_per_genome": 0.0,
+    "den_looking_f1015_se": 0.0,
+    "all_types_ge34.15_per_genome": 294.8,
+    "all_types_ge34.15_se": 43.1,
+    "ge_by_type": {
+     "ge_den": 12.4,
+     "ge_nea": 0.0,
+     "ge_neither": 273.2,
+     "ge_both": 13.3
+    },
+    "deep_ge28_den_looking_per_genome": 252.4,
+    "raw_den_looking_hit_windows": 0,
+    "raw_all_types_hit_windows": 1,
+    "tracts_den_looking": {
+     "n_tracts": 3,
+     "median_kb": 152.5,
+     "iqr_kb": [
+      140.7,
+      155.9
+     ],
+     "median_length_age_yr": 101518.0,
+     "lengths_kb": [
+      128.94,
+      152.5,
+      159.23
+     ]
+    },
+    "tracts_all_types": {
+     "n_tracts": 64,
+     "median_kb": 139.0,
+     "iqr_kb": [
+      96.0,
+      180.2
+     ],
+     "median_length_age_yr": 79989.0,
+     "lengths_kb": [
+      124.81,
+      136.41,
+      43.95,
+      143.54,
+      193.73,
+      125.55,
+      56.89,
+      107.83,
+      162.5,
+      96.39,
+      128.94,
+      106.99,
+      151.6,
+      66.37,
+      147.94,
+      82.98,
+      267.28,
+      94.91,
+      128.12,
+      128.76,
+      135.5,
+      71.8,
+      270.71,
+      38.82,
+      148.67,
+      179.55,
+      165.71,
+      141.63,
+      74.08,
+      249.35,
+      82.05,
+      152.5,
+      289.3,
+      154.12,
+      201.34,
+      211.71,
+      147.26,
+      65.22,
+      143.71,
+      101.79,
+      106.97,
+      157.08,
+      182.34,
+      211.96,
+      221.25,
+      61.68,
+      73.38,
+      125.57,
+      229.58,
+      175.04,
+      331.27,
+      120.14,
+      302.68,
+      229.68,
+      80.97,
+      92.87,
+      174.84,
+      125.36,
+      89.83,
+      68.42,
+      185.25,
+      159.23,
+      193.11,
+      104.4
+     ]
+    },
+    "tract_pyrho_cM_per_Mb_median_den": 0.187,
+    "tract_pyrho_cM_per_Mb_median_all": 0.271
+   }
+  },
+  "350ka_1.5pct": {
+   "afr_pulse_ka": 350,
+   "afr_pulse_fraction": 0.015,
+   "den_pulse": "5% at 350 ka",
+   "ghost_split_ma": 2.75,
+   "gene_conversion": "5.9e-8 initiation, 100 bp tract",
+   "recombination": "pyrho_yri local map",
+   "reps_used": {
+    "n_reps": 36,
+    "den_looking_ge34.15_per_genome": 0.0,
+    "den_looking_ge34.15_se": 0.0,
+    "den_looking_ge34.15_f1015_per_genome": 0.0,
+    "den_looking_f1015_se": 0.0,
+    "all_types_ge34.15_per_genome": 127.4,
+    "all_types_ge34.15_se": 35.4,
+    "ge_by_type": {
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 127.4,
+     "ge_both": 0.0
+    },
+    "deep_ge28_den_looking_per_genome": 236.9,
+    "raw_den_looking_hit_windows": 0,
+    "raw_all_types_hit_windows": 1,
+    "tracts_den_looking": {
+     "n_tracts": 0
+    },
+    "tracts_all_types": {
+     "n_tracts": 9,
+     "median_kb": 109.8,
+     "iqr_kb": [
+      91.6,
+      213.8
+     ],
+     "median_length_age_yr": 83223.0,
+     "lengths_kb": [
+      267.15,
+      113.82,
+      87.45,
+      91.61,
+      104.73,
+      213.76,
+      90.64,
+      249.77,
+      109.78
+     ]
+    },
+    "tract_pyrho_cM_per_Mb_median_den": null,
+    "tract_pyrho_cM_per_Mb_median_all": 0.35
+   }
+  },
+  "350ka_3pct": {
+   "afr_pulse_ka": 350,
+   "afr_pulse_fraction": 0.03,
+   "den_pulse": "5% at 350 ka",
+   "ghost_split_ma": 2.75,
+   "gene_conversion": "5.9e-8 initiation, 100 bp tract",
+   "recombination": "pyrho_yri local map",
+   "reps_used": {
+    "n_reps": 36,
+    "den_looking_ge34.15_per_genome": 13.56,
+    "den_looking_ge34.15_se": 13.56,
+    "den_looking_ge34.15_f1015_per_genome": 0.0,
+    "den_looking_f1015_se": 0.0,
+    "all_types_ge34.15_per_genome": 190.3,
+    "all_types_ge34.15_se": 64.5,
+    "ge_by_type": {
+     "ge_den": 13.6,
+     "ge_nea": 0.0,
+     "ge_neither": 161.4,
+     "ge_both": 15.3
+    },
+    "deep_ge28_den_looking_per_genome": 256.5,
+    "raw_den_looking_hit_windows": 0,
+    "raw_all_types_hit_windows": 0,
+    "tracts_den_looking": {
+     "n_tracts": 1,
+     "median_kb": 154.9,
+     "iqr_kb": [
+      154.9,
+      154.9
+     ],
+     "median_length_age_yr": 105835.0,
+     "lengths_kb": [
+      154.86
+     ]
+    },
+    "tracts_all_types": {
+     "n_tracts": 13,
+     "median_kb": 106.8,
+     "iqr_kb": [
+      75.3,
+      190.7
+     ],
+     "median_length_age_yr": 104318.0,
+     "lengths_kb": [
+      190.74,
+      243.78,
+      75.34,
+      29.4,
+      106.76,
+      52.54,
+      300.49,
+      103.39,
+      103.39,
+      144.38,
+      212.32,
+      64.5,
+      154.86
+     ]
+    },
+    "tract_pyrho_cM_per_Mb_median_den": 0.177,
+    "tract_pyrho_cM_per_Mb_median_all": 0.247
+   }
+  },
+  "450ka_1.5pct": {
+   "afr_pulse_ka": 450,
+   "afr_pulse_fraction": 0.015,
+   "den_pulse": "5% at 350 ka",
+   "ghost_split_ma": 2.75,
+   "gene_conversion": "5.9e-8 initiation, 100 bp tract",
+   "recombination": "pyrho_yri local map",
+   "reps_used": {
+    "n_reps": 36,
+    "den_looking_ge34.15_per_genome": 0.0,
+    "den_looking_ge34.15_se": 0.0,
+    "den_looking_ge34.15_f1015_per_genome": 0.0,
+    "den_looking_f1015_se": 0.0,
+    "all_types_ge34.15_per_genome": 64.8,
+    "all_types_ge34.15_se": 37.7,
+    "ge_by_type": {
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 51.2,
+     "ge_both": 13.6
+    },
+    "deep_ge28_den_looking_per_genome": 67.9,
+    "raw_den_looking_hit_windows": 0,
+    "raw_all_types_hit_windows": 0,
+    "tracts_den_looking": {
+     "n_tracts": 0
+    },
+    "tracts_all_types": {
+     "n_tracts": 4,
+     "median_kb": 177.2,
+     "iqr_kb": [
+      79.7,
+      273.4
+     ],
+     "median_length_age_yr": 98162.0,
+     "lengths_kb": [
+      71.5,
+      82.43,
+      272.05,
+      277.34
+     ]
+    },
+    "tract_pyrho_cM_per_Mb_median_den": null,
+    "tract_pyrho_cM_per_Mb_median_all": 0.149
+   }
+  },
+  "450ka_3pct": {
+   "afr_pulse_ka": 450,
+   "afr_pulse_fraction": 0.03,
+   "den_pulse": "5% at 350 ka",
+   "ghost_split_ma": 2.75,
+   "gene_conversion": "5.9e-8 initiation, 100 bp tract",
+   "recombination": "pyrho_yri local map",
+   "reps_used": {
+    "n_reps": 36,
+    "den_looking_ge34.15_per_genome": 0.0,
+    "den_looking_ge34.15_se": 0.0,
+    "den_looking_ge34.15_f1015_per_genome": 0.0,
+    "den_looking_f1015_se": 0.0,
+    "all_types_ge34.15_per_genome": 68.0,
+    "all_types_ge34.15_se": 33.0,
+    "ge_by_type": {
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 68.0,
+     "ge_both": 0.0
+    },
+    "deep_ge28_den_looking_per_genome": 165.0,
+    "raw_den_looking_hit_windows": 0,
+    "raw_all_types_hit_windows": 0,
+    "tracts_den_looking": {
+     "n_tracts": 0
+    },
+    "tracts_all_types": {
+     "n_tracts": 5,
+     "median_kb": 76.4,
+     "iqr_kb": [
+      50.2,
+      147.5
+     ],
+     "median_length_age_yr": 121638.0,
+     "lengths_kb": [
+      147.47,
+      76.42,
+      50.22,
+      45.48,
+      305.67
+     ]
+    },
+    "tract_pyrho_cM_per_Mb_median_den": null,
+    "tract_pyrho_cM_per_Mb_median_all": 0.221
+   }
+  },
+  "450ka_5pct": {
+   "afr_pulse_ka": 450,
+   "afr_pulse_fraction": 0.05,
+   "den_pulse": "5% at 350 ka",
+   "ghost_split_ma": 2.75,
+   "gene_conversion": "5.9e-8 initiation, 100 bp tract",
+   "recombination": "pyrho_yri local map",
+   "reps_used": {
+    "n_reps": 36,
+    "den_looking_ge34.15_per_genome": 0.0,
+    "den_looking_ge34.15_se": 0.0,
+    "den_looking_ge34.15_f1015_per_genome": 0.0,
+    "den_looking_f1015_se": 0.0,
+    "all_types_ge34.15_per_genome": 287.8,
+    "all_types_ge34.15_se": 60.0,
+    "ge_by_type": {
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 274.2,
+     "ge_both": 13.6
+    },
+    "deep_ge28_den_looking_per_genome": 300.8,
+    "raw_den_looking_hit_windows": 0,
+    "raw_all_types_hit_windows": 0,
+    "tracts_den_looking": {
+     "n_tracts": 0
+    },
+    "tracts_all_types": {
+     "n_tracts": 18,
+     "median_kb": 98.6,
+     "iqr_kb": [
+      77.8,
+      124.4
+     ],
+     "median_length_age_yr": 69957.0,
+     "lengths_kb": [
+      60.52,
+      137.84,
+      110.85,
+      79.93,
+      91.8,
+      70.62,
+      78.46,
+      151.5,
+      74.73,
+      81.76,
+      112.41,
+      63.64,
+      169.99,
+      77.58,
+      246.54,
+      126.73,
+      117.46,
+      105.46
+     ]
+    },
+    "tract_pyrho_cM_per_Mb_median_den": null,
+    "tract_pyrho_cM_per_Mb_median_all": 0.42
+   }
+  },
+  "550ka_1.5pct": {
+   "afr_pulse_ka": 550,
+   "afr_pulse_fraction": 0.015,
+   "den_pulse": "5% at 350 ka",
+   "ghost_split_ma": 2.75,
+   "gene_conversion": "5.9e-8 initiation, 100 bp tract",
+   "recombination": "pyrho_yri local map",
+   "reps_used": {
+    "n_reps": 36,
+    "den_looking_ge34.15_per_genome": 0.0,
+    "den_looking_ge34.15_se": 0.0,
+    "den_looking_ge34.15_f1015_per_genome": 0.0,
+    "den_looking_f1015_se": 0.0,
+    "all_types_ge34.15_per_genome": 44.2,
+    "all_types_ge34.15_se": 23.1,
+    "ge_by_type": {
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 44.2,
+     "ge_both": 0.0
+    },
+    "deep_ge28_den_looking_per_genome": 57.8,
+    "raw_den_looking_hit_windows": 0,
+    "raw_all_types_hit_windows": 0,
+    "tracts_den_looking": {
+     "n_tracts": 0
+    },
+    "tracts_all_types": {
+     "n_tracts": 3,
+     "median_kb": 117.9,
+     "iqr_kb": [
+      101.7,
+      170.2
+     ],
+     "median_length_age_yr": 98427.0,
+     "lengths_kb": [
+      117.93,
+      85.41,
+      222.45
+     ]
+    },
+    "tract_pyrho_cM_per_Mb_median_den": null,
+    "tract_pyrho_cM_per_Mb_median_all": 0.252
+   }
+  }
+ },
+ "table": [
+  {
+   "condition": "baseline_250ka_1.5pct_first36reps",
+   "afr_pulse_ka": 250,
+   "afr_pulse_pct": 1.5,
+   "recombination": "pyrho_yri local map",
+   "n_reps": 36,
+   "den_looking_ge34.15": 13.6,
+   "den_looking_ge34.15_se": 13.6,
+   "den_looking_f1015": 0.0,
+   "all_types_ge34.15": 239.9,
+   "all_types_ge34.15_se": 68.8,
+   "den_tract_n": 1,
+   "den_tract_median_kb": 128.9,
+   "den_tract_iqr_kb": [
+    128.9,
+    128.9
+   ],
+   "all_tract_n": 16,
+   "all_tract_median_kb": 125.2,
+   "all_tract_iqr_kb": [
+    93.0,
+    144.6
+   ],
+   "all_tract_median_length_age_yr": 74468.0,
+   "all_tract_pyrho_cM_per_Mb_median": 0.323
+  },
+  {
+   "condition": "baseline_250ka_1.5pct_all120reps",
+   "afr_pulse_ka": 250,
+   "afr_pulse_pct": 1.5,
+   "recombination": "pyrho_yri local map",
+   "n_reps": 120,
+   "den_looking_ge34.15": 12.36,
+   "den_looking_ge34.15_se": 6.91,
+   "den_looking_f1015": 0.0,
+   "all_types_ge34.15": 294.8,
+   "all_types_ge34.15_se": 43.1,
+   "den_tract_n": 3,
+   "den_tract_median_kb": 152.5,
+   "den_tract_iqr_kb": [
+    140.7,
+    155.9
+   ],
+   "all_tract_n": 64,
+   "all_tract_median_kb": 139.0,
+   "all_tract_iqr_kb": [
+    96.0,
+    180.2
+   ],
+   "all_tract_median_length_age_yr": 79989.0,
+   "all_tract_pyrho_cM_per_Mb_median": 0.271
+  },
+  {
+   "condition": "350ka_1.5pct",
+   "afr_pulse_ka": 350,
+   "afr_pulse_pct": 1.5,
+   "recombination": "pyrho_yri local map",
+   "n_reps": 36,
+   "den_looking_ge34.15": 0.0,
+   "den_looking_ge34.15_se": 0.0,
+   "den_looking_f1015": 0.0,
+   "all_types_ge34.15": 127.4,
+   "all_types_ge34.15_se": 35.4,
+   "den_tract_n": 0,
+   "den_tract_median_kb": null,
+   "den_tract_iqr_kb": null,
+   "all_tract_n": 9,
+   "all_tract_median_kb": 109.8,
+   "all_tract_iqr_kb": [
+    91.6,
+    213.8
+   ],
+   "all_tract_median_length_age_yr": 83223.0,
+   "all_tract_pyrho_cM_per_Mb_median": 0.35
+  },
+  {
+   "condition": "350ka_3pct",
+   "afr_pulse_ka": 350,
+   "afr_pulse_pct": 3.0,
+   "recombination": "pyrho_yri local map",
+   "n_reps": 36,
+   "den_looking_ge34.15": 13.56,
+   "den_looking_ge34.15_se": 13.56,
+   "den_looking_f1015": 0.0,
+   "all_types_ge34.15": 190.3,
+   "all_types_ge34.15_se": 64.5,
+   "den_tract_n": 1,
+   "den_tract_median_kb": 154.9,
+   "den_tract_iqr_kb": [
+    154.9,
+    154.9
+   ],
+   "all_tract_n": 13,
+   "all_tract_median_kb": 106.8,
+   "all_tract_iqr_kb": [
+    75.3,
+    190.7
+   ],
+   "all_tract_median_length_age_yr": 104318.0,
+   "all_tract_pyrho_cM_per_Mb_median": 0.247
+  },
+  {
+   "condition": "450ka_1.5pct",
+   "afr_pulse_ka": 450,
+   "afr_pulse_pct": 1.5,
+   "recombination": "pyrho_yri local map",
+   "n_reps": 36,
+   "den_looking_ge34.15": 0.0,
+   "den_looking_ge34.15_se": 0.0,
+   "den_looking_f1015": 0.0,
+   "all_types_ge34.15": 64.8,
+   "all_types_ge34.15_se": 37.7,
+   "den_tract_n": 0,
+   "den_tract_median_kb": null,
+   "den_tract_iqr_kb": null,
+   "all_tract_n": 4,
+   "all_tract_median_kb": 177.2,
+   "all_tract_iqr_kb": [
+    79.7,
+    273.4
+   ],
+   "all_tract_median_length_age_yr": 98162.0,
+   "all_tract_pyrho_cM_per_Mb_median": 0.149
+  },
+  {
+   "condition": "450ka_3pct",
+   "afr_pulse_ka": 450,
+   "afr_pulse_pct": 3.0,
+   "recombination": "pyrho_yri local map",
+   "n_reps": 36,
+   "den_looking_ge34.15": 0.0,
+   "den_looking_ge34.15_se": 0.0,
+   "den_looking_f1015": 0.0,
+   "all_types_ge34.15": 68.0,
+   "all_types_ge34.15_se": 33.0,
+   "den_tract_n": 0,
+   "den_tract_median_kb": null,
+   "den_tract_iqr_kb": null,
+   "all_tract_n": 5,
+   "all_tract_median_kb": 76.4,
+   "all_tract_iqr_kb": [
+    50.2,
+    147.5
+   ],
+   "all_tract_median_length_age_yr": 121638.0,
+   "all_tract_pyrho_cM_per_Mb_median": 0.221
+  },
+  {
+   "condition": "450ka_5pct",
+   "afr_pulse_ka": 450,
+   "afr_pulse_pct": 5.0,
+   "recombination": "pyrho_yri local map",
+   "n_reps": 36,
+   "den_looking_ge34.15": 0.0,
+   "den_looking_ge34.15_se": 0.0,
+   "den_looking_f1015": 0.0,
+   "all_types_ge34.15": 287.8,
+   "all_types_ge34.15_se": 60.0,
+   "den_tract_n": 0,
+   "den_tract_median_kb": null,
+   "den_tract_iqr_kb": null,
+   "all_tract_n": 18,
+   "all_tract_median_kb": 98.6,
+   "all_tract_iqr_kb": [
+    77.8,
+    124.4
+   ],
+   "all_tract_median_length_age_yr": 69957.0,
+   "all_tract_pyrho_cM_per_Mb_median": 0.42
+  },
+  {
+   "condition": "550ka_1.5pct",
+   "afr_pulse_ka": 550,
+   "afr_pulse_pct": 1.5,
+   "recombination": "pyrho_yri local map",
+   "n_reps": 36,
+   "den_looking_ge34.15": 0.0,
+   "den_looking_ge34.15_se": 0.0,
+   "den_looking_f1015": 0.0,
+   "all_types_ge34.15": 44.2,
+   "all_types_ge34.15_se": 23.1,
+   "den_tract_n": 0,
+   "den_tract_median_kb": null,
+   "den_tract_iqr_kb": null,
+   "all_tract_n": 3,
+   "all_tract_median_kb": 117.9,
+   "all_tract_iqr_kb": [
+    101.7,
+    170.2
+   ],
+   "all_tract_median_length_age_yr": 98427.0,
+   "all_tract_pyrho_cM_per_Mb_median": 0.252
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "n_D": 223,
+ "D_PanAfrican": [
+  180,
+  1340
+ ],
+ "D_OutOfAfrica": [
+  0,
+  3018
+ ],
+ "D_tract_from_diag_sites_hg38": [
+  64658866,
+  64698911,
+  40.045,
+  99
+ ],
+ "tract_distance_per_kb": {
+  "D_vs_D": 0.2376066476228428,
+  "D_vs_ordinaryAfrican": 3.5117065287165246,
+  "D_vs_ordinaryOOA": 3.4652306890181475,
+  "ordAfr_vs_ordAfr": 0.8622469570785675,
+  "ordOOA_vs_ordOOA": 0.6953328517328141,
+  "ordAfr_vs_ordOOA": 0.8126976471927106
+ },
+ "tract_mismatch_fraction_over_called_sites": {
+  "D_to_Den": 0.02553014553014553,
+  "D_to_Vin": 0.14285714285714285,
+  "ordinaryAfr_to_Den": 0.13239085239085238,
+  "ordinaryAfr_to_Vin": 0.04320220841959972,
+  "ordinaryOOA_to_Den": 0.12966042966042965,
+  "ordinaryOOA_to_Vin": 0.03734989648033126,
+  "n_called_den": 481,
+  "n_called_vin": 483
+ },
+ "background_check": {
+  "n_afr_private_sites_outside_tract": 0,
+  "mean_afr_private_allele_fraction": {
+   "MiddleEast_D": NaN,
+   "MiddleEast_nonD": NaN,
+   "African_D": NaN,
+   "African_nonD": NaN
+  },
+  "per_MiddleEast_D_hap": [
+   {
+    "pop": "Bedouin",
+    "score_afr_private": NaN
+   },
+   {
+    "pop": "Palestinian",
+    "score_afr_private": NaN
+   },
+   {
+    "pop": "Bedouin",
+    "score_afr_private": NaN
+   },
+   {
+    "pop": "Palestinian",
+    "score_afr_private": NaN
+   },
+   {
+    "pop": "Druze",
+    "score_afr_private": NaN
+   },
+   {
+    "pop": "Druze",
+    "score_afr_private": NaN
+   },
+   {
+    "pop": "Druze",
+    "score_afr_private": NaN
+   },
+   {
+    "pop": "Druze",
+    "score_afr_private": NaN
+   },
+   {
+    "pop": "Bedouin",
+    "score_afr_private": NaN
+   },
+   {
+    "pop": "Druze",
+    "score_afr_private": NaN
+   },
+   {
+    "pop": "Druze",
+    "score_afr_private": NaN
+   }
+  ],
+  "n_menaD": 11,
+  "n_mena": 312,
+  "n_eurasian_enriched_sites": 0,
+  "mean_eurasian_enriched_allele_fraction": {
+   "MiddleEast_D": NaN,
+   "MiddleEast_nonD": NaN,
+   "African_D": NaN,
+   "African_nonD": NaN
+  },
+  "MiddleEast_nonD_max": NaN,
+  "MiddleEast_nonD_p99": NaN
+ }
+}

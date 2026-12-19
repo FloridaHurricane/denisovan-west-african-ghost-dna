@@ -1,0 +1,794 @@
+{
+ "weighted_by_chromosome": false,
+ "regions_with_data": 303,
+ "regions_no_data": 16,
+ "regions_drawn": 600,
+ "regions": 303,
+ "region_bp": 250000,
+ "sampled_bp": 79750000,
+ "genome_scale_factor": 36.125809228840126,
+ "vindija_called_sites_all": 1337229,
+ "pops": {
+  "YRI": {
+   "n_chrom": 216,
+   "full": {
+    "hi_over_mid": [
+     1.5787,
+     0.0702
+    ],
+    "lo_over_mid": [
+     2.2435,
+     0.0882
+    ],
+    "last_over_mean": [
+     4.7674,
+     0.5948
+    ],
+    "first_over_mean": [
+     7.6284,
+     0.4629
+    ],
+    "min_smoothed_over_mean": [
+     0.613,
+     0.0535
+    ],
+    "mid_mean_count": [
+     110.9186,
+     3.9756
+    ],
+    "total": [
+     32538.5,
+     943.47
+    ]
+   },
+   "proj50": {
+    "hi_over_mid": [
+     1.4826,
+     0.0633
+    ],
+    "lo_over_mid": [
+     2.097,
+     0.0812
+    ],
+    "last_over_mean": [
+     2.7965,
+     0.2001
+    ],
+    "first_over_mean": [
+     4.6211,
+     0.2058
+    ],
+    "min_smoothed_over_mean": [
+     0.6932,
+     0.0324
+    ],
+    "mid_mean_count": [
+     239.8844,
+     8.4906
+    ],
+    "total": [
+     30948.3019,
+     912.8205
+    ]
+   },
+   "proj50_hiconfAA": {
+    "hi_over_mid": [
+     1.4872,
+     0.0651
+    ],
+    "lo_over_mid": [
+     2.1319,
+     0.0858
+    ],
+    "last_over_mean": [
+     2.787,
+     0.193
+    ],
+    "first_over_mean": [
+     4.6901,
+     0.215
+    ],
+    "min_smoothed_over_mean": [
+     0.6805,
+     0.028
+    ],
+    "mid_mean_count": [
+     221.0017,
+     8.0344
+    ],
+    "total": [
+     28677.917,
+     864.4171
+    ]
+   },
+   "proj50_randomdraw": {
+    "hi_over_mid": [
+     1.476,
+     0.0632
+    ],
+    "lo_over_mid": [
+     2.0946,
+     0.0809
+    ],
+    "last_over_mean": [
+     2.7798,
+     0.2009
+    ],
+    "first_over_mean": [
+     4.6277,
+     0.2056
+    ],
+    "min_smoothed_over_mean": [
+     0.694,
+     0.0318
+    ],
+    "mid_mean_count": [
+     239.9063,
+     8.4766
+    ],
+    "total": [
+     30910.0902,
+     908.731
+    ]
+   },
+   "proj50_mid_mean_genome_scaled": [
+    8666.0,
+    306.7
+   ]
+  },
+  "MSL": {
+   "n_chrom": 170,
+   "full": {
+    "hi_over_mid": [
+     1.6405,
+     0.0745
+    ],
+    "lo_over_mid": [
+     2.3062,
+     0.0894
+    ],
+    "last_over_mean": [
+     4.0671,
+     0.4949
+    ],
+    "first_over_mean": [
+     6.829,
+     0.4665
+    ],
+    "min_smoothed_over_mean": [
+     0.5687,
+     0.0314
+    ],
+    "mid_mean_count": [
+     141.0097,
+     5.1375
+    ],
+    "total": [
+     32889.5,
+     959.0686
+    ]
+   },
+   "proj50": {
+    "hi_over_mid": [
+     1.5679,
+     0.0682
+    ],
+    "lo_over_mid": [
+     2.1845,
+     0.0839
+    ],
+    "last_over_mean": [
+     2.9269,
+     0.2291
+    ],
+    "first_over_mean": [
+     4.6677,
+     0.2253
+    ],
+    "min_smoothed_over_mean": [
+     0.6528,
+     0.0249
+    ],
+    "mid_mean_count": [
+     239.5658,
+     8.6238
+    ],
+    "total": [
+     31693.3927,
+     934.6311
+    ]
+   },
+   "proj50_hiconfAA": {
+    "hi_over_mid": [
+     1.5799,
+     0.07
+    ],
+    "lo_over_mid": [
+     2.2229,
+     0.0888
+    ],
+    "last_over_mean": [
+     2.9241,
+     0.2156
+    ],
+    "first_over_mean": [
+     4.7546,
+     0.2367
+    ],
+    "min_smoothed_over_mean": [
+     0.6437,
+     0.0256
+    ],
+    "mid_mean_count": [
+     220.6736,
+     8.1487
+    ],
+    "total": [
+     29405.4722,
+     886.2418
+    ]
+   },
+   "proj50_randomdraw": {
+    "hi_over_mid": [
+     1.5625,
+     0.0682
+    ],
+    "lo_over_mid": [
+     2.1831,
+     0.0835
+    ],
+    "last_over_mean": [
+     2.9141,
+     0.2289
+    ],
+    "first_over_mean": [
+     4.6773,
+     0.2253
+    ],
+    "min_smoothed_over_mean": [
+     0.6542,
+     0.025
+    ],
+    "mid_mean_count": [
+     239.5246,
+     8.609
+    ],
+    "total": [
+     31657.0806,
+     929.936
+    ]
+   },
+   "proj50_mid_mean_genome_scaled": [
+    8654.5,
+    311.5
+   ]
+  },
+  "ESN": {
+   "n_chrom": 198,
+   "full": {
+    "hi_over_mid": [
+     1.5633,
+     0.0712
+    ],
+    "lo_over_mid": [
+     2.244,
+     0.0876
+    ],
+    "last_over_mean": [
+     4.106,
+     0.6299
+    ],
+    "first_over_mean": [
+     7.0105,
+     0.4003
+    ],
+    "min_smoothed_over_mean": [
+     0.6091,
+     0.0429
+    ],
+    "mid_mean_count": [
+     120.4454,
+     4.3546
+    ],
+    "total": [
+     32217.5,
+     948.0805
+    ]
+   },
+   "proj50": {
+    "hi_over_mid": [
+     1.4802,
+     0.0636
+    ],
+    "lo_over_mid": [
+     2.1066,
+     0.081
+    ],
+    "last_over_mean": [
+     2.6441,
+     0.2051
+    ],
+    "first_over_mean": [
+     4.5111,
+     0.1812
+    ],
+    "min_smoothed_over_mean": [
+     0.695,
+     0.0271
+    ],
+    "mid_mean_count": [
+     238.8961,
+     8.4809
+    ],
+    "total": [
+     30853.2264,
+     915.4207
+    ]
+   },
+   "proj50_hiconfAA": {
+    "hi_over_mid": [
+     1.4849,
+     0.0658
+    ],
+    "lo_over_mid": [
+     2.1411,
+     0.0861
+    ],
+    "last_over_mean": [
+     2.6091,
+     0.1926
+    ],
+    "first_over_mean": [
+     4.5828,
+     0.1892
+    ],
+    "min_smoothed_over_mean": [
+     0.6865,
+     0.0301
+    ],
+    "mid_mean_count": [
+     220.1192,
+     8.0416
+    ],
+    "total": [
+     28592.1783,
+     866.0605
+    ]
+   },
+   "proj50_randomdraw": {
+    "hi_over_mid": [
+     1.4776,
+     0.0637
+    ],
+    "lo_over_mid": [
+     2.1066,
+     0.0807
+    ],
+    "last_over_mean": [
+     2.6446,
+     0.2057
+    ],
+    "first_over_mean": [
+     4.5192,
+     0.181
+    ],
+    "min_smoothed_over_mean": [
+     0.6973,
+     0.0299
+    ],
+    "mid_mean_count": [
+     238.722,
+     8.4606
+    ],
+    "total": [
+     30819.0073,
+     911.3529
+    ]
+   },
+   "proj50_mid_mean_genome_scaled": [
+    8630.3,
+    306.4
+   ]
+  },
+  "GWD": {
+   "n_chrom": 226,
+   "full": {
+    "hi_over_mid": [
+     1.7006,
+     0.0788
+    ],
+    "lo_over_mid": [
+     2.2908,
+     0.0921
+    ],
+    "last_over_mean": [
+     5.8112,
+     0.6088
+    ],
+    "first_over_mean": [
+     9.3596,
+     0.6822
+    ],
+    "min_smoothed_over_mean": [
+     0.5639,
+     0.0357
+    ],
+    "mid_mean_count": [
+     105.4074,
+     3.8893
+    ],
+    "total": [
+     33162.5,
+     966.0153
+    ]
+   },
+   "proj50": {
+    "hi_over_mid": [
+     1.5816,
+     0.0705
+    ],
+    "lo_over_mid": [
+     2.0987,
+     0.0799
+    ],
+    "last_over_mean": [
+     3.2693,
+     0.2243
+    ],
+    "first_over_mean": [
+     4.7283,
+     0.2169
+    ],
+    "min_smoothed_over_mean": [
+     0.648,
+     0.0255
+    ],
+    "mid_mean_count": [
+     238.7226,
+     8.644
+    ],
+    "total": [
+     31254.7081,
+     926.7221
+    ]
+   },
+   "proj50_hiconfAA": {
+    "hi_over_mid": [
+     1.592,
+     0.0725
+    ],
+    "lo_over_mid": [
+     2.1378,
+     0.0851
+    ],
+    "last_over_mean": [
+     3.2831,
+     0.2292
+    ],
+    "first_over_mean": [
+     4.8066,
+     0.2284
+    ],
+    "min_smoothed_over_mean": [
+     0.6381,
+     0.0254
+    ],
+    "mid_mean_count": [
+     219.769,
+     8.1796
+    ],
+    "total": [
+     28980.0792,
+     877.1291
+    ]
+   },
+   "proj50_randomdraw": {
+    "hi_over_mid": [
+     1.5785,
+     0.0705
+    ],
+    "lo_over_mid": [
+     2.0979,
+     0.0797
+    ],
+    "last_over_mean": [
+     3.2612,
+     0.2244
+    ],
+    "first_over_mean": [
+     4.7316,
+     0.2167
+    ],
+    "min_smoothed_over_mean": [
+     0.65,
+     0.0254
+    ],
+    "mid_mean_count": [
+     238.5741,
+     8.6222
+    ],
+    "total": [
+     31217.74,
+     922.182
+    ]
+   },
+   "proj50_mid_mean_genome_scaled": [
+    8624.0,
+    312.3
+   ]
+  },
+  "CEU": {
+   "n_chrom": 198,
+   "full": {
+    "hi_over_mid": [
+     2.8814,
+     0.1832
+    ],
+    "lo_over_mid": [
+     1.6728,
+     0.0904
+    ],
+    "last_over_mean": [
+     10.1554,
+     1.5832
+    ],
+    "first_over_mean": [
+     7.2118,
+     0.6318
+    ],
+    "min_smoothed_over_mean": [
+     0.5151,
+     0.0398
+    ],
+    "mid_mean_count": [
+     94.7647,
+     4.0065
+    ],
+    "total": [
+     28108.5,
+     910.7321
+    ]
+   },
+   "proj50": {
+    "hi_over_mid": [
+     2.6235,
+     0.1635
+    ],
+    "lo_over_mid": [
+     1.5163,
+     0.078
+    ],
+    "last_over_mean": [
+     6.9826,
+     0.5978
+    ],
+    "first_over_mean": [
+     3.4303,
+     0.2374
+    ],
+    "min_smoothed_over_mean": [
+     0.6419,
+     0.0336
+    ],
+    "mid_mean_count": [
+     188.4799,
+     7.8409
+    ],
+    "total": [
+     26322.057,
+     857.2129
+    ]
+   },
+   "proj50_hiconfAA": {
+    "hi_over_mid": [
+     2.6676,
+     0.1683
+    ],
+    "lo_over_mid": [
+     1.558,
+     0.082
+    ],
+    "last_over_mean": [
+     7.0733,
+     0.6151
+    ],
+    "first_over_mean": [
+     3.5238,
+     0.2507
+    ],
+    "min_smoothed_over_mean": [
+     0.6262,
+     0.0338
+    ],
+    "mid_mean_count": [
+     172.0906,
+     7.3339
+    ],
+    "total": [
+     24313.9578,
+     810.3272
+    ]
+   },
+   "proj50_randomdraw": {
+    "hi_over_mid": [
+     2.6243,
+     0.1638
+    ],
+    "lo_over_mid": [
+     1.5152,
+     0.0778
+    ],
+    "last_over_mean": [
+     6.9911,
+     0.599
+    ],
+    "first_over_mean": [
+     3.4163,
+     0.236
+    ],
+    "min_smoothed_over_mean": [
+     0.6412,
+     0.0336
+    ],
+    "mid_mean_count": [
+     188.182,
+     7.818
+    ],
+    "total": [
+     26279.564,
+     853.4958
+    ]
+   },
+   "proj50_mid_mean_genome_scaled": [
+    6809.0,
+    283.3
+   ]
+  },
+  "CHB": {
+   "n_chrom": 206,
+   "full": {
+    "hi_over_mid": [
+     2.6792,
+     0.1721
+    ],
+    "lo_over_mid": [
+     1.568,
+     0.0863
+    ],
+    "last_over_mean": [
+     11.1838,
+     1.5332
+    ],
+    "first_over_mean": [
+     6.6933,
+     0.4132
+    ],
+    "min_smoothed_over_mean": [
+     0.5572,
+     0.0721
+    ],
+    "mid_mean_count": [
+     89.4187,
+     3.9848
+    ],
+    "total": [
+     26569.5,
+     885.9142
+    ]
+   },
+   "proj50": {
+    "hi_over_mid": [
+     2.4548,
+     0.1526
+    ],
+    "lo_over_mid": [
+     1.4117,
+     0.0751
+    ],
+    "last_over_mean": [
+     5.7131,
+     0.497
+    ],
+    "first_over_mean": [
+     3.2766,
+     0.2002
+    ],
+    "min_smoothed_over_mean": [
+     0.6822,
+     0.0414
+    ],
+    "mid_mean_count": [
+     185.6579,
+     8.0703
+    ],
+    "total": [
+     24964.1231,
+     848.5251
+    ]
+   },
+   "proj50_hiconfAA": {
+    "hi_over_mid": [
+     2.4837,
+     0.1547
+    ],
+    "lo_over_mid": [
+     1.4452,
+     0.0785
+    ],
+    "last_over_mean": [
+     5.7402,
+     0.4981
+    ],
+    "first_over_mean": [
+     3.2919,
+     0.2052
+    ],
+    "min_smoothed_over_mean": [
+     0.6667,
+     0.0403
+    ],
+    "mid_mean_count": [
+     170.1378,
+     7.5524
+    ],
+    "total": [
+     23078.8038,
+     796.9608
+    ]
+   },
+   "proj50_randomdraw": {
+    "hi_over_mid": [
+     2.4566,
+     0.153
+    ],
+    "lo_over_mid": [
+     1.4115,
+     0.0748
+    ],
+    "last_over_mean": [
+     5.7023,
+     0.4984
+    ],
+    "first_over_mean": [
+     3.2742,
+     0.2
+    ],
+    "min_smoothed_over_mean": [
+     0.6799,
+     0.0397
+    ],
+    "mid_mean_count": [
+     185.2901,
+     8.035
+    ],
+    "total": [
+     24920.3472,
+     843.2403
+    ]
+   },
+   "proj50_mid_mean_genome_scaled": [
+    6707.0,
+    291.5
+   ]
+  }
+ },
+ "YRI_full_genome_scaled": {
+  "bin1": [
+   41707,
+   2622
+  ],
+  "bin215": [
+   26065,
+   3286
+  ],
+  "mean_all_bins": 5467,
+  "min_9bin_smoothed": 3352,
+  "argmin_bin": 87,
+  "published_figS4a_approx": {
+   "bin1": 25000,
+   "bin215_vindija": 23000,
+   "mean_line": 5500,
+   "trough": 4000
+  }
+ }
+}

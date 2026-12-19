@@ -1,0 +1,12 @@
+{
+ "what": "Block D age (split of the D version from ordinary African copies) under different local-rate calibrations. Age (Ma) = 34.15 diffs/10kb x 0.10 Ma / local rate ratio. UNTESTED HYPOTHESIS WORK.",
+ "d_blk_ord_per10kb": 34.15,
+ "uncalibrated_Ma": 3.42,
+ "chimp_calibrated_Ma": 4.52,
+ "chimp_calibrated_note": "catalog hc_fac 0.755; block D H-C over 60-window baseline = 0.748",
+ "gorilla_calibrated_Ma": 3.41,
+ "blockD_HG_over_baseline": 1.001,
+ "orangutan_calibrated_Ma": 3.17,
+ "blockD_HO_over_baseline": 1.078,
+ "caveat": "Chimp calibration assumes the lower human-chimp divergence in block D reflects a lower local mutation rate. Gorilla and chimp-gorilla divergence are at the baseline (1.00 and 0.98), which argues the low H-C is not a lower mutation rate, so the chimp-calibrated age is likely too old. Gorilla-calibrated and uncalibrated ages agree at about 3.4 Ma."
+}

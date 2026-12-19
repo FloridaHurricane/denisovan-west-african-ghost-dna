@@ -1,0 +1,231 @@
+{
+ "qc": {
+  "sites_stageE": 79981,
+  "sites_found_v2": 71620,
+  "oriented_alt": 33408,
+  "oriented_ref": 36919,
+  "used": 70327,
+  "haplotypes": {
+   "YRI": 212,
+   "Yoruba": 42,
+   "Mandenka": 42,
+   "Biaka": 38,
+   "Mbuti": 24,
+   "San": 12
+  }
+ },
+ "n_units": 514,
+ "n_sub": 557,
+ "sanity_stageE_YRI1KG_proj100": {
+  "gap": -0.232,
+  "ci": [
+   -0.39,
+   -0.052
+  ]
+ },
+ "YRI_v2_proj100": {
+  "gap": -0.276,
+  "ci": [
+   -0.441,
+   -0.093
+  ],
+  "sites": 70327
+ },
+ "per_pop": {
+  "YRI_m12": {
+   "gap": -0.055,
+   "ci": [
+    -0.144,
+    0.04
+   ],
+   "S_excess": 1.085,
+   "ctrl_excess": 1.14,
+   "p_two_sided": 0.266,
+   "sites": 70327
+  },
+  "Yoruba_m12": {
+   "gap": -0.09,
+   "ci": [
+    -0.18,
+    0.001
+   ],
+   "S_excess": 1.075,
+   "ctrl_excess": 1.164,
+   "p_two_sided": 0.053,
+   "sites": 70327
+  },
+  "Mandenka_m12": {
+   "gap": 0.012,
+   "ci": [
+    -0.094,
+    0.126
+   ],
+   "S_excess": 1.122,
+   "ctrl_excess": 1.11,
+   "p_two_sided": 0.856,
+   "sites": 70327
+  },
+  "Biaka_m12": {
+   "gap": -0.104,
+   "ci": [
+    -0.21,
+    0.016
+   ],
+   "S_excess": 1.06,
+   "ctrl_excess": 1.163,
+   "p_two_sided": 0.075,
+   "sites": 70327
+  },
+  "Mbuti_m12": {
+   "gap": -0.19,
+   "ci": [
+    -0.293,
+    -0.08
+   ],
+   "S_excess": 1.03,
+   "ctrl_excess": 1.22,
+   "p_two_sided": 0.002,
+   "sites": 70327
+  },
+  "San_m12": {
+   "gap": -0.291,
+   "ci": [
+    -0.449,
+    -0.116
+   ],
+   "S_excess": 1.058,
+   "ctrl_excess": 1.348,
+   "p_two_sided": 0.001,
+   "sites": 70327
+  },
+  "YRI_m24": {
+   "gap": -0.129,
+   "ci": [
+    -0.252,
+    -0.007
+   ],
+   "S_excess": 1.149,
+   "ctrl_excess": 1.278,
+   "p_two_sided": 0.045,
+   "sites": 70327
+  },
+  "Yoruba_m24": {
+   "gap": -0.162,
+   "ci": [
+    -0.28,
+    -0.045
+   ],
+   "S_excess": 1.15,
+   "ctrl_excess": 1.311,
+   "p_two_sided": 0.005,
+   "sites": 70327
+  },
+  "Mandenka_m24": {
+   "gap": 0.017,
+   "ci": [
+    -0.128,
+    0.176
+   ],
+   "S_excess": 1.224,
+   "ctrl_excess": 1.207,
+   "p_two_sided": 0.878,
+   "sites": 70327
+  },
+  "Biaka_m24": {
+   "gap": -0.168,
+   "ci": [
+    -0.296,
+    -0.025
+   ],
+   "S_excess": 1.103,
+   "ctrl_excess": 1.271,
+   "p_two_sided": 0.028,
+   "sites": 70327
+  },
+  "Mbuti_m24": {
+   "gap": -0.332,
+   "ci": [
+    -0.495,
+    -0.139
+   ],
+   "S_excess": 1.082,
+   "ctrl_excess": 1.414,
+   "p_two_sided": 0.0,
+   "sites": 70327
+  }
+ },
+ "paired_diff_vs_YRI": {
+  "YRI_minus_Yoruba_m12": {
+   "diff": 0.035,
+   "ci": [
+    -0.01,
+    0.078
+   ],
+   "p_two_sided": 0.128
+  },
+  "YRI_minus_Mandenka_m12": {
+   "diff": -0.067,
+   "ci": [
+    -0.12,
+    -0.012
+   ],
+   "p_two_sided": 0.022
+  },
+  "YRI_minus_Biaka_m12": {
+   "diff": 0.049,
+   "ci": [
+    -0.063,
+    0.156
+   ],
+   "p_two_sided": 0.385
+  },
+  "YRI_minus_Mbuti_m12": {
+   "diff": 0.135,
+   "ci": [
+    0.046,
+    0.215
+   ],
+   "p_two_sided": 0.002
+  },
+  "YRI_minus_San_m12": {
+   "diff": 0.236,
+   "ci": [
+    0.054,
+    0.402
+   ],
+   "p_two_sided": 0.01
+  },
+  "YRI_minus_Yoruba_m24": {
+   "diff": 0.033,
+   "ci": [
+    -0.029,
+    0.097
+   ],
+   "p_two_sided": 0.323
+  },
+  "YRI_minus_Mandenka_m24": {
+   "diff": -0.146,
+   "ci": [
+    -0.218,
+    -0.076
+   ],
+   "p_two_sided": 0.0
+  },
+  "YRI_minus_Biaka_m24": {
+   "diff": 0.039,
+   "ci": [
+    -0.111,
+    0.193
+   ],
+   "p_two_sided": 0.61
+  },
+  "YRI_minus_Mbuti_m24": {
+   "diff": 0.203,
+   "ci": [
+    0.056,
+    0.324
+   ],
+   "p_two_sided": 0.004
+  }
+ }
+}

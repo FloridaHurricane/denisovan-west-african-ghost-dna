@@ -1,0 +1,319 @@
+{
+ "callable_Mb": 242.709,
+ "real": {
+  "NA": {
+   "YRI": {
+    "frac_per_hap_mean": 0.11582471189778706,
+    "frac_per_hap_sd": 0.008762817169100642,
+    "n_segments": 7742,
+    "seg_len_median_kb": 54.0,
+    "seg_len_mean_kb": 72.62128648927926,
+    "genome": {
+     "frac_any": 0.7620648595643342,
+     "mean_haps": 2.3010065551751273
+    },
+    "sets": {
+     "TRACE_shared_all6_units": {
+      "n": 88,
+      "kb": 4900,
+      "frac_any": 0.8169387755102041,
+      "mean_haps": 2.6387755102040815,
+      "enrich_mean_haps": 1.1467918265027486,
+      "enrich_any": 1.0720068840036014
+     },
+     "stageI_scan_all": {
+      "n": 112,
+      "kb": 1120,
+      "frac_any": 0.83125,
+      "mean_haps": 2.8732142857142855,
+      "enrich_mean_haps": 1.248677140554955,
+      "enrich_any": 1.0907864200367647
+     },
+     "stageI_private_q50": {
+      "n": 33,
+      "kb": 330,
+      "frac_any": 0.8727272727272727,
+      "mean_haps": 3.512121212121212,
+      "enrich_mean_haps": 1.5263412458439989,
+      "enrich_any": 1.1452139037433156
+     },
+     "stageI_shared_q50": {
+      "n": 33,
+      "kb": 330,
+      "frac_any": 0.796969696969697,
+      "mean_haps": 2.675757575757576,
+      "enrich_mean_haps": 1.1628639517517265,
+      "enrich_any": 1.0458029745989306
+     },
+     "stageI_private_panAfrican": {
+      "n": 33,
+      "kb": 330,
+      "frac_any": 0.8727272727272727,
+      "mean_haps": 3.512121212121212,
+      "enrich_mean_haps": 1.5263412458439989,
+      "enrich_any": 1.1452139037433156
+     },
+     "stageI_private_WestAfricaOnly": {
+      "n": 0
+     }
+    }
+   },
+   "GWD": {
+    "frac_per_hap_mean": 0.11890514978842977,
+    "frac_per_hap_sd": 0.009104701071838707,
+    "n_segments": 7652,
+    "seg_len_median_kb": 55.0,
+    "seg_len_mean_kb": 75.42956089911134,
+    "genome": {
+     "frac_any": 0.7691226942552604,
+     "mean_haps": 2.360954888364255
+    },
+    "sets": {
+     "TRACE_shared_all6_units": {
+      "n": 88,
+      "kb": 4900,
+      "frac_any": 0.8410204081632653,
+      "mean_haps": 2.840408163265306,
+      "enrich_mean_haps": 1.2030759999964387,
+      "enrich_any": 1.0934801618064636
+     },
+     "stageI_scan_all": {
+      "n": 112,
+      "kb": 1120,
+      "frac_any": 0.8383928571428572,
+      "mean_haps": 2.8866071428571427,
+      "enrich_mean_haps": 1.2226439213572082,
+      "enrich_any": 1.0900638654989512
+     },
+     "stageI_private_q50": {
+      "n": 33,
+      "kb": 330,
+      "frac_any": 0.8454545454545455,
+      "mean_haps": 3.2515151515151515,
+      "enrich_mean_haps": 1.377203422030611,
+      "enrich_any": 1.0992453502795116
+     },
+     "stageI_shared_q50": {
+      "n": 33,
+      "kb": 330,
+      "frac_any": 0.8212121212121212,
+      "mean_haps": 2.2181818181818183,
+      "enrich_mean_haps": 0.939527404404853,
+      "enrich_any": 1.0677257703431815
+     },
+     "stageI_private_panAfrican": {
+      "n": 33,
+      "kb": 330,
+      "frac_any": 0.8454545454545455,
+      "mean_haps": 3.2515151515151515,
+      "enrich_mean_haps": 1.377203422030611,
+      "enrich_any": 1.0992453502795116
+     },
+     "stageI_private_WestAfricaOnly": {
+      "n": 0
+     }
+    }
+   },
+   "params_mean": {
+    "emissions": [
+     0.033995262472078604,
+     0.35559924391771713
+    ],
+    "transitions": [
+     [
+      0.9914402510567335,
+      0.008559748943266693
+     ],
+     [
+      0.030011006517610454,
+      0.9699889934823895
+     ]
+    ]
+   }
+  },
+  "NA_LWK": {
+   "YRI": {
+    "frac_per_hap_mean": 0.018561116398650237,
+    "frac_per_hap_sd": 0.003911037228392439,
+    "n_segments": 787,
+    "seg_len_median_kb": 87.0,
+    "seg_len_mean_kb": 114.48411689961881,
+    "genome": {
+     "frac_any": 0.29113053080025875,
+     "mean_haps": 0.36770371102843324
+    },
+    "sets": {
+     "TRACE_shared_all6_units": {
+      "n": 88,
+      "kb": 4900,
+      "frac_any": 0.2746938775510204,
+      "mean_haps": 0.3759183673469388,
+      "enrich_mean_haps": 1.0223404226613049,
+      "enrich_any": 0.9435419802792332
+     },
+     "stageI_scan_all": {
+      "n": 112,
+      "kb": 1120,
+      "frac_any": 0.42410714285714285,
+      "mean_haps": 0.6830357142857143,
+      "enrich_mean_haps": 1.857570902331463,
+      "enrich_any": 1.4567594188467914
+     },
+     "stageI_private_q50": {
+      "n": 33,
+      "kb": 330,
+      "frac_any": 0.4303030303030303,
+      "mean_haps": 0.5636363636363636,
+      "enrich_mean_haps": 1.5328547053820176,
+      "enrich_any": 1.478041581967424
+     },
+     "stageI_shared_q50": {
+      "n": 33,
+      "kb": 330,
+      "frac_any": 0.3424242424242424,
+      "mean_haps": 0.5606060606060606,
+      "enrich_mean_haps": 1.5246135510520067,
+      "enrich_any": 1.1761880194529502
+     },
+     "stageI_private_panAfrican": {
+      "n": 33,
+      "kb": 330,
+      "frac_any": 0.4303030303030303,
+      "mean_haps": 0.5636363636363636,
+      "enrich_mean_haps": 1.5328547053820176,
+      "enrich_any": 1.478041581967424
+     },
+     "stageI_private_WestAfricaOnly": {
+      "n": 0
+     }
+    }
+   },
+   "GWD": {
+    "frac_per_hap_mean": 0.017070442381617493,
+    "frac_per_hap_sd": 0.0038959161561805825,
+    "n_segments": 894,
+    "seg_len_median_kb": 70.0,
+    "seg_len_mean_kb": 92.68791946308725,
+    "genome": {
+     "frac_any": 0.2691824365804317,
+     "mean_haps": 0.3386318595519738
+    },
+    "sets": {
+     "TRACE_shared_all6_units": {
+      "n": 88,
+      "kb": 4900,
+      "frac_any": 0.33938775510204083,
+      "mean_haps": 0.5120408163265306,
+      "enrich_mean_haps": 1.5120869519010562,
+      "enrich_any": 1.2608094324929395
+     },
+     "stageI_scan_all": {
+      "n": 112,
+      "kb": 1120,
+      "frac_any": 0.33214285714285713,
+      "mean_haps": 0.5303571428571429,
+      "enrich_mean_haps": 1.5661761523526783,
+      "enrich_any": 1.2338949797848822
+     },
+     "stageI_private_q50": {
+      "n": 33,
+      "kb": 330,
+      "frac_any": 0.2727272727272727,
+      "mean_haps": 0.38484848484848483,
+      "enrich_mean_haps": 1.1364804403155033,
+      "enrich_any": 1.013168898357088
+     },
+     "stageI_shared_q50": {
+      "n": 33,
+      "kb": 330,
+      "frac_any": 0.36363636363636365,
+      "mean_haps": 0.509090909090909,
+      "enrich_mean_haps": 1.503375700574839,
+      "enrich_any": 1.3508918644761174
+     },
+     "stageI_private_panAfrican": {
+      "n": 33,
+      "kb": 330,
+      "frac_any": 0.2727272727272727,
+      "mean_haps": 0.38484848484848483,
+      "enrich_mean_haps": 1.1364804403155033,
+      "enrich_any": 1.013168898357088
+     },
+     "stageI_private_WestAfricaOnly": {
+      "n": 0
+     }
+    }
+   },
+   "params_mean": {
+    "emissions": [
+     0.007531459933986448,
+     0.13527905761686465
+    ],
+    "transitions": [
+     [
+      0.998506651693679,
+      0.0014933483063210786
+     ],
+     [
+      0.02581573147600722,
+      0.9741842685239928
+     ]
+    ]
+   }
+  }
+ },
+ "sims": {
+  "N_base": {
+   "Mb": 60,
+   "frac_called": 0.007400833333333333,
+   "precision_ghost": 0.0,
+   "recall_ghost": 0.0,
+   "ghost_frac_true": 0.0,
+   "precision_nea": 0.06040930075441955,
+   "recall_nea": 0.15589607954755136,
+   "nea_frac_true": 0.0028678025,
+   "vindija_share_private_in_calls": 0.20712423979148567,
+   "vindija_share_private_outside": 0.035486102155895004,
+   "n_segments": 366
+  },
+  "A1_Ragsdale2023_merger": {
+   "Mb": 60,
+   "frac_called": 0.085715,
+   "precision_ghost": 0.0,
+   "recall_ghost": 0.0,
+   "ghost_frac_true": 0.0,
+   "precision_nea": 0.0,
+   "recall_nea": 0.0,
+   "nea_frac_true": 0.00041880666666666667,
+   "vindija_share_private_in_calls": 0.08501540134082261,
+   "vindija_share_private_outside": 0.0376504558284398,
+   "n_segments": 2362
+  },
+  "COUS": {
+   "Mb": 60,
+   "frac_called": 0.021635,
+   "precision_ghost": 0.46896036514906403,
+   "recall_ghost": 0.052606843515675565,
+   "ghost_frac_true": 0.19286383333333335,
+   "precision_nea": 0.03202773284030506,
+   "recall_nea": 0.16879224099396736,
+   "nea_frac_true": 0.004105165,
+   "vindija_share_private_in_calls": 0.11199569247336641,
+   "vindija_share_private_outside": 0.027154222537631195,
+   "n_segments": 1877
+  },
+  "G450": {
+   "Mb": 60,
+   "frac_called": 0.058415,
+   "precision_ghost": 0.7793931781220577,
+   "recall_ghost": 0.4416620430064186,
+   "ghost_frac_true": 0.103083915,
+   "precision_nea": 0.015601729007960283,
+   "recall_nea": 0.15466589959508123,
+   "nea_frac_true": 0.00589254,
+   "vindija_share_private_in_calls": 0.13888815319013692,
+   "vindija_share_private_outside": 0.03807784804489178,
+   "n_segments": 1264
+  }
+ }
+}

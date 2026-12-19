@@ -1,0 +1,381 @@
+{
+ "status": "UNTESTED HYPOTHESIS. GD-71 super-archaic overlap and skeptic checks (inversions, segmental duplications, genes) on the 34 Denisovan-looking African stretches.",
+ "trace_super_archaic": {
+  "info": {
+   "den_table": "trace_t31500_den.csv.gz: \"super-archaic segments within Denisovan segments in Oceanians\" (README); SUPER rows",
+   "nea_table": "trace_t31500_nea.csv.gz (slim copy on disk): SUPER rows; README does not describe this table separately, treated as a secondary set",
+   "SUPER_den_rows": 177,
+   "SUPER_den_haplotypes": 115,
+   "SUPER_den_union_bp": 1114000,
+   "SUPER_nea_rows": 164,
+   "SUPER_nea_haplotypes": 89,
+   "SUPER_nea_union_bp": 884000,
+   "SUPER_combined_union_bp": 1844000,
+   "SUPER_combined_union_regions": 54,
+   "OCN_DEN_rows": 25805,
+   "OCN_DEN_haplotypes_total": 184,
+   "genome_build": "hg38 (TRACE archive); catalog hg38 coordinates used",
+   "callable_definition": "hg38 1-kb bins outside centromeres_grch38.singer_exclude_regions.bed (same as earlier TRACE overlap null)",
+   "callable_bp": 2714361000,
+   "peak_file_note": "archive listing shows data/peaks/results/enrichments/SuperArchaic/bed/SUPER.hg38.bed (4,170 bytes, enrichment peaks); not extracted when the archive was unpacked and the tarball was deleted, so not used. Per-haplotype SUPER calls were used instead."
+  },
+  "permutations": {
+   "SUPER_combined_any_overlap": {
+    "all_34": {
+     "observed_stretches": 0,
+     "null_mean_stretches": 0.039,
+     "null_95pct": [
+      0.0,
+      1.0
+     ],
+     "p_enrichment": 1.0,
+     "p_depletion": 0.9615,
+     "observed_bp_overlap_fraction": 0.0,
+     "null_mean_bp_overlap_fraction": 0.0006,
+     "p_enrichment_bp": 1.0,
+     "n_shifts": 2000,
+     "near_bp": 0
+    },
+    "papuan_shared_7": {
+     "observed_stretches": 0,
+     "null_mean_stretches": 0.01,
+     "null_95pct": [
+      0.0,
+      0.0
+     ],
+     "p_enrichment": 1.0,
+     "p_depletion": 0.99,
+     "observed_bp_overlap_fraction": 0.0,
+     "null_mean_bp_overlap_fraction": 0.0008,
+     "p_enrichment_bp": 1.0,
+     "n_shifts": 2000,
+     "near_bp": 0
+    },
+    "catalog203_context": {
+     "observed_stretches": 0,
+     "null_mean_stretches": 0.262,
+     "null_95pct": [
+      0.0,
+      2.0
+     ],
+     "p_enrichment": 1.0,
+     "p_depletion": 0.7771,
+     "observed_bp_overlap_fraction": 0.0,
+     "null_mean_bp_overlap_fraction": 0.0007,
+     "p_enrichment_bp": 1.0,
+     "n_shifts": 2000,
+     "near_bp": 0
+    }
+   },
+   "SUPER_combined_within_50kb": {
+    "all_34": {
+     "observed_stretches": 0,
+     "null_mean_stretches": 0.083,
+     "null_95pct": [
+      0.0,
+      1.0
+     ],
+     "p_enrichment": 1.0,
+     "p_depletion": 0.92,
+     "observed_bp_overlap_fraction": 0.0,
+     "null_mean_bp_overlap_fraction": 0.0022,
+     "p_enrichment_bp": 1.0,
+     "n_shifts": 2000,
+     "near_bp": 50000
+    },
+    "papuan_shared_7": {
+     "observed_stretches": 0,
+     "null_mean_stretches": 0.025,
+     "null_95pct": [
+      0.0,
+      0.024999999999863576
+     ],
+     "p_enrichment": 1.0,
+     "p_depletion": 0.975,
+     "observed_bp_overlap_fraction": 0.0,
+     "null_mean_bp_overlap_fraction": 0.0032,
+     "p_enrichment_bp": 1.0,
+     "n_shifts": 2000,
+     "near_bp": 50000
+    },
+    "catalog203_context": {
+     "observed_stretches": 1,
+     "null_mean_stretches": 0.629,
+     "null_95pct": [
+      0.0,
+      3.0
+     ],
+     "p_enrichment": 0.4498,
+     "p_depletion": 0.8616,
+     "observed_bp_overlap_fraction": 0.0039,
+     "null_mean_bp_overlap_fraction": 0.0026,
+     "p_enrichment_bp": 0.3303,
+     "n_shifts": 2000,
+     "near_bp": 50000
+    }
+   },
+   "SUPER_den_any_overlap": {
+    "all_34": {
+     "observed_stretches": 0,
+     "null_mean_stretches": 0.022,
+     "null_95pct": [
+      0.0,
+      0.0
+     ],
+     "p_enrichment": 1.0,
+     "p_depletion": 0.978,
+     "observed_bp_overlap_fraction": 0.0,
+     "null_mean_bp_overlap_fraction": 0.0003,
+     "p_enrichment_bp": 1.0,
+     "n_shifts": 2000,
+     "near_bp": 0
+    },
+    "papuan_shared_7": {
+     "observed_stretches": 0,
+     "null_mean_stretches": 0.009,
+     "null_95pct": [
+      0.0,
+      0.0
+     ],
+     "p_enrichment": 1.0,
+     "p_depletion": 0.9915,
+     "observed_bp_overlap_fraction": 0.0,
+     "null_mean_bp_overlap_fraction": 0.0006,
+     "p_enrichment_bp": 1.0,
+     "n_shifts": 2000,
+     "near_bp": 0
+    },
+    "catalog203_context": {
+     "observed_stretches": 0,
+     "null_mean_stretches": 0.147,
+     "null_95pct": [
+      0.0,
+      1.0
+     ],
+     "p_enrichment": 1.0,
+     "p_depletion": 0.8676,
+     "observed_bp_overlap_fraction": 0.0,
+     "null_mean_bp_overlap_fraction": 0.0004,
+     "p_enrichment_bp": 1.0,
+     "n_shifts": 2000,
+     "near_bp": 0
+    }
+   },
+   "OCN_DEN_any_overlap": {
+    "all_34": {
+     "observed_stretches": 7,
+     "null_mean_stretches": 5.455,
+     "null_95pct": [
+      2.0,
+      10.0
+     ],
+     "p_enrichment": 0.2979,
+     "p_depletion": 0.8396,
+     "observed_bp_overlap_fraction": 0.211,
+     "null_mean_bp_overlap_fraction": 0.1373,
+     "p_enrichment_bp": 0.1039,
+     "n_shifts": 2000,
+     "near_bp": 0
+    },
+    "papuan_shared_7": {
+     "observed_stretches": 4,
+     "null_mean_stretches": 1.375,
+     "null_95pct": [
+      0.0,
+      3.0
+     ],
+     "p_enrichment": 0.022,
+     "p_depletion": 0.9965,
+     "observed_bp_overlap_fraction": 0.625,
+     "null_mean_bp_overlap_fraction": 0.1757,
+     "p_enrichment_bp": 0.006,
+     "n_shifts": 2000,
+     "near_bp": 0
+    },
+    "catalog203_context": {
+     "observed_stretches": 44,
+     "null_mean_stretches": 31.104,
+     "null_95pct": [
+      21.0,
+      43.0
+     ],
+     "p_enrichment": 0.018,
+     "p_depletion": 0.9895,
+     "observed_bp_overlap_fraction": 0.1824,
+     "null_mean_bp_overlap_fraction": 0.1314,
+     "p_enrichment_bp": 0.0295,
+     "n_shifts": 2000,
+     "near_bp": 0
+    }
+   }
+  },
+  "blockD_exact": {
+   "exact_hg19": "chr10:66424408-66458668",
+   "exact_hg38": "chr10:64664651-64698911",
+   "super_bp": 0,
+   "nearest_super_bp": 58483651,
+   "ocn_den_haps": 0
+  },
+  "counts": {
+   "all34_overlap_SUPER": 0,
+   "papuan7_overlap_SUPER": 0,
+   "all34_within_50kb_SUPER": 0,
+   "all34_overlap_OCN_DEN": 7,
+   "papuan7_overlap_OCN_DEN": 4,
+   "chr13_105866000": [
+    {
+     "trace_SUPER_any_bp": 0.0,
+     "trace_SUPER_nearest_bp_same_chrom": 28488649.0,
+     "trace_OCN_DEN_haps_overlap": 0.0
+    }
+   ],
+   "blockD_window": [
+    {
+     "trace_SUPER_any_bp": 0.0,
+     "trace_SUPER_nearest_bp_same_chrom": 58485243.0,
+     "trace_OCN_DEN_haps_overlap": 0.0
+    }
+   ]
+  }
+ },
+ "hubisz2020": {
+  "full_tracts_status": "NOT RETRIEVED: the Hubisz et al. 2020 full result files are hosted at http://compgen.cshl.edu/ARGweaver/introgressionHub/ which returned HTTP 403 Forbidden to this computer; the Internet Archive holds directory listings (files/M1A, files/M2B) but no snapshots of the individual .bed/.bb/.bw files. The GitHub repo CshlSiepelLab/argweaver-d-analysis holds scripts only.",
+  "partial_lists": {
+   "S1_Table": "Sup->Den regions overlapping Den->Hum regions predicted by the CRF (hg19): a filtered SUBSET of super-archaic Denisovan regions, not the full set",
+   "S1_regions": 20,
+   "S1_bp": 3023787,
+   "S2_Table": "Sup->Nea regions overlapping Nea->Hum regions (hg19), subset",
+   "S2_regions": 33,
+   "all34_overlap_S1": 0,
+   "all34_within_50kb_S1": 0,
+   "all34_overlap_S2": 1,
+   "papuan7_overlap_S1": 0,
+   "note": "Partial lists only; a non-overlap here does not rule out overlap with the full Hubisz super-archaic set. No permutation reported because the lists are filtered subsets."
+  },
+  "prufer2014": "Not attempted separately: Prufer et al. 2014 inferred super-archaic ancestry in the Denisovan genome but the task scope prioritised Hubisz 2020 and TRACE; no Prufer super-archaic tract file was located on disk."
+ },
+ "inversions": {
+  "source": "1000 Genomes Project phase 3 integrated structural variant map, ALL.wgs.mergedSV.v8.20130502.svs.genotypes.vcf.gz (GRCh37/hs37d5 = hg19 coordinates), records with SVTYPE=INV (INV_delly simple + CINV_delly complex inversions), 786 inversions",
+  "invfest_status": "InvFEST (invfestdb.uab.cat, redirected to invfestdb.researchmar.net) returned HTTP 403 to this computer; not used.",
+  "n_inversions": 786,
+  "inversion_union_bp": 3331499,
+  "all34_direct": 0,
+  "all34_within_50kb_only": 2,
+  "papuan7_direct": 0,
+  "stretches_direct": [],
+  "stretches_within_50kb": [
+   {
+    "id": "34kb_afr08_ge65_chr1_197776000",
+    "inversion_nearest_bp": 18018.0,
+    "inversion_ids_within_50kb": "INV_delly_INV00008143"
+   },
+   {
+    "id": "34kb_afr10_ge50_chr3_164696000",
+    "inversion_nearest_bp": 47083.0,
+    "inversion_ids_within_50kb": "CINV_delly_INV00073606"
+   }
+  ],
+  "min_nearest_inversion_bp_among_non_overlapping": 18018,
+  "blockD_exact": {
+   "inversion_overlap_bp": 0,
+   "inversion_nearest_bp": 2878699
+  }
+ },
+ "segmental_duplications": {
+  "source": "UCSC hg19 genomicSuperDups (https://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/genomicSuperDups.txt.gz)",
+  "n_records": 51599,
+  "segdup_union_bp": 166092393,
+  "all34_direct": 0,
+  "all34_direct_ge50pct": 0,
+  "all34_within_50kb_only": 4,
+  "papuan7_direct": 0,
+  "stretches_direct": [],
+  "stretches_within_50kb": [
+   {
+    "id": "34kb_afr10_ge50_chr10_57462000",
+    "segdup_nearest_bp": 4312.0
+   },
+   {
+    "id": "34kb_afr10_ge50_chr14_41646000",
+    "segdup_nearest_bp": 37288.0
+   },
+   {
+    "id": "34kb_afr10_ge50_chr15_54534000",
+    "segdup_nearest_bp": 6962.0
+   },
+   {
+    "id": "34kb_afr08_ge65_chr17_4586000",
+    "segdup_nearest_bp": 40445.0
+   }
+  ],
+  "blockD_exact": {
+   "segdup_overlap_bp": 0,
+   "segdup_nearest_bp": 126605
+  }
+ },
+ "genes": {
+  "source": "UCSC hg19 RefSeq refGene (https://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/refGene.txt.gz); exons from exonStarts/exonEnds, coding parts clipped to cdsStart/cdsEnd",
+  "class_counts": {
+   "intergenic": 20,
+   "exonic (coding)": 11,
+   "exonic (non-coding exon / UTR)": 2,
+   "intronic": 1
+  },
+  "papuan7_class_counts": {
+   "intergenic": 5,
+   "exonic (coding)": 2
+  },
+  "flagged_immune_or_balancing": [
+   {
+    "id": "34kb_afr08_ge65_chr17_4586000",
+    "balancing_selection_or_immune_flag": "immune-family gene within 50 kb: CXCL16"
+   }
+  ],
+  "mhc_region_hits": 0,
+  "blockD_exact": {
+   "gene_class": "intergenic",
+   "genes_overlapping": []
+  }
+ },
+ "papuan_shared_7": [
+  "34kb_afr10_ge50_chr14_41646000",
+  "34kb_afr10_ge50_chr8_101694000",
+  "34kb_afr10_ge50_chr3_143410000",
+  "34kb_afr08_ge65_chr3_22870000",
+  "20kb_afr10_ge42_chr13_105866000",
+  "34kb_afr10_ge50_chr6_127044000",
+  "34kb_afr10_ge50_chr6_94378000"
+ ],
+ "coordinate_builds": {
+  "catalog_34": "hg19 positions from /workspace/ghost-dna/trace-zenodo/catalog203.tsv (pos0/pos1) with stored hg38 coordinates (b38/e38) for TRACE comparisons; matches /workspace/ghost-dna/catalog/denisovan_origin/denisovan_origin_34.tsv (hg19_start, hg38_start/hg38_end) for all 34",
+  "TRACE": "hg38",
+  "Hubisz 2020 S1/S2 tables": "hg19",
+  "inversions, segmental duplications, refGene": "hg19",
+  "interval convention": "overlaps computed on exact base pairs (not bins); 1-kb bins used only for the random-shift null"
+ },
+ "downloads_bytes": {
+  "UCSC hg19 genomicSuperDups.txt.gz": 3002024,
+  "UCSC hg19 refGene.txt.gz": 8043766,
+  "UCSC hg19 knownGene.txt.gz (downloaded, then deleted unused; refGene used instead)": 21345751,
+  "1000 Genomes phase 3 ALL.wgs.mergedSV.v8.20130502.svs.genotypes.vcf.gz (parsed to 786 inversions, then deleted)": 18298662,
+  "Hubisz 2020 PLOS S1 Table PDF": 46717,
+  "Hubisz 2020 PLOS S2 Table PDF": 47964,
+  "total_bytes": 50784884,
+  "note": "small directory listings / API lookups (a few KB each) not counted; TRACE data were already on disk (0 new bytes)"
+ },
+ "sources": [
+  "Zhang Y, Biddanda A, Johnson R, O'Dushlaine C, Moorjani P. 2026. Recovering signatures of archaic hominin introgression using ancestral recombination graphs (TRACE). Science 393. doi:10.1126/science.aef8874. Data: Zenodo doi:10.5281/zenodo.19685110 (CC-BY-4.0), tables trace_t31500_den.csv.gz (SUPER = super-archaic within Denisovan segments in Oceanians), trace_t31500_nea.csv.gz, trace_t15000_ocn.csv.gz; slim copies in /workspace/ghost-dna/trace-zenodo/slim/.",
+  "Hubisz MJ, Williams AL, Siepel A. 2020. Mapping gene flow between ancient hominins through demography-aware inference of the ancestral recombination graph. PLOS Genetics 16(8):e1008895. doi:10.1371/journal.pgen.1008895. S1 Table https://journals.plos.org/plosgenetics/article/file?id=10.1371/journal.pgen.1008895.s002&type=supplementary ; S2 Table ...s003... ; full tracks http://compgen.cshl.edu/ARGweaver/introgressionHub/ (HTTP 403 from this computer).",
+  "UCSC hg19 genomicSuperDups: https://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/genomicSuperDups.txt.gz",
+  "UCSC hg19 RefSeq refGene: https://hgdownload.soe.ucsc.edu/goldenPath/hg19/database/refGene.txt.gz",
+  "1000 Genomes Project phase 3 integrated SV map: https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/phase3/integrated_sv_map/ALL.wgs.mergedSV.v8.20130502.svs.genotypes.vcf.gz (Sudmant et al. 2015, Nature 526:75-81, doi:10.1038/nature15394)",
+  "InvFEST: Martinez-Fundichely et al. 2014, Nucleic Acids Research 42:D1027, doi:10.1093/nar/gkt1122 (site returned HTTP 403; not used)",
+  "Prufer et al. 2014, Nature 505:43-49, doi:10.1038/nature12886 (not used; no tract file retrieved)"
+ ],
+ "interpretation_notes": [
+  "TRACE SUPER calls cover only ~1.84 Mb (54 merged regions), so the chance of any overlap by luck is tiny (null mean 0.04 of 34 stretches). Zero overlap therefore does NOT rule out a shared super-archaic source: the test has very little power, and TRACE only labels super-archaic pieces that sit inside Denisovan segments carried by Oceanians.",
+  "The Oceanian Denisovan-labelled (DEN) tracts are ordinary Denisovan-ancestry calls, not super-archaic calls; reported only as context. The 7 Papuan-shared stretches overlap them more than random (4 of 7 vs 1.38 expected, p=0.022), consistent with the earlier carrier test.",
+  "One stretch (chr7:50,494,000-50,528,000) overlaps the Hubisz 2020 S2 list by 3,990 bp at chr7:50,432,351-50,497,990 (IKZF1 region). S2 lists Sup->Nea (super-archaic to Neanderthal) regions that overlap Neanderthal DNA in modern humans, not Sup->Den regions, so this is not a Denisovan super-archaic match.",
+  "Inversion check uses the 1000 Genomes phase 3 inversion calls only (InvFEST unavailable); long inversions flanked by repeats may be incompletely represented."
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "Central Africa\n(Cameroon, Congo)": {
+  "n": 9,
+  "data": 7,
+  "none": 5,
+  "weak": 1,
+  "conf": 1
+ },
+ "East Africa": {
+  "n": 205,
+  "data": 110,
+  "none": 74,
+  "conf": 11,
+  "weak": 22,
+  "both": 3
+ },
+ "Southern Africa": {
+  "n": 43,
+  "data": 25,
+  "none": 15,
+  "both": 5,
+  "conf": 3,
+  "weak": 2
+ },
+ "North Africa": {
+  "n": 94,
+  "data": 54,
+  "none": 35,
+  "weak": 10,
+  "conf": 7,
+  "both": 2
+ }
+}

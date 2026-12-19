@@ -1,0 +1,133 @@
+{
+ "left_flank": {
+  "n_sites": 497,
+  "n_menaD": 11,
+  "nn10_african_fraction_mean": 0.6818181818181819,
+  "per": [
+   [
+    "Bedouin",
+    0.0,
+    10
+   ],
+   [
+    "Palestinian",
+    0.0,
+    9
+   ],
+   [
+    "Bedouin",
+    0.0,
+    8
+   ],
+   [
+    "Palestinian",
+    0.0,
+    7
+   ],
+   [
+    "Druze",
+    0.0,
+    4
+   ],
+   [
+    "Druze",
+    0.0,
+    4
+   ],
+   [
+    "Druze",
+    0.0,
+    6
+   ],
+   [
+    "Druze",
+    0.0,
+    6
+   ],
+   [
+    "Bedouin",
+    0.0,
+    9
+   ],
+   [
+    "Druze",
+    0.0,
+    6
+   ],
+   [
+    "Druze",
+    0.0,
+    6
+   ]
+  ],
+  "baseline_MiddleEast_nonD_african_share": 0.04666666666666666
+ },
+ "right_flank": {
+  "n_sites": 453,
+  "n_menaD": 11,
+  "nn10_african_fraction_mean": 0.5545454545454546,
+  "per": [
+   [
+    "Bedouin",
+    0.0,
+    10
+   ],
+   [
+    "Palestinian",
+    1.0,
+    4
+   ],
+   [
+    "Bedouin",
+    0.0,
+    10
+   ],
+   [
+    "Palestinian",
+    0.0,
+    2
+   ],
+   [
+    "Druze",
+    0.0,
+    5
+   ],
+   [
+    "Druze",
+    0.0,
+    5
+   ],
+   [
+    "Druze",
+    0.0,
+    5
+   ],
+   [
+    "Druze",
+    0.0,
+    4
+   ],
+   [
+    "Bedouin",
+    0.0,
+    7
+   ],
+   [
+    "Druze",
+    0.0,
+    5
+   ],
+   [
+    "Druze",
+    0.0,
+    4
+   ]
+  ],
+  "baseline_MiddleEast_nonD_african_share": 0.06166666666666667
+ },
+ "tract_distance_per_kb": {
+  "MENA_D_to_African_D": 0.21935202181339264,
+  "African_D_to_African_D": 0.2648986279964447,
+  "MENA_D_nearest_African_D_min": 0.007960516028106213
+ }
+}

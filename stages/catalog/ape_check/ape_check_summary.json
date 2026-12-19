@@ -1,0 +1,289 @@
+{
+ "what": "Ape check of the 34 Denisovan-looking stretches in the verified catalog: local mutation-rate check with gorilla/orangutan/chimp/bonobo, and outgroup polarization of the block vs ordinary African versions. UNTESTED HYPOTHESIS WORK.",
+ "n_stretches": 34,
+ "blockD_sanity_check": {
+  "tract": "chr10 block D, Stage Z4 tract hg19 66,424,408-66,458,668 / hg38 64,664,651-64,698,911",
+  "d": {
+   "HC": [
+    0.00974,
+    34091
+   ],
+   "HB": [
+    0.01251,
+    34135
+   ],
+   "HG": [
+    0.01684,
+    34147
+   ],
+   "HO": [
+    0.03602,
+    34034
+   ],
+   "CG": [
+    0.01658,
+    34024
+   ]
+  },
+  "prior_followup2": {
+   "d_HC": 0.00974,
+   "n_HC": 34091,
+   "d_HG": 0.01684,
+   "n_HG": 34147,
+   "d_CG": 0.01658,
+   "n_CG": 34024,
+   "d_HO": 0.03602,
+   "n_HO": 34034,
+   "human_callable_frac": 1.0
+  },
+  "gorilla_ratio": 1.001,
+  "orangutan_ratio": 1.078,
+  "chimp_ratio": 0.748,
+  "bonobo_ratio": 0.927,
+  "age_uncal_Ma": 3.42,
+  "age_gorilla_cal_Ma": 3.41,
+  "age_orangutan_cal_Ma": 3.17,
+  "age_chimp_cal_Ma": 4.57,
+  "age_bonobo_cal_Ma": 3.68,
+  "polarization_on_Z4_tract": {
+   "n_pol": 95,
+   "blk_ancestral": 50,
+   "ord_ancestral": 45,
+   "blk_eq_C": 48,
+   "ord_eq_C": 48,
+   "n_C": 95,
+   "blk_eq_B": 50,
+   "ord_eq_B": 46,
+   "n_B": 95,
+   "blk_eq_G": 50,
+   "ord_eq_G": 45,
+   "n_G": 95,
+   "blk_eq_O": 50,
+   "ord_eq_O": 44,
+   "n_O": 95
+  },
+  "f_blk_found": 0.13,
+  "n_diag": 95
+ },
+ "baseline_means": {
+  "d_HC": 0.01302,
+  "d_HG": 0.01682,
+  "d_CG": 0.01693,
+  "d_HO": 0.03341,
+  "d_HB": 0.01349,
+  "note": "chimp/gorilla/orangutan: mean of the same 60 Stage Z9 baseline windows used in followup2 (reproduced exactly); bonobo: mean of the first 25 of those 60 windows (download budget)"
+ },
+ "methods": {
+  "ape_divergence": "Ensembl REST EPO primate alignments (GRCh38), species human/chimp/bonobo/gorilla/orangutan; fraction of differing bases over positions where both species have A/C/G/T; same code path as catalog/followup2/mut_local_divergence.py",
+  "ages": "age_uncal_Ma = catalog d_blk_ord (block vs ordinary African, per 10 kb) x 0.10 Ma; ape-calibrated age = age_uncal / (stretch ape divergence / baseline ape divergence). This reproduces the prior block D figures (uncal 3.42, gorilla 3.41, orangutan 3.17).",
+  "versions": "Block vs ordinary African copies from gnomAD HGDP+1KG phased haplotypes (GRCh38), African samples only (1000G AFR + HGDP Africa), PCA-score grouping as in catalog tier2; orientation/threshold picked to match the catalog block frequency.",
+  "polarization": "Diagnostic sites = block-version frequency >=0.65 and ordinary <=0.15, or the reverse. Ancestral allele = ape consensus (chimp agreeing with gorilla or orangutan, else gorilla=orangutan), same rule as catalog tier2. Counted how often the block version vs the ordinary version carries the ancestral (ape-like) allele.",
+  "fast_flag": "ape_rate_ratio = mean of gorilla and orangutan divergence ratios (whichever available); >=1.25 = possible fast-mutating spot (ape-calibrated age >=20% lower)"
+ },
+ "medians": {
+  "age_uncal_Ma": [
+   3.16,
+   34
+  ],
+  "age_gorilla_cal_Ma": [
+   2.75,
+   33
+  ],
+  "age_orangutan_cal_Ma": [
+   2.85,
+   34
+  ],
+  "age_ape_cal_mean_Ma": [
+   2.76,
+   34
+  ],
+  "age_chimp_cal_catalog_Ma": [
+   2.95,
+   34
+  ],
+  "ratio_chimp": [
+   1.108,
+   33
+  ],
+  "ratio_bonobo": [
+   1.056,
+   32
+  ],
+  "ratio_gorilla": [
+   1.07,
+   33
+  ],
+  "ratio_orangutan": [
+   1.043,
+   34
+  ],
+  "ape_rate_ratio": [
+   1.066,
+   34
+  ],
+  "blk_ancestral_frac": [
+   0.438,
+   34
+  ]
+ },
+ "counts": {
+  "possible_fast_mutating": 6,
+  "mildly_elevated": 2,
+  "low_ape_divergence": 2,
+  "possible_pre_human_leftover": 0,
+  "block_version_mostly_derived": 1,
+  "survive_human_branch_ape_cal_ge_3Ma": 14,
+  "survive_human_branch_ape_cal_ge_2_5Ma": 25,
+  "survive_human_branch_ape_cal_ge_2Ma": 32,
+  "uncal_ge_3Ma": 20,
+  "blk_ancestral_frac_below_half": 28,
+  "group_frequency_mismatch": 1
+ },
+ "flagged": {
+  "possible_fast_mutating": [
+   {
+    "stretch": "chr8:13684000-13718000",
+    "id": "34kb_afr10_ge50_chr8_13684000",
+    "age_uncal_Ma": 3.83,
+    "gorilla_ratio": 1.411,
+    "orangutan_ratio": 1.55,
+    "ape_rate_ratio": 1.481,
+    "age_ape_cal_mean_Ma": 2.6,
+    "blk_ancestral_frac": 0.493,
+    "flags": "possible fast-mutating spot (gorilla/orangutan divergence >=1.25x baseline; ape-calibrated age drops >=20%)"
+   },
+   {
+    "stretch": "chr8:144574000-144608000",
+    "id": "34kb_afr10_ge50_chr8_144574000",
+    "age_uncal_Ma": 3.5,
+    "gorilla_ratio": 1.271,
+    "orangutan_ratio": 1.41,
+    "ape_rate_ratio": 1.341,
+    "age_ape_cal_mean_Ma": 2.62,
+    "blk_ancestral_frac": 0.421,
+    "flags": "possible fast-mutating spot (gorilla/orangutan divergence >=1.25x baseline; ape-calibrated age drops >=20%)"
+   },
+   {
+    "stretch": "chr3:66890000-66924000",
+    "id": "34kb_afr08_ge65_chr3_66890000",
+    "age_uncal_Ma": 3.35,
+    "gorilla_ratio": 1.373,
+    "orangutan_ratio": 1.132,
+    "ape_rate_ratio": 1.252,
+    "age_ape_cal_mean_Ma": 2.7,
+    "blk_ancestral_frac": 0.481,
+    "flags": "possible fast-mutating spot (gorilla/orangutan divergence >=1.25x baseline; ape-calibrated age drops >=20%)"
+   },
+   {
+    "stretch": "chr13:111740000-111760000",
+    "id": "20kb_afr10_ge42_chr13_111740000",
+    "age_uncal_Ma": 3.3,
+    "gorilla_ratio": 1.584,
+    "orangutan_ratio": 0.965,
+    "ape_rate_ratio": 1.274,
+    "age_ape_cal_mean_Ma": 2.75,
+    "blk_ancestral_frac": 0.343,
+    "flags": "possible fast-mutating spot (gorilla/orangutan divergence >=1.25x baseline; ape-calibrated age drops >=20%)"
+   },
+   {
+    "stretch": "chr11:452000-486000",
+    "id": "34kb_afr10_ge50_chr11_452000",
+    "age_uncal_Ma": 2.45,
+    "gorilla_ratio": 1.504,
+    "orangutan_ratio": 1.469,
+    "ape_rate_ratio": 1.486,
+    "age_ape_cal_mean_Ma": 1.65,
+    "blk_ancestral_frac": 0.491,
+    "flags": "possible fast-mutating spot (gorilla/orangutan divergence >=1.25x baseline; ape-calibrated age drops >=20%)"
+   },
+   {
+    "stretch": "chr17:4586000-4620000",
+    "id": "34kb_afr08_ge65_chr17_4586000",
+    "age_uncal_Ma": 2.34,
+    "gorilla_ratio": 1.284,
+    "orangutan_ratio": 1.227,
+    "ape_rate_ratio": 1.256,
+    "age_ape_cal_mean_Ma": 1.87,
+    "blk_ancestral_frac": 0.08,
+    "flags": "possible fast-mutating spot (gorilla/orangutan divergence >=1.25x baseline; ape-calibrated age drops >=20%); block version carries mostly new (derived) changes vs apes; block group frequency differs from catalog by >0.05"
+   }
+  ],
+  "mildly_elevated": [
+   {
+    "stretch": "chr11:23046000-23080000",
+    "id": "34kb_afr10_ge50_chr11_23046000",
+    "age_uncal_Ma": 4.09,
+    "gorilla_ratio": 1.217,
+    "orangutan_ratio": 1.099,
+    "ape_rate_ratio": 1.158,
+    "age_ape_cal_mean_Ma": 3.54,
+    "blk_ancestral_frac": 0.5,
+    "flags": "mildly elevated ape divergence (1.15-1.25x baseline)"
+   },
+   {
+    "stretch": "chr9:130888000-130922000",
+    "id": "34kb_afr08_ge65_chr9_130888000",
+    "age_uncal_Ma": 2.48,
+    "gorilla_ratio": 1.124,
+    "orangutan_ratio": 1.364,
+    "ape_rate_ratio": 1.244,
+    "age_ape_cal_mean_Ma": 2.01,
+    "blk_ancestral_frac": 0.356,
+    "flags": "mildly elevated ape divergence (1.15-1.25x baseline)"
+   }
+  ],
+  "low_ape_divergence": [
+   {
+    "stretch": "chr7:50494000-50528000",
+    "id": "34kb_afr08_ge65_chr7_50494000",
+    "age_uncal_Ma": 3.19,
+    "gorilla_ratio": 0.697,
+    "orangutan_ratio": 0.745,
+    "ape_rate_ratio": 0.721,
+    "age_ape_cal_mean_Ma": 4.43,
+    "blk_ancestral_frac": 0.44,
+    "flags": "low ape divergence (<=0.85x baseline; ape calibration raises age)"
+   },
+   {
+    "stretch": "chr2:157684000-157718000",
+    "id": "34kb_afr10_ge50_chr2_157684000",
+    "age_uncal_Ma": 3.07,
+    "gorilla_ratio": 0.792,
+    "orangutan_ratio": 0.84,
+    "ape_rate_ratio": 0.816,
+    "age_ape_cal_mean_Ma": 3.77,
+    "blk_ancestral_frac": 0.351,
+    "flags": "low ape divergence (<=0.85x baseline; ape calibration raises age)"
+   }
+  ],
+  "possible_pre_human_leftover": [],
+  "block_version_mostly_derived": [
+   {
+    "stretch": "chr17:4586000-4620000",
+    "id": "34kb_afr08_ge65_chr17_4586000",
+    "age_uncal_Ma": 2.34,
+    "gorilla_ratio": 1.284,
+    "orangutan_ratio": 1.227,
+    "ape_rate_ratio": 1.256,
+    "age_ape_cal_mean_Ma": 1.87,
+    "blk_ancestral_frac": 0.08,
+    "flags": "possible fast-mutating spot (gorilla/orangutan divergence >=1.25x baseline; ape-calibrated age drops >=20%); block version carries mostly new (derived) changes vs apes; block group frequency differs from catalog by >0.05"
+   }
+  ]
+ },
+ "coverage_notes": [
+  "chr14:41,646,000 stretch: no chimp or bonobo in the EPO alignment",
+  "chr18:77,966,000 stretch: no bonobo or gorilla in the EPO alignment",
+  "chr10:57,462,000 stretch: gorilla aligned over only ~20% of the window",
+  "chr17:14,566,000 stretch: only 4 diagnostic sites, polarization uninformative",
+  "Three 20-kb windows: Ensembl rejected the 1-bp trailing request (HTTP 400), so the last base is missing; negligible"
+ ],
+ "downloads_MB": 48.31,
+ "sources": [
+  "Ensembl REST API EPO primate multiple alignments, https://rest.ensembl.org/alignment/region/human/{chr}:{start}-{end}?method=EPO;species_set_group=primates (Ensembl Compara; Herrero et al. 2016)",
+  "gnomAD HGDP+1KG phased haplotypes v2 (GRCh38), https://storage.googleapis.com/gcp-public-data--gnomad/resources/hgdp_1kg/phased_haplotypes_v2/ (Koenig et al. 2024; HGDP Bergstrom et al. 2020; 1000 Genomes Project Consortium 2015)",
+  "Catalog: /workspace/ghost-dna/trace-zenodo/catalog203.tsv and /workspace/ghost-dna/catalog/results/tier2_verified.jsonl (this project's verified catalog)",
+  "Prior block D ape calibration: /workspace/ghost-dna/catalog/followup2/results/mut_local_divergence.json and mut_summary.json",
+  "Baseline windows: /workspace/ghost-dna/followup/stageZ9/results/baseline_360.jsonl"
+ ]
+}

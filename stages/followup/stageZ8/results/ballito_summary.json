@@ -1,0 +1,123 @@
+{
+  "MUC7": {
+    "n_diag": 113,
+    "sites_cov": 113,
+    "sites_with_blk": 9,
+    "blk_reads": 9,
+    "ord_reads": 1619,
+    "oth_reads": 3,
+    "blk_frac": 0.0055,
+    "call": "no block (ordinary)",
+    "est_bytes": 481257
+  },
+  "NF1": {
+    "n_diag": 16,
+    "sites_cov": 16,
+    "sites_with_blk": 16,
+    "blk_reads": 114,
+    "ord_reads": 104,
+    "oth_reads": 1,
+    "blk_frac": 0.5229,
+    "call": "carries block (1 copy)",
+    "est_bytes": 345286
+  },
+  "HSD17B2": {
+    "n_diag": 32,
+    "sites_cov": 32,
+    "sites_with_blk": 10,
+    "blk_reads": 60,
+    "ord_reads": 416,
+    "oth_reads": 1,
+    "blk_frac": 0.1261,
+    "call": "mixed/partial",
+    "est_bytes": 464427
+  },
+  "KCNIP4": {
+    "n_diag": 86,
+    "sites_cov": 86,
+    "sites_with_blk": 5,
+    "blk_reads": 9,
+    "ord_reads": 1272,
+    "oth_reads": 5,
+    "blk_frac": 0.007,
+    "call": "no block (ordinary)",
+    "est_bytes": 462124
+  },
+  "MTFR2": {
+    "n_diag": 9,
+    "sites_cov": 9,
+    "sites_with_blk": 3,
+    "blk_reads": 13,
+    "ord_reads": 232,
+    "oth_reads": 0,
+    "blk_frac": 0.0531,
+    "call": "mixed/partial",
+    "est_bytes": 233468
+  },
+  "MTBP": {
+    "n_diag": 9,
+    "sites_cov": 9,
+    "sites_with_blk": 9,
+    "blk_reads": 184,
+    "ord_reads": 3,
+    "oth_reads": 0,
+    "blk_frac": 0.984,
+    "call": "carries block (2 copies)",
+    "est_bytes": 500251
+  },
+  "4qMB179": {
+    "n_diag": 21,
+    "sites_cov": 21,
+    "sites_with_blk": 1,
+    "blk_reads": 1,
+    "ord_reads": 320,
+    "oth_reads": 1,
+    "blk_frac": 0.0031,
+    "call": "no block (ordinary)",
+    "est_bytes": 257063
+  },
+  "HLA_A": {
+    "n_diag": 221,
+    "sites_cov": 221,
+    "sites_with_blk": 9,
+    "blk_reads": 23,
+    "ord_reads": 3410,
+    "oth_reads": 11,
+    "blk_frac": 0.0067,
+    "call": "no block (ordinary)",
+    "est_bytes": 361284
+  },
+  "HLA_B": {
+    "n_diag": 3,
+    "sites_cov": 3,
+    "sites_with_blk": 0,
+    "blk_reads": 0,
+    "ord_reads": 44,
+    "oth_reads": 1,
+    "blk_frac": 0.0,
+    "call": "no block (ordinary)",
+    "est_bytes": 233202
+  },
+  "APOL1": {
+    "n_diag": 9,
+    "sites_cov": 9,
+    "sites_with_blk": 6,
+    "blk_reads": 46,
+    "ord_reads": 85,
+    "oth_reads": 0,
+    "blk_frac": 0.3511,
+    "call": "carries block (1 copy)",
+    "est_bytes": 293420
+  },
+  "chr11_127": {
+    "n_diag": 70,
+    "sites_cov": 70,
+    "sites_with_blk": 12,
+    "blk_reads": 51,
+    "ord_reads": 903,
+    "oth_reads": 3,
+    "blk_frac": 0.0535,
+    "call": "mixed/partial",
+    "est_bytes": 471678
+  }
+}

@@ -1,0 +1,86 @@
+{
+ "age_score_young": {
+  "gap": -0.087,
+  "implied_pi": 0.64,
+  "pi_if_ci_hi": 0.42,
+  "pi_if_ci_lo": 0.85
+ },
+ "age_score_mid": {
+  "gap": -0.151,
+  "implied_pi": 0.7,
+  "pi_if_ci_hi": 0.53,
+  "pi_if_ci_lo": 0.87
+ },
+ "age_score_old": {
+  "gap": -0.39,
+  "implied_pi": 0.92,
+  "pi_if_ci_hi": 0.58,
+  "pi_if_ci_lo": 1.0
+ },
+ "age_score_youngerHalf": {
+  "gap": -0.117,
+  "implied_pi": 0.67,
+  "pi_if_ci_hi": 0.5,
+  "pi_if_ci_lo": 0.84
+ },
+ "age_score_olderHalf": {
+  "gap": -0.317,
+  "implied_pi": 0.85,
+  "pi_if_ci_hi": 0.59,
+  "pi_if_ci_lo": 1.0
+ },
+ "z_oldfreq_young": {
+  "gap": -0.158,
+  "implied_pi": 0.7,
+  "pi_if_ci_hi": 0.51,
+  "pi_if_ci_lo": 0.9
+ },
+ "z_oldfreq_mid": {
+  "gap": -0.196,
+  "implied_pi": 0.74,
+  "pi_if_ci_hi": 0.56,
+  "pi_if_ci_lo": 0.92
+ },
+ "z_oldfreq_old": {
+  "gap": -0.328,
+  "implied_pi": 0.86,
+  "pi_if_ci_hi": 0.51,
+  "pi_if_ci_lo": 1.0
+ },
+ "z_oldfreq_youngerHalf": {
+  "gap": -0.13,
+  "implied_pi": 0.68,
+  "pi_if_ci_hi": 0.53,
+  "pi_if_ci_lo": 0.84
+ },
+ "z_oldfreq_olderHalf": {
+  "gap": -0.328,
+  "implied_pi": 0.86,
+  "pi_if_ci_hi": 0.59,
+  "pi_if_ci_lo": 1.0
+ },
+ "bigunits_age_young": {
+  "gap": -0.119,
+  "implied_pi": 0.67,
+  "pi_if_ci_hi": 0.45,
+  "pi_if_ci_lo": 0.89
+ },
+ "bigunits_age_mid": {
+  "gap": -0.149,
+  "implied_pi": 0.7,
+  "pi_if_ci_hi": 0.52,
+  "pi_if_ci_lo": 0.87
+ },
+ "bigunits_age_old": {
+  "gap": -0.383,
+  "implied_pi": 0.91,
+  "pi_if_ci_hi": 0.56,
+  "pi_if_ci_lo": 1.0
+ },
+ "all": {
+  "gap": -0.237,
+  "implied_pi": 0.77,
+  "pi_if_ci_hi": 0.61,
+  "pi_if_ci_lo": 0.93
+ }
+}

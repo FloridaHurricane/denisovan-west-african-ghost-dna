@@ -1,0 +1,42 @@
+[
+  {
+    "id": "ShumLaka_I10872",
+    "damage_proof_D": 15,
+    "damage_proof_Ord": 15,
+    "damage_proof_D_sites": 7,
+    "damage_proof_frac": 50.0,
+    "damage_prone_D": 6,
+    "damage_prone_Ord": 6,
+    "damage_prone_frac": 50.0
+  },
+  {
+    "id": "Kisese_I8821",
+    "damage_proof_D": 8,
+    "damage_proof_Ord": 6,
+    "damage_proof_D_sites": 7,
+    "damage_proof_frac": 57.1,
+    "damage_prone_D": 3,
+    "damage_prone_Ord": 1,
+    "damage_prone_frac": 75.0
+  },
+  {
+    "id": "Skog_I9133",
+    "damage_proof_D": 56,
+    "damage_proof_Ord": 80,
+    "damage_proof_D_sites": 35,
+    "damage_proof_frac": 41.2,
+    "damage_prone_D": 26,
+    "damage_prone_Ord": 30,
+    "damage_prone_frac": 46.4
+  },
+  {
+    "id": "Champagne_cha001",
+    "damage_proof_D": 14,
+    "damage_proof_Ord": 11,
+    "damage_proof_D_sites": 10,
+    "damage_proof_frac": 56.0,
+    "damage_prone_D": 7,
+    "damage_prone_Ord": 2,
+    "damage_prone_frac": 77.8
+  }
+]

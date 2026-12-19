@@ -1,0 +1,2649 @@
+[
+ {
+  "id": "34kb_afr10_ge50_chr1_24928000",
+  "group": "deep_Neanderthal-closer-ancestral/mixed",
+  "ch": "1",
+  "pos0": 24928000,
+  "pos1": 24962000,
+  "b38": 24601509,
+  "e38": 24635509,
+  "age": 6.14,
+  "off": -326491,
+  "n_diag": 139,
+  "n_blk_1kg": 272,
+  "f_blk_1kg": 0.2057,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01099#2",
+   "HG01243#1",
+   "HG01884#1",
+   "HG01891#1",
+   "HG01960#2",
+   "HG02559#2",
+   "HG02572#2",
+   "HG02647#2",
+   "HG02668#1",
+   "HG02723#2",
+   "HG02809#2",
+   "HG02818#1",
+   "HG02841#1",
+   "HG02976#2",
+   "HG03139#2",
+   "HG03209#1",
+   "HG03471#2",
+   "HG03486#2",
+   "HG03521#1",
+   "HG03521#2",
+   "HG03540#1",
+   "HG06807#2",
+   "NA18505#2",
+   "NA18508#1",
+   "NA18522#1",
+   "NA18879#2",
+   "NA19159#2",
+   "NA19185#1",
+   "NA19185#2",
+   "NA19240#1",
+   "NA19240#2",
+   "NA19443#2",
+   "NA19909#2",
+   "NA20282#1"
+  ],
+  "n_carriers": 34,
+  "n_noncarriers": 429,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 570,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 222,
+  "sv_carrier_associated": [
+   {
+    "pos": 24602319,
+    "type": "DEL",
+    "len": -286,
+    "carrier": 34,
+    "noncarrier": 0,
+    "inv_like": false
+   },
+   {
+    "pos": 24614781,
+    "type": "INS",
+    "len": 320,
+    "carrier": 23,
+    "noncarrier": 0,
+    "inv_like": false
+   }
+  ],
+  "missing_per_carrier_mean": 10.32,
+  "missing_per_noncarrier_mean": 0.77,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 24602304,
+    "type": "DEL",
+    "len": "-286",
+    "n_haps": 15,
+    "carriers_in_hprc_carrier_samples": 1
+   },
+   {
+    "pos": 24604636,
+    "type": "INS",
+    "len": "56",
+    "n_haps": 2,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 24614774,
+    "type": "INS",
+    "len": "316",
+    "n_haps": 55,
+    "carriers_in_hprc_carrier_samples": 2
+   },
+   {
+    "pos": 24622896,
+    "type": "INS",
+    "len": "332",
+    "n_haps": 14,
+    "carriers_in_hprc_carrier_samples": 1
+   },
+   {
+    "pos": 24631863,
+    "type": "DEL",
+    "len": "-140",
+    "n_haps": 20,
+    "carriers_in_hprc_carrier_samples": 1
+   },
+   {
+    "pos": 24634837,
+    "type": "INS",
+    "len": "312",
+    "n_haps": 41,
+    "carriers_in_hprc_carrier_samples": 2
+   }
+  ],
+  "flags": [
+   "sv_associated_with_carriers"
+  ]
+ },
+ {
+  "id": "34kb_afr10_ge50_chr4_77284000",
+  "group": "deep_Verified-Both-archaic",
+  "ch": "4",
+  "pos0": 77284000,
+  "pos1": 77318000,
+  "b38": 76362847,
+  "e38": 76396847,
+  "age": 11.24,
+  "off": -921153,
+  "n_diag": 207,
+  "n_blk_1kg": 177,
+  "f_blk_1kg": 0.1339,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01109#2",
+   "HG02583#2",
+   "HG02809#1",
+   "HG02809#2",
+   "HG02841#1",
+   "HG02976#1",
+   "HG02984#2",
+   "HG03041#1",
+   "HG03050#2",
+   "HG03098#1",
+   "HG03470#1",
+   "HG03471#1",
+   "HG03521#2",
+   "HG03540#2",
+   "HG06807#2",
+   "NA18906#1",
+   "NA18906#2",
+   "NA19443#2",
+   "NA19835#1"
+  ],
+  "n_carriers": 19,
+  "n_noncarriers": 444,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 570,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 1,
+  "sv_carrier_associated": [],
+  "missing_per_carrier_mean": 0.0,
+  "missing_per_noncarrier_mean": 0.0,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [],
+  "flags": []
+ },
+ {
+  "id": "34kb_afr10_ge50_chr4_53350000",
+  "group": "deep_Verified-Both-archaic",
+  "ch": "4",
+  "pos0": 53350000,
+  "pos1": 53384000,
+  "b38": 52483834,
+  "e38": 52517834,
+  "age": 6.96,
+  "off": -866166,
+  "n_diag": 192,
+  "n_blk_1kg": 232,
+  "f_blk_1kg": 0.1755,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG02109#1",
+   "HG02257#2",
+   "HG02280#1",
+   "HG02451#1",
+   "HG02486#2",
+   "HG02622#1",
+   "HG02622#2",
+   "HG02717#1",
+   "HG02723#2",
+   "HG02809#2",
+   "HG02886#1",
+   "HG03098#2",
+   "HG03139#1",
+   "HG03195#1",
+   "HG03195#2",
+   "HG03270#2",
+   "HG03486#1",
+   "HG03516#2",
+   "HG03521#2",
+   "HG03579#2",
+   "HG03583#1",
+   "NA18522#2",
+   "NA18906#2",
+   "NA19185#2",
+   "NA19468#1",
+   "NA20346#1"
+  ],
+  "n_carriers": 26,
+  "n_noncarriers": 437,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 834,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 0,
+  "sv_carrier_associated": [],
+  "missing_per_carrier_mean": 2.0,
+  "missing_per_noncarrier_mean": 0.19,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 52464993,
+    "type": "DEL",
+    "len": "-720",
+    "n_haps": 2,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 52465270,
+    "type": "INS",
+    "len": "98",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 52465506,
+    "type": "DEL",
+    "len": "-97",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 52465603,
+    "type": "INS",
+    "len": "228",
+    "n_haps": 3,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 52465603,
+    "type": "DEL",
+    "len": "-180",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 52465609,
+    "type": "DEL",
+    "len": "-129",
+    "n_haps": 7,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 52465801,
+    "type": "INS",
+    "len": "127",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 52528488,
+    "type": "INS",
+    "len": "70",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 52528493,
+    "type": "DEL",
+    "len": "-93",
+    "n_haps": 7,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 52528512,
+    "type": "DEL",
+    "len": "-66",
+    "n_haps": 4,
+    "carriers_in_hprc_carrier_samples": 0
+   }
+  ],
+  "flags": []
+ },
+ {
+  "id": "34kb_afr10_ge50_chr3_14108000",
+  "group": "deep_Neanderthal-closer-ancestral/mixed",
+  "ch": "3",
+  "pos0": 14108000,
+  "pos1": 14142000,
+  "b38": 14066500,
+  "e38": 14100500,
+  "age": 5.86,
+  "off": -41500,
+  "n_diag": 86,
+  "n_blk_1kg": 352,
+  "f_blk_1kg": 0.2663,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01109#2",
+   "HG01175#2",
+   "HG02486#1",
+   "HG02572#2",
+   "HG02583#2",
+   "HG02630#1",
+   "HG02647#2",
+   "HG02668#1",
+   "HG02723#1",
+   "HG02841#2",
+   "HG02886#1",
+   "HG02922#2",
+   "HG02984#1",
+   "HG03050#1",
+   "HG03130#2",
+   "HG03139#1",
+   "HG03225#1",
+   "HG03225#2",
+   "HG03270#2",
+   "HG03453#1",
+   "HG03471#1",
+   "HG03486#1",
+   "HG03516#1",
+   "HG03521#1",
+   "HG03521#2",
+   "HG03583#1",
+   "NA18505#2",
+   "NA18508#2",
+   "NA18906#1",
+   "NA18906#2",
+   "NA19036#1",
+   "NA19043#2",
+   "NA19185#1",
+   "NA19391#2",
+   "NA19909#1",
+   "NA20282#1",
+   "NA20282#2",
+   "NA20346#1"
+  ],
+  "n_carriers": 38,
+  "n_noncarriers": 425,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 506,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 17,
+  "sv_carrier_associated": [
+   {
+    "pos": 14091178,
+    "type": "DEL",
+    "len": -974,
+    "carrier": 38,
+    "noncarrier": 0,
+    "inv_like": false
+   }
+  ],
+  "missing_per_carrier_mean": 13.0,
+  "missing_per_noncarrier_mean": 0.01,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 14064533,
+    "type": "DEL",
+    "len": "-54",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 14091178,
+    "type": "DEL",
+    "len": "-974",
+    "n_haps": 18,
+    "carriers_in_hprc_carrier_samples": 1
+   },
+   {
+    "pos": 14115358,
+    "type": "INS",
+    "len": "130",
+    "n_haps": 14,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 14119422,
+    "type": "DEL",
+    "len": "-74",
+    "n_haps": 10,
+    "carriers_in_hprc_carrier_samples": 1
+   }
+  ],
+  "flags": [
+   "sv_associated_with_carriers"
+  ]
+ },
+ {
+  "id": "34kb_afr08_ge65_chr7_88156000",
+  "group": "deep_Verified-Denisovan-derived",
+  "ch": "7",
+  "pos0": 88156000,
+  "pos1": 88190000,
+  "b38": 88526685,
+  "e38": 88560685,
+  "age": 5.48,
+  "off": 370685,
+  "n_diag": 122,
+  "n_blk_1kg": 115,
+  "f_blk_1kg": 0.087,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG02280#1",
+   "HG02615#1",
+   "HG02630#1",
+   "HG02647#1",
+   "HG02647#2",
+   "HG02723#1",
+   "HG02984#2",
+   "HG03139#1",
+   "HG03209#1",
+   "HG03225#1",
+   "HG03579#1",
+   "HG03579#2",
+   "HG03583#1",
+   "NA18505#2"
+  ],
+  "n_carriers": 14,
+  "n_noncarriers": 449,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 643,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 0,
+  "sv_carrier_associated": [],
+  "missing_per_carrier_mean": 0.0,
+  "missing_per_noncarrier_mean": 0.0,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [],
+  "flags": []
+ },
+ {
+  "id": "34kb_afr08_ge65_chr1_197776000",
+  "group": "deep_Verified-Denisovan-derived",
+  "ch": "1",
+  "pos0": 197776000,
+  "pos1": 197810000,
+  "b38": 197806870,
+  "e38": 197840870,
+  "age": 5.25,
+  "off": 30870,
+  "n_diag": 130,
+  "n_blk_1kg": 121,
+  "f_blk_1kg": 0.0915,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01891#2",
+   "HG02647#1",
+   "HG02976#2",
+   "HG03471#2",
+   "HG03579#1",
+   "NA18505#2",
+   "NA19043#1",
+   "NA19159#2",
+   "NA19468#1",
+   "NA19909#1",
+   "NA20129#1",
+   "NA21309#2"
+  ],
+  "n_carriers": 12,
+  "n_noncarriers": 451,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 543,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 2,
+  "sv_carrier_associated": [
+   {
+    "pos": 197817365,
+    "type": "INS",
+    "len": 1153,
+    "carrier": 6,
+    "noncarrier": 0,
+    "inv_like": false
+   },
+   {
+    "pos": 197817365,
+    "type": "INS",
+    "len": 1153,
+    "carrier": 6,
+    "noncarrier": 0,
+    "inv_like": false
+   }
+  ],
+  "missing_per_carrier_mean": 0.0,
+  "missing_per_noncarrier_mean": 0.0,
+  "hgsvc3_inv": [
+   {
+    "pos": 197787657,
+    "type": "INV",
+    "len": "1199",
+    "n_haps": 8,
+    "carriers_in_hprc_carrier_samples": 0
+   }
+  ],
+  "hgsvc3_sv": [
+   {
+    "pos": 197817364,
+    "type": "INS",
+    "len": "1153",
+    "n_haps": 7,
+    "carriers_in_hprc_carrier_samples": 0
+   }
+  ],
+  "flags": [
+   "sv_associated_with_carriers"
+  ]
+ },
+ {
+  "id": "34kb_afr10_ge50_chr1_248140000",
+  "group": "deep_Denisovan-closer-ancestral/mixed",
+  "ch": "1",
+  "pos0": 248140000,
+  "pos1": 248174000,
+  "b38": 247976698,
+  "e38": 248010698,
+  "age": 6.13,
+  "off": -163302,
+  "n_diag": 150,
+  "n_blk_1kg": 241,
+  "f_blk_1kg": 0.1823,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01891#2",
+   "HG02055#2",
+   "HG02109#1",
+   "HG02280#1",
+   "HG02486#2",
+   "HG02615#2",
+   "HG02668#2",
+   "HG02717#2",
+   "HG02809#2",
+   "HG02818#2",
+   "HG02841#1",
+   "HG02922#2",
+   "HG03041#1",
+   "HG03195#1",
+   "HG03270#1",
+   "HG03369#2",
+   "HG03453#1",
+   "HG03521#2",
+   "HG03540#2",
+   "HG03583#2",
+   "NA18522#1",
+   "NA19185#1",
+   "NA19391#1",
+   "NA19700#1",
+   "NA20346#2"
+  ],
+  "n_carriers": 25,
+  "n_noncarriers": 433,
+  "n_intermediate": 6,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 700,
+  "reverse_nodes": [
+   {
+    "pos": 247661000,
+    "carrier": 4,
+    "noncarrier": 4
+   },
+   {
+    "pos": 247988599,
+    "carrier": 0,
+    "noncarrier": 0
+   },
+   {
+    "pos": 248006131,
+    "carrier": 1,
+    "noncarrier": 0
+   },
+   {
+    "pos": 248008150,
+    "carrier": 1,
+    "noncarrier": 0
+   }
+  ],
+  "n_sv_alleles_ge50": 900,
+  "sv_carrier_associated": [
+   {
+    "pos": 247991303,
+    "type": "SUB/COMPLEX",
+    "len": 0,
+    "carrier": 20,
+    "noncarrier": 0,
+    "inv_like": false
+   }
+  ],
+  "missing_per_carrier_mean": 3.12,
+  "missing_per_noncarrier_mean": 2.88,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 247991307,
+    "type": "DEL",
+    "len": "-984",
+    "n_haps": 11,
+    "carriers_in_hprc_carrier_samples": 0
+   }
+  ],
+  "flags": [
+   "reverse_orientation_in_carriers",
+   "sv_associated_with_carriers"
+  ]
+ },
+ {
+  "id": "34kb_afr10_ge50_chr5_85130000",
+  "group": "deep_Verified-Both-archaic",
+  "ch": "5",
+  "pos0": 85130000,
+  "pos1": 85164000,
+  "b38": 85834182,
+  "e38": 85868182,
+  "age": 4.85,
+  "off": 704182,
+  "n_diag": 92,
+  "n_blk_1kg": 199,
+  "f_blk_1kg": 0.1505,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01175#1",
+   "HG01891#2",
+   "HG01960#2",
+   "HG02630#1",
+   "HG02841#1",
+   "HG02886#1",
+   "HG02976#2",
+   "HG03041#1",
+   "HG03050#2",
+   "HG03453#2",
+   "HG03471#1",
+   "HG03486#1",
+   "NA18522#1",
+   "NA18522#2",
+   "NA19036#2",
+   "NA19185#1",
+   "NA19338#1",
+   "NA19391#1",
+   "NA19443#2",
+   "NA19468#2",
+   "NA21309#2"
+  ],
+  "n_carriers": 21,
+  "n_noncarriers": 442,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 598,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 204,
+  "sv_carrier_associated": [
+   {
+    "pos": 85856301,
+    "type": "INS",
+    "len": 54,
+    "carrier": 12,
+    "noncarrier": 0,
+    "inv_like": false
+   }
+  ],
+  "missing_per_carrier_mean": 11.81,
+  "missing_per_noncarrier_mean": 9.55,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 85856162,
+    "type": "INS",
+    "len": "952",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 85856406,
+    "type": "INS",
+    "len": "52",
+    "n_haps": 2,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 85856428,
+    "type": "DEL",
+    "len": "-98",
+    "n_haps": 15,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 85856428,
+    "type": "DEL",
+    "len": "-137",
+    "n_haps": 10,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 85856428,
+    "type": "DEL",
+    "len": "-176",
+    "n_haps": 3,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 85856430,
+    "type": "DEL",
+    "len": "-62",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 85856630,
+    "type": "DEL",
+    "len": "-71",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 85856722,
+    "type": "INS",
+    "len": "167",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 85856812,
+    "type": "INS",
+    "len": "122",
+    "n_haps": 3,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 85856823,
+    "type": "INS",
+    "len": "276",
+    "n_haps": 6,
+    "carriers_in_hprc_carrier_samples": 1
+   },
+   {
+    "pos": 85856868,
+    "type": "INS",
+    "len": "84",
+    "n_haps": 2,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 85856885,
+    "type": "INS",
+    "len": "370",
+    "n_haps": 4,
+    "carriers_in_hprc_carrier_samples": 0
+   }
+  ],
+  "flags": [
+   "sv_associated_with_carriers"
+  ]
+ },
+ {
+  "id": "34kb_afr10_ge50_chr10_83134000",
+  "group": "deep_Denisovan-closer-ancestral/mixed",
+  "ch": "10",
+  "pos0": 83134000,
+  "pos1": 83168000,
+  "b38": 81374244,
+  "e38": 81408244,
+  "age": 5.17,
+  "off": -1759756,
+  "n_diag": 96,
+  "n_blk_1kg": 135,
+  "f_blk_1kg": 0.1021,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG02257#2",
+   "HG02258#1",
+   "HG02630#2",
+   "HG02717#1",
+   "HG02984#1",
+   "NA19036#1",
+   "NA19240#1"
+  ],
+  "n_carriers": 7,
+  "n_noncarriers": 456,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 556,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 1,
+  "sv_carrier_associated": [],
+  "missing_per_carrier_mean": 0.0,
+  "missing_per_noncarrier_mean": 0.0,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 81370562,
+    "type": "DEL",
+    "len": "-373",
+    "n_haps": 48,
+    "carriers_in_hprc_carrier_samples": 2
+   },
+   {
+    "pos": 81370608,
+    "type": "INS",
+    "len": "74",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 81371079,
+    "type": "DEL",
+    "len": "-218",
+    "n_haps": 45,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 81371129,
+    "type": "INS",
+    "len": "429",
+    "n_haps": 3,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 81371146,
+    "type": "INS",
+    "len": "152",
+    "n_haps": 15,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 81371149,
+    "type": "INS",
+    "len": "113",
+    "n_haps": 17,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 81371341,
+    "type": "INS",
+    "len": "55",
+    "n_haps": 2,
+    "carriers_in_hprc_carrier_samples": 0
+   }
+  ],
+  "flags": []
+ },
+ {
+  "id": "34kb_afr10_ge50_chr10_66426000",
+  "group": "deep_Verified-Denisovan-derived",
+  "ch": "10",
+  "pos0": 66426000,
+  "pos1": 66460000,
+  "b38": 64666243,
+  "e38": 64700243,
+  "age": 4.52,
+  "off": -1759757,
+  "n_diag": 95,
+  "n_blk_1kg": 173,
+  "f_blk_1kg": 0.1309,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01081#1",
+   "HG01192#1",
+   "HG02145#2",
+   "HG02572#1",
+   "HG02572#2",
+   "HG02583#1",
+   "HG02809#1",
+   "HG02809#2",
+   "HG02886#1",
+   "HG02922#2",
+   "HG03209#2",
+   "HG03225#1",
+   "HG03579#1",
+   "NA19240#1",
+   "NA19443#1",
+   "NA19443#2",
+   "NA19776#2",
+   "NA20282#2",
+   "NA20346#1"
+  ],
+  "n_carriers": 19,
+  "n_noncarriers": 444,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 481,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 4,
+  "sv_carrier_associated": [
+   {
+    "pos": 64682058,
+    "type": "SUB/COMPLEX",
+    "len": 0,
+    "carrier": 19,
+    "noncarrier": 0,
+    "inv_like": false
+   }
+  ],
+  "missing_per_carrier_mean": 0.0,
+  "missing_per_noncarrier_mean": 0.06,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 64660372,
+    "type": "DEL",
+    "len": "-314",
+    "n_haps": 36,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 64675384,
+    "type": "DEL",
+    "len": "-3854",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 64682055,
+    "type": "DEL",
+    "len": "-88",
+    "n_haps": 3,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 64718591,
+    "type": "INS",
+    "len": "342",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   }
+  ],
+  "flags": [
+   "sv_associated_with_carriers"
+  ]
+ },
+ {
+  "id": "34kb_afr10_ge50_chr4_185636000",
+  "group": "deep_Neanderthal-closer-ancestral/mixed",
+  "ch": "4",
+  "pos0": 185636000,
+  "pos1": 185670000,
+  "b38": 184714846,
+  "e38": 184748846,
+  "age": 5.08,
+  "off": -921154,
+  "n_diag": 177,
+  "n_blk_1kg": 259,
+  "f_blk_1kg": 0.1959,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01074#2",
+   "HG01081#1",
+   "HG01099#2",
+   "HG01109#2",
+   "HG01167#2",
+   "HG02109#1",
+   "HG02615#2",
+   "HG02622#2",
+   "HG02723#1",
+   "HG02818#2",
+   "HG02922#1",
+   "HG02976#1",
+   "HG03195#1",
+   "HG03225#1",
+   "HG03270#2",
+   "HG03369#1",
+   "HG03453#2",
+   "HG03540#2",
+   "NA18879#2",
+   "NA19240#2",
+   "NA19338#2",
+   "NA19391#2",
+   "NA19468#1",
+   "NA19700#1",
+   "NA19700#2",
+   "NA20129#2",
+   "NA21309#1"
+  ],
+  "n_carriers": 27,
+  "n_noncarriers": 391,
+  "n_intermediate": 46,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 608,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 440,
+  "sv_carrier_associated": [
+   {
+    "pos": 184741718,
+    "type": "DEL",
+    "len": -159,
+    "carrier": 27,
+    "noncarrier": 0,
+    "inv_like": false
+   }
+  ],
+  "missing_per_carrier_mean": 1.19,
+  "missing_per_noncarrier_mean": 0.0,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 184697354,
+    "type": "DEL",
+    "len": "-72",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 184706866,
+    "type": "DEL",
+    "len": "-511",
+    "n_haps": 4,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 184730507,
+    "type": "INS",
+    "len": "344",
+    "n_haps": 27,
+    "carriers_in_hprc_carrier_samples": 2
+   },
+   {
+    "pos": 184741687,
+    "type": "DEL",
+    "len": "-159",
+    "n_haps": 15,
+    "carriers_in_hprc_carrier_samples": 2
+   },
+   {
+    "pos": 184744617,
+    "type": "DEL",
+    "len": "-318",
+    "n_haps": 129,
+    "carriers_in_hprc_carrier_samples": 2
+   }
+  ],
+  "flags": [
+   "sv_associated_with_carriers"
+  ]
+ },
+ {
+  "id": "34kb_afr08_ge65_chr17_45270000",
+  "group": "deep_Verified-Both-archaic",
+  "ch": "17",
+  "pos0": 45270000,
+  "pos1": 45304000,
+  "b38": 47192634,
+  "e38": 47226634,
+  "age": 4.51,
+  "off": 1922634,
+  "n_diag": 84,
+  "n_blk_1kg": 115,
+  "f_blk_1kg": 0.087,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01884#2",
+   "HG02109#1",
+   "HG02280#1",
+   "HG02451#1",
+   "HG02486#2",
+   "HG02976#1",
+   "HG03050#2",
+   "HG03098#1",
+   "HG03209#1",
+   "HG03470#1",
+   "HG03486#1",
+   "NA19043#2",
+   "NA19159#1",
+   "NA19468#1"
+  ],
+  "n_carriers": 14,
+  "n_noncarriers": 448,
+  "n_intermediate": 2,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 425,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 0,
+  "sv_carrier_associated": [],
+  "missing_per_carrier_mean": 0.0,
+  "missing_per_noncarrier_mean": 0.28,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [],
+  "flags": []
+ },
+ {
+  "id": "34kb_afr10_ge50_chr10_57462000",
+  "group": "deep_Verified-Denisovan-derived",
+  "ch": "10",
+  "pos0": 57462000,
+  "pos1": 57496000,
+  "b38": 55702240,
+  "e38": 55736240,
+  "age": 4.71,
+  "off": -1759760,
+  "n_diag": 90,
+  "n_blk_1kg": 144,
+  "f_blk_1kg": 0.1089,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01123#2",
+   "HG02258#1",
+   "HG02572#1",
+   "HG02572#2",
+   "HG02647#1",
+   "HG02818#1",
+   "HG02965#2",
+   "HG03050#2",
+   "HG03098#2",
+   "HG03209#2",
+   "HG03471#1",
+   "HG03471#2",
+   "NA18508#2",
+   "NA19043#1",
+   "NA19391#1",
+   "NA19468#2",
+   "NA19835#2",
+   "NA20346#1"
+  ],
+  "n_carriers": 18,
+  "n_noncarriers": 437,
+  "n_intermediate": 9,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 567,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 0,
+  "sv_carrier_associated": [],
+  "missing_per_carrier_mean": 0.0,
+  "missing_per_noncarrier_mean": 0.89,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 55695532,
+    "type": "DEL",
+    "len": "-346",
+    "n_haps": 7,
+    "carriers_in_hprc_carrier_samples": 1
+   }
+  ],
+  "flags": []
+ },
+ {
+  "id": "34kb_afr10_ge50_chr4_77318000",
+  "group": "deep_Verified-Both-archaic",
+  "ch": "4",
+  "pos0": 77318000,
+  "pos1": 77352000,
+  "b38": 76396847,
+  "e38": 76430847,
+  "age": 4.43,
+  "off": -921153,
+  "n_diag": 121,
+  "n_blk_1kg": 177,
+  "f_blk_1kg": 0.1339,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01109#2",
+   "HG02583#2",
+   "HG02809#1",
+   "HG02809#2",
+   "HG02841#1",
+   "HG02976#1",
+   "HG03050#2",
+   "HG03098#1",
+   "HG03470#1",
+   "HG03521#2",
+   "HG03540#2",
+   "HG06807#2",
+   "NA18906#1",
+   "NA19443#2",
+   "NA19835#1"
+  ],
+  "n_carriers": 15,
+  "n_noncarriers": 444,
+  "n_intermediate": 5,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 584,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 1,
+  "sv_carrier_associated": [],
+  "missing_per_carrier_mean": 2.2,
+  "missing_per_noncarrier_mean": 0.09,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 76427230,
+    "type": "INS",
+    "len": "790",
+    "n_haps": 4,
+    "carriers_in_hprc_carrier_samples": 0
+   }
+  ],
+  "flags": []
+ },
+ {
+  "id": "34kb_afr10_ge50_chr5_29626000",
+  "group": "deep_Verified-Denisovan-derived",
+  "ch": "5",
+  "pos0": 29626000,
+  "pos1": 29660000,
+  "b38": 29625893,
+  "e38": 29659893,
+  "age": 4.19,
+  "off": -107,
+  "n_diag": 128,
+  "n_blk_1kg": 193,
+  "f_blk_1kg": 0.146,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01123#1",
+   "HG01884#1",
+   "HG02145#1",
+   "HG02257#1",
+   "HG02257#2",
+   "HG02615#2",
+   "HG02622#1",
+   "HG02809#2",
+   "HG02818#1",
+   "HG02818#2",
+   "HG02976#1",
+   "HG02984#1",
+   "HG03050#1",
+   "HG03050#2",
+   "HG03130#2",
+   "HG03453#1",
+   "HG03471#1",
+   "HG03486#1",
+   "HG03540#2",
+   "HG03579#2",
+   "NA18505#1",
+   "NA19909#2",
+   "NA20282#2"
+  ],
+  "n_carriers": 23,
+  "n_noncarriers": 419,
+  "n_intermediate": 22,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 714,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 5,
+  "sv_carrier_associated": [
+   {
+    "pos": 29646272,
+    "type": "INS",
+    "len": 62,
+    "carrier": 23,
+    "noncarrier": 19,
+    "inv_like": false
+   }
+  ],
+  "missing_per_carrier_mean": 1.0,
+  "missing_per_noncarrier_mean": 0.0,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 29627665,
+    "type": "INS",
+    "len": "15083",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 29644116,
+    "type": "DEL",
+    "len": "-89",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 29646272,
+    "type": "INS",
+    "len": "62",
+    "n_haps": 18,
+    "carriers_in_hprc_carrier_samples": 2
+   }
+  ],
+  "flags": [
+   "sv_associated_with_carriers"
+  ]
+ },
+ {
+  "id": "34kb_afr08_ge65_chr7_50494000",
+  "group": "deep_Verified-Denisovan-derived",
+  "ch": "7",
+  "pos0": 50494000,
+  "pos1": 50528000,
+  "b38": 50426302,
+  "e38": 50460302,
+  "age": 4.32,
+  "off": -67698,
+  "n_diag": 79,
+  "n_blk_1kg": 111,
+  "f_blk_1kg": 0.084,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01252#1",
+   "HG02572#1",
+   "HG03139#2",
+   "HG03225#2",
+   "NA19468#2",
+   "NA19835#1",
+   "NA20129#1",
+   "NA20129#2",
+   "NA20282#2"
+  ],
+  "n_carriers": 9,
+  "n_noncarriers": 454,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 487,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 40,
+  "sv_carrier_associated": [
+   {
+    "pos": 50459868,
+    "type": "SUB/COMPLEX",
+    "len": -49,
+    "carrier": 5,
+    "noncarrier": 10,
+    "inv_like": false
+   },
+   {
+    "pos": 50459924,
+    "type": "SUB/COMPLEX",
+    "len": -49,
+    "carrier": 5,
+    "noncarrier": 0,
+    "inv_like": false
+   },
+   {
+    "pos": 50460072,
+    "type": "DEL",
+    "len": -78,
+    "carrier": 8,
+    "noncarrier": 0,
+    "inv_like": false
+   },
+   {
+    "pos": 50460155,
+    "type": "DEL",
+    "len": -175,
+    "carrier": 9,
+    "noncarrier": 0,
+    "inv_like": false
+   }
+  ],
+  "missing_per_carrier_mean": 18.89,
+  "missing_per_noncarrier_mean": 0.37,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 50459831,
+    "type": "DEL",
+    "len": "-226",
+    "n_haps": 5,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 50460156,
+    "type": "DEL",
+    "len": "-175",
+    "n_haps": 3,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 50460238,
+    "type": "DEL",
+    "len": "-125",
+    "n_haps": 3,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 50460415,
+    "type": "INS",
+    "len": "50",
+    "n_haps": 2,
+    "carriers_in_hprc_carrier_samples": 0
+   }
+  ],
+  "flags": [
+   "sv_associated_with_carriers"
+  ]
+ },
+ {
+  "id": "34kb_afr10_ge50_chr14_41646000",
+  "group": "deep_Verified-Denisovan-derived",
+  "ch": "14",
+  "pos0": 41646000,
+  "pos1": 41680000,
+  "b38": 41176797,
+  "e38": 41210797,
+  "age": 4.02,
+  "off": -469203,
+  "n_diag": 86,
+  "n_blk_1kg": 166,
+  "f_blk_1kg": 0.1256,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG02109#1",
+   "HG02258#1",
+   "HG02630#1",
+   "HG02668#2",
+   "HG03041#2",
+   "HG03098#1",
+   "HG03098#2",
+   "HG03130#1",
+   "HG03470#2",
+   "HG03516#2",
+   "NA19338#1",
+   "NA19835#2",
+   "NA20282#2"
+  ],
+  "n_carriers": 13,
+  "n_noncarriers": 450,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 692,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 379,
+  "sv_carrier_associated": [],
+  "missing_per_carrier_mean": 0.0,
+  "missing_per_noncarrier_mean": 68.47,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 41140233,
+    "type": "DEL",
+    "len": "-60228",
+    "n_haps": 15,
+    "carriers_in_hprc_carrier_samples": 0
+   }
+  ],
+  "flags": []
+ },
+ {
+  "id": "34kb_afr08_ge65_chr4_59240000",
+  "group": "neither_top10_tier1",
+  "ch": "4",
+  "pos0": 59240000,
+  "pos1": 59274000,
+  "b38": 58373834,
+  "e38": 58407834,
+  "age": null,
+  "off": -866166,
+  "n_diag": 268,
+  "n_blk_1kg": 126,
+  "f_blk_1kg": 0.0953,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01243#2",
+   "HG01884#1",
+   "HG01891#1",
+   "HG02486#2",
+   "HG02572#1",
+   "HG02630#2",
+   "HG02647#1",
+   "HG02668#2",
+   "HG02886#2",
+   "HG03050#2",
+   "HG03139#2",
+   "HG03453#1",
+   "HG03516#1",
+   "NA18522#1",
+   "NA18906#2",
+   "NA19159#1",
+   "NA19185#2",
+   "NA19835#1",
+   "NA19835#2",
+   "NA20282#2"
+  ],
+  "n_carriers": 20,
+  "n_noncarriers": 443,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 870,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 18,
+  "sv_carrier_associated": [
+   {
+    "pos": 58376461,
+    "type": "SUB/COMPLEX",
+    "len": -1,
+    "carrier": 18,
+    "noncarrier": 0,
+    "inv_like": false
+   },
+   {
+    "pos": 58399186,
+    "type": "DEL",
+    "len": -91,
+    "carrier": 20,
+    "noncarrier": 0,
+    "inv_like": false
+   }
+  ],
+  "missing_per_carrier_mean": 1.0,
+  "missing_per_noncarrier_mean": 0.02,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 58399160,
+    "type": "DEL",
+    "len": "-91",
+    "n_haps": 3,
+    "carriers_in_hprc_carrier_samples": 0
+   }
+  ],
+  "flags": [
+   "sv_associated_with_carriers"
+  ]
+ },
+ {
+  "id": "34kb_afr10_ge50_chr19_50490000",
+  "group": "neither_top10_tier1",
+  "ch": "19",
+  "pos0": 50490000,
+  "pos1": 50524000,
+  "b38": 49986743,
+  "e38": 50020743,
+  "age": null,
+  "off": -503257,
+  "n_diag": 206,
+  "n_blk_1kg": 304,
+  "f_blk_1kg": 0.23,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG00733#2",
+   "HG00735#1",
+   "HG01109#2",
+   "HG01884#1",
+   "HG01960#2",
+   "HG02280#1",
+   "HG02451#1",
+   "HG02451#2",
+   "HG02583#1",
+   "HG02630#1",
+   "HG02630#2",
+   "HG02647#2",
+   "HG02809#2",
+   "HG02841#2",
+   "HG02886#2",
+   "HG02922#1",
+   "HG03050#1",
+   "HG03098#1",
+   "HG03195#1",
+   "HG03225#2",
+   "HG03270#1",
+   "HG03470#2",
+   "HG03486#2",
+   "HG03521#1",
+   "HG03583#1",
+   "HG06807#2",
+   "NA18906#1",
+   "NA18906#2",
+   "NA19159#1",
+   "NA19185#1",
+   "NA19338#1",
+   "NA19391#2",
+   "NA19443#1",
+   "NA20129#1"
+  ],
+  "n_carriers": 34,
+  "n_noncarriers": 429,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 625,
+  "reverse_nodes": [
+   {
+    "pos": 47908832,
+    "carrier": 30,
+    "noncarrier": 58
+   }
+  ],
+  "n_sv_alleles_ge50": 124,
+  "sv_carrier_associated": [
+   {
+    "pos": 50011722,
+    "type": "DEL",
+    "len": -76,
+    "carrier": 33,
+    "noncarrier": 0,
+    "inv_like": false
+   },
+   {
+    "pos": 50011783,
+    "type": "DEL",
+    "len": -76,
+    "carrier": 33,
+    "noncarrier": 0,
+    "inv_like": false
+   }
+  ],
+  "missing_per_carrier_mean": 14.12,
+  "missing_per_noncarrier_mean": 0.86,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 50004930,
+    "type": "DEL",
+    "len": "-1186",
+    "n_haps": 12,
+    "carriers_in_hprc_carrier_samples": 1
+   },
+   {
+    "pos": 50006123,
+    "type": "INS",
+    "len": "2748",
+    "n_haps": 12,
+    "carriers_in_hprc_carrier_samples": 1
+   },
+   {
+    "pos": 50011708,
+    "type": "DEL",
+    "len": "-152",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 50011784,
+    "type": "DEL",
+    "len": "-76",
+    "n_haps": 11,
+    "carriers_in_hprc_carrier_samples": 1
+   }
+  ],
+  "flags": [
+   "reverse_orientation_in_carriers",
+   "sv_associated_with_carriers"
+  ]
+ },
+ {
+  "id": "34kb_afr10_ge50_chr2_129332000",
+  "group": "neither_top10_tier1",
+  "ch": "2",
+  "pos0": 129332000,
+  "pos1": 129366000,
+  "b38": 128574426,
+  "e38": 128608426,
+  "age": null,
+  "off": -757574,
+  "n_diag": 93,
+  "n_blk_1kg": 516,
+  "f_blk_1kg": 0.3903,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01150#1",
+   "HG01960#2",
+   "HG02109#1",
+   "HG02145#2",
+   "HG02257#1",
+   "HG02451#1",
+   "HG02451#2",
+   "HG02486#1",
+   "HG02559#1",
+   "HG02583#1",
+   "HG02583#2",
+   "HG02622#1",
+   "HG02630#1",
+   "HG02630#2",
+   "HG02668#2",
+   "HG02717#2",
+   "HG02723#1",
+   "HG02809#1",
+   "HG02818#1",
+   "HG02818#2",
+   "HG02886#1",
+   "HG02922#2",
+   "HG02965#2",
+   "HG02984#1",
+   "HG03041#1",
+   "HG03041#2",
+   "HG03050#1",
+   "HG03050#2",
+   "HG03098#1",
+   "HG03139#1",
+   "HG03195#1",
+   "HG03225#1",
+   "HG03225#2",
+   "HG03270#1",
+   "HG03270#2",
+   "HG03369#2",
+   "HG03453#1",
+   "HG03453#2",
+   "HG03471#1",
+   "HG03516#2",
+   "HG03521#1",
+   "HG03579#1",
+   "HG03583#2",
+   "NA18508#1",
+   "NA18508#2",
+   "NA18522#2",
+   "NA18879#1",
+   "NA18906#2",
+   "NA19036#1",
+   "NA19036#2",
+   "NA19043#2",
+   "NA19159#2",
+   "NA19185#1",
+   "NA19185#2",
+   "NA19338#1",
+   "NA19391#1",
+   "NA19391#2",
+   "NA19443#2",
+   "NA19468#2",
+   "NA19909#1",
+   "NA20129#2",
+   "NA20346#1",
+   "NA20346#2",
+   "NA21309#1"
+  ],
+  "n_carriers": 64,
+  "n_noncarriers": 399,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 618,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 107,
+  "sv_carrier_associated": [
+   {
+    "pos": 128606364,
+    "type": "SUB/COMPLEX",
+    "len": 0,
+    "carrier": 50,
+    "noncarrier": 32,
+    "inv_like": false
+   }
+  ],
+  "missing_per_carrier_mean": 3.8,
+  "missing_per_noncarrier_mean": 1.49,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 128584767,
+    "type": "INS",
+    "len": "74",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 128594347,
+    "type": "DEL",
+    "len": "-4464",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 128598355,
+    "type": "INS",
+    "len": "66",
+    "n_haps": 6,
+    "carriers_in_hprc_carrier_samples": 2
+   },
+   {
+    "pos": 128598404,
+    "type": "DEL",
+    "len": "-129",
+    "n_haps": 17,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 128598478,
+    "type": "DEL",
+    "len": "-267",
+    "n_haps": 3,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 128598800,
+    "type": "DEL",
+    "len": "-63",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 128606263,
+    "type": "INS",
+    "len": "351",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 128606306,
+    "type": "DEL",
+    "len": "-117",
+    "n_haps": 40,
+    "carriers_in_hprc_carrier_samples": 3
+   },
+   {
+    "pos": 128606445,
+    "type": "INS",
+    "len": "78",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 128606484,
+    "type": "INS",
+    "len": "117",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 128606484,
+    "type": "DEL",
+    "len": "-78",
+    "n_haps": 9,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 128606501,
+    "type": "INS",
+    "len": "195",
+    "n_haps": 3,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 128613167,
+    "type": "INS",
+    "len": "1230",
+    "n_haps": 25,
+    "carriers_in_hprc_carrier_samples": 3
+   },
+   {
+    "pos": 128614580,
+    "type": "INS",
+    "len": "6075",
+    "n_haps": 27,
+    "carriers_in_hprc_carrier_samples": 3
+   }
+  ],
+  "flags": [
+   "sv_associated_with_carriers"
+  ]
+ },
+ {
+  "id": "34kb_afr10_ge50_chr8_14244000",
+  "group": "neither_top10_tier1",
+  "ch": "8",
+  "pos0": 14244000,
+  "pos1": 14278000,
+  "b38": 14386491,
+  "e38": 14420491,
+  "age": null,
+  "off": 142491,
+  "n_diag": 51,
+  "n_blk_1kg": 197,
+  "f_blk_1kg": 0.149,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01891#1",
+   "HG01891#2",
+   "HG02055#1",
+   "HG02258#1",
+   "HG02280#1",
+   "HG02451#1",
+   "HG02583#1",
+   "HG02583#2",
+   "HG02622#1",
+   "HG02630#2",
+   "HG02668#1",
+   "HG02809#1",
+   "HG02984#2",
+   "HG03050#1",
+   "HG03369#1",
+   "HG03453#1",
+   "HG03453#2",
+   "HG03470#2",
+   "HG03486#1",
+   "HG03521#2",
+   "HG03540#2",
+   "HG03583#1",
+   "NA18505#2",
+   "NA19159#1",
+   "NA19391#1",
+   "NA19443#1",
+   "NA19443#2",
+   "NA19468#1",
+   "NA20282#1"
+  ],
+  "n_carriers": 29,
+  "n_noncarriers": 434,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 922,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 1,
+  "sv_carrier_associated": [],
+  "missing_per_carrier_mean": 0.0,
+  "missing_per_noncarrier_mean": 0.01,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 14368720,
+    "type": "INS",
+    "len": "53",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   }
+  ],
+  "flags": []
+ },
+ {
+  "id": "34kb_afr10_ge50_chr12_34526000",
+  "group": "neither_top10_tier1",
+  "ch": "12",
+  "pos0": 34526000,
+  "pos1": 34560000,
+  "b38": 34373065,
+  "e38": 34407065,
+  "age": null,
+  "off": -152935,
+  "n_diag": 136,
+  "n_blk_1kg": 146,
+  "f_blk_1kg": 0.1104,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01960#1",
+   "HG02055#1",
+   "HG02280#1",
+   "HG02559#1",
+   "HG02630#2",
+   "HG02723#2",
+   "HG02841#1",
+   "HG02922#2",
+   "HG02965#1",
+   "HG03195#1",
+   "HG03486#2",
+   "HG03516#1",
+   "NA18522#1",
+   "NA19159#2",
+   "NA19338#1"
+  ],
+  "n_carriers": 15,
+  "n_noncarriers": 448,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 1039,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 223,
+  "sv_carrier_associated": [
+   {
+    "pos": 34378158,
+    "type": "SUB/COMPLEX",
+    "len": 0,
+    "carrier": 15,
+    "noncarrier": 0,
+    "inv_like": false
+   },
+   {
+    "pos": 34384597,
+    "type": "SUB/COMPLEX",
+    "len": 2,
+    "carrier": 15,
+    "noncarrier": 0,
+    "inv_like": false
+   },
+   {
+    "pos": 34389737,
+    "type": "SUB/COMPLEX",
+    "len": 0,
+    "carrier": 15,
+    "noncarrier": 0,
+    "inv_like": false
+   },
+   {
+    "pos": 34395119,
+    "type": "SUB/COMPLEX",
+    "len": -1,
+    "carrier": 10,
+    "noncarrier": 0,
+    "inv_like": false
+   },
+   {
+    "pos": 34395533,
+    "type": "SUB/COMPLEX",
+    "len": 0,
+    "carrier": 13,
+    "noncarrier": 0,
+    "inv_like": false
+   },
+   {
+    "pos": 34400234,
+    "type": "DEL",
+    "len": -189,
+    "carrier": 15,
+    "noncarrier": 0,
+    "inv_like": false
+   }
+  ],
+  "missing_per_carrier_mean": 21.0,
+  "missing_per_noncarrier_mean": 0.66,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 34362540,
+    "type": "DEL",
+    "len": "-109",
+    "n_haps": 14,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 34364086,
+    "type": "DEL",
+    "len": "-372",
+    "n_haps": 3,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 34368739,
+    "type": "INS",
+    "len": "3564",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 34373400,
+    "type": "DEL",
+    "len": "-191",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 34378145,
+    "type": "DEL",
+    "len": "-559",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 34384598,
+    "type": "DEL",
+    "len": "-2413",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 34395515,
+    "type": "DEL",
+    "len": "-372",
+    "n_haps": 4,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 34400227,
+    "type": "DEL",
+    "len": "-189",
+    "n_haps": 4,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 34421628,
+    "type": "DEL",
+    "len": "-680",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 34425623,
+    "type": "DEL",
+    "len": "-155",
+    "n_haps": 4,
+    "carriers_in_hprc_carrier_samples": 0
+   }
+  ],
+  "flags": [
+   "sv_associated_with_carriers"
+  ]
+ },
+ {
+  "id": "34kb_afr10_ge50_chr14_88854000",
+  "group": "neither_top10_tier1",
+  "ch": "14",
+  "pos0": 88854000,
+  "pos1": 88888000,
+  "b38": 88387656,
+  "e38": 88421656,
+  "age": null,
+  "off": -466344,
+  "n_diag": 158,
+  "n_blk_1kg": 184,
+  "f_blk_1kg": 0.1392,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG00642#2",
+   "HG01960#1",
+   "HG02109#2",
+   "HG02145#2",
+   "HG02451#1",
+   "HG02559#1",
+   "HG02559#2",
+   "HG02630#2",
+   "HG02668#2",
+   "HG02723#1",
+   "HG02886#2",
+   "HG02984#1",
+   "HG03195#2",
+   "HG03209#2",
+   "HG03471#1",
+   "HG03471#2",
+   "HG03540#1",
+   "HG03583#1",
+   "HG06807#1",
+   "NA18522#2",
+   "NA18906#2",
+   "NA19240#1",
+   "NA19468#1",
+   "NA19700#1",
+   "NA19835#1"
+  ],
+  "n_carriers": 25,
+  "n_noncarriers": 438,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 528,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 2,
+  "sv_carrier_associated": [],
+  "missing_per_carrier_mean": 0.0,
+  "missing_per_noncarrier_mean": 0.0,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 88387393,
+    "type": "INS",
+    "len": "335",
+    "n_haps": 7,
+    "carriers_in_hprc_carrier_samples": 1
+   },
+   {
+    "pos": 88392867,
+    "type": "INS",
+    "len": "320",
+    "n_haps": 4,
+    "carriers_in_hprc_carrier_samples": 1
+   },
+   {
+    "pos": 88423674,
+    "type": "DEL",
+    "len": "-157",
+    "n_haps": 117,
+    "carriers_in_hprc_carrier_samples": 1
+   }
+  ],
+  "flags": []
+ },
+ {
+  "id": "34kb_afr08_ge65_chr4_163378000",
+  "group": "neither_top10_tier1",
+  "ch": "4",
+  "pos0": 163378000,
+  "pos1": 163412000,
+  "b38": 162456848,
+  "e38": 162490848,
+  "age": null,
+  "off": -921152,
+  "n_diag": 164,
+  "n_blk_1kg": 124,
+  "f_blk_1kg": 0.0938,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG02280#1",
+   "HG02486#1",
+   "HG02965#1",
+   "HG02984#1",
+   "HG03050#2",
+   "HG03540#1",
+   "NA18522#2",
+   "NA18879#2",
+   "NA18906#1",
+   "NA18906#2",
+   "NA19835#2",
+   "NA19909#1"
+  ],
+  "n_carriers": 12,
+  "n_noncarriers": 451,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 652,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 524,
+  "sv_carrier_associated": [
+   {
+    "pos": 162466484,
+    "type": "DEL",
+    "len": -854,
+    "carrier": 12,
+    "noncarrier": 0,
+    "inv_like": false
+   },
+   {
+    "pos": 162472851,
+    "type": "SUB/COMPLEX",
+    "len": 0,
+    "carrier": 12,
+    "noncarrier": 0,
+    "inv_like": false
+   }
+  ],
+  "missing_per_carrier_mean": 17.0,
+  "missing_per_noncarrier_mean": 14.25,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 162443682,
+    "type": "INS",
+    "len": "73",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 162449116,
+    "type": "DEL",
+    "len": "-2402",
+    "n_haps": 3,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 162452514,
+    "type": "DEL",
+    "len": "-74",
+    "n_haps": 20,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 162452588,
+    "type": "INS",
+    "len": "56",
+    "n_haps": 4,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 162452946,
+    "type": "INS",
+    "len": "68",
+    "n_haps": 10,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 162452959,
+    "type": "INS",
+    "len": "88",
+    "n_haps": 4,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 162466484,
+    "type": "DEL",
+    "len": "-854",
+    "n_haps": 6,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 162472851,
+    "type": "DEL",
+    "len": "-2417",
+    "n_haps": 29,
+    "carriers_in_hprc_carrier_samples": 0
+   }
+  ],
+  "flags": [
+   "sv_associated_with_carriers"
+  ]
+ },
+ {
+  "id": "34kb_afr10_ge50_chr11_81376000",
+  "group": "neither_top10_tier1",
+  "ch": "11",
+  "pos0": 81376000,
+  "pos1": 81410000,
+  "b38": 81664958,
+  "e38": 81698958,
+  "age": null,
+  "off": 288958,
+  "n_diag": 126,
+  "n_blk_1kg": 136,
+  "f_blk_1kg": 0.1029,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG02055#1",
+   "HG02717#2",
+   "HG02886#1",
+   "HG03130#2",
+   "HG03583#2",
+   "NA18505#1",
+   "NA18906#1",
+   "NA20129#1",
+   "NA20282#1",
+   "NA20282#2"
+  ],
+  "n_carriers": 10,
+  "n_noncarriers": 453,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 588,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 0,
+  "sv_carrier_associated": [],
+  "missing_per_carrier_mean": 0.0,
+  "missing_per_noncarrier_mean": 0.0,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [],
+  "flags": []
+ },
+ {
+  "id": "34kb_afr10_ge50_chr6_78870000",
+  "group": "neither_top10_tier1",
+  "ch": "6",
+  "pos0": 78870000,
+  "pos1": 78904000,
+  "b38": 78160283,
+  "e38": 78194283,
+  "age": null,
+  "off": -709717,
+  "n_diag": 145,
+  "n_blk_1kg": 182,
+  "f_blk_1kg": 0.1377,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01150#2",
+   "HG01261#2",
+   "HG01884#2",
+   "HG02258#2",
+   "HG02451#2",
+   "HG02559#2",
+   "HG02572#2",
+   "HG02622#1",
+   "HG02886#2",
+   "HG03130#1",
+   "HG03521#2",
+   "HG03579#1",
+   "NA18508#2",
+   "NA18906#2",
+   "NA19240#1",
+   "NA19338#2",
+   "NA20129#1"
+  ],
+  "n_carriers": 17,
+  "n_noncarriers": 446,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 461,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 352,
+  "sv_carrier_associated": [
+   {
+    "pos": 78170141,
+    "type": "DEL",
+    "len": -19019,
+    "carrier": 17,
+    "noncarrier": 0,
+    "inv_like": false
+   }
+  ],
+  "missing_per_carrier_mean": 146.0,
+  "missing_per_noncarrier_mean": 53.79,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 78170141,
+    "type": "DEL",
+    "len": "-19019",
+    "n_haps": 6,
+    "carriers_in_hprc_carrier_samples": 1
+   },
+   {
+    "pos": 78179401,
+    "type": "INS",
+    "len": "6089",
+    "n_haps": 3,
+    "carriers_in_hprc_carrier_samples": 0
+   }
+  ],
+  "flags": [
+   "sv_associated_with_carriers"
+  ]
+ },
+ {
+  "id": "CTRL_MUC7",
+  "group": "control_MUC7",
+  "ch": "4",
+  "pos0": 71338000,
+  "pos1": 71372000,
+  "b38": 70472283,
+  "e38": 70506283,
+  "age": 4.14,
+  "off": -865717,
+  "n_diag": 88,
+  "n_blk_1kg": 72,
+  "f_blk_1kg": 0.0545,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG01891#1",
+   "HG02258#2",
+   "HG02630#2",
+   "HG02723#2",
+   "HG03209#2",
+   "NA18508#1"
+  ],
+  "n_carriers": 6,
+  "n_noncarriers": 457,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 616,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 2,
+  "sv_carrier_associated": [
+   {
+    "pos": 70481453,
+    "type": "DEL",
+    "len": -69,
+    "carrier": 6,
+    "noncarrier": 0,
+    "inv_like": false
+   }
+  ],
+  "missing_per_carrier_mean": 1.0,
+  "missing_per_noncarrier_mean": 0.0,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 70481421,
+    "type": "DEL",
+    "len": "-69",
+    "n_haps": 12,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 70506774,
+    "type": "DEL",
+    "len": "-628",
+    "n_haps": 5,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 70516301,
+    "type": "DEL",
+    "len": "-103",
+    "n_haps": 43,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 70516322,
+    "type": "DEL",
+    "len": "-82",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 70517821,
+    "type": "DEL",
+    "len": "-87",
+    "n_haps": 10,
+    "carriers_in_hprc_carrier_samples": 0
+   }
+  ],
+  "flags": [
+   "sv_associated_with_carriers"
+  ]
+ },
+ {
+  "id": "34kb_afr10_ge50_chr5_99490000",
+  "group": "neither_top10_tier1",
+  "ch": "5",
+  "pos0": 99490000,
+  "pos1": 99524000,
+  "b38": 100154296,
+  "e38": 100188296,
+  "age": null,
+  "off": 664296,
+  "n_diag": 118,
+  "n_blk_1kg": 367,
+  "f_blk_1kg": 0.2776,
+  "hprc_n_haps": 464,
+  "hprc_carriers": [
+   "HG00738#2",
+   "HG00741#2",
+   "HG01884#1",
+   "HG01884#2",
+   "HG01960#2",
+   "HG02257#1",
+   "HG02258#2",
+   "HG02280#2",
+   "HG02559#1",
+   "HG02559#2",
+   "HG02572#2",
+   "HG02668#1",
+   "HG02668#2",
+   "HG02723#2",
+   "HG02841#1",
+   "HG02886#1",
+   "HG02965#2",
+   "HG02984#1",
+   "HG02984#2",
+   "HG03041#2",
+   "HG03098#1",
+   "HG03130#2",
+   "HG03195#1",
+   "HG03195#2",
+   "HG03209#2",
+   "HG03270#2",
+   "HG03486#2",
+   "HG03521#2",
+   "HG03583#1",
+   "HG03583#2",
+   "HG06807#2",
+   "NA18505#1",
+   "NA18522#1",
+   "NA18879#1",
+   "NA18879#2",
+   "NA18906#2",
+   "NA19043#1",
+   "NA19240#2",
+   "NA19338#2",
+   "NA19443#2",
+   "NA19909#1",
+   "NA20282#1"
+  ],
+  "n_carriers": 42,
+  "n_noncarriers": 421,
+  "n_intermediate": 1,
+  "carrier_pops": [
+   ""
+  ],
+  "hprc_raw_records_in_locus": 631,
+  "reverse_nodes": [],
+  "n_sv_alleles_ge50": 73,
+  "sv_carrier_associated": [
+   {
+    "pos": 100158472,
+    "type": "DEL",
+    "len": -254,
+    "carrier": 42,
+    "noncarrier": 0,
+    "inv_like": false
+   }
+  ],
+  "missing_per_carrier_mean": 5.6,
+  "missing_per_noncarrier_mean": 2.65,
+  "hgsvc3_inv": [],
+  "hgsvc3_sv": [
+   {
+    "pos": 100137325,
+    "type": "DEL",
+    "len": "-79",
+    "n_haps": 21,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 100158471,
+    "type": "DEL",
+    "len": "-254",
+    "n_haps": 16,
+    "carriers_in_hprc_carrier_samples": 1
+   },
+   {
+    "pos": 100169884,
+    "type": "INS",
+    "len": "327",
+    "n_haps": 1,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 100178130,
+    "type": "DEL",
+    "len": "-6524",
+    "n_haps": 5,
+    "carriers_in_hprc_carrier_samples": 0
+   },
+   {
+    "pos": 100196950,
+    "type": "INS",
+    "len": "319",
+    "n_haps": 3,
+    "carriers_in_hprc_carrier_samples": 0
+   }
+  ],
+  "flags": [
+   "sv_associated_with_carriers"
+  ]
+ }
+]

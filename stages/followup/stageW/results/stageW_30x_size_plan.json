@@ -1,0 +1,47 @@
+{
+ "status": "READ-ONLY PLAN. Only metadata probed: listings, sequence index, sample table, one .crai (1,388,667 B). No CRAM read data downloaded. Needs the project lead's OK.",
+ "source": {
+  "cram": "https://ftp.sra.ebi.ac.uk/vol1/run/ERR323/<ERR id>/<sample>.final.cram (+ .crai), NYGC 30x GRCh38 CRAMs of the 2,504 phase 3 samples, ENA study ERP114329; listed in ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/1000G_2504_high_coverage.sequence.index; HTTP range requests supported (Accept-Ranges: bytes)",
+  "example_cram_bytes": {
+   "NA19144": 16669094097
+  },
+  "crai_bytes_each": 1388667,
+  "vcf_alternatives": [
+   "1kGP_high_coverage_Illumina.chr10.filtered.SNV_INDEL_SV_phased_panel.vcf.gz (1.4 GB, tbi 131,504 B already fetched)",
+   "1KGP_3202.Illumina_ensemble_callset.freeze_V1.vcf.gz (1.6 GB, tbi 1,442,022 B already fetched)"
+  ]
+ },
+ "region_hg38": {
+  "D_tract": "chr10:64,664,651-64,698,911",
+  "plus_minus_100kb": "chr10:64,564,651-64,798,911"
+ },
+ "samples": {
+  "design": "10 homozygous-D carriers (all available in YRI+LWK: 3 YRI, 7 LWK; NA18504, NA19144, NA19200 are also TRACE DEN-labelled) + 10 non-carriers (5 YRI, 5 LWK, random seed 5); all 20 are in the 2,504 30x set (coverage about 36x)",
+  "table": "results/stageW_30x_sample_plan.tsv"
+ },
+ "per_sample_MB": {
+  "crai": 1.389,
+  "slices_tract_only": 0.365,
+  "slices_pm100kb": 1.42,
+  "cram_header_container_estimate": 0.2
+ },
+ "plans": {
+  "A_recommended_20_samples_pm100kb": {
+   "read_depth_MB": 60.18,
+   "reference_window_MB": 0.4,
+   "pysam_wheel_MB": 4,
+   "total_MB": "about 65 (range 55-75)"
+  },
+  "B_20_samples_tract_pm10kb_only": {
+   "total_MB": "about 43 (no clean flank normalisation)"
+  },
+  "C_no_CRAM_30x_SV_genotypes_3202_samples": {
+   "total_MB": "about 1-3.5 beyond the 1.6 MB of indexes already fetched (panel tract slice 0.55, +-100kb 2.8; ensemble callset <=0.5)"
+  }
+ },
+ "notes": [
+  "no samtools on the box: pysam (pip, 4.0 MB manylinux wheel) would be needed",
+  "CRAM decoding needs the reference: use a local FASTA with the chr10 window from UCSC hg38 (about 0.3-0.4 MB) padded with N, indexed; do NOT let htslib pull the full chr10 reference from the ENA md5 server",
+  "depth statistic: per-sample mean depth in tract divided by mean depth in the two +-100 kb flanks; homD vs noD; copy number 2 vs 3 would show as ratio 1.0 vs 1.5"
+ ]
+}

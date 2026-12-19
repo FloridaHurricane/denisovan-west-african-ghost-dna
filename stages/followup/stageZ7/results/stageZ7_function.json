@@ -1,0 +1,4251 @@
+{
+  "region": {
+    "chrom": "chr10",
+    "hg19": [
+      66424408,
+      66458668
+    ],
+    "hg38": [
+      64664651,
+      64698911
+    ],
+    "length_bp": 34260
+  },
+  "check1_regulatory_and_conservation": {
+    "encode3_cCREs": {
+      "count": 1,
+      "items": [
+        {
+          "name": "EH38E1473474",
+          "start": 64690317,
+          "end": 64690644,
+          "len": 327,
+          "label": "enhD",
+          "raw_keys": {
+            "chromStart": 64690317,
+            "chromEnd": 64690644,
+            "name": "EH38E1473474",
+            "score": 328,
+            "ccre": "dELS",
+            "encodeLabel": "dELS",
+            "zScore": 3.28965,
+            "ucscLabel": "enhD",
+            "accessionLabel": "E1473474",
+            "description": "EH38E1473474 distal enhancer-like signature"
+          }
+        }
+      ]
+    },
+    "encode4_cCREs": {
+      "count": 7,
+      "items": [
+        {
+          "name": "EH38E2904427",
+          "start": 64667983,
+          "end": 64668202,
+          "len": 219,
+          "label": "{'chrom': 'chr10', 'chromStart': 64667983, 'chromEnd': 64668202, 'name': 'EH38E2904427', 'score': 0, 'strand': '.', 'thickStart': 64667983, 'thickEnd': 64668202}",
+          "raw_keys": {
+            "chromStart": 64667983,
+            "chromEnd": 64668202,
+            "name": "EH38E2904427",
+            "score": 0,
+            "cCRE_class": "CA-CTCF",
+            "DNase_maxZ": 2.27,
+            "H3K4me3_maxZ": 1.37,
+            "H3K27ac_maxZ": 1.21,
+            "CTCF_maxZ": 1.79
+          }
+        },
+        {
+          "name": "EH38E4011284",
+          "start": 64671298,
+          "end": 64671635,
+          "len": 337,
+          "label": "{'chrom': 'chr10', 'chromStart': 64671298, 'chromEnd': 64671635, 'name': 'EH38E4011284', 'score': 0, 'strand': '.', 'thickStart': 64671298, 'thickEnd': 64671635}",
+          "raw_keys": {
+            "chromStart": 64671298,
+            "chromEnd": 64671635,
+            "name": "EH38E4011284",
+            "score": 0,
+            "cCRE_class": "CA",
+            "DNase_maxZ": 1.8,
+            "H3K4me3_maxZ": 1.27,
+            "H3K27ac_maxZ": 1.28,
+            "CTCF_maxZ": 1.3
+          }
+        },
+        {
+          "name": "EH38E2904428",
+          "start": 64682075,
+          "end": 64682421,
+          "len": 346,
+          "label": "{'chrom': 'chr10', 'chromStart': 64682075, 'chromEnd': 64682421, 'name': 'EH38E2904428', 'score': 0, 'strand': '.', 'thickStart': 64682075, 'thickEnd': 64682421}",
+          "raw_keys": {
+            "chromStart": 64682075,
+            "chromEnd": 64682421,
+            "name": "EH38E2904428",
+            "score": 0,
+            "cCRE_class": "Distal enhancer",
+            "DNase_maxZ": 3.72,
+            "H3K4me3_maxZ": 1.22,
+            "H3K27ac_maxZ": 2.15,
+            "CTCF_maxZ": 1.92
+          }
+        },
+        {
+          "name": "EH38E4011285",
+          "start": 64687917,
+          "end": 64688243,
+          "len": 326,
+          "label": "{'chrom': 'chr10', 'chromStart': 64687917, 'chromEnd': 64688243, 'name': 'EH38E4011285', 'score': 0, 'strand': '.', 'thickStart': 64687917, 'thickEnd': 64688243}",
+          "raw_keys": {
+            "chromStart": 64687917,
+            "chromEnd": 64688243,
+            "name": "EH38E4011285",
+            "score": 0,
+            "cCRE_class": "CA",
+            "DNase_maxZ": 2.49,
+            "H3K4me3_maxZ": 1.46,
+            "H3K27ac_maxZ": 1.58,
+            "CTCF_maxZ": 1.53
+          }
+        },
+        {
+          "name": "EH38E1473474",
+          "start": 64690317,
+          "end": 64690644,
+          "len": 327,
+          "label": "{'chrom': 'chr10', 'chromStart': 64690317, 'chromEnd': 64690644, 'name': 'EH38E1473474', 'score': 0, 'strand': '.', 'thickStart': 64690317, 'thickEnd': 64690644}",
+          "raw_keys": {
+            "chromStart": 64690317,
+            "chromEnd": 64690644,
+            "name": "EH38E1473474",
+            "score": 0,
+            "cCRE_class": "Distal enhancer",
+            "DNase_maxZ": 3.51,
+            "H3K4me3_maxZ": 1.73,
+            "H3K27ac_maxZ": 4.18,
+            "CTCF_maxZ": 1.85
+          }
+        },
+        {
+          "name": "EH38E4011286",
+          "start": 64690729,
+          "end": 64690926,
+          "len": 197,
+          "label": "{'chrom': 'chr10', 'chromStart': 64690729, 'chromEnd': 64690926, 'name': 'EH38E4011286', 'score': 0, 'strand': '.', 'thickStart': 64690729, 'thickEnd': 64690926}",
+          "raw_keys": {
+            "chromStart": 64690729,
+            "chromEnd": 64690926,
+            "name": "EH38E4011286",
+            "score": 0,
+            "cCRE_class": "Distal enhancer",
+            "DNase_maxZ": 2.06,
+            "H3K4me3_maxZ": 1.67,
+            "H3K27ac_maxZ": 4.06,
+            "CTCF_maxZ": 1.64
+          }
+        },
+        {
+          "name": "EH38E4011287",
+          "start": 64692802,
+          "end": 64693074,
+          "len": 272,
+          "label": "{'chrom': 'chr10', 'chromStart': 64692802, 'chromEnd': 64693074, 'name': 'EH38E4011287', 'score': 0, 'strand': '.', 'thickStart': 64692802, 'thickEnd': 64693074}",
+          "raw_keys": {
+            "chromStart": 64692802,
+            "chromEnd": 64693074,
+            "name": "EH38E4011287",
+            "score": 0,
+            "cCRE_class": "CA",
+            "DNase_maxZ": 2.54,
+            "H3K4me3_maxZ": 1.16,
+            "H3K27ac_maxZ": 1.23,
+            "CTCF_maxZ": 1.54
+          }
+        }
+      ]
+    },
+    "ensembl_regulatory_build": {
+      "count": 0,
+      "items": []
+    },
+    "dnase_clusters": {
+      "count": 9,
+      "items": [
+        {
+          "start": 64668020,
+          "end": 64668170,
+          "score": 138,
+          "sourceCount": 1
+        },
+        {
+          "start": 64671440,
+          "end": 64671670,
+          "score": 71,
+          "sourceCount": 2
+        },
+        {
+          "start": 64671680,
+          "end": 64671830,
+          "score": 81,
+          "sourceCount": 1
+        },
+        {
+          "start": 64676520,
+          "end": 64676710,
+          "score": 101,
+          "sourceCount": 3
+        },
+        {
+          "start": 64682060,
+          "end": 64682410,
+          "score": 643,
+          "sourceCount": 15
+        },
+        {
+          "start": 64688000,
+          "end": 64688150,
+          "score": 164,
+          "sourceCount": 1
+        },
+        {
+          "start": 64690180,
+          "end": 64690370,
+          "score": 151,
+          "sourceCount": 2
+        },
+        {
+          "start": 64690440,
+          "end": 64690590,
+          "score": 51,
+          "sourceCount": 1
+        },
+        {
+          "start": 64694940,
+          "end": 64695090,
+          "score": 61,
+          "sourceCount": 1
+        }
+      ]
+    },
+    "tfbs_clusters": {
+      "count": 9,
+      "items": [
+        {
+          "name": "SPI1",
+          "start": 64666650,
+          "end": 64666920,
+          "score": 170,
+          "sourceCount": 1
+        },
+        {
+          "name": "EP300",
+          "start": 64667913,
+          "end": 64668429,
+          "score": 155,
+          "sourceCount": 1
+        },
+        {
+          "name": "CTCF",
+          "start": 64681929,
+          "end": 64682253,
+          "score": 102,
+          "sourceCount": 2
+        },
+        {
+          "name": "MAFK",
+          "start": 64687833,
+          "end": 64688213,
+          "score": 188,
+          "sourceCount": 1
+        },
+        {
+          "name": "MAFF",
+          "start": 64687877,
+          "end": 64688153,
+          "score": 245,
+          "sourceCount": 1
+        },
+        {
+          "name": "SMARCA4",
+          "start": 64690097,
+          "end": 64690381,
+          "score": 410,
+          "sourceCount": 1
+        },
+        {
+          "name": "EP300",
+          "start": 64690133,
+          "end": 64690397,
+          "score": 450,
+          "sourceCount": 1
+        },
+        {
+          "name": "STAT3",
+          "start": 64694691,
+          "end": 64695007,
+          "score": 160,
+          "sourceCount": 1
+        },
+        {
+          "name": "FOS",
+          "start": 64694720,
+          "end": 64694980,
+          "score": 187,
+          "sourceCount": 1
+        }
+      ]
+    },
+    "geneHancer_elements": 0,
+    "geneHancer_interactions": 0,
+    "vista_enhancers": 0,
+    "knownGene_gencodeV50_overlapping_block": {
+      "count": 4,
+      "items": [
+        {
+          "name": "ENST00000654191.1",
+          "geneName": "ENSG00000228566",
+          "geneType": "lncRNA",
+          "chromStart": 63872569,
+          "chromEnd": 64692957,
+          "blockCount": 6,
+          "blockSizes": "407,109,80,137,69,465,",
+          "chromStarts": "0,117699,187556,428946,818872,819923,"
+        },
+        {
+          "name": "ENST00000660795.1",
+          "geneName": "ENSG00000228566",
+          "geneType": "lncRNA",
+          "chromStart": 63886932,
+          "chromEnd": 64693446,
+          "blockCount": 7,
+          "blockSizes": "156,109,80,137,97,69,954,",
+          "chromStarts": "0,103336,173193,414583,429565,804509,805560,"
+        },
+        {
+          "name": "ENST00000821348.1",
+          "geneName": "ENSG00000228566",
+          "geneType": "lncRNA",
+          "chromStart": 64673019,
+          "chromEnd": 64693794,
+          "blockCount": 3,
+          "blockSizes": "82,69,1302,",
+          "chromStarts": "0,18422,19473,"
+        },
+        {
+          "name": "ENST00000664760.1",
+          "geneName": "ENSG00000228566",
+          "geneType": "lncRNA",
+          "chromStart": 64691193,
+          "chromEnd": 64692957,
+          "blockCount": 2,
+          "blockSizes": "317,465,",
+          "chromStarts": "0,1299,"
+        }
+      ]
+    },
+    "phastConsElements100way": {
+      "count": 28,
+      "total_bp": 325,
+      "items": [
+        {
+          "name": "lod=15",
+          "start": 64667000,
+          "end": 64667014,
+          "len": 14,
+          "score": 262
+        },
+        {
+          "name": "lod=13",
+          "start": 64667187,
+          "end": 64667197,
+          "len": 10,
+          "score": 247
+        },
+        {
+          "name": "lod=14",
+          "start": 64667763,
+          "end": 64667771,
+          "len": 8,
+          "score": 255
+        },
+        {
+          "name": "lod=14",
+          "start": 64670769,
+          "end": 64670779,
+          "len": 10,
+          "score": 255
+        },
+        {
+          "name": "lod=16",
+          "start": 64670905,
+          "end": 64670914,
+          "len": 9,
+          "score": 268
+        },
+        {
+          "name": "lod=14",
+          "start": 64672951,
+          "end": 64672964,
+          "len": 13,
+          "score": 255
+        },
+        {
+          "name": "lod=18",
+          "start": 64673417,
+          "end": 64673427,
+          "len": 10,
+          "score": 280
+        },
+        {
+          "name": "lod=17",
+          "start": 64673479,
+          "end": 64673489,
+          "len": 10,
+          "score": 274
+        },
+        {
+          "name": "lod=14",
+          "start": 64673957,
+          "end": 64673965,
+          "len": 8,
+          "score": 255
+        },
+        {
+          "name": "lod=17",
+          "start": 64674279,
+          "end": 64674284,
+          "len": 5,
+          "score": 274
+        },
+        {
+          "name": "lod=18",
+          "start": 64674298,
+          "end": 64674318,
+          "len": 20,
+          "score": 280
+        },
+        {
+          "name": "lod=18",
+          "start": 64674347,
+          "end": 64674356,
+          "len": 9,
+          "score": 280
+        },
+        {
+          "name": "lod=14",
+          "start": 64682667,
+          "end": 64682673,
+          "len": 6,
+          "score": 255
+        },
+        {
+          "name": "lod=29",
+          "start": 64682992,
+          "end": 64683005,
+          "len": 13,
+          "score": 327
+        },
+        {
+          "name": "lod=12",
+          "start": 64683560,
+          "end": 64683567,
+          "len": 7,
+          "score": 240
+        },
+        {
+          "name": "lod=15",
+          "start": 64683706,
+          "end": 64683722,
+          "len": 16,
+          "score": 262
+        },
+        {
+          "name": "lod=18",
+          "start": 64684169,
+          "end": 64684175,
+          "len": 6,
+          "score": 280
+        },
+        {
+          "name": "lod=23",
+          "start": 64684297,
+          "end": 64684316,
+          "len": 19,
+          "score": 304
+        },
+        {
+          "name": "lod=27",
+          "start": 64688365,
+          "end": 64688374,
+          "len": 9,
+          "score": 320
+        },
+        {
+          "name": "lod=24",
+          "start": 64691021,
+          "end": 64691031,
+          "len": 10,
+          "score": 308
+        },
+        {
+          "name": "lod=16",
+          "start": 64691078,
+          "end": 64691087,
+          "len": 9,
+          "score": 268
+        },
+        {
+          "name": "lod=19",
+          "start": 64691233,
+          "end": 64691244,
+          "len": 11,
+          "score": 285
+        },
+        {
+          "name": "lod=105",
+          "start": 64691299,
+          "end": 64691350,
+          "len": 51,
+          "score": 454
+        },
+        {
+          "name": "lod=13",
+          "start": 64691372,
+          "end": 64691379,
+          "len": 7,
+          "score": 247
+        },
+        {
+          "name": "lod=23",
+          "start": 64691474,
+          "end": 64691482,
+          "len": 8,
+          "score": 304
+        },
+        {
+          "name": "lod=16",
+          "start": 64691590,
+          "end": 64691598,
+          "len": 8,
+          "score": 268
+        },
+        {
+          "name": "lod=15",
+          "start": 64693803,
+          "end": 64693810,
+          "len": 7,
+          "score": 262
+        },
+        {
+          "name": "lod=16",
+          "start": 64694442,
+          "end": 64694454,
+          "len": 12,
+          "score": 268
+        }
+      ]
+    },
+    "phyloP100way_block_stats": {
+      "n_bases": 34260,
+      "mean": 0.0275,
+      "median": 0.1723,
+      "max": 4.372,
+      "n_ge_2": 432,
+      "frac_ge_2": 0.01261,
+      "n_ge_3": 33
+    },
+    "phastCons100way_block_stats": {
+      "n_bases": 34260,
+      "mean": 0.0771,
+      "max": 1.0,
+      "n_ge_0p5": 1365,
+      "n_ge_0p8": 401
+    }
+  },
+  "check2_markers_vs_elements": {
+    "n_D_specific_markers": 83,
+    "n_high_contrast_in_block": 96,
+    "n_extra_high_contrast_outside_83": 13,
+    "extra_high_contrast_overlaps": [
+      {
+        "pos": 64682079,
+        "ccre3": 0,
+        "ccre4": 1,
+        "dnase": 1,
+        "tfbs": [
+          "CTCF"
+        ],
+        "phastCons": 0
+      },
+      {
+        "pos": 64694836,
+        "ccre3": 0,
+        "ccre4": 0,
+        "dnase": 0,
+        "tfbs": [
+          "STAT3",
+          "FOS"
+        ],
+        "phastCons": 0
+      },
+      {
+        "pos": 64695018,
+        "ccre3": 0,
+        "ccre4": 0,
+        "dnase": 1,
+        "tfbs": [],
+        "phastCons": 0
+      }
+    ],
+    "counts_among_83_D_markers": {
+      "in_encode3_cCRE": 2,
+      "in_encode4_cCRE": 10,
+      "in_dnase_cluster": 6,
+      "in_tfbs_cluster": 5,
+      "in_phastConsElement100way": 1,
+      "in_ensembl_reg": 0,
+      "phyloP_ge_2": 1,
+      "phastCons_ge_0p5": 2,
+      "in_ENSG00000228566_exons": 3
+    },
+    "marker_phyloP_mean": -0.3586,
+    "marker_phyloP_max": 2.051,
+    "marker_phastCons_mean": 0.0473,
+    "marker_phastCons_max": 0.9685,
+    "notable_marker_hits": [
+      {
+        "pos": 64666348,
+        "ref": "T",
+        "alt": "C",
+        "Dallele": "C",
+        "phyloP100way": -1.098,
+        "phastCons100way": 0.541,
+        "encode3_cCRE": [],
+        "encode4_cCRE": [],
+        "dnase": 0,
+        "tfbs": [],
+        "phastConsElement": [],
+        "ensembl_reg": []
+      },
+      {
+        "pos": 64668339,
+        "ref": "A",
+        "alt": "G",
+        "Dallele": "G",
+        "phyloP100way": 2.051,
+        "phastCons100way": 0.028,
+        "encode3_cCRE": [],
+        "encode4_cCRE": [],
+        "dnase": 0,
+        "tfbs": [
+          "EP300"
+        ],
+        "phastConsElement": [],
+        "ensembl_reg": []
+      },
+      {
+        "pos": 64682017,
+        "ref": "C",
+        "alt": "T",
+        "Dallele": "T",
+        "phyloP100way": -0.752,
+        "phastCons100way": 0.247,
+        "encode3_cCRE": [],
+        "encode4_cCRE": [],
+        "dnase": 0,
+        "tfbs": [
+          "CTCF"
+        ],
+        "phastConsElement": [],
+        "ensembl_reg": []
+      },
+      {
+        "pos": 64682098,
+        "ref": "T",
+        "alt": "C",
+        "Dallele": "C",
+        "phyloP100way": -0.752,
+        "phastCons100way": 0.007,
+        "encode3_cCRE": [],
+        "encode4_cCRE": [
+          [
+            "EH38E2904428",
+            null
+          ]
+        ],
+        "dnase": 1,
+        "tfbs": [
+          "CTCF"
+        ],
+        "phastConsElement": [],
+        "ensembl_reg": []
+      },
+      {
+        "pos": 64682144,
+        "ref": "A",
+        "alt": "G",
+        "Dallele": "G",
+        "phyloP100way": -0.638,
+        "phastCons100way": 0.007,
+        "encode3_cCRE": [],
+        "encode4_cCRE": [
+          [
+            "EH38E2904428",
+            null
+          ]
+        ],
+        "dnase": 1,
+        "tfbs": [
+          "CTCF"
+        ],
+        "phastConsElement": [],
+        "ensembl_reg": []
+      },
+      {
+        "pos": 64682266,
+        "ref": "T",
+        "alt": "C",
+        "Dallele": "C",
+        "phyloP100way": -0.807,
+        "phastCons100way": 0,
+        "encode3_cCRE": [],
+        "encode4_cCRE": [
+          [
+            "EH38E2904428",
+            null
+          ]
+        ],
+        "dnase": 1,
+        "tfbs": [],
+        "phastConsElement": [],
+        "ensembl_reg": []
+      },
+      {
+        "pos": 64682276,
+        "ref": "A",
+        "alt": "G",
+        "Dallele": "G",
+        "phyloP100way": -1.762,
+        "phastCons100way": 0,
+        "encode3_cCRE": [],
+        "encode4_cCRE": [
+          [
+            "EH38E2904428",
+            null
+          ]
+        ],
+        "dnase": 1,
+        "tfbs": [],
+        "phastConsElement": [],
+        "ensembl_reg": []
+      },
+      {
+        "pos": 64682392,
+        "ref": "A",
+        "alt": "G",
+        "Dallele": "G",
+        "phyloP100way": -0.638,
+        "phastCons100way": 0.039,
+        "encode3_cCRE": [],
+        "encode4_cCRE": [
+          [
+            "EH38E2904428",
+            null
+          ]
+        ],
+        "dnase": 1,
+        "tfbs": [],
+        "phastConsElement": [],
+        "ensembl_reg": []
+      },
+      {
+        "pos": 64683002,
+        "ref": "G",
+        "alt": "A",
+        "Dallele": "A",
+        "phyloP100way": 0.316,
+        "phastCons100way": 0.969,
+        "encode3_cCRE": [],
+        "encode4_cCRE": [],
+        "dnase": 0,
+        "tfbs": [],
+        "phastConsElement": [
+          "lod=29"
+        ],
+        "ensembl_reg": []
+      },
+      {
+        "pos": 64683082,
+        "ref": "G",
+        "alt": "A",
+        "Dallele": "A",
+        "phyloP100way": 1.665,
+        "phastCons100way": 0,
+        "encode3_cCRE": [],
+        "encode4_cCRE": [],
+        "dnase": 0,
+        "tfbs": [],
+        "phastConsElement": [],
+        "ensembl_reg": []
+      },
+      {
+        "pos": 64688185,
+        "ref": "C",
+        "alt": "A",
+        "Dallele": "A",
+        "phyloP100way": 0.054,
+        "phastCons100way": 0,
+        "encode3_cCRE": [],
+        "encode4_cCRE": [
+          [
+            "EH38E4011285",
+            null
+          ]
+        ],
+        "dnase": 0,
+        "tfbs": [
+          "MAFK"
+        ],
+        "phastConsElement": [],
+        "ensembl_reg": []
+      },
+      {
+        "pos": 64690401,
+        "ref": "A",
+        "alt": "G",
+        "Dallele": "G",
+        "phyloP100way": 0.517,
+        "phastCons100way": 0,
+        "encode3_cCRE": [
+          "EH38E1473474"
+        ],
+        "encode4_cCRE": [
+          [
+            "EH38E1473474",
+            null
+          ]
+        ],
+        "dnase": 0,
+        "tfbs": [],
+        "phastConsElement": [],
+        "ensembl_reg": []
+      },
+      {
+        "pos": 64690465,
+        "ref": "T",
+        "alt": "C",
+        "Dallele": "C",
+        "phyloP100way": -0.025,
+        "phastCons100way": 0,
+        "encode3_cCRE": [
+          "EH38E1473474"
+        ],
+        "encode4_cCRE": [
+          [
+            "EH38E1473474",
+            null
+          ]
+        ],
+        "dnase": 1,
+        "tfbs": [],
+        "phastConsElement": [],
+        "ensembl_reg": []
+      },
+      {
+        "pos": 64690831,
+        "ref": "G",
+        "alt": "A",
+        "Dallele": "A",
+        "phyloP100way": -0.326,
+        "phastCons100way": 0,
+        "encode3_cCRE": [],
+        "encode4_cCRE": [
+          [
+            "EH38E4011286",
+            null
+          ]
+        ],
+        "dnase": 0,
+        "tfbs": [],
+        "phastConsElement": [],
+        "ensembl_reg": []
+      },
+      {
+        "pos": 64692978,
+        "ref": "A",
+        "alt": "C",
+        "Dallele": "C",
+        "phyloP100way": 1.012,
+        "phastCons100way": 0.007,
+        "encode3_cCRE": [],
+        "encode4_cCRE": [
+          [
+            "EH38E4011287",
+            null
+          ]
+        ],
+        "dnase": 0,
+        "tfbs": [],
+        "phastConsElement": [],
+        "ensembl_reg": []
+      }
+    ],
+    "ENSG00000228566_exon_marker_positions": [
+      64691487,
+      64691506,
+      64692978
+    ]
+  },
+  "check3_statin_snp_rs7900909": {
+    "rsid": "rs7900909",
+    "hg38_pos": 64688715,
+    "hg19_pos": 66448472,
+    "in_D_specific_83": false,
+    "found_in_chr10_D_npz": true,
+    "ref": "T",
+    "alt": "C",
+    "afr_D_alt_count": 1,
+    "afr_D_total": 200,
+    "afr_D_alt_freq": 0.005,
+    "afr_nonD_alt_count": 335,
+    "afr_nonD_total": 1299,
+    "afr_nonD_alt_freq": 0.2579,
+    "me_D_alt_count": 0,
+    "me_D_total": 11,
+    "me_D_alt_freq": 0.0,
+    "ooa_nonD_alt_count": 760,
+    "ooa_nonD_total": 3018,
+    "ooa_nonD_alt_freq": 0.2518,
+    "ld_with_D_in_AFR": {
+      "r2": 0.0424,
+      "D": -0.0292,
+      "D_prime": 0.9777
+    },
+    "den_gt_in_npz": 0,
+    "den_gt_in_den_full": 0,
+    "vin_gt_in_npz": 0,
+    "phyloP100way": 0.119,
+    "phastCons100way": 0.417,
+    "gwas_v2_records": [
+      {
+        "association_id": 15008,
+        "risk_frequency": "0.15",
+        "pvalue_description": "",
+        "pvalue_mantissa": 8,
+        "pvalue_exponent": -6,
+        "multi_snp_haplotype": false,
+        "snp_interaction": false,
+        "range": "-",
+        "beta": "-",
+        "p_value": 8e-06,
+        "efo_traits": [
+          {
+            "efo_id": "GO_0036273",
+            "efo_trait": "response to statin"
+          }
+        ],
+        "reported_trait": [
+          "Response to statin therapy"
+        ],
+        "accession_id": "GCST000635",
+        "locations": [
+          "10:64688715"
+        ],
+        "mapped_genes": [
+          "CYP2C61P",
+          "RPL17P35"
+        ],
+        "bg_efo_traits": [],
+        "pubmed_id": "20339536",
+        "first_author": "Barber MJ",
+        "snp_effect_allele": [
+          "rs7900909-C"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs7900909",
+            "effect_allele": "C"
+          }
+        ],
+        "_links": {
+          "self": {
+            "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/15008"
+          },
+          "loci": {
+            "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations/15008/loci"
+          },
+          "snp": {
+            "href": "https://www.ebi.ac.uk/gwas/rest/api/v2/single-nucleotide-polymorphisms/rs7900909"
+          }
+        }
+      }
+    ],
+    "ucsc_gwasCatalog_in_block": [
+      {
+        "bin": 1078,
+        "chrom": "chr10",
+        "chromStart": 64688714,
+        "chromEnd": 64688715,
+        "name": "rs7900909",
+        "pubMedID": 20339536,
+        "author": "Barber MJ",
+        "pubDate": "2010-03-22",
+        "journal": "PLoS One",
+        "title": "Genome-wide association of lipid-lowering response to statins in combined study populations.",
+        "trait": "Response to statin therapy",
+        "initSample": "3,928 European ancestry individuals",
+        "replSample": "NA",
+        "region": "10q21.3",
+        "genes": "ANXA2P3, LOC645084, RPL7AP1",
+        "riskAllele": "rs7900909-C",
+        "riskAlFreq": "0.15",
+        "pValue": "8E-6",
+        "pValueDesc": "(LDL, sum)",
+        "orOrBeta": "",
+        "ci95": "",
+        "platform": "Illumina [~ 2500000] (imputed)",
+        "cnv": "N"
+      }
+    ]
+  },
+  "check4_genes_2Mb_and_3D": {
+    "refseq_curated_within_2Mb_count": 13,
+    "refseq_coding_within_2Mb": [
+      {
+        "symbol": "REEP3",
+        "start": 63521400,
+        "end": 63625128,
+        "strand": "+",
+        "coding": true,
+        "signed_dist_bp": -1039523,
+        "abs_dist_kb": 1039.5
+      },
+      {
+        "symbol": "JMJD1C",
+        "start": 63167224,
+        "end": 63521890,
+        "strand": "-",
+        "coding": true,
+        "signed_dist_bp": -1142761,
+        "abs_dist_kb": 1142.8
+      },
+      {
+        "symbol": "CTNNA3",
+        "start": 65912522,
+        "end": 67696195,
+        "strand": "-",
+        "coding": true,
+        "signed_dist_bp": 1213611,
+        "abs_dist_kb": 1213.6
+      },
+      {
+        "symbol": "NRBF2",
+        "start": 63133327,
+        "end": 63155024,
+        "strand": "+",
+        "coding": true,
+        "signed_dist_bp": -1509627,
+        "abs_dist_kb": 1509.6
+      },
+      {
+        "symbol": "EGR2",
+        "start": 62811995,
+        "end": 62819167,
+        "strand": "-",
+        "coding": true,
+        "signed_dist_bp": -1845484,
+        "abs_dist_kb": 1845.5
+      },
+      {
+        "symbol": "ADO",
+        "start": 62804719,
+        "end": 62808479,
+        "strand": "+",
+        "coding": true,
+        "signed_dist_bp": -1856172,
+        "abs_dist_kb": 1856.2
+      }
+    ],
+    "gencode_V50_protein_coding_within_2Mb": [
+      {
+        "symbol": "REEP3",
+        "geneType": "protein_coding",
+        "start": 63521330,
+        "end": 63625128,
+        "strand": "+",
+        "signed_dist_bp": -1039523,
+        "abs_dist_kb": 1039.5
+      },
+      {
+        "symbol": "JMJD1C",
+        "geneType": "protein_coding",
+        "start": 63167220,
+        "end": 63521850,
+        "strand": "-",
+        "signed_dist_bp": -1142801,
+        "abs_dist_kb": 1142.8
+      },
+      {
+        "symbol": "CTNNA3",
+        "geneType": "protein_coding",
+        "start": 65912456,
+        "end": 67763637,
+        "strand": "-",
+        "signed_dist_bp": 1213545,
+        "abs_dist_kb": 1213.5
+      },
+      {
+        "symbol": "NRBF2",
+        "geneType": "protein_coding",
+        "start": 63133246,
+        "end": 63156880,
+        "strand": "+",
+        "signed_dist_bp": -1507771,
+        "abs_dist_kb": 1507.8
+      },
+      {
+        "symbol": "EGR2",
+        "geneType": "protein_coding",
+        "start": 62811995,
+        "end": 62819167,
+        "strand": "-",
+        "signed_dist_bp": -1845484,
+        "abs_dist_kb": 1845.5
+      },
+      {
+        "symbol": "ADO",
+        "geneType": "protein_coding",
+        "start": 62804719,
+        "end": 62808479,
+        "strand": "+",
+        "signed_dist_bp": -1856172,
+        "abs_dist_kb": 1856.2
+      },
+      {
+        "symbol": "ENSG00000285837",
+        "geneType": "protein_coding",
+        "start": 62374191,
+        "end": 62672011,
+        "strand": "+",
+        "signed_dist_bp": -1992640,
+        "abs_dist_kb": 1992.6
+      }
+    ],
+    "gencode_V50_20_nearest_all_types": [
+      {
+        "symbol": "ENSG00000228566",
+        "geneType": "lncRNA",
+        "start": 63664656,
+        "end": 64693794,
+        "strand": "+",
+        "signed_dist_bp": 0,
+        "abs_dist_kb": 0.0
+      },
+      {
+        "symbol": "ENSG00000301749",
+        "geneType": "lncRNA",
+        "start": 64588735,
+        "end": 64626999,
+        "strand": "-",
+        "signed_dist_bp": -37652,
+        "abs_dist_kb": 37.7
+      },
+      {
+        "symbol": "ENSG00000293732",
+        "geneType": "lncRNA",
+        "start": 64739698,
+        "end": 64911683,
+        "strand": "+",
+        "signed_dist_bp": 40787,
+        "abs_dist_kb": 40.8
+      },
+      {
+        "symbol": "RPL17P35",
+        "geneType": "processed_pseudogene",
+        "start": 64620373,
+        "end": 64620922,
+        "strand": "-",
+        "signed_dist_bp": -43729,
+        "abs_dist_kb": 43.7
+      },
+      {
+        "symbol": "CYP2C61P",
+        "geneType": "processed_pseudogene",
+        "start": 64762882,
+        "end": 64763172,
+        "strand": "-",
+        "signed_dist_bp": 63971,
+        "abs_dist_kb": 64.0
+      },
+      {
+        "symbol": "ANXA2P3",
+        "geneType": "processed_pseudogene",
+        "start": 64825571,
+        "end": 64826579,
+        "strand": "+",
+        "signed_dist_bp": 126660,
+        "abs_dist_kb": 126.7
+      },
+      {
+        "symbol": "LINC02671",
+        "geneType": "lncRNA",
+        "start": 64901135,
+        "end": 65017639,
+        "strand": "-",
+        "signed_dist_bp": 202224,
+        "abs_dist_kb": 202.2
+      },
+      {
+        "symbol": "NEK4P3",
+        "geneType": "processed_pseudogene",
+        "start": 65054459,
+        "end": 65055003,
+        "strand": "+",
+        "signed_dist_bp": 355548,
+        "abs_dist_kb": 355.5
+      },
+      {
+        "symbol": "ENSG00000299560",
+        "geneType": "lncRNA",
+        "start": 64305176,
+        "end": 64307626,
+        "strand": "-",
+        "signed_dist_bp": -357025,
+        "abs_dist_kb": 357.0
+      },
+      {
+        "symbol": "ENSG00000282906",
+        "geneType": "lncRNA",
+        "start": 65123666,
+        "end": 65141185,
+        "strand": "+",
+        "signed_dist_bp": 424755,
+        "abs_dist_kb": 424.8
+      },
+      {
+        "symbol": "MYL6P3",
+        "geneType": "processed_pseudogene",
+        "start": 65169437,
+        "end": 65169869,
+        "strand": "-",
+        "signed_dist_bp": 470526,
+        "abs_dist_kb": 470.5
+      },
+      {
+        "symbol": "DBF4P1",
+        "geneType": "processed_pseudogene",
+        "start": 64168958,
+        "end": 64170850,
+        "strand": "-",
+        "signed_dist_bp": -493801,
+        "abs_dist_kb": 493.8
+      },
+      {
+        "symbol": "ENSG00000233724",
+        "geneType": "processed_pseudogene",
+        "start": 65248031,
+        "end": 65248792,
+        "strand": "-",
+        "signed_dist_bp": 549120,
+        "abs_dist_kb": 549.1
+      },
+      {
+        "symbol": "ENSG00000235356",
+        "geneType": "lncRNA",
+        "start": 65271318,
+        "end": 65315080,
+        "strand": "+",
+        "signed_dist_bp": 572407,
+        "abs_dist_kb": 572.4
+      },
+      {
+        "symbol": "ENSG00000226426",
+        "geneType": "lncRNA",
+        "start": 63953521,
+        "end": 64037506,
+        "strand": "-",
+        "signed_dist_bp": -627145,
+        "abs_dist_kb": 627.1
+      },
+      {
+        "symbol": "ENSG00000296562",
+        "geneType": "lncRNA",
+        "start": 65413119,
+        "end": 65428835,
+        "strand": "-",
+        "signed_dist_bp": 714208,
+        "abs_dist_kb": 714.2
+      },
+      {
+        "symbol": "RPL7AP50",
+        "geneType": "processed_pseudogene",
+        "start": 63902450,
+        "end": 63903245,
+        "strand": "-",
+        "signed_dist_bp": -761406,
+        "abs_dist_kb": 761.4
+      },
+      {
+        "symbol": "ENSG00000299544",
+        "geneType": "lncRNA",
+        "start": 63859607,
+        "end": 63887314,
+        "strand": "-",
+        "signed_dist_bp": -777337,
+        "abs_dist_kb": 777.3
+      },
+      {
+        "symbol": "LINC01515",
+        "geneType": "lncRNA",
+        "start": 65570337,
+        "end": 65880289,
+        "strand": "+",
+        "signed_dist_bp": 871426,
+        "abs_dist_kb": 871.4
+      },
+      {
+        "symbol": "ENSG00000307127",
+        "geneType": "lncRNA",
+        "start": 63706935,
+        "end": 63707402,
+        "strand": "-",
+        "signed_dist_bp": -957249,
+        "abs_dist_kb": 957.2
+      }
+    ],
+    "named_genes_verified": {
+      "ANXA2P3": {
+        "symbol": "ANXA2P3",
+        "geneType": "processed_pseudogene",
+        "start": 64825571,
+        "end": 64826579,
+        "strand": "+",
+        "signed_dist_bp": 126660,
+        "abs_dist_kb": 126.7
+      },
+      "LINC02671": {
+        "symbol": "LINC02671",
+        "geneType": "lncRNA",
+        "start": 64901135,
+        "end": 65017639,
+        "strand": "-",
+        "signed_dist_bp": 202224,
+        "abs_dist_kb": 202.2
+      },
+      "REEP3": {
+        "symbol": "REEP3",
+        "geneType": "protein_coding",
+        "start": 63521330,
+        "end": 63625128,
+        "strand": "+",
+        "signed_dist_bp": -1039523,
+        "abs_dist_kb": 1039.5
+      },
+      "JMJD1C": {
+        "symbol": "JMJD1C",
+        "geneType": "protein_coding",
+        "start": 63167220,
+        "end": 63521850,
+        "strand": "-",
+        "signed_dist_bp": -1142801,
+        "abs_dist_kb": 1142.8
+      },
+      "CTNNA3": {
+        "symbol": "CTNNA3",
+        "geneType": "protein_coding",
+        "start": 65912456,
+        "end": 67763637,
+        "strand": "-",
+        "signed_dist_bp": 1213545,
+        "abs_dist_kb": 1213.5
+      },
+      "NRBF2": {
+        "symbol": "NRBF2",
+        "geneType": "protein_coding",
+        "start": 63133246,
+        "end": 63156880,
+        "strand": "+",
+        "signed_dist_bp": -1507771,
+        "abs_dist_kb": 1507.8
+      },
+      "EGR2": {
+        "symbol": "EGR2",
+        "geneType": "protein_coding",
+        "start": 62811995,
+        "end": 62819167,
+        "strand": "-",
+        "signed_dist_bp": -1845484,
+        "abs_dist_kb": 1845.5
+      },
+      "ADO": {
+        "symbol": "ADO",
+        "geneType": "protein_coding",
+        "start": 62804719,
+        "end": 62808479,
+        "strand": "+",
+        "signed_dist_bp": -1856172,
+        "abs_dist_kb": 1856.2
+      },
+      "ZNF365": "not within \u00b12 Mb",
+      "RTKN2": "not within \u00b12 Mb",
+      "ARID5B": "not within \u00b12 Mb"
+    },
+    "geneHancerInteractions_within_200kb_count": 15,
+    "geneHancerInteractions_touching_block": [],
+    "ucsc_tads_checked": {}
+  },
+  "check5_eqtl_and_gwas": {
+    "gtex_variants_queried": 85,
+    "gtex_v8_variants_present_in_gtex_panel": 5,
+    "gtex_v8_sample_present_variants": [],
+    "gtex_v8_eqtl_hits_count": 0,
+    "gtex_v8_eqtl_hits": [],
+    "gtex_v10_eqtl_hits_count": 0,
+    "gtex_v10_eqtl_hits": [],
+    "gtex_errors": [],
+    "gwas_v2_200kb_count": 100,
+    "gwas_v2_200kb": [
+      {
+        "association_id": 230035559,
+        "rs_ids": [
+          "rs6006984"
+        ],
+        "pvalue": "1e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "22:45319056"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs6006984",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035555,
+        "rs_ids": [
+          "rs55906059"
+        ],
+        "pvalue": "4e-14",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "22:41788139"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs55906059",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035551,
+        "rs_ids": [
+          "rs11703403"
+        ],
+        "pvalue": "4e-9",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs11703403",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035546,
+        "rs_ids": [
+          "rs5763793"
+        ],
+        "pvalue": "3e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "22:30130643"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs5763793",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035542,
+        "rs_ids": [
+          "rs78183623"
+        ],
+        "pvalue": "2e-9",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs78183623",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035537,
+        "rs_ids": [
+          "rs73382475"
+        ],
+        "pvalue": "2e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "21:46129801"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs73382475",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035533,
+        "rs_ids": [
+          "rs2298333"
+        ],
+        "pvalue": "1e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "21:38302059"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs2298333",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035529,
+        "rs_ids": [
+          "rs1543748"
+        ],
+        "pvalue": "2e-11",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs1543748",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035524,
+        "rs_ids": [
+          "rs2212926"
+        ],
+        "pvalue": "4e-9",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "21:36694583"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs2212926",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035520,
+        "rs_ids": [
+          "rs73197346"
+        ],
+        "pvalue": "9e-9",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "21:35397891"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs73197346",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035516,
+        "rs_ids": [
+          "rs351880"
+        ],
+        "pvalue": "2e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "20:64224768"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs351880",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035512,
+        "rs_ids": [
+          "rs968701"
+        ],
+        "pvalue": "2e-10",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs968701",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035507,
+        "rs_ids": [
+          "rs71351952"
+        ],
+        "pvalue": "5e-24",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "20:48907252"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs71351952",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035503,
+        "rs_ids": [
+          "rs2664521"
+        ],
+        "pvalue": "4e-9",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "20:48636612"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs2664521",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035499,
+        "rs_ids": [
+          "rs6065183"
+        ],
+        "pvalue": "1e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs6065183",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035494,
+        "rs_ids": [
+          "rs2247688"
+        ],
+        "pvalue": "2e-18",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "20:36187629"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs2247688",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035490,
+        "rs_ids": [
+          "rs142636887"
+        ],
+        "pvalue": "7e-14",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "20:36150097"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs142636887",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035486,
+        "rs_ids": [
+          "rs76569379"
+        ],
+        "pvalue": "7e-11",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs76569379",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035481,
+        "rs_ids": [
+          "rs75751462"
+        ],
+        "pvalue": "1e-25",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs75751462",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035476,
+        "rs_ids": [
+          "rs2425070"
+        ],
+        "pvalue": "9e-13",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "20:35681469"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs2425070",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035472,
+        "rs_ids": [
+          "rs6120997"
+        ],
+        "pvalue": "5e-16",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "20:35599031"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs6120997",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035468,
+        "rs_ids": [
+          "rs145428671"
+        ],
+        "pvalue": "3e-12",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "20:35513395"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs145428671",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035464,
+        "rs_ids": [
+          "rs143384"
+        ],
+        "pvalue": "4e-136",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "20:35437976"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs143384",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035460,
+        "rs_ids": [
+          "rs2425046"
+        ],
+        "pvalue": "5e-19",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "20:35283858"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs2425046",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035456,
+        "rs_ids": [
+          "rs11696548"
+        ],
+        "pvalue": "5e-12",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "20:35271872"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs11696548",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035452,
+        "rs_ids": [
+          "rs6141535"
+        ],
+        "pvalue": "1e-14",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs6141535",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035447,
+        "rs_ids": [
+          "rs116917055"
+        ],
+        "pvalue": "5e-9",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "20:34769134"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs116917055",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035443,
+        "rs_ids": [
+          "rs6058093"
+        ],
+        "pvalue": "9e-44",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "20:34625392"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs6058093",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035439,
+        "rs_ids": [
+          "rs843901"
+        ],
+        "pvalue": "1e-24",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs843901",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035434,
+        "rs_ids": [
+          "rs55789572"
+        ],
+        "pvalue": "7e-12",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs55789572",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035429,
+        "rs_ids": [
+          "rs75912699"
+        ],
+        "pvalue": "5e-10",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "20:34090754"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs75912699",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035425,
+        "rs_ids": [
+          "rs57668191"
+        ],
+        "pvalue": "2e-19",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "20:33701957"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs57668191",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035421,
+        "rs_ids": [
+          "rs13038881"
+        ],
+        "pvalue": "3e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs13038881",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035416,
+        "rs_ids": [
+          "rs6082358"
+        ],
+        "pvalue": "2e-11",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "20:21249817"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs6082358",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035412,
+        "rs_ids": [
+          "rs687725"
+        ],
+        "pvalue": "2e-9",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs687725",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035407,
+        "rs_ids": [
+          "rs6054427"
+        ],
+        "pvalue": "6e-10",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "20:6654619"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs6054427",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035403,
+        "rs_ids": [
+          "rs683808"
+        ],
+        "pvalue": "1e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "20:3769239"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs683808",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035399,
+        "rs_ids": [
+          "rs147110934"
+        ],
+        "pvalue": "1e-13",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "19:55482069"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs147110934",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035395,
+        "rs_ids": [
+          "rs4252548"
+        ],
+        "pvalue": "4e-19",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "19:55368304"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs4252548",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035391,
+        "rs_ids": [
+          "rs7257916"
+        ],
+        "pvalue": "1e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs7257916",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035386,
+        "rs_ids": [
+          "rs8113076"
+        ],
+        "pvalue": "6e-9",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs8113076",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035381,
+        "rs_ids": [
+          "rs73622783"
+        ],
+        "pvalue": "4e-17",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs73622783",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035376,
+        "rs_ids": [
+          "rs17206372"
+        ],
+        "pvalue": "7e-11",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs17206372",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035371,
+        "rs_ids": [
+          "rs7258937"
+        ],
+        "pvalue": "4e-10",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "19:33447894"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs7258937",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035367,
+        "rs_ids": [
+          "rs8105984"
+        ],
+        "pvalue": "3e-13",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "19:19263259"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs8105984",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035363,
+        "rs_ids": [
+          "rs8110070"
+        ],
+        "pvalue": "3e-16",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "19:18277348"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs8110070",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035359,
+        "rs_ids": [
+          "rs11669624"
+        ],
+        "pvalue": "1e-10",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "19:18120076"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs11669624",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035355,
+        "rs_ids": [
+          "rs11669463"
+        ],
+        "pvalue": "7e-12",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "19:17088504"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs11669463",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035351,
+        "rs_ids": [
+          "rs4926180"
+        ],
+        "pvalue": "4e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs4926180",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035346,
+        "rs_ids": [
+          "rs2602692"
+        ],
+        "pvalue": "5e-16",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "19:4951841"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs2602692",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035342,
+        "rs_ids": [
+          "rs17178414"
+        ],
+        "pvalue": "4e-9",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs17178414",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035337,
+        "rs_ids": [
+          "rs12980469"
+        ],
+        "pvalue": "3e-11",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "19:3457060"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs12980469",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035333,
+        "rs_ids": [
+          "rs12610645"
+        ],
+        "pvalue": "3e-15",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "19:2165843"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs12610645",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035329,
+        "rs_ids": [
+          "rs2168711"
+        ],
+        "pvalue": "7e-32",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "18:60181298"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs2168711",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035325,
+        "rs_ids": [
+          "rs596668"
+        ],
+        "pvalue": "1e-10",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs596668",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035320,
+        "rs_ids": [
+          "rs148032875"
+        ],
+        "pvalue": "3e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs148032875",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035315,
+        "rs_ids": [
+          "rs1096921"
+        ],
+        "pvalue": "7e-11",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "18:49105948"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs1096921",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035311,
+        "rs_ids": [
+          "rs33973388"
+        ],
+        "pvalue": "2e-24",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "18:49085472"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs33973388",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035307,
+        "rs_ids": [
+          "rs7229520"
+        ],
+        "pvalue": "4e-10",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "18:48990098"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs7229520",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035303,
+        "rs_ids": [
+          "rs17788041"
+        ],
+        "pvalue": "1e-9",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs17788041",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035298,
+        "rs_ids": [
+          "rs12967855"
+        ],
+        "pvalue": "3e-14",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "18:37558282"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs12967855",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035294,
+        "rs_ids": [
+          "rs17647070"
+        ],
+        "pvalue": "9e-9",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs17647070",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035289,
+        "rs_ids": [
+          "rs4308051"
+        ],
+        "pvalue": "7e-26",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "18:23155497"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs4308051",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035285,
+        "rs_ids": [
+          "rs56875112"
+        ],
+        "pvalue": "5e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "18:23127412"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs56875112",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035281,
+        "rs_ids": [
+          "rs498685"
+        ],
+        "pvalue": "1e-16",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "18:13088674"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs498685",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035277,
+        "rs_ids": [
+          "rs8077636"
+        ],
+        "pvalue": "4e-15",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:81454228"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs8077636",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035273,
+        "rs_ids": [
+          "rs11655888"
+        ],
+        "pvalue": "1e-10",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs11655888",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035268,
+        "rs_ids": [
+          "rs62073016"
+        ],
+        "pvalue": "7e-10",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:81116398"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs62073016",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035264,
+        "rs_ids": [
+          "rs2587505"
+        ],
+        "pvalue": "1e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:79810469"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs2587505",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035260,
+        "rs_ids": [
+          "rs669319"
+        ],
+        "pvalue": "3e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs669319",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035255,
+        "rs_ids": [
+          "rs6501381"
+        ],
+        "pvalue": "3e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs6501381",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035250,
+        "rs_ids": [
+          "rs9899484"
+        ],
+        "pvalue": "8e-10",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs9899484",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035245,
+        "rs_ids": [
+          "rs757558"
+        ],
+        "pvalue": "4e-14",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:65565474"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs757558",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035241,
+        "rs_ids": [
+          "rs4968680"
+        ],
+        "pvalue": "2e-9",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:63970378"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs4968680",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035237,
+        "rs_ids": [
+          "rs3785569"
+        ],
+        "pvalue": "1e-22",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs3785569",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035232,
+        "rs_ids": [
+          "rs2854152"
+        ],
+        "pvalue": "4e-38",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:63908667"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs2854152",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035228,
+        "rs_ids": [
+          "rs17638873"
+        ],
+        "pvalue": "7e-14",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:63816716"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs17638873",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035224,
+        "rs_ids": [
+          "rs78369934"
+        ],
+        "pvalue": "5e-10",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:63661741"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs78369934",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035220,
+        "rs_ids": [
+          "rs143907129"
+        ],
+        "pvalue": "2e-9",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs143907129",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035215,
+        "rs_ids": [
+          "rs758598"
+        ],
+        "pvalue": "1e-14",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:61415353"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs758598",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035211,
+        "rs_ids": [
+          "rs563916"
+        ],
+        "pvalue": "2e-11",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs563916",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035206,
+        "rs_ids": [
+          "rs78270829"
+        ],
+        "pvalue": "4e-10",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:48836501"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs78270829",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035202,
+        "rs_ids": [
+          "rs11652858"
+        ],
+        "pvalue": "5e-14",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs11652858",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035197,
+        "rs_ids": [
+          "rs28613067"
+        ],
+        "pvalue": "1e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:48704273"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs28613067",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035193,
+        "rs_ids": [
+          "rs9894577"
+        ],
+        "pvalue": "1e-32",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:45145925"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs9894577",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035189,
+        "rs_ids": [
+          "rs916661"
+        ],
+        "pvalue": "3e-21",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:45081534"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs916661",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035185,
+        "rs_ids": [
+          "rs7211402"
+        ],
+        "pvalue": "1e-9",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs7211402",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035180,
+        "rs_ids": [
+          "rs755547"
+        ],
+        "pvalue": "6e-20",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:44934540"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs755547",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035176,
+        "rs_ids": [
+          "rs35653192"
+        ],
+        "pvalue": "8e-10",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:44898335"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs35653192",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035172,
+        "rs_ids": [
+          "rs2338115"
+        ],
+        "pvalue": "2e-23",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:38773325"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs2338115",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035168,
+        "rs_ids": [
+          "rs111757224"
+        ],
+        "pvalue": "3e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:38736837"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs111757224",
+            "effect_allele": "C"
+          }
+        ]
+      },
+      {
+        "association_id": 230035164,
+        "rs_ids": [
+          "rs8069671"
+        ],
+        "pvalue": "9e-10",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:38670683"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs8069671",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035160,
+        "rs_ids": [
+          "rs137865514"
+        ],
+        "pvalue": "1e-19",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs137865514",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035156,
+        "rs_ids": [
+          "rs62070644"
+        ],
+        "pvalue": "3e-26",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [],
+        "snp_allele": [
+          {
+            "rs_id": "rs62070644",
+            "effect_allele": "T"
+          }
+        ]
+      },
+      {
+        "association_id": 230035151,
+        "rs_ids": [
+          "rs73267833"
+        ],
+        "pvalue": "3e-10",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:30692530"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs73267833",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035147,
+        "rs_ids": [
+          "rs74677442"
+        ],
+        "pvalue": "2e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:29967262"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs74677442",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035143,
+        "rs_ids": [
+          "rs11545700"
+        ],
+        "pvalue": "3e-8",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:28717464"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs11545700",
+            "effect_allele": "A"
+          }
+        ]
+      },
+      {
+        "association_id": 230035139,
+        "rs_ids": [
+          "rs9902386"
+        ],
+        "pvalue": "1e-16",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:21376873"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs9902386",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035135,
+        "rs_ids": [
+          "rs78378222"
+        ],
+        "pvalue": "2e-16",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:7668434"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs78378222",
+            "effect_allele": "G"
+          }
+        ]
+      },
+      {
+        "association_id": 230035131,
+        "rs_ids": [
+          "rs12949853"
+        ],
+        "pvalue": "6e-9",
+        "risk_frequency": "NR",
+        "efo_traits": [
+          "aging"
+        ],
+        "reported_trait": [
+          "Muscle aging (MTAG)"
+        ],
+        "study_accession": "GCST90992882",
+        "pubmed_id": "43050273",
+        "locations": [
+          "17:7667560"
+        ],
+        "snp_allele": [
+          {
+            "rs_id": "rs12949853",
+            "effect_allele": "A"
+          }
+        ]
+      }
+    ],
+    "ucsc_gwasCatalog_200kb_count": 32,
+    "ucsc_gwasCatalog_200kb": [
+      {
+        "rsid": "rs72805949",
+        "pos": 64554222,
+        "dist_to_block_bp": -110429,
+        "trait": "Cardio-cerebrovascular disease in dyslipidemia",
+        "pValue": "1E-7",
+        "riskAllele": "rs72805949-G",
+        "pubMedID": 33632238,
+        "initSample": "1,039 Korean ancestry cases, 19,727 Korean ancestry controls"
+      },
+      {
+        "rsid": "rs139810731",
+        "pos": 64561964,
+        "dist_to_block_bp": -102687,
+        "trait": "Symptomatic extra- and intra-cranial atherosclerotic stenosis",
+        "pValue": "8E-11",
+        "riskAllele": "rs139810731-G",
+        "pubMedID": 37479695,
+        "initSample": "9,947 Han Chinese ancestry individuals, 294 individuals"
+      },
+      {
+        "rsid": "rs10159914",
+        "pos": 64569181,
+        "dist_to_block_bp": -95470,
+        "trait": "Schizophrenia",
+        "pValue": "2E-6",
+        "riskAllele": "rs10159914-G",
+        "pubMedID": 35396580,
+        "initSample": "53,386 European ancestry cases, 77,258 European ancestry controls, 14,004 East Asian ancestry cases, 16,757 East Asian ancestry controls, 6,152 African American cases, 3,918 African American controls, 1,234 Latino cases, 3,090 Latino controls"
+      },
+      {
+        "rsid": "rs117533231",
+        "pos": 64607077,
+        "dist_to_block_bp": -57574,
+        "trait": "Free Cholesterol to Cholesteryl Esters in Small HDL ratio",
+        "pValue": "1E-21",
+        "riskAllele": "rs117533231-G",
+        "pubMedID": 39091897,
+        "initSample": "98,316 European ancestry individuals"
+      },
+      {
+        "rsid": "rs190330748",
+        "pos": 64607313,
+        "dist_to_block_bp": -57338,
+        "trait": "Metabolonic lactone sulfate levels",
+        "pValue": "3E-8",
+        "riskAllele": "rs190330748-?",
+        "pubMedID": 34563731,
+        "initSample": "1,027 Mexican American individuals"
+      },
+      {
+        "rsid": "rs748701",
+        "pos": 64620360,
+        "dist_to_block_bp": -44291,
+        "trait": "Insulin levels",
+        "pValue": "5E-6",
+        "riskAllele": "rs748701-C",
+        "pubMedID": 34304350,
+        "initSample": "4,658 Korean ancestry females"
+      },
+      {
+        "rsid": "rs68049022",
+        "pos": 64647262,
+        "dist_to_block_bp": -17389,
+        "trait": "Leisure screen time",
+        "pValue": "6E-11",
+        "riskAllele": "rs68049022-C",
+        "pubMedID": 36071172,
+        "initSample": "526,725 European ancestry individuals"
+      },
+      {
+        "rsid": "rs6479995",
+        "pos": 64647993,
+        "dist_to_block_bp": -16658,
+        "trait": "N-palmitoyl-sphingadienine (d18:2/16:0) levels in elite athletes",
+        "pValue": "7E-7",
+        "riskAllele": "rs6479995-?",
+        "pubMedID": 31882771,
+        "initSample": "490 individuals"
+      },
+      {
+        "rsid": "rs7900909",
+        "pos": 64688715,
+        "dist_to_block_bp": 0,
+        "trait": "Response to statin therapy",
+        "pValue": "8E-6",
+        "riskAllele": "rs7900909-C",
+        "pubMedID": 20339536,
+        "initSample": "3,928 European ancestry individuals"
+      },
+      {
+        "rsid": "rs61857860",
+        "pos": 64709670,
+        "dist_to_block_bp": 10758,
+        "trait": "Externalizing behaviour (multivariate analysis)",
+        "pValue": "3E-8",
+        "riskAllele": "rs61857860-C",
+        "pubMedID": 34446935,
+        "initSample": "up to 53,293 European ancestry Attention-deficit/hyperactivity disorder individuals, up to 164,684 European ancestry problematic alcohol use individuals, up to 186,875 European ancestry lifetime cannabis use individuals, up to 357,187 European ancestry individuals measuring  reverse-coded age at first sexual intercourse, up to 336,121 European ancestry individuals measuring number of sexual partners, up to 426,379 European ancestry individuals measuring general risk tolerance, up to 1,251,809  European ancestry individuals measuring lifetime smoking initiation"
+      },
+      {
+        "rsid": "rs10995995",
+        "pos": 64723827,
+        "dist_to_block_bp": 24915,
+        "trait": "Non(never)-lesional skin FLG expression levels in childhood atopic dermatitis",
+        "pValue": "2E-6",
+        "riskAllele": "rs10995995-G",
+        "pubMedID": 34271060,
+        "initSample": "240 Black or unknown ancestry individuals"
+      },
+      {
+        "rsid": "rs16920206",
+        "pos": 64725315,
+        "dist_to_block_bp": 26403,
+        "trait": "Central corneal thickness",
+        "pValue": "9E-9",
+        "riskAllele": "rs16920206-T",
+        "pubMedID": 29760442,
+        "initSample": "8,107 Asian ancestry individuals"
+      },
+      {
+        "rsid": "rs182013377",
+        "pos": 64731271,
+        "dist_to_block_bp": 32359,
+        "trait": "Trauma exposure",
+        "pValue": "2E-6",
+        "riskAllele": "rs182013377-A",
+        "pubMedID": 31969693,
+        "initSample": "35,269 European ancestry cases, 63,451 European ancestry controls"
+      },
+      {
+        "rsid": "rs2394104",
+        "pos": 64787698,
+        "dist_to_block_bp": 88786,
+        "trait": "Gut microbial network clusters (Pink (at 1 year) x Any Breastfeeding (3 Months) interaction",
+        "pValue": "2E-8",
+        "riskAllele": "rs2394104-A",
+        "pubMedID": 40187613,
+        "initSample": "up to 688 European ancestry, South Asian ancestry, East Asian ancestry, African American or Afro-Caribbean, Other admixed ancestry ancestry, Hispanic or Latin American, Greater Middle Eastern (Middle Eastern, North African or Persian), South East Asian ancestry, unknown ancestry males"
+      },
+      {
+        "rsid": "rs2394104",
+        "pos": 64787698,
+        "dist_to_block_bp": 88786,
+        "trait": "Gut microbial network clusters (Pink (at 1 year) x Any Breastfeeding (3 Months) interaction",
+        "pValue": "3E-10",
+        "riskAllele": "rs2394104-A",
+        "pubMedID": 40187613,
+        "initSample": "688 European ancestry, South Asian ancestry, East Asian ancestry, African American or Afro-Caribbean, Other admixed ancestry ancestry, Hispanic or Latin American, Greater Middle Eastern (Middle Eastern, North African or Persian), South East Asian ancestry, NR ancestry individuals"
+      },
+      {
+        "rsid": "rs16920379",
+        "pos": 64789424,
+        "dist_to_block_bp": 90512,
+        "trait": "Diffusing capacity of carbon monoxide",
+        "pValue": "5E-6",
+        "riskAllele": "rs16920379-A",
+        "pubMedID": 30694715,
+        "initSample": "2,584 European ancestry individuals with chronic obstructive pulmonary disease, 3,002 European ancestry healthy individuals, 343 African American individuals with chronic obstructive pulmonary disease, 1,006 African American healthy individuals"
+      },
+      {
+        "rsid": "rs199746510",
+        "pos": 64795367,
+        "dist_to_block_bp": 96456,
+        "trait": "Bone mineral density mean",
+        "pValue": "4E-8",
+        "riskAllele": "rs199746510-?",
+        "pubMedID": 37500982,
+        "initSample": "5,862 South Asian ancestry individuals"
+      },
+      {
+        "rsid": "rs74139383",
+        "pos": 64816881,
+        "dist_to_block_bp": 117969,
+        "trait": "Carotid Intima-media thickness (mean of the maximum cIMT)",
+        "pValue": "7E-6",
+        "riskAllele": "rs74139383-C",
+        "pubMedID": 35165267,
+        "initSample": "7,894 Sub-Saharan African ancestry individuals"
+      },
+      {
+        "rsid": "rs1227244",
+        "pos": 64831068,
+        "dist_to_block_bp": 132156,
+        "trait": "Body mass index",
+        "pValue": "3E-8",
+        "riskAllele": "rs1227244-A",
+        "pubMedID": 39375568,
+        "initSample": "650,000 European ancestry individuals"
+      },
+      {
+        "rsid": "rs1227244",
+        "pos": 64831068,
+        "dist_to_block_bp": 132156,
+        "trait": "Metabolic syndrome",
+        "pValue": "4E-12",
+        "riskAllele": "rs1227244-?",
+        "pubMedID": 39349817,
+        "initSample": "1,384,348 European ancestry individuals"
+      },
+      {
+        "rsid": "rs1227247",
+        "pos": 64832536,
+        "dist_to_block_bp": 133624,
+        "trait": "Adiposity (multivariate analysis)",
+        "pValue": "8E-9",
+        "riskAllele": "rs1227247-?",
+        "pubMedID": 40796553,
+        "initSample": "393,268 European ancestry individuals"
+      },
+      {
+        "rsid": "rs117212863",
+        "pos": 64846439,
+        "dist_to_block_bp": 147527,
+        "trait": "Breast cancer specific mortality in estrogen receptor negative breast cancer",
+        "pValue": "1E-6",
+        "riskAllele": "rs117212863-?",
+        "pubMedID": 30787463,
+        "initSample": "2,125 European ancestry cases, 14,047 European ancestry controls"
+      },
+      {
+        "rsid": "rs2933451",
+        "pos": 64866854,
+        "dist_to_block_bp": 167942,
+        "trait": "Body shape phenotype PC1",
+        "pValue": "2E-8",
+        "riskAllele": "rs2933451-C",
+        "pubMedID": 38640244,
+        "initSample": "460,198 European ancestry individuals"
+      },
+      {
+        "rsid": "rs2933451",
+        "pos": 64866854,
+        "dist_to_block_bp": 167942,
+        "trait": "Body mass index",
+        "pValue": "1E-8",
+        "riskAllele": "rs2933451-C",
+        "pubMedID": 37280435,
+        "initSample": "441,761 European ancestry individuals"
+      },
+      {
+        "rsid": "rs2933451",
+        "pos": 64866854,
+        "dist_to_block_bp": 167942,
+        "trait": "Body mass index (MTAG)",
+        "pValue": "4E-10",
+        "riskAllele": "rs2933451-A",
+        "pubMedID": 36376304,
+        "initSample": "694,649 European ancestry individuals"
+      },
+      {
+        "rsid": "rs2933451",
+        "pos": 64866854,
+        "dist_to_block_bp": 167942,
+        "trait": "Body mass index",
+        "pValue": "2E-8",
+        "riskAllele": "rs2933451-?",
+        "pubMedID": 31669095,
+        "initSample": "457,822 European ancestry individuals"
+      },
+      {
+        "rsid": "rs2933451",
+        "pos": 64866854,
+        "dist_to_block_bp": 167942,
+        "trait": "Body mass index",
+        "pValue": "2E-8",
+        "riskAllele": "rs2933451-?",
+        "pubMedID": 30595370,
+        "initSample": "approximately 458,000 European ancestry individuals"
+      },
+      {
+        "rsid": "rs2933451",
+        "pos": 64866854,
+        "dist_to_block_bp": 167942,
+        "trait": "Body mass index",
+        "pValue": "2E-10",
+        "riskAllele": "rs2933451-A",
+        "pubMedID": 30239722,
+        "initSample": "806,834 European ancestry individuals"
+      },
+      {
+        "rsid": "rs182751539",
+        "pos": 64869289,
+        "dist_to_block_bp": 170377,
+        "trait": "GLIPR1 protein levels",
+        "pValue": "2E-18",
+        "riskAllele": "rs182751539-C",
+        "pubMedID": 39789286,
+        "initSample": "47,745 European ancestry individuals"
+      },
+      {
+        "rsid": "rs2932878",
+        "pos": 64892082,
+        "dist_to_block_bp": 193170,
+        "trait": "General risk tolerance (MTAG)",
+        "pValue": "8E-9",
+        "riskAllele": "rs2932878-A",
+        "pubMedID": 30643258,
+        "initSample": "975,353 European ancestry individuals"
+      },
+      {
+        "rsid": "rs35377646",
+        "pos": 64892408,
+        "dist_to_block_bp": 193496,
+        "trait": "Educational attainment",
+        "pValue": "1E-10",
+        "riskAllele": "rs35377646-A",
+        "pubMedID": 35361970,
+        "initSample": "3,037,499 European ancestry individuals"
+      },
+      {
+        "rsid": "rs35377646",
+        "pos": 64892408,
+        "dist_to_block_bp": 193496,
+        "trait": "Adventurousness",
+        "pValue": "2E-8",
+        "riskAllele": "rs35377646-A",
+        "pubMedID": 30643258,
+        "initSample": "557,923 European ancestry individuals"
+      }
+    ],
+    "gtex_v8_present_D_markers": [
+      {
+        "variantId": "chr10_64673567_A_G_b38",
+        "snpId": "rs7078989"
+      },
+      {
+        "variantId": "chr10_64682098_T_C_b38",
+        "snpId": "rs13376911"
+      },
+      {
+        "variantId": "chr10_64686870_G_T_b38",
+        "snpId": "rs1915668"
+      },
+      {
+        "variantId": "chr10_64692243_C_G_b38",
+        "snpId": "rs12257874"
+      },
+      {
+        "variantId": "chr10_64692978_A_C_b38",
+        "snpId": "rs73301991"
+      }
+    ],
+    "gtex_v8_positive_control_SORT1_rs12740374_hits": 39,
+    "ebi_eqtl_catalogue_v2_status": "HTTP 410 (API retired)",
+    "nearby_gwas_ld_with_D_in_AFR": [
+      {
+        "rsid": "rs7900909",
+        "pos": 64688715,
+        "dist_bp": 0,
+        "trait": "Response to statin therapy",
+        "f_afr_D": 0.005,
+        "f_afr_nonD": 0.258,
+        "r2_with_D": 0.0424
+      },
+      {
+        "rsid": "rs61857860",
+        "pos": 64709670,
+        "dist_bp": 10758,
+        "trait": "Externalizing behaviour",
+        "f_afr_D": 0.0,
+        "f_afr_nonD": 0.069,
+        "r2_with_D": 0.0098
+      },
+      {
+        "rsid": "rs6479995",
+        "pos": 64647993,
+        "dist_bp": -16658,
+        "trait": "N-palmitoyl-sphingadienine levels in elite athletes",
+        "f_afr_D": 0.675,
+        "f_afr_nonD": 0.162,
+        "r2_with_D": 0.172
+      },
+      {
+        "rsid": "rs68049022",
+        "pos": 64647262,
+        "dist_bp": -17389,
+        "trait": "Leisure screen time",
+        "f_afr_D": 0.225,
+        "f_afr_nonD": 0.081,
+        "r2_with_D": 0.0267
+      },
+      {
+        "rsid": "rs10995995",
+        "pos": 64723827,
+        "dist_bp": 24915,
+        "trait": "Skin FLG expression in childhood atopic dermatitis",
+        "f_afr_D": 0.005,
+        "f_afr_nonD": 0.044,
+        "r2_with_D": 0.0048
+      },
+      {
+        "rsid": "rs16920206",
+        "pos": 64725315,
+        "dist_bp": 26403,
+        "trait": "Central corneal thickness",
+        "f_afr_D": 0.0,
+        "f_afr_nonD": 0.003,
+        "r2_with_D": 0.0004
+      }
+    ]
+  },
+  "total_bytes_downloaded": 29900000
+}

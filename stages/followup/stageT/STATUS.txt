@@ -1,0 +1,1 @@
+Stage T DONE 17 Dec 2026. Downloaded 43.7 MB (42.8 MB data per bytes_T.log + ~0.9 MB UCSC REST). Scratch (venv, indexes, npz, pickles) deleted; compact JSONs kept in results/. Re-running needs a new venv (numpy scipy cyvcf2 matplotlib) and re-streaming.

@@ -1,0 +1,219 @@
+{
+ "tiers": {
+  "chr1_153520": "solid",
+  "chr2_139957": "solid",
+  "chr2_213525": "solid",
+  "chr5_35539": "solid",
+  "chr5_105089": "short",
+  "chr9_117892": "solid",
+  "chr9_118072": "solid",
+  "chr10_64745": "none",
+  "chr10_120660": "solid",
+  "chr11_127670": "deep",
+  "chr15_59732": "short",
+  "chr15_60147": "solid",
+  "chr17_39008": "short",
+  "chr20_6371": "solid",
+  "chr21_24805": "solid",
+  "chr10_D": "solid"
+ },
+ "rows": {
+  "chr1_153520": {
+   "den": 0.023484063228815754,
+   "ordn": 0.13845264317180617,
+   "nd": 52,
+   "verdict": "Denisovan-like (near letter-for-letter)",
+   "kind": "African-only",
+   "n": 68,
+   "pan": 0.04552238805970149,
+   "tract": 31.193
+  },
+  "chr2_139957": {
+   "den": 0.01906755845323741,
+   "ordn": 0.07079101562500001,
+   "nd": 34,
+   "verdict": "Denisovan-like (near letter-for-letter)",
+   "kind": "African-only",
+   "n": 139,
+   "pan": 0.0873134328358209,
+   "tract": 26.731
+  },
+  "chr2_213525": {
+   "den": 0.020262869660460023,
+   "ordn": 0.0816616465863454,
+   "nd": 36,
+   "verdict": "Denisovan-like (near letter-for-letter)",
+   "kind": "African-only",
+   "n": 22,
+   "pan": 0.014179104477611941,
+   "tract": 38.928
+  },
+  "chr5_35539": {
+   "den": 0.020843091334894613,
+   "ordn": 0.06205503512880562,
+   "nd": 30,
+   "verdict": "Denisovan-like (near letter-for-letter)",
+   "kind": "non-African",
+   "n": 20,
+   "pan": 0.0,
+   "tract": 23.629
+  },
+  "chr5_105089": {
+   "den": 0.01950225926532906,
+   "ordn": 0.13582644628099172,
+   "nd": 14,
+   "verdict": "Denisovan-like (near letter-for-letter)",
+   "kind": "African-only",
+   "n": 353,
+   "pan": 0.22164179104477613,
+   "tract": 5.829
+  },
+  "chr9_117892": {
+   "den": 0.005843870916271092,
+   "ordn": 0.19295454545454543,
+   "nd": 79,
+   "verdict": "Denisovan-like (near letter-for-letter)",
+   "kind": "non-African",
+   "n": 53,
+   "pan": 0.0,
+   "tract": 25.228
+  },
+  "chr9_118072": {
+   "den": 0.002029220779220779,
+   "ordn": 0.12395089285714286,
+   "nd": 47,
+   "verdict": "Denisovan-like (near letter-for-letter)",
+   "kind": "non-African",
+   "n": 22,
+   "pan": 0.0,
+   "tract": 22.82
+  },
+  "chr10_64745": null,
+  "chr10_120660": {
+   "den": 0.020227920227920228,
+   "ordn": 0.1718076923076923,
+   "nd": 31,
+   "verdict": "Denisovan-like (near letter-for-letter)",
+   "kind": "African-only",
+   "n": 18,
+   "pan": 0.011194029850746268,
+   "tract": 8.302
+  },
+  "chr11_127670": {
+   "den": 0.06217187068250898,
+   "ordn": 0.08719561688311689,
+   "nd": 53,
+   "verdict": "deep branch (neither archaic)",
+   "kind": "African-only",
+   "n": 141,
+   "pan": 0.09104477611940298,
+   "tract": 34.432
+  },
+  "chr15_59732": {
+   "den": 0.04624719101123596,
+   "ordn": 0.12632,
+   "nd": 21,
+   "verdict": "Denisovan-like (near letter-for-letter)",
+   "kind": "African-only",
+   "n": 89,
+   "pan": 0.057462686567164176,
+   "tract": 11.993
+  },
+  "chr15_60147": {
+   "den": 0.02010978916980142,
+   "ordn": 0.08091226708074534,
+   "nd": 53,
+   "verdict": "Denisovan-like (near letter-for-letter)",
+   "kind": "African-only",
+   "n": 71,
+   "pan": 0.04402985074626865,
+   "tract": 28.11
+  },
+  "chr17_39008": {
+   "den": 0.020494459705546468,
+   "ordn": 0.11154696132596685,
+   "nd": 19,
+   "verdict": "Denisovan-like (near letter-for-letter)",
+   "kind": "African-only",
+   "n": 179,
+   "pan": 0.10895522388059702,
+   "tract": 19.3
+  },
+  "chr20_6371": {
+   "den": 0.01308973172987974,
+   "ordn": 0.18955163043478263,
+   "nd": 32,
+   "verdict": "Denisovan-like (near letter-for-letter)",
+   "kind": "shared",
+   "n": 470,
+   "pan": 0.2626865671641791,
+   "tract": 13.096
+  },
+  "chr21_24805": {
+   "den": 0.021279675738274464,
+   "ordn": 0.07772691082802548,
+   "nd": 36,
+   "verdict": "Denisovan-like (near letter-for-letter)",
+   "kind": "shared",
+   "n": 11,
+   "pan": 0.007462686567164179,
+   "tract": 27.783
+  },
+  "chr10_D": {
+   "den": 0.026,
+   "ordn": 0.13,
+   "nd": 26,
+   "verdict": "Denisovan-like (near letter-for-letter)",
+   "kind": "African-only",
+   "n": 0,
+   "pan": 0.134,
+   "tract": 34.3
+  }
+ },
+ "baseline_den": {
+  "rnd_chr2_43739702": {
+   "solid": false,
+   "den_like": false
+  },
+  "rnd_chr6_7020942": {
+   "solid": false,
+   "den_like": false
+  },
+  "rnd_chr19_9479234": {
+   "solid": false,
+   "den_like": false
+  },
+  "rnd_chr14_49362536": {
+   "solid": false,
+   "den_like": false
+  },
+  "rnd_chr17_4075049": {
+   "solid": false,
+   "den_like": false
+  },
+  "rnd_chr4_165484144": {
+   "solid": false,
+   "den_like": false
+  },
+  "rnd_chr6_72006397": {
+   "solid": false,
+   "den_like": false
+  },
+  "rnd_chr2_194425488": {
+   "solid": true,
+   "den_like": true
+  },
+  "rnd_chr10_93906023": {
+   "solid": false,
+   "den_like": false
+  },
+  "rnd_chr7_4066895": {
+   "solid": false,
+   "den_like": false
+  },
+  "rnd_chr2_175323802": {
+   "solid": false,
+   "den_like": false
+  }
+ }
+}

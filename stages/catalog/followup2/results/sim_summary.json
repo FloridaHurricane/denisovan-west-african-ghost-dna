@@ -1,0 +1,361 @@
+{
+ "note": "UNTESTED HYPOTHESIS WORK. dbo10 = differences per 10 kb between the stretch and ordinary African copies. Clusters = overlapping 34-kb windows merged (within 2 steps). Genome-wide = clusters scaled from 750 Mb to 2.8 Gb.",
+ "models": {
+  "panmictic_baseline_Z11": {
+   "label": "Plain shared ancestry (baseline, Z11)",
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 22936,
+   "max_dbo10_africa_only": 31.12,
+   "africa_only_ge34.15_windows": 0,
+   "africa_only_ge34.15_clusters": 0,
+   "types_africa_only_ge34.15": {
+    "Den": 0,
+    "DenLean": 0,
+    "Nea": 0,
+    "NeaLean": 0,
+    "Both": 0,
+    "Neither": 0
+   },
+   "africa_only_den_type_ge34.15_windows": 0,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "africa_only_den_type_ge34.15_details": [],
+   "max_dbo10_africa_only_den_type_deep": 31.12,
+   "deep_africa_only_clusters": 121,
+   "genomewide_clusters_2.8Gb": {
+    "deep_africa_only_all_types": 451.7,
+    "deep_africa_only_den_type": 100.8,
+    "deep_africa_only_nea_type": 63.5,
+    "deep_africa_only_neither": 3.7,
+    "deep_africa_only_both": 313.6,
+    "africa_only_ge34.15_all_types": 0.0,
+    "africa_only_den_type_ge34.15": 0.0,
+    "africa_only_den_type_ge34.15_freq10to15": 0.0
+   }
+  },
+  "ragsdale_continuous_migration": {
+   "label": "Ragsdale 2023 continuous migration",
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 27583,
+   "max_dbo10_africa_only": 22.4,
+   "africa_only_ge34.15_windows": 0,
+   "africa_only_ge34.15_clusters": 0,
+   "types_africa_only_ge34.15": {
+    "Den": 0,
+    "DenLean": 0,
+    "Nea": 0,
+    "NeaLean": 0,
+    "Both": 0,
+    "Neither": 0
+   },
+   "africa_only_den_type_ge34.15_windows": 0,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "africa_only_den_type_ge34.15_details": [],
+   "max_dbo10_africa_only_den_type_deep": 22.4,
+   "deep_africa_only_clusters": 2,
+   "genomewide_clusters_2.8Gb": {
+    "deep_africa_only_all_types": 7.5,
+    "deep_africa_only_den_type": 3.7,
+    "deep_africa_only_nea_type": 0.0,
+    "deep_africa_only_neither": 0.0,
+    "deep_africa_only_both": 3.7,
+    "africa_only_ge34.15_all_types": 0.0,
+    "africa_only_den_type_ge34.15": 0.0,
+    "africa_only_den_type_ge34.15_freq10to15": 0.0
+   }
+  },
+  "ragsdale_merger_with_stem_migration": {
+   "label": "Ragsdale 2023 merger + stem migration",
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 32489,
+   "max_dbo10_africa_only": 27.7,
+   "africa_only_ge34.15_windows": 0,
+   "africa_only_ge34.15_clusters": 0,
+   "types_africa_only_ge34.15": {
+    "Den": 0,
+    "DenLean": 0,
+    "Nea": 0,
+    "NeaLean": 0,
+    "Both": 0,
+    "Neither": 0
+   },
+   "africa_only_den_type_ge34.15_windows": 0,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "africa_only_den_type_ge34.15_details": [],
+   "max_dbo10_africa_only_den_type_deep": 23.83,
+   "deep_africa_only_clusters": 368,
+   "genomewide_clusters_2.8Gb": {
+    "deep_africa_only_all_types": 1373.9,
+    "deep_africa_only_den_type": 123.2,
+    "deep_africa_only_nea_type": 63.5,
+    "deep_africa_only_neither": 14.9,
+    "deep_africa_only_both": 1198.4,
+    "africa_only_ge34.15_all_types": 0.0,
+    "africa_only_den_type_ge34.15": 0.0,
+    "africa_only_den_type_ge34.15_freq10to15": 0.0
+   }
+  },
+  "ragsdale_single_origin": {
+   "label": "Ragsdale 2023 single origin",
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 21218,
+   "max_dbo10_africa_only": 25.23,
+   "africa_only_ge34.15_windows": 0,
+   "africa_only_ge34.15_clusters": 0,
+   "types_africa_only_ge34.15": {
+    "Den": 0,
+    "DenLean": 0,
+    "Nea": 0,
+    "NeaLean": 0,
+    "Both": 0,
+    "Neither": 0
+   },
+   "africa_only_den_type_ge34.15_windows": 0,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "africa_only_den_type_ge34.15_details": [],
+   "max_dbo10_africa_only_den_type_deep": 20.57,
+   "deep_africa_only_clusters": 10,
+   "genomewide_clusters_2.8Gb": {
+    "deep_africa_only_all_types": 37.3,
+    "deep_africa_only_den_type": 3.7,
+    "deep_africa_only_nea_type": 3.7,
+    "deep_africa_only_neither": 0.0,
+    "deep_africa_only_both": 29.9,
+    "africa_only_ge34.15_all_types": 0.0,
+    "africa_only_den_type_ge34.15": 0.0,
+    "africa_only_den_type_ge34.15_freq10to15": 0.0
+   }
+  },
+  "cousins2025_structured_split1.5Ma_merge290ka_80_20": {
+   "label": "Cousins et al. 2025 split 1.5 Ma, merge 290 ka, 80:20",
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 28845,
+   "max_dbo10_africa_only": 34.34,
+   "africa_only_ge34.15_windows": 1,
+   "africa_only_ge34.15_clusters": 1,
+   "types_africa_only_ge34.15": {
+    "Den": 0,
+    "DenLean": 0,
+    "Nea": 0,
+    "NeaLean": 0,
+    "Both": 1,
+    "Neither": 0
+   },
+   "africa_only_den_type_ge34.15_windows": 0,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "africa_only_den_type_ge34.15_details": [],
+   "max_dbo10_africa_only_den_type_deep": 30.96,
+   "deep_africa_only_clusters": 1631,
+   "genomewide_clusters_2.8Gb": {
+    "deep_africa_only_all_types": 6089.1,
+    "deep_africa_only_den_type": 339.7,
+    "deep_africa_only_nea_type": 410.7,
+    "deep_africa_only_neither": 306.1,
+    "deep_africa_only_both": 5547.7,
+    "africa_only_ge34.15_all_types": 3.7,
+    "africa_only_den_type_ge34.15": 0.0,
+    "africa_only_den_type_ge34.15_freq10to15": 0.0
+   }
+  },
+  "ghost_split2Ma_mix5pct_200ka": {
+   "label": "Ghost group split 2 Ma, 5% at 200 ka",
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 26071,
+   "max_dbo10_africa_only": 37.17,
+   "africa_only_ge34.15_windows": 16,
+   "africa_only_ge34.15_clusters": 14,
+   "types_africa_only_ge34.15": {
+    "Den": 0,
+    "DenLean": 2,
+    "Nea": 0,
+    "NeaLean": 1,
+    "Both": 13,
+    "Neither": 0
+   },
+   "africa_only_den_type_ge34.15_windows": 2,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "africa_only_den_type_ge34.15_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.1785,
+     "dbo10": 35.5818
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1884,
+     "dbo10": 34.7641
+    }
+   ],
+   "max_dbo10_africa_only_den_type_deep": 35.58,
+   "deep_africa_only_clusters": 1639,
+   "genomewide_clusters_2.8Gb": {
+    "deep_africa_only_all_types": 6118.9,
+    "deep_africa_only_den_type": 556.3,
+    "deep_africa_only_nea_type": 574.9,
+    "deep_africa_only_neither": 250.1,
+    "deep_africa_only_both": 5667.2,
+    "africa_only_ge34.15_all_types": 52.3,
+    "africa_only_den_type_ge34.15": 7.5,
+    "africa_only_den_type_ge34.15_freq10to15": 0.0
+   }
+  },
+  "ghost_split1.5Ma_mix10pct_100ka": {
+   "label": "Ghost group split 1.5 Ma, 10% at 100 ka",
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 29203,
+   "max_dbo10_africa_only": 37.32,
+   "africa_only_ge34.15_windows": 13,
+   "africa_only_ge34.15_clusters": 12,
+   "types_africa_only_ge34.15": {
+    "Den": 0,
+    "DenLean": 1,
+    "Nea": 0,
+    "NeaLean": 0,
+    "Both": 12,
+    "Neither": 0
+   },
+   "africa_only_den_type_ge34.15_windows": 1,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "africa_only_den_type_ge34.15_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.2156,
+     "dbo10": 34.2995
+    }
+   ],
+   "max_dbo10_africa_only_den_type_deep": 34.3,
+   "deep_africa_only_clusters": 2393,
+   "genomewide_clusters_2.8Gb": {
+    "deep_africa_only_all_types": 8933.9,
+    "deep_africa_only_den_type": 772.8,
+    "deep_africa_only_nea_type": 884.8,
+    "deep_africa_only_neither": 182.9,
+    "deep_africa_only_both": 8437.3,
+    "africa_only_ge34.15_all_types": 44.8,
+    "africa_only_den_type_ge34.15": 3.7,
+    "africa_only_den_type_ge34.15_freq10to15": 0.0
+   }
+  },
+  "ghost_split3Ma_mix3pct_300ka": {
+   "label": "Ghost group split 3 Ma, 3% at 300 ka",
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 24799,
+   "max_dbo10_africa_only": 44.36,
+   "africa_only_ge34.15_windows": 111,
+   "africa_only_ge34.15_clusters": 89,
+   "types_africa_only_ge34.15": {
+    "Den": 0,
+    "DenLean": 2,
+    "Nea": 0,
+    "NeaLean": 0,
+    "Both": 93,
+    "Neither": 16
+   },
+   "africa_only_den_type_ge34.15_windows": 2,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 1,
+   "africa_only_den_type_ge34.15_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.1611,
+     "dbo10": 35.0073
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.149,
+     "dbo10": 37.5428
+    }
+   ],
+   "max_dbo10_africa_only_den_type_deep": 37.54,
+   "deep_africa_only_clusters": 1309,
+   "genomewide_clusters_2.8Gb": {
+    "deep_africa_only_all_types": 4886.9,
+    "deep_africa_only_den_type": 474.1,
+    "deep_africa_only_nea_type": 630.9,
+    "deep_africa_only_neither": 354.7,
+    "deep_africa_only_both": 4502.4,
+    "africa_only_ge34.15_all_types": 332.3,
+    "africa_only_den_type_ge34.15": 7.5,
+    "africa_only_den_type_ge34.15_freq10to15": 3.7
+   }
+  },
+  "ghost_split5Ma_mix1pct_500ka": {
+   "label": "Ghost group split 5 Ma, 1% at 500 ka",
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 23588,
+   "max_dbo10_africa_only": 51.71,
+   "africa_only_ge34.15_windows": 175,
+   "africa_only_ge34.15_clusters": 131,
+   "types_africa_only_ge34.15": {
+    "Den": 0,
+    "DenLean": 6,
+    "Nea": 0,
+    "NeaLean": 11,
+    "Both": 137,
+    "Neither": 21
+   },
+   "africa_only_den_type_ge34.15_windows": 6,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 1,
+   "africa_only_den_type_ge34.15_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.2504,
+     "dbo10": 34.7296
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.261,
+     "dbo10": 37.0483
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1384,
+     "dbo10": 37.648
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2882,
+     "dbo10": 36.2192
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2035,
+     "dbo10": 35.4169
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.298,
+     "dbo10": 44.8017
+    }
+   ],
+   "max_dbo10_africa_only_den_type_deep": 44.8,
+   "deep_africa_only_clusters": 546,
+   "genomewide_clusters_2.8Gb": {
+    "deep_africa_only_all_types": 2038.4,
+    "deep_africa_only_den_type": 253.9,
+    "deep_africa_only_nea_type": 250.1,
+    "deep_africa_only_neither": 153.1,
+    "deep_africa_only_both": 1803.2,
+    "africa_only_ge34.15_all_types": 489.1,
+    "africa_only_den_type_ge34.15": 22.4,
+    "africa_only_den_type_ge34.15_freq10to15": 3.7
+   }
+  }
+ },
+ "real_catalog": {
+  "verified_denisovan_only": 34,
+  "verified_neanderthal_only": 20,
+  "verified_neither": 134,
+  "verified_both": 15,
+  "ge34.15": {
+   "denisovan_only": 12,
+   "neanderthal_only": 4,
+   "neither": 70,
+   "both": 7
+  },
+  "ge34.15_freq10to15": {
+   "denisovan_only": 8,
+   "neanderthal_only": 1,
+   "neither": 29,
+   "both": 5
+  }
+ }
+}

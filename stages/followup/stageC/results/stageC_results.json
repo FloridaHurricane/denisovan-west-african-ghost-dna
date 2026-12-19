@@ -1,0 +1,980 @@
+{
+ "n_pieces": 631,
+ "n_random_pieces": 210,
+ "mask_fraction": {
+  "GBR": 0.0302,
+  "CHB": 0.0269
+ },
+ "real": {
+  "R_GBR_masked": {
+   "YRI_excess": 1.246,
+   "nonAfr_excess": 1.634,
+   "nonAfr_mean_freq_given_YRI_high": 0.8596,
+   "nonAfr_mean_freq_given_YRI_mid": 0.4779
+  },
+  "all_GBR_masked": {
+   "YRI_excess": NaN,
+   "nonAfr_excess": NaN,
+   "nonAfr_mean_freq_given_YRI_high": NaN,
+   "nonAfr_mean_freq_given_YRI_mid": NaN
+  },
+  "R_GBR_raw": {
+   "YRI_excess": 1.246,
+   "nonAfr_excess": 1.952,
+   "nonAfr_mean_freq_given_YRI_high": 0.8533,
+   "nonAfr_mean_freq_given_YRI_mid": 0.4754
+  },
+  "all_GBR_raw": {
+   "YRI_excess": 1.157,
+   "nonAfr_excess": 1.78,
+   "nonAfr_mean_freq_given_YRI_high": 0.84,
+   "nonAfr_mean_freq_given_YRI_mid": 0.48
+  },
+  "R_CHB_masked": {
+   "YRI_excess": 1.246,
+   "nonAfr_excess": 1.708,
+   "nonAfr_mean_freq_given_YRI_high": 0.8582,
+   "nonAfr_mean_freq_given_YRI_mid": 0.473
+  },
+  "all_CHB_masked": {
+   "YRI_excess": 1.157,
+   "nonAfr_excess": 1.477,
+   "nonAfr_mean_freq_given_YRI_high": 0.8488,
+   "nonAfr_mean_freq_given_YRI_mid": 0.4828
+  },
+  "R_CHB_raw": {
+   "YRI_excess": 1.246,
+   "nonAfr_excess": 1.904,
+   "nonAfr_mean_freq_given_YRI_high": 0.8475,
+   "nonAfr_mean_freq_given_YRI_mid": 0.4686
+  },
+  "all_CHB_raw": {
+   "YRI_excess": 1.157,
+   "nonAfr_excess": 1.709,
+   "nonAfr_mean_freq_given_YRI_high": 0.8378,
+   "nonAfr_mean_freq_given_YRI_mid": 0.4768
+  }
+ },
+ "fits": {
+  "R|GBR_masked|E0": {
+   "best": "A_T830_f0.01",
+   "models": {
+    "A_T830_f0.005": {
+     "loglik": -118235.93319515145,
+     "YRI_excess": 1.111,
+     "nonAfr_excess": 1.129,
+     "nonAfr_mean_freq_given_YRI_high": 0.846,
+     "nonAfr_mean_freq_given_YRI_mid": 0.4994,
+     "reps": 40,
+     "dLL": -182.1,
+     "dLL_ci": [
+      -240.3,
+      -128.0
+     ]
+    },
+    "A_T830_f0.01": {
+     "loglik": -118053.86134978612,
+     "YRI_excess": 1.194,
+     "nonAfr_excess": 1.146,
+     "nonAfr_mean_freq_given_YRI_high": 0.8551,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5016,
+     "reps": 40,
+     "dLL": 0.0,
+     "dLL_ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "B_Y0.0025_A0.005": {
+     "loglik": -118179.93714577949,
+     "YRI_excess": 1.156,
+     "nonAfr_excess": 1.146,
+     "nonAfr_mean_freq_given_YRI_high": 0.8544,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5016,
+     "reps": 40,
+     "dLL": -126.1,
+     "dLL_ci": [
+      -179.6,
+      -77.0
+     ]
+    },
+    "N_base": {
+     "loglik": -118551.73799301096,
+     "YRI_excess": 0.999,
+     "nonAfr_excess": 1.091,
+     "nonAfr_mean_freq_given_YRI_high": 0.8371,
+     "nonAfr_mean_freq_given_YRI_mid": 0.4968,
+     "reps": 40,
+     "dLL": -497.9,
+     "dLL_ci": [
+      -629.1,
+      -372.6
+     ]
+    },
+    "S_struct_T300_m1e-4": {
+     "loglik": -118691.96574487913,
+     "YRI_excess": 1.08,
+     "nonAfr_excess": 1.114,
+     "nonAfr_mean_freq_given_YRI_high": 0.8593,
+     "nonAfr_mean_freq_given_YRI_mid": 0.4988,
+     "reps": 40,
+     "dLL": -638.1,
+     "dLL_ci": [
+      -834.0,
+      -465.4
+     ]
+    },
+    "Y_T625_f0.0025": {
+     "loglik": -118378.18542127314,
+     "YRI_excess": 1.075,
+     "nonAfr_excess": 1.099,
+     "nonAfr_mean_freq_given_YRI_high": 0.8488,
+     "nonAfr_mean_freq_given_YRI_mid": 0.4977,
+     "reps": 40,
+     "dLL": -324.3,
+     "dLL_ci": [
+      -436.8,
+      -223.8
+     ]
+    },
+    "Y_T625_f0.005": {
+     "loglik": -118348.89675322708,
+     "YRI_excess": 1.115,
+     "nonAfr_excess": 1.118,
+     "nonAfr_mean_freq_given_YRI_high": 0.8576,
+     "nonAfr_mean_freq_given_YRI_mid": 0.499,
+     "reps": 40,
+     "dLL": -295.0,
+     "dLL_ci": [
+      -408.8,
+      -195.7
+     ]
+    },
+    "Y_T625_f0.01": {
+     "loglik": -118240.00575735085,
+     "YRI_excess": 1.24,
+     "nonAfr_excess": 1.127,
+     "nonAfr_mean_freq_given_YRI_high": 0.8682,
+     "nonAfr_mean_freq_given_YRI_mid": 0.4989,
+     "reps": 40,
+     "dLL": -186.1,
+     "dLL_ci": [
+      -293.6,
+      -90.3
+     ]
+    }
+   },
+   "observed": {
+    "YRI_excess": 1.246,
+    "nonAfr_excess": 1.634,
+    "nonAfr_mean_freq_given_YRI_high": 0.8596,
+    "nonAfr_mean_freq_given_YRI_mid": 0.4779
+   }
+  },
+  "R|GBR_masked|LIT": {
+   "best": "A_T830_f0.01",
+   "models": {
+    "A_T830_f0.005": {
+     "loglik": -117434.58270753434,
+     "YRI_excess": 1.293,
+     "nonAfr_excess": 1.222,
+     "nonAfr_mean_freq_given_YRI_high": 0.8623,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5011,
+     "reps": 40,
+     "dLL": -50.0,
+     "dLL_ci": [
+      -88.0,
+      -15.4
+     ]
+    },
+    "A_T830_f0.01": {
+     "loglik": -117384.58705535671,
+     "YRI_excess": 1.372,
+     "nonAfr_excess": 1.237,
+     "nonAfr_mean_freq_given_YRI_high": 0.8688,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5032,
+     "reps": 40,
+     "dLL": 0.0,
+     "dLL_ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "B_Y0.0025_A0.005": {
+     "loglik": -117439.22834226736,
+     "YRI_excess": 1.336,
+     "nonAfr_excess": 1.238,
+     "nonAfr_mean_freq_given_YRI_high": 0.8688,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5031,
+     "reps": 40,
+     "dLL": -54.6,
+     "dLL_ci": [
+      -90.8,
+      -23.0
+     ]
+    },
+    "N_base": {
+     "loglik": -117532.81550854133,
+     "YRI_excess": 1.183,
+     "nonAfr_excess": 1.187,
+     "nonAfr_mean_freq_given_YRI_high": 0.8564,
+     "nonAfr_mean_freq_given_YRI_mid": 0.4986,
+     "reps": 40,
+     "dLL": -148.2,
+     "dLL_ci": [
+      -227.0,
+      -72.6
+     ]
+    },
+    "S_struct_T300_m1e-4": {
+     "loglik": -117724.59745245703,
+     "YRI_excess": 1.284,
+     "nonAfr_excess": 1.203,
+     "nonAfr_mean_freq_given_YRI_high": 0.8751,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5004,
+     "reps": 40,
+     "dLL": -340.0,
+     "dLL_ci": [
+      -476.6,
+      -221.2
+     ]
+    },
+    "Y_T625_f0.0025": {
+     "loglik": -117498.74127978693,
+     "YRI_excess": 1.26,
+     "nonAfr_excess": 1.195,
+     "nonAfr_mean_freq_given_YRI_high": 0.8653,
+     "nonAfr_mean_freq_given_YRI_mid": 0.4995,
+     "reps": 40,
+     "dLL": -114.2,
+     "dLL_ci": [
+      -188.2,
+      -48.9
+     ]
+    },
+    "Y_T625_f0.005": {
+     "loglik": -117519.11692295464,
+     "YRI_excess": 1.298,
+     "nonAfr_excess": 1.213,
+     "nonAfr_mean_freq_given_YRI_high": 0.872,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5007,
+     "reps": 40,
+     "dLL": -134.5,
+     "dLL_ci": [
+      -212.0,
+      -64.9
+     ]
+    },
+    "Y_T625_f0.01": {
+     "loglik": -117562.69209067154,
+     "YRI_excess": 1.423,
+     "nonAfr_excess": 1.222,
+     "nonAfr_mean_freq_given_YRI_high": 0.8802,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5005,
+     "reps": 40,
+     "dLL": -178.1,
+     "dLL_ci": [
+      -264.9,
+      -99.9
+     ]
+    }
+   },
+   "observed": {
+    "YRI_excess": 1.246,
+    "nonAfr_excess": 1.634,
+    "nonAfr_mean_freq_given_YRI_high": 0.8596,
+    "nonAfr_mean_freq_given_YRI_mid": 0.4779
+   }
+  },
+  "R|GBR_raw|E0": {
+   "best": "A_T830_f0.01",
+   "models": {
+    "A_T830_f0.005": {
+     "loglik": -123974.91169140968,
+     "YRI_excess": 1.112,
+     "nonAfr_excess": 1.008,
+     "nonAfr_mean_freq_given_YRI_high": 0.848,
+     "nonAfr_mean_freq_given_YRI_mid": 0.509,
+     "reps": 40,
+     "dLL": -263.5,
+     "dLL_ci": [
+      -324.3,
+      -205.4
+     ]
+    },
+    "A_T830_f0.01": {
+     "loglik": -123711.37294822367,
+     "YRI_excess": 1.193,
+     "nonAfr_excess": 1.023,
+     "nonAfr_mean_freq_given_YRI_high": 0.8568,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5109,
+     "reps": 40,
+     "dLL": 0.0,
+     "dLL_ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "B_Y0.0025_A0.005": {
+     "loglik": -123852.6081243667,
+     "YRI_excess": 1.155,
+     "nonAfr_excess": 1.023,
+     "nonAfr_mean_freq_given_YRI_high": 0.856,
+     "nonAfr_mean_freq_given_YRI_mid": 0.511,
+     "reps": 40,
+     "dLL": -141.2,
+     "dLL_ci": [
+      -201.2,
+      -85.1
+     ]
+    },
+    "N_base": {
+     "loglik": -124513.60564446122,
+     "YRI_excess": 1.001,
+     "nonAfr_excess": 0.965,
+     "nonAfr_mean_freq_given_YRI_high": 0.8395,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5071,
+     "reps": 40,
+     "dLL": -802.2,
+     "dLL_ci": [
+      -943.9,
+      -669.1
+     ]
+    },
+    "S_struct_T300_m1e-4": {
+     "loglik": -124175.0094806783,
+     "YRI_excess": 1.077,
+     "nonAfr_excess": 1.012,
+     "nonAfr_mean_freq_given_YRI_high": 0.8609,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5089,
+     "reps": 40,
+     "dLL": -463.6,
+     "dLL_ci": [
+      -684.9,
+      -268.8
+     ]
+    },
+    "Y_T625_f0.0025": {
+     "loglik": -124205.0548800255,
+     "YRI_excess": 1.075,
+     "nonAfr_excess": 0.969,
+     "nonAfr_mean_freq_given_YRI_high": 0.8504,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5082,
+     "reps": 40,
+     "dLL": -493.7,
+     "dLL_ci": [
+      -618.6,
+      -373.2
+     ]
+    },
+    "Y_T625_f0.005": {
+     "loglik": -124088.37556049901,
+     "YRI_excess": 1.117,
+     "nonAfr_excess": 0.993,
+     "nonAfr_mean_freq_given_YRI_high": 0.8591,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5087,
+     "reps": 40,
+     "dLL": -377.0,
+     "dLL_ci": [
+      -506.2,
+      -261.1
+     ]
+    },
+    "Y_T625_f0.01": {
+     "loglik": -124042.98991640387,
+     "YRI_excess": 1.241,
+     "nonAfr_excess": 0.983,
+     "nonAfr_mean_freq_given_YRI_high": 0.8697,
+     "nonAfr_mean_freq_given_YRI_mid": 0.51,
+     "reps": 40,
+     "dLL": -331.6,
+     "dLL_ci": [
+      -447.5,
+      -227.1
+     ]
+    }
+   },
+   "observed": {
+    "YRI_excess": 1.246,
+    "nonAfr_excess": 1.952,
+    "nonAfr_mean_freq_given_YRI_high": 0.8533,
+    "nonAfr_mean_freq_given_YRI_mid": 0.4754
+   }
+  },
+  "R|GBR_raw|LIT": {
+   "best": "A_T830_f0.01",
+   "models": {
+    "A_T830_f0.005": {
+     "loglik": -122788.40021015704,
+     "YRI_excess": 1.294,
+     "nonAfr_excess": 1.098,
+     "nonAfr_mean_freq_given_YRI_high": 0.8638,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5103,
+     "reps": 40,
+     "dLL": -111.4,
+     "dLL_ci": [
+      -149.9,
+      -74.6
+     ]
+    },
+    "A_T830_f0.01": {
+     "loglik": -122676.9732326701,
+     "YRI_excess": 1.371,
+     "nonAfr_excess": 1.112,
+     "nonAfr_mean_freq_given_YRI_high": 0.8702,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5121,
+     "reps": 40,
+     "dLL": 0.0,
+     "dLL_ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "B_Y0.0025_A0.005": {
+     "loglik": -122723.08442238515,
+     "YRI_excess": 1.336,
+     "nonAfr_excess": 1.113,
+     "nonAfr_mean_freq_given_YRI_high": 0.8701,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5121,
+     "reps": 40,
+     "dLL": -46.1,
+     "dLL_ci": [
+      -85.7,
+      -9.3
+     ]
+    },
+    "N_base": {
+     "loglik": -123056.91219270416,
+     "YRI_excess": 1.185,
+     "nonAfr_excess": 1.057,
+     "nonAfr_mean_freq_given_YRI_high": 0.8583,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5084,
+     "reps": 40,
+     "dLL": -379.9,
+     "dLL_ci": [
+      -462.1,
+      -300.2
+     ]
+    },
+    "S_struct_T300_m1e-4": {
+     "loglik": -122811.21197963262,
+     "YRI_excess": 1.282,
+     "nonAfr_excess": 1.098,
+     "nonAfr_mean_freq_given_YRI_high": 0.8764,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5101,
+     "reps": 40,
+     "dLL": -134.2,
+     "dLL_ci": [
+      -288.7,
+      5.2
+     ]
+    },
+    "Y_T625_f0.0025": {
+     "loglik": -122915.06335225873,
+     "YRI_excess": 1.26,
+     "nonAfr_excess": 1.062,
+     "nonAfr_mean_freq_given_YRI_high": 0.8665,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5095,
+     "reps": 40,
+     "dLL": -238.1,
+     "dLL_ci": [
+      -317.6,
+      -162.4
+     ]
+    },
+    "Y_T625_f0.005": {
+     "loglik": -122861.69858795321,
+     "YRI_excess": 1.299,
+     "nonAfr_excess": 1.084,
+     "nonAfr_mean_freq_given_YRI_high": 0.8731,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5099,
+     "reps": 40,
+     "dLL": -184.7,
+     "dLL_ci": [
+      -273.5,
+      -106.1
+     ]
+    },
+    "Y_T625_f0.01": {
+     "loglik": -122974.45489776664,
+     "YRI_excess": 1.423,
+     "nonAfr_excess": 1.074,
+     "nonAfr_mean_freq_given_YRI_high": 0.8812,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5112,
+     "reps": 40,
+     "dLL": -297.5,
+     "dLL_ci": [
+      -386.8,
+      -215.4
+     ]
+    }
+   },
+   "observed": {
+    "YRI_excess": 1.246,
+    "nonAfr_excess": 1.952,
+    "nonAfr_mean_freq_given_YRI_high": 0.8533,
+    "nonAfr_mean_freq_given_YRI_mid": 0.4754
+   }
+  },
+  "R|CHB_masked|E0": {
+   "best": "A_T830_f0.01",
+   "models": {
+    "A_T830_f0.005": {
+     "loglik": -118513.8859028137,
+     "YRI_excess": 1.111,
+     "nonAfr_excess": 1.1,
+     "nonAfr_mean_freq_given_YRI_high": 0.8464,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5003,
+     "reps": 40,
+     "dLL": -262.2,
+     "dLL_ci": [
+      -327.6,
+      -198.2
+     ]
+    },
+    "A_T830_f0.01": {
+     "loglik": -118251.64869955403,
+     "YRI_excess": 1.194,
+     "nonAfr_excess": 1.108,
+     "nonAfr_mean_freq_given_YRI_high": 0.8548,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5012,
+     "reps": 40,
+     "dLL": 0.0,
+     "dLL_ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "B_Y0.0025_A0.005": {
+     "loglik": -118471.57760947318,
+     "YRI_excess": 1.154,
+     "nonAfr_excess": 1.1,
+     "nonAfr_mean_freq_given_YRI_high": 0.8523,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5012,
+     "reps": 40,
+     "dLL": -219.9,
+     "dLL_ci": [
+      -281.9,
+      -160.4
+     ]
+    },
+    "N_base": {
+     "loglik": -118817.64254166771,
+     "YRI_excess": 1.0,
+     "nonAfr_excess": 1.063,
+     "nonAfr_mean_freq_given_YRI_high": 0.8373,
+     "nonAfr_mean_freq_given_YRI_mid": 0.4968,
+     "reps": 40,
+     "dLL": -566.0,
+     "dLL_ci": [
+      -694.4,
+      -438.6
+     ]
+    },
+    "S_struct_T300_m1e-4": {
+     "loglik": -119039.73554038457,
+     "YRI_excess": 1.078,
+     "nonAfr_excess": 1.089,
+     "nonAfr_mean_freq_given_YRI_high": 0.8579,
+     "nonAfr_mean_freq_given_YRI_mid": 0.4979,
+     "reps": 40,
+     "dLL": -788.1,
+     "dLL_ci": [
+      -972.0,
+      -604.4
+     ]
+    },
+    "Y_T625_f0.0025": {
+     "loglik": -118692.00418042642,
+     "YRI_excess": 1.074,
+     "nonAfr_excess": 1.062,
+     "nonAfr_mean_freq_given_YRI_high": 0.8479,
+     "nonAfr_mean_freq_given_YRI_mid": 0.4981,
+     "reps": 40,
+     "dLL": -440.4,
+     "dLL_ci": [
+      -559.2,
+      -324.7
+     ]
+    },
+    "Y_T625_f0.005": {
+     "loglik": -118711.54489434024,
+     "YRI_excess": 1.116,
+     "nonAfr_excess": 1.069,
+     "nonAfr_mean_freq_given_YRI_high": 0.857,
+     "nonAfr_mean_freq_given_YRI_mid": 0.499,
+     "reps": 40,
+     "dLL": -459.9,
+     "dLL_ci": [
+      -587.7,
+      -339.3
+     ]
+    },
+    "Y_T625_f0.01": {
+     "loglik": -118660.16283121363,
+     "YRI_excess": 1.242,
+     "nonAfr_excess": 1.077,
+     "nonAfr_mean_freq_given_YRI_high": 0.8672,
+     "nonAfr_mean_freq_given_YRI_mid": 0.4986,
+     "reps": 40,
+     "dLL": -408.5,
+     "dLL_ci": [
+      -539.9,
+      -283.8
+     ]
+    }
+   },
+   "observed": {
+    "YRI_excess": 1.246,
+    "nonAfr_excess": 1.708,
+    "nonAfr_mean_freq_given_YRI_high": 0.8582,
+    "nonAfr_mean_freq_given_YRI_mid": 0.473
+   }
+  },
+  "R|CHB_masked|LIT": {
+   "best": "A_T830_f0.01",
+   "models": {
+    "A_T830_f0.005": {
+     "loglik": -117503.3447688636,
+     "YRI_excess": 1.292,
+     "nonAfr_excess": 1.182,
+     "nonAfr_mean_freq_given_YRI_high": 0.8627,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5019,
+     "reps": 40,
+     "dLL": -91.0,
+     "dLL_ci": [
+      -130.1,
+      -53.1
+     ]
+    },
+    "A_T830_f0.01": {
+     "loglik": -117412.30203782883,
+     "YRI_excess": 1.372,
+     "nonAfr_excess": 1.189,
+     "nonAfr_mean_freq_given_YRI_high": 0.8687,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5028,
+     "reps": 40,
+     "dLL": 0.0,
+     "dLL_ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "B_Y0.0025_A0.005": {
+     "loglik": -117512.0494253051,
+     "YRI_excess": 1.335,
+     "nonAfr_excess": 1.183,
+     "nonAfr_mean_freq_given_YRI_high": 0.8672,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5027,
+     "reps": 40,
+     "dLL": -99.7,
+     "dLL_ci": [
+      -138.5,
+      -62.5
+     ]
+    },
+    "N_base": {
+     "loglik": -117581.66043679844,
+     "YRI_excess": 1.184,
+     "nonAfr_excess": 1.147,
+     "nonAfr_mean_freq_given_YRI_high": 0.8566,
+     "nonAfr_mean_freq_given_YRI_mid": 0.4986,
+     "reps": 40,
+     "dLL": -169.4,
+     "dLL_ci": [
+      -244.6,
+      -98.3
+     ]
+    },
+    "S_struct_T300_m1e-4": {
+     "loglik": -117833.66790858848,
+     "YRI_excess": 1.283,
+     "nonAfr_excess": 1.166,
+     "nonAfr_mean_freq_given_YRI_high": 0.8741,
+     "nonAfr_mean_freq_given_YRI_mid": 0.4997,
+     "reps": 40,
+     "dLL": -421.4,
+     "dLL_ci": [
+      -547.3,
+      -296.2
+     ]
+    },
+    "Y_T625_f0.0025": {
+     "loglik": -117574.21048447001,
+     "YRI_excess": 1.259,
+     "nonAfr_excess": 1.147,
+     "nonAfr_mean_freq_given_YRI_high": 0.8646,
+     "nonAfr_mean_freq_given_YRI_mid": 0.4999,
+     "reps": 40,
+     "dLL": -161.9,
+     "dLL_ci": [
+      -235.6,
+      -93.7
+     ]
+    },
+    "Y_T625_f0.005": {
+     "loglik": -117627.11825528424,
+     "YRI_excess": 1.298,
+     "nonAfr_excess": 1.153,
+     "nonAfr_mean_freq_given_YRI_high": 0.8716,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5007,
+     "reps": 40,
+     "dLL": -214.8,
+     "dLL_ci": [
+      -296.5,
+      -140.5
+     ]
+    },
+    "Y_T625_f0.01": {
+     "loglik": -117695.78168057898,
+     "YRI_excess": 1.425,
+     "nonAfr_excess": 1.161,
+     "nonAfr_mean_freq_given_YRI_high": 0.8793,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5003,
+     "reps": 40,
+     "dLL": -283.5,
+     "dLL_ci": [
+      -377.9,
+      -194.5
+     ]
+    }
+   },
+   "observed": {
+    "YRI_excess": 1.246,
+    "nonAfr_excess": 1.708,
+    "nonAfr_mean_freq_given_YRI_high": 0.8582,
+    "nonAfr_mean_freq_given_YRI_mid": 0.473
+   }
+  },
+  "R|CHB_raw|E0": {
+   "best": "A_T830_f0.01",
+   "models": {
+    "A_T830_f0.005": {
+     "loglik": -124764.1513335746,
+     "YRI_excess": 1.112,
+     "nonAfr_excess": 0.972,
+     "nonAfr_mean_freq_given_YRI_high": 0.8482,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5099,
+     "reps": 40,
+     "dLL": -403.3,
+     "dLL_ci": [
+      -475.6,
+      -335.4
+     ]
+    },
+    "A_T830_f0.01": {
+     "loglik": -124360.83392143015,
+     "YRI_excess": 1.193,
+     "nonAfr_excess": 0.99,
+     "nonAfr_mean_freq_given_YRI_high": 0.8566,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5107,
+     "reps": 40,
+     "dLL": 0.0,
+     "dLL_ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "B_Y0.0025_A0.005": {
+     "loglik": -124706.52992619338,
+     "YRI_excess": 1.155,
+     "nonAfr_excess": 0.969,
+     "nonAfr_mean_freq_given_YRI_high": 0.8542,
+     "nonAfr_mean_freq_given_YRI_mid": 0.511,
+     "reps": 40,
+     "dLL": -345.7,
+     "dLL_ci": [
+      -418.5,
+      -275.5
+     ]
+    },
+    "N_base": {
+     "loglik": -125142.07940562774,
+     "YRI_excess": 1.001,
+     "nonAfr_excess": 0.94,
+     "nonAfr_mean_freq_given_YRI_high": 0.8392,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5065,
+     "reps": 40,
+     "dLL": -781.2,
+     "dLL_ci": [
+      -914.5,
+      -647.5
+     ]
+    },
+    "S_struct_T300_m1e-4": {
+     "loglik": -125057.51712857318,
+     "YRI_excess": 1.077,
+     "nonAfr_excess": 0.984,
+     "nonAfr_mean_freq_given_YRI_high": 0.8596,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5081,
+     "reps": 40,
+     "dLL": -696.7,
+     "dLL_ci": [
+      -933.8,
+      -484.5
+     ]
+    },
+    "Y_T625_f0.0025": {
+     "loglik": -124991.11335515048,
+     "YRI_excess": 1.075,
+     "nonAfr_excess": 0.928,
+     "nonAfr_mean_freq_given_YRI_high": 0.8498,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5086,
+     "reps": 40,
+     "dLL": -630.3,
+     "dLL_ci": [
+      -763.1,
+      -505.5
+     ]
+    },
+    "Y_T625_f0.005": {
+     "loglik": -124924.56797637031,
+     "YRI_excess": 1.117,
+     "nonAfr_excess": 0.943,
+     "nonAfr_mean_freq_given_YRI_high": 0.8588,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5091,
+     "reps": 40,
+     "dLL": -563.7,
+     "dLL_ci": [
+      -712.0,
+      -427.0
+     ]
+    },
+    "Y_T625_f0.01": {
+     "loglik": -124958.99926848355,
+     "YRI_excess": 1.241,
+     "nonAfr_excess": 0.939,
+     "nonAfr_mean_freq_given_YRI_high": 0.8686,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5095,
+     "reps": 40,
+     "dLL": -598.2,
+     "dLL_ci": [
+      -741.7,
+      -459.3
+     ]
+    }
+   },
+   "observed": {
+    "YRI_excess": 1.246,
+    "nonAfr_excess": 1.904,
+    "nonAfr_mean_freq_given_YRI_high": 0.8475,
+    "nonAfr_mean_freq_given_YRI_mid": 0.4686
+   }
+  },
+  "R|CHB_raw|LIT": {
+   "best": "A_T830_f0.01",
+   "models": {
+    "A_T830_f0.005": {
+     "loglik": -123472.91176884953,
+     "YRI_excess": 1.294,
+     "nonAfr_excess": 1.052,
+     "nonAfr_mean_freq_given_YRI_high": 0.8641,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5111,
+     "reps": 40,
+     "dLL": -205.1,
+     "dLL_ci": [
+      -247.6,
+      -164.4
+     ]
+    },
+    "A_T830_f0.01": {
+     "loglik": -123267.84082054975,
+     "YRI_excess": 1.371,
+     "nonAfr_excess": 1.069,
+     "nonAfr_mean_freq_given_YRI_high": 0.8701,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5118,
+     "reps": 40,
+     "dLL": 0.0,
+     "dLL_ci": [
+      0.0,
+      0.0
+     ]
+    },
+    "B_Y0.0025_A0.005": {
+     "loglik": -123458.88125141294,
+     "YRI_excess": 1.336,
+     "nonAfr_excess": 1.05,
+     "nonAfr_mean_freq_given_YRI_high": 0.8687,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5121,
+     "reps": 40,
+     "dLL": -191.0,
+     "dLL_ci": [
+      -237.2,
+      -145.9
+     ]
+    },
+    "N_base": {
+     "loglik": -123619.3946373926,
+     "YRI_excess": 1.185,
+     "nonAfr_excess": 1.022,
+     "nonAfr_mean_freq_given_YRI_high": 0.8581,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5079,
+     "reps": 40,
+     "dLL": -351.6,
+     "dLL_ci": [
+      -424.7,
+      -276.0
+     ]
+    },
+    "S_struct_T300_m1e-4": {
+     "loglik": -123571.52388666857,
+     "YRI_excess": 1.282,
+     "nonAfr_excess": 1.06,
+     "nonAfr_mean_freq_given_YRI_high": 0.8754,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5094,
+     "reps": 40,
+     "dLL": -303.7,
+     "dLL_ci": [
+      -467.8,
+      -153.6
+     ]
+    },
+    "Y_T625_f0.0025": {
+     "loglik": -123586.52213071573,
+     "YRI_excess": 1.26,
+     "nonAfr_excess": 1.01,
+     "nonAfr_mean_freq_given_YRI_high": 0.866,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5099,
+     "reps": 40,
+     "dLL": -318.7,
+     "dLL_ci": [
+      -398.3,
+      -242.3
+     ]
+    },
+    "Y_T625_f0.005": {
+     "loglik": -123567.1653291402,
+     "YRI_excess": 1.299,
+     "nonAfr_excess": 1.024,
+     "nonAfr_mean_freq_given_YRI_high": 0.873,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5103,
+     "reps": 40,
+     "dLL": -299.3,
+     "dLL_ci": [
+      -396.1,
+      -207.8
+     ]
+    },
+    "Y_T625_f0.01": {
+     "loglik": -123708.588112608,
+     "YRI_excess": 1.423,
+     "nonAfr_excess": 1.019,
+     "nonAfr_mean_freq_given_YRI_high": 0.8804,
+     "nonAfr_mean_freq_given_YRI_mid": 0.5107,
+     "reps": 40,
+     "dLL": -440.7,
+     "dLL_ci": [
+      -547.4,
+      -337.0
+     ]
+    }
+   },
+   "observed": {
+    "YRI_excess": 1.246,
+    "nonAfr_excess": 1.904,
+    "nonAfr_mean_freq_given_YRI_high": 0.8475,
+    "nonAfr_mean_freq_given_YRI_mid": 0.4686
+   }
+  }
+ }
+}

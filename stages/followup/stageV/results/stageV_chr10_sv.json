@@ -1,0 +1,3023 @@
+{
+ "core_snps": 1638,
+ "D_clusters": [
+  1,
+  3
+ ],
+ "n_D_haps": 183,
+ "D_by_sup": {
+  "AFR": [
+   171,
+   1322
+  ],
+  "AMR": [
+   12,
+   694
+  ],
+  "EUR": [
+   0,
+   1006
+  ],
+  "EAS": [
+   0,
+   1008
+  ],
+  "SAS": [
+   0,
+   978
+  ]
+ },
+ "stageT_pop_match": "26/26",
+ "stageT_DEN_match": {
+  "HG04118": true,
+  "NA18504": true,
+  "NA19095": true,
+  "NA19144": true,
+  "NA19200": true,
+  "NA19257": true
+ },
+ "D_tract_hg19": [
+  66424408,
+  66458668
+ ],
+ "svs": {
+  "ALU_umary_ALU_8028": {
+   "id": "ALU_umary_ALU_8028",
+   "pos": 66367059,
+   "end": 66367059,
+   "svtype": "ALU",
+   "alt": "<INS:ME:ALU>",
+   "overlaps_D_tract": false,
+   "n_carrier_haps": 1,
+   "YRI": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      22
+     ],
+     [
+      0,
+      194
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      89,
+      0,
+      0
+     ],
+     [
+      16,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ]
+    ]
+   },
+   "LWK": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      48
+     ],
+     [
+      0,
+      150
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      58,
+      0,
+      0
+     ],
+     [
+      34,
+      0,
+      0
+     ],
+     [
+      7,
+      0,
+      0
+     ]
+    ]
+   },
+   "AFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      171
+     ],
+     [
+      0,
+      1151
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      505,
+      0,
+      0
+     ],
+     [
+      141,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "nonAFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      3673
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      1830,
+      1,
+      0
+     ],
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "ALL": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      183
+     ],
+     [
+      1,
+      4824
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      2335,
+      1,
+      0
+     ],
+     [
+      153,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "BI_GS_DEL1_B3_P1754_24": {
+   "id": "BI_GS_DEL1_B3_P1754_24",
+   "pos": 66394842,
+   "end": 66400631,
+   "svtype": "DEL",
+   "alt": "<CN0>",
+   "overlaps_D_tract": false,
+   "n_carrier_haps": 5,
+   "YRI": {
+    "hap_r2": 0.0005,
+    "geno_r2": 0.0018,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      22
+     ],
+     [
+      1,
+      193
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      88,
+      1,
+      0
+     ],
+     [
+      16,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ]
+    ]
+   },
+   "LWK": {
+    "hap_r2": 0.0033,
+    "geno_r2": 0.0124,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      48
+     ],
+     [
+      2,
+      148
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      56,
+      2,
+      0
+     ],
+     [
+      34,
+      0,
+      0
+     ],
+     [
+      7,
+      0,
+      0
+     ]
+    ]
+   },
+   "AFR": {
+    "hap_r2": 0.0006,
+    "geno_r2": 0.0022,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      171
+     ],
+     [
+      5,
+      1146
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      500,
+      5,
+      0
+     ],
+     [
+      141,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "nonAFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      12
+     ],
+     [
+      0,
+      3674
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      1831,
+      0,
+      0
+     ],
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "ALL": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0001,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      183
+     ],
+     [
+      5,
+      4820
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      2331,
+      5,
+      0
+     ],
+     [
+      153,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "UW_VH_25366": {
+   "id": "UW_VH_25366",
+   "pos": 66398762,
+   "end": 66400749,
+   "svtype": "DEL",
+   "alt": "<CN0>",
+   "overlaps_D_tract": false,
+   "n_carrier_haps": 1554,
+   "YRI": {
+    "hap_r2": 0.0001,
+    "geno_r2": 0.002,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      7,
+      15
+     ],
+     [
+      64,
+      130
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.3182,
+    "frac_SV_haps_on_D": 0.0986,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      40,
+      39,
+      10
+     ],
+     [
+      10,
+      4,
+      2
+     ],
+     [
+      0,
+      2,
+      1
+     ]
+    ]
+   },
+   "LWK": {
+    "hap_r2": 0.014,
+    "geno_r2": 0.0123,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      14,
+      34
+     ],
+     [
+      64,
+      86
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.2917,
+    "frac_SV_haps_on_D": 0.1795,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      19,
+      30,
+      9
+     ],
+     [
+      14,
+      13,
+      7
+     ],
+     [
+      4,
+      3,
+      0
+     ]
+    ]
+   },
+   "AFR": {
+    "hap_r2": 0.0021,
+    "geno_r2": 0.0002,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      45,
+      126
+     ],
+     [
+      376,
+      775
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.2632,
+    "frac_SV_haps_on_D": 0.1069,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      234,
+      218,
+      53
+     ],
+     [
+      67,
+      60,
+      14
+     ],
+     [
+      7,
+      7,
+      1
+     ]
+    ]
+   },
+   "nonAFR": {
+    "hap_r2": 0.0008,
+    "geno_r2": 0.0019,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      1,
+      11
+     ],
+     [
+      1132,
+      2542
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0833,
+    "frac_SV_haps_on_D": 0.0009,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      907,
+      718,
+      206
+     ],
+     [
+      9,
+      3,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "ALL": {
+    "hap_r2": 0.0006,
+    "geno_r2": 0.0001,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      46,
+      137
+     ],
+     [
+      1508,
+      3317
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.2514,
+    "frac_SV_haps_on_D": 0.0296,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      1141,
+      936,
+      259
+     ],
+     [
+      76,
+      63,
+      14
+     ],
+     [
+      7,
+      7,
+      1
+     ]
+    ]
+   },
+   "carrier_hap_clusters": {
+    "D": 46,
+    "other_African_restricted": 5,
+    "other": 1503
+   }
+  },
+  "DUP_gs_CNV_10_66401575_66458411": {
+   "id": "DUP_gs_CNV_10_66401575_66458411",
+   "pos": 66401575,
+   "end": 66458411,
+   "svtype": "DUP",
+   "alt": "<CN2>",
+   "overlaps_D_tract": true,
+   "n_carrier_haps": 1,
+   "YRI": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      22
+     ],
+     [
+      0,
+      194
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      89,
+      0,
+      0
+     ],
+     [
+      16,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ]
+    ]
+   },
+   "LWK": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      48
+     ],
+     [
+      0,
+      150
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      58,
+      0,
+      0
+     ],
+     [
+      34,
+      0,
+      0
+     ],
+     [
+      7,
+      0,
+      0
+     ]
+    ]
+   },
+   "AFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      171
+     ],
+     [
+      0,
+      1151
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      505,
+      0,
+      0
+     ],
+     [
+      141,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "nonAFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      3673
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      1830,
+      1,
+      0
+     ],
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "ALL": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      183
+     ],
+     [
+      1,
+      4824
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      2335,
+      1,
+      0
+     ],
+     [
+      153,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "carrier_hap_clusters": {
+    "D": 0,
+    "other_African_restricted": 0,
+    "other": 1
+   }
+  },
+  "DEL_pindel_31213": {
+   "id": "DEL_pindel_31213",
+   "pos": 66420129,
+   "end": 66420443,
+   "svtype": "DEL",
+   "alt": "T",
+   "overlaps_D_tract": false,
+   "n_carrier_haps": 1251,
+   "YRI": {
+    "hap_r2": 0.029,
+    "geno_r2": 0.0471,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      22
+     ],
+     [
+      44,
+      150
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      51,
+      35,
+      3
+     ],
+     [
+      13,
+      3,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ]
+    ]
+   },
+   "LWK": {
+    "hap_r2": 0.1081,
+    "geno_r2": 0.1061,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      48
+     ],
+     [
+      50,
+      100
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      24,
+      31,
+      3
+     ],
+     [
+      21,
+      13,
+      0
+     ],
+     [
+      7,
+      0,
+      0
+     ]
+    ]
+   },
+   "AFR": {
+    "hap_r2": 0.0423,
+    "geno_r2": 0.0402,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      171
+     ],
+     [
+      293,
+      858
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      277,
+      202,
+      26
+     ],
+     [
+      102,
+      39,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "nonAFR": {
+    "hap_r2": 0.0011,
+    "geno_r2": 0.0021,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      12
+     ],
+     [
+      958,
+      2716
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      1005,
+      696,
+      130
+     ],
+     [
+      10,
+      2,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "ALL": {
+    "hap_r2": 0.0126,
+    "geno_r2": 0.0136,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      183
+     ],
+     [
+      1251,
+      3574
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      1282,
+      898,
+      156
+     ],
+     [
+      112,
+      41,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "carrier_hap_clusters": {
+    "D": 0,
+    "other_African_restricted": 0,
+    "other": 1251
+   }
+  },
+  "UW_VH_15607": {
+   "id": "UW_VH_15607",
+   "pos": 66428986,
+   "end": 66430184,
+   "svtype": "DEL",
+   "alt": "<CN0>",
+   "overlaps_D_tract": true,
+   "n_carrier_haps": 6,
+   "YRI": {
+    "hap_r2": 0.0005,
+    "geno_r2": 0.0018,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      22
+     ],
+     [
+      1,
+      193
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      88,
+      1,
+      0
+     ],
+     [
+      16,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ]
+    ]
+   },
+   "LWK": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      48
+     ],
+     [
+      0,
+      150
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      58,
+      0,
+      0
+     ],
+     [
+      34,
+      0,
+      0
+     ],
+     [
+      7,
+      0,
+      0
+     ]
+    ]
+   },
+   "AFR": {
+    "hap_r2": 0.0007,
+    "geno_r2": 0.0003,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      171
+     ],
+     [
+      6,
+      1145
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      500,
+      5,
+      0
+     ],
+     [
+      140,
+      1,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "nonAFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      12
+     ],
+     [
+      0,
+      3674
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      1831,
+      0,
+      0
+     ],
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "ALL": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0003,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      183
+     ],
+     [
+      6,
+      4819
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      2331,
+      5,
+      0
+     ],
+     [
+      152,
+      1,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "carrier_hap_clusters": {
+    "D": 0,
+    "other_African_restricted": 0,
+    "other": 6
+   }
+  },
+  "BI_GS_DEL1_B4_P1754_108": {
+   "id": "BI_GS_DEL1_B4_P1754_108",
+   "pos": 66434892,
+   "end": 66435484,
+   "svtype": "DEL",
+   "alt": "<CN0>",
+   "overlaps_D_tract": true,
+   "n_carrier_haps": 9,
+   "YRI": {
+    "hap_r2": 0.0011,
+    "geno_r2": 0.0036,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      22
+     ],
+     [
+      2,
+      192
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      87,
+      2,
+      0
+     ],
+     [
+      16,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ]
+    ]
+   },
+   "LWK": {
+    "hap_r2": 0.0066,
+    "geno_r2": 0.0253,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      48
+     ],
+     [
+      4,
+      146
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      54,
+      4,
+      0
+     ],
+     [
+      34,
+      0,
+      0
+     ],
+     [
+      7,
+      0,
+      0
+     ]
+    ]
+   },
+   "AFR": {
+    "hap_r2": 0.0009,
+    "geno_r2": 0.0035,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      171
+     ],
+     [
+      8,
+      1143
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      497,
+      8,
+      0
+     ],
+     [
+      141,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "nonAFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      3673
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      1830,
+      1,
+      0
+     ],
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "ALL": {
+    "hap_r2": 0.0001,
+    "geno_r2": 0.0002,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      183
+     ],
+     [
+      9,
+      4816
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      2327,
+      9,
+      0
+     ],
+     [
+      153,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "carrier_hap_clusters": {
+    "D": 0,
+    "other_African_restricted": 8,
+    "other": 1
+   }
+  },
+  "BI_GS_DEL1_B3_P1754_31": {
+   "id": "BI_GS_DEL1_B3_P1754_31",
+   "pos": 66435091,
+   "end": 66439037,
+   "svtype": "DEL",
+   "alt": "<CN0>",
+   "overlaps_D_tract": true,
+   "n_carrier_haps": 16,
+   "YRI": {
+    "hap_r2": 0.0044,
+    "geno_r2": 0.0023,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      22
+     ],
+     [
+      8,
+      186
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      82,
+      7,
+      0
+     ],
+     [
+      15,
+      1,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ]
+    ]
+   },
+   "LWK": {
+    "hap_r2": 0.0083,
+    "geno_r2": 0.011,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      48
+     ],
+     [
+      5,
+      145
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      54,
+      4,
+      0
+     ],
+     [
+      33,
+      1,
+      0
+     ],
+     [
+      7,
+      0,
+      0
+     ]
+    ]
+   },
+   "AFR": {
+    "hap_r2": 0.0018,
+    "geno_r2": 0.0019,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      171
+     ],
+     [
+      16,
+      1135
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      491,
+      14,
+      0
+     ],
+     [
+      139,
+      2,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "nonAFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      12
+     ],
+     [
+      0,
+      3674
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      1831,
+      0,
+      0
+     ],
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "ALL": {
+    "hap_r2": 0.0001,
+    "geno_r2": 0.0002,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      183
+     ],
+     [
+      16,
+      4809
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      2322,
+      14,
+      0
+     ],
+     [
+      151,
+      2,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "carrier_hap_clusters": {
+    "D": 0,
+    "other_African_restricted": 15,
+    "other": 1
+   }
+  },
+  "DEL_pindel_31216": {
+   "id": "DEL_pindel_31216",
+   "pos": 66441812,
+   "end": 66441900,
+   "svtype": "DEL",
+   "alt": "C",
+   "overlaps_D_tract": true,
+   "n_carrier_haps": 40,
+   "YRI": {
+    "hap_r2": 0.0038,
+    "geno_r2": 0.0101,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      22
+     ],
+     [
+      7,
+      187
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      83,
+      5,
+      1
+     ],
+     [
+      16,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ]
+    ]
+   },
+   "LWK": {
+    "hap_r2": 0.0049,
+    "geno_r2": 0.0188,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      48
+     ],
+     [
+      3,
+      147
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      55,
+      3,
+      0
+     ],
+     [
+      34,
+      0,
+      0
+     ],
+     [
+      7,
+      0,
+      0
+     ]
+    ]
+   },
+   "AFR": {
+    "hap_r2": 0.0043,
+    "geno_r2": 0.0036,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      171
+     ],
+     [
+      37,
+      1114
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      474,
+      30,
+      1
+     ],
+     [
+      136,
+      5,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "nonAFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      12
+     ],
+     [
+      3,
+      3671
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      1828,
+      3,
+      0
+     ],
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "ALL": {
+    "hap_r2": 0.0003,
+    "geno_r2": 0.0005,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      183
+     ],
+     [
+      40,
+      4785
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      2302,
+      33,
+      1
+     ],
+     [
+      148,
+      5,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "carrier_hap_clusters": {
+    "D": 0,
+    "other_African_restricted": 0,
+    "other": 40
+   }
+  },
+  "DUP_gs_CNV_10_66460612_66470213": {
+   "id": "DUP_gs_CNV_10_66460612_66470213",
+   "pos": 66460612,
+   "end": 66470213,
+   "svtype": "CNV",
+   "alt": "<CN0>,<CN2>",
+   "overlaps_D_tract": false,
+   "n_carrier_haps": 3,
+   "YRI": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      22
+     ],
+     [
+      0,
+      194
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      89,
+      0,
+      0
+     ],
+     [
+      16,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ]
+    ]
+   },
+   "LWK": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      48
+     ],
+     [
+      0,
+      150
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      58,
+      0,
+      0
+     ],
+     [
+      34,
+      0,
+      0
+     ],
+     [
+      7,
+      0,
+      0
+     ]
+    ]
+   },
+   "AFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      171
+     ],
+     [
+      0,
+      1151
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      505,
+      0,
+      0
+     ],
+     [
+      141,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "nonAFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      12
+     ],
+     [
+      3,
+      3671
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      1828,
+      3,
+      0
+     ],
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "ALL": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0001,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      183
+     ],
+     [
+      3,
+      4822
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      2333,
+      3,
+      0
+     ],
+     [
+      153,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "BI_GS_DEL1_B5_P1754_540": {
+   "id": "BI_GS_DEL1_B5_P1754_540",
+   "pos": 66461177,
+   "end": 66469785,
+   "svtype": "DEL",
+   "alt": "<CN0>",
+   "overlaps_D_tract": false,
+   "n_carrier_haps": 1,
+   "YRI": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      22
+     ],
+     [
+      0,
+      194
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      89,
+      0,
+      0
+     ],
+     [
+      16,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ]
+    ]
+   },
+   "LWK": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      48
+     ],
+     [
+      0,
+      150
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      58,
+      0,
+      0
+     ],
+     [
+      34,
+      0,
+      0
+     ],
+     [
+      7,
+      0,
+      0
+     ]
+    ]
+   },
+   "AFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      171
+     ],
+     [
+      0,
+      1151
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      505,
+      0,
+      0
+     ],
+     [
+      141,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "nonAFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      3673
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      1830,
+      1,
+      0
+     ],
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "ALL": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      183
+     ],
+     [
+      1,
+      4824
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      2335,
+      1,
+      0
+     ],
+     [
+      153,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "ALU_umary_ALU_8029": {
+   "id": "ALU_umary_ALU_8029",
+   "pos": 66478363,
+   "end": 66478363,
+   "svtype": "ALU",
+   "alt": "<INS:ME:ALU>",
+   "overlaps_D_tract": false,
+   "n_carrier_haps": 7,
+   "YRI": {
+    "hap_r2": 0.0011,
+    "geno_r2": 0.0036,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      22
+     ],
+     [
+      2,
+      192
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      87,
+      2,
+      0
+     ],
+     [
+      16,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ]
+    ]
+   },
+   "LWK": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      48
+     ],
+     [
+      0,
+      150
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      58,
+      0,
+      0
+     ],
+     [
+      34,
+      0,
+      0
+     ],
+     [
+      7,
+      0,
+      0
+     ]
+    ]
+   },
+   "AFR": {
+    "hap_r2": 0.0008,
+    "geno_r2": 0.003,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      171
+     ],
+     [
+      7,
+      1144
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      498,
+      7,
+      0
+     ],
+     [
+      141,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "nonAFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      12
+     ],
+     [
+      0,
+      3674
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      1831,
+      0,
+      0
+     ],
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "ALL": {
+    "hap_r2": 0.0001,
+    "geno_r2": 0.0002,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      183
+     ],
+     [
+      7,
+      4818
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      2329,
+      7,
+      0
+     ],
+     [
+      153,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "DUP_gs_CNV_10_66492733_66545189": {
+   "id": "DUP_gs_CNV_10_66492733_66545189",
+   "pos": 66492733,
+   "end": 66545189,
+   "svtype": "DUP",
+   "alt": "<CN2>",
+   "overlaps_D_tract": false,
+   "n_carrier_haps": 1,
+   "YRI": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      22
+     ],
+     [
+      0,
+      194
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      89,
+      0,
+      0
+     ],
+     [
+      16,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ]
+    ]
+   },
+   "LWK": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      48
+     ],
+     [
+      0,
+      150
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      58,
+      0,
+      0
+     ],
+     [
+      34,
+      0,
+      0
+     ],
+     [
+      7,
+      0,
+      0
+     ]
+    ]
+   },
+   "AFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      171
+     ],
+     [
+      0,
+      1151
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      505,
+      0,
+      0
+     ],
+     [
+      141,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "nonAFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      3673
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      1830,
+      1,
+      0
+     ],
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "ALL": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      183
+     ],
+     [
+      1,
+      4824
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      2335,
+      1,
+      0
+     ],
+     [
+      153,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "ALU_umary_ALU_8030": {
+   "id": "ALU_umary_ALU_8030",
+   "pos": 66503275,
+   "end": 66503275,
+   "svtype": "ALU",
+   "alt": "<INS:ME:ALU>",
+   "overlaps_D_tract": false,
+   "n_carrier_haps": 36,
+   "YRI": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      22
+     ],
+     [
+      0,
+      194
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      89,
+      0,
+      0
+     ],
+     [
+      16,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ]
+    ]
+   },
+   "LWK": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      48
+     ],
+     [
+      0,
+      150
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      58,
+      0,
+      0
+     ],
+     [
+      34,
+      0,
+      0
+     ],
+     [
+      7,
+      0,
+      0
+     ]
+    ]
+   },
+   "AFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      171
+     ],
+     [
+      0,
+      1151
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      505,
+      0,
+      0
+     ],
+     [
+      141,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "nonAFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0001,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      12
+     ],
+     [
+      36,
+      3638
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      1795,
+      36,
+      0
+     ],
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "ALL": {
+    "hap_r2": 0.0003,
+    "geno_r2": 0.001,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      183
+     ],
+     [
+      36,
+      4789
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      2300,
+      36,
+      0
+     ],
+     [
+      153,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "DEL_pindel_31223": {
+   "id": "DEL_pindel_31223",
+   "pos": 66611560,
+   "end": 66611699,
+   "svtype": "DEL",
+   "alt": "A",
+   "overlaps_D_tract": false,
+   "n_carrier_haps": 1,
+   "YRI": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      22
+     ],
+     [
+      0,
+      194
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      89,
+      0,
+      0
+     ],
+     [
+      16,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ]
+    ]
+   },
+   "LWK": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      48
+     ],
+     [
+      0,
+      150
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      58,
+      0,
+      0
+     ],
+     [
+      34,
+      0,
+      0
+     ],
+     [
+      7,
+      0,
+      0
+     ]
+    ]
+   },
+   "AFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      171
+     ],
+     [
+      0,
+      1151
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      505,
+      0,
+      0
+     ],
+     [
+      141,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "nonAFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      3673
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      1830,
+      1,
+      0
+     ],
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "ALL": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      183
+     ],
+     [
+      1,
+      4824
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      2335,
+      1,
+      0
+     ],
+     [
+      153,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "UW_VH_9373": {
+   "id": "UW_VH_9373",
+   "pos": 66642138,
+   "end": 66649365,
+   "svtype": "DEL",
+   "alt": "<CN0>",
+   "overlaps_D_tract": false,
+   "n_carrier_haps": 1,
+   "YRI": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      22
+     ],
+     [
+      0,
+      194
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      89,
+      0,
+      0
+     ],
+     [
+      16,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ]
+    ]
+   },
+   "LWK": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      48
+     ],
+     [
+      0,
+      150
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      58,
+      0,
+      0
+     ],
+     [
+      34,
+      0,
+      0
+     ],
+     [
+      7,
+      0,
+      0
+     ]
+    ]
+   },
+   "AFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      171
+     ],
+     [
+      0,
+      1151
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      505,
+      0,
+      0
+     ],
+     [
+      141,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   },
+   "nonAFR": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      3673
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      1830,
+      1,
+      0
+     ],
+     [
+      12,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   },
+   "ALL": {
+    "hap_r2": 0.0,
+    "geno_r2": 0.0,
+    "hap_table_Dsv_DnoSV_noDsv_noDnoSV": [
+     [
+      0,
+      183
+     ],
+     [
+      1,
+      4824
+     ]
+    ],
+    "frac_D_haps_with_SV": 0.0,
+    "frac_SV_haps_on_D": 0.0,
+    "geno_table_D0_1_2_by_SV0_1_2": [
+     [
+      2335,
+      1,
+      0
+     ],
+     [
+      153,
+      0,
+      0
+     ],
+     [
+      15,
+      0,
+      0
+     ]
+    ]
+   }
+  }
+ },
+ "other_loci_perDENhap_keys": [
+  "chr1_153",
+  "chr10_122"
+ ],
+ "other_loci": {
+  "chr10_122": {
+   "window_hg19": [
+    122380000,
+    122460000
+   ],
+   "svs": [
+    {
+     "id": "DUP_gs_CNV_10_122391579_122400919",
+     "pos": 122391579,
+     "end": 122400919,
+     "svtype": "CNV",
+     "n_carrier_haps": 4,
+     "carrier_pops": {
+      "PJL": 2,
+      "ITU": 1,
+      "ASW": 1
+     },
+     "DEN_individuals_carrying": []
+    },
+    {
+     "id": "DUP_gs_CNV_10_122402420_122470549",
+     "pos": 122402420,
+     "end": 122470549,
+     "svtype": "DUP",
+     "n_carrier_haps": 1,
+     "carrier_pops": {
+      "ASW": 1
+     },
+     "DEN_individuals_carrying": []
+    },
+    {
+     "id": "BI_GS_DEL1_B1_P1810_469",
+     "pos": 122425997,
+     "end": 122427463,
+     "svtype": "DEL",
+     "n_carrier_haps": 5,
+     "carrier_pops": {
+      "FIN": 1,
+      "STU": 3,
+      "TSI": 1
+     },
+     "DEN_individuals_carrying": []
+    }
+   ]
+  },
+  "chr1_153": {
+   "window_hg19": [
+    153430000,
+    153510000
+   ],
+   "svs": [
+    {
+     "id": "DUP_uwash_chr1_153438602_153571467",
+     "pos": 153438602,
+     "end": 153571467,
+     "svtype": "DUP",
+     "n_carrier_haps": 1,
+     "carrier_pops": {
+      "STU": 1
+     },
+     "DEN_individuals_carrying": []
+    },
+    {
+     "id": "DUP_gs_CNV_1_153443041_153485998",
+     "pos": 153443041,
+     "end": 153485998,
+     "svtype": "DUP",
+     "n_carrier_haps": 1,
+     "carrier_pops": {
+      "STU": 1
+     },
+     "DEN_individuals_carrying": []
+    },
+    {
+     "id": "EM_DL_DEL06014",
+     "pos": 153488703,
+     "end": 153495640,
+     "svtype": "DEL",
+     "n_carrier_haps": 1,
+     "carrier_pops": {
+      "CHS": 1
+     },
+     "DEN_individuals_carrying": []
+    },
+    {
+     "id": "BI_GS_DEL1_B4_P0154_113",
+     "pos": 153490736,
+     "end": 153492377,
+     "svtype": "DEL",
+     "n_carrier_haps": 2,
+     "carrier_pops": {
+      "CHB": 2
+     },
+     "DEN_individuals_carrying": []
+    },
+    {
+     "id": "BI_GS_DEL1_B5_P0154_581",
+     "pos": 153492615,
+     "end": 153499861,
+     "svtype": "DEL",
+     "n_carrier_haps": 1,
+     "carrier_pops": {
+      "ASW": 1
+     },
+     "DEN_individuals_carrying": []
+    },
+    {
+     "id": "DUP_gs_CNV_1_153492623_153502246",
+     "pos": 153492623,
+     "end": 153502246,
+     "svtype": "CNV",
+     "n_carrier_haps": 2,
+     "carrier_pops": {
+      "STU": 1,
+      "ASW": 1
+     },
+     "DEN_individuals_carrying": []
+    },
+    {
+     "id": "DUP_gs_CNV_1_153501106_153542669",
+     "pos": 153501106,
+     "end": 153542669,
+     "svtype": "DUP",
+     "n_carrier_haps": 1,
+     "carrier_pops": {
+      "STU": 1
+     },
+     "DEN_individuals_carrying": []
+    }
+   ]
+  }
+ },
+ "max_hap_r2_with_D": {
+  "YRI": [
+   0.029,
+   "DEL_pindel_31213"
+  ],
+  "LWK": [
+   0.1081,
+   "DEL_pindel_31213"
+  ],
+  "AFR": [
+   0.0423,
+   "DEL_pindel_31213"
+  ],
+  "nonAFR": [
+   0.0011,
+   "DEL_pindel_31213"
+  ],
+  "ALL": [
+   0.0126,
+   "DEL_pindel_31213"
+  ]
+ }
+}

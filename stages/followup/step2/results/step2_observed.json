@@ -1,0 +1,363 @@
+{
+ "per_pop": {
+  "YRI|Ghost": {
+   "n": 63899,
+   "haps": 216,
+   "mean_len": 79005,
+   "median": 68000.0,
+   "excess_kb": 29.01,
+   "excess_ci_kb": [
+    28.77,
+    29.25
+   ],
+   "frac_gt200kb": 0.0132,
+   "frac_gt300kb": 0.0026,
+   "mean_posterior": 0.969,
+   "KS_vs_exp_D": 0.0567
+  },
+  "YRI|NEA": {
+   "n": 4058,
+   "haps": 216,
+   "mean_len": 86991,
+   "median": 69000.0,
+   "excess_kb": 36.99,
+   "excess_ci_kb": [
+    35.35,
+    38.56
+   ],
+   "frac_gt200kb": 0.037,
+   "frac_gt300kb": 0.01134,
+   "mean_posterior": 0.973
+  },
+  "LWK|Ghost": {
+   "n": 45599,
+   "haps": 198,
+   "mean_len": 76829,
+   "median": 66000.0,
+   "excess_kb": 26.83,
+   "excess_ci_kb": [
+    26.53,
+    27.16
+   ],
+   "frac_gt200kb": 0.0119,
+   "frac_gt300kb": 0.00158,
+   "mean_posterior": 0.967,
+   "KS_vs_exp_D": 0.0636
+  },
+  "LWK|NEA": {
+   "n": 4033,
+   "haps": 198,
+   "mean_len": 92982,
+   "median": 74000.0,
+   "excess_kb": 42.98,
+   "excess_ci_kb": [
+    41.04,
+    44.77
+   ],
+   "frac_gt200kb": 0.0508,
+   "frac_gt300kb": 0.01463,
+   "mean_posterior": 0.975
+  },
+  "EUR|Ghost": {
+   "n": 31232,
+   "haps": 182,
+   "mean_len": 75474,
+   "median": 66000.0,
+   "excess_kb": 25.47,
+   "excess_ci_kb": [
+    25.16,
+    25.74
+   ],
+   "frac_gt200kb": 0.0138,
+   "frac_gt300kb": 0.00016,
+   "mean_posterior": 0.963,
+   "KS_vs_exp_D": 0.0557
+  },
+  "EUR|NEA": {
+   "n": 33260,
+   "haps": 182,
+   "mean_len": 117050,
+   "median": 88000.0,
+   "excess_kb": 67.05,
+   "excess_ci_kb": [
+    66.26,
+    67.9
+   ],
+   "frac_gt200kb": 0.1165,
+   "frac_gt300kb": 0.04197,
+   "mean_posterior": 0.979
+  },
+  "EAS|Ghost": {
+   "n": 36895,
+   "haps": 206,
+   "mean_len": 75692,
+   "median": 66000.0,
+   "excess_kb": 25.69,
+   "excess_ci_kb": [
+    25.39,
+    25.97
+   ],
+   "frac_gt200kb": 0.0086,
+   "frac_gt300kb": 0.00089,
+   "mean_posterior": 0.962,
+   "KS_vs_exp_D": 0.0578
+  },
+  "EAS|NEA": {
+   "n": 38946,
+   "haps": 206,
+   "mean_len": 110872,
+   "median": 88000.0,
+   "excess_kb": 60.87,
+   "excess_ci_kb": [
+    60.27,
+    61.56
+   ],
+   "frac_gt200kb": 0.0906,
+   "frac_gt300kb": 0.02503,
+   "mean_posterior": 0.976
+  },
+  "SAS|Ghost": {
+   "n": 28700,
+   "haps": 204,
+   "mean_len": 75460,
+   "median": 66000.0,
+   "excess_kb": 25.46,
+   "excess_ci_kb": [
+    25.13,
+    25.78
+   ],
+   "frac_gt200kb": 0.0092,
+   "frac_gt300kb": 0.00192,
+   "mean_posterior": 0.964,
+   "KS_vs_exp_D": 0.0623
+  },
+  "SAS|NEA": {
+   "n": 30341,
+   "haps": 204,
+   "mean_len": 113319,
+   "median": 86000.0,
+   "excess_kb": 63.32,
+   "excess_ci_kb": [
+    62.44,
+    64.31
+   ],
+   "frac_gt200kb": 0.1056,
+   "frac_gt300kb": 0.03678,
+   "mean_posterior": 0.978
+  },
+  "OCN|Ghost": {
+   "n": 14091,
+   "haps": 184,
+   "mean_len": 71580,
+   "median": 64000.0,
+   "excess_kb": 21.58,
+   "excess_ci_kb": [
+    21.19,
+    21.96
+   ],
+   "frac_gt200kb": 0.0062,
+   "frac_gt300kb": 0.0005,
+   "mean_posterior": 0.959,
+   "KS_vs_exp_D": 0.058
+  },
+  "OCN|NEA": {
+   "n": 28349,
+   "haps": 184,
+   "mean_len": 103534,
+   "median": 82000.0,
+   "excess_kb": 53.53,
+   "excess_ci_kb": [
+    52.9,
+    54.33
+   ],
+   "frac_gt200kb": 0.0674,
+   "frac_gt300kb": 0.02004,
+   "mean_posterior": 0.973
+  }
+ },
+ "thresholds": {
+  "YRI|Ghost": {
+   "50": 29.01,
+   "60": 30.77,
+   "75": 33.47,
+   "100": 37.31,
+   "150": 48.8
+  },
+  "YRI|NEA": {
+   "50": 36.99,
+   "60": 41.66,
+   "75": 49.35,
+   "100": 55.84,
+   "150": 69.31
+  },
+  "LWK|Ghost": {
+   "50": 26.83,
+   "60": 28.93,
+   "75": 32.1,
+   "100": 37.22,
+   "150": 49.16
+  },
+  "LWK|NEA": {
+   "50": 42.98,
+   "60": 47.34,
+   "75": 53.11,
+   "100": 62.36,
+   "150": 71.14
+  },
+  "EUR|Ghost": {
+   "50": 25.47,
+   "60": 26.85,
+   "75": 29.1,
+   "100": 34.6,
+   "150": 46.61
+  },
+  "EUR|NEA": {
+   "50": 67.05,
+   "60": 69.69,
+   "75": 74.66,
+   "100": 81.12,
+   "150": 89.37
+  },
+  "EAS|Ghost": {
+   "50": 25.69,
+   "60": 27.26,
+   "75": 29.28,
+   "100": 32.44,
+   "150": 38.69
+  },
+  "EAS|NEA": {
+   "50": 60.87,
+   "60": 62.42,
+   "75": 64.57,
+   "100": 69.23,
+   "150": 73.89
+  },
+  "SAS|Ghost": {
+   "50": 25.46,
+   "60": 27.28,
+   "75": 29.32,
+   "100": 32.69,
+   "150": 45.71
+  },
+  "SAS|NEA": {
+   "50": 63.32,
+   "60": 66.61,
+   "75": 71.76,
+   "100": 77.62,
+   "150": 87.43
+  },
+  "OCN|Ghost": {
+   "50": 21.58,
+   "60": 22.65,
+   "75": 24.17,
+   "100": 31.14,
+   "150": 51.55
+  },
+  "OCN|NEA": {
+   "50": 53.53,
+   "60": 56.71,
+   "75": 60.34,
+   "100": 65.35,
+   "150": 76.53
+  }
+ },
+ "notes": [],
+ "nonAfr_ghost_excess_kb": [
+  25.05,
+  [
+   24.86,
+   25.25
+  ]
+ ],
+ "ratio_YRI_vs_nonAfr": {
+  "ratio": 1.158,
+  "ci95": [
+   1.145,
+   1.171
+  ],
+  "p_le1": 0.0
+ },
+ "ratio_LWK_vs_nonAfr": {
+  "ratio": 1.071,
+  "ci95": [
+   1.056,
+   1.087
+  ],
+  "p_le1": 0.0
+ },
+ "NEA_over_ghost_excess_nonAfr": {
+  "ratio": 2.489,
+  "ci95": [
+   2.464,
+   2.52
+  ]
+ },
+ "YRI_by_locus_class": {
+  "YRI_tracts_at_nonAfr_ghost_loci": {
+   "n": 43165,
+   "excess_kb": 28.63,
+   "ci95": [
+    28.35,
+    28.88
+   ],
+   "frac_gt200kb": 0.0111
+  },
+  "YRI_tracts_absent_outside_Africa": {
+   "n": 20734,
+   "excess_kb": 29.79,
+   "ci95": [
+    29.34,
+    30.24
+   ],
+   "frac_gt200kb": 0.0177
+  },
+  "YRI_tracts_absent_outside_YRI": {
+   "n": 5653,
+   "excess_kb": 30.33,
+   "ci95": [
+    29.17,
+    31.38
+   ],
+   "frac_gt200kb": 0.0182
+  },
+  "nonAfr_tracts_at_YRI_ghost_loci": {
+   "n": 100557,
+   "excess_kb": 25.2,
+   "ci95": [
+    25.03,
+    25.41
+   ],
+   "frac_gt200kb": 0.0098
+  },
+  "nonAfr_tracts_not_in_YRI": {
+   "n": 10361,
+   "excess_kb": 23.54,
+   "ci95": [
+    22.99,
+    24.06
+   ],
+   "frac_gt200kb": 0.0109
+  }
+ },
+ "matched_locus_ratio_YRI_vs_nonAfr": {
+  "ratio": 1.136,
+  "ci95": [
+   1.121,
+   1.15
+  ]
+ },
+ "YRIonly_vs_shared_within_YRI": {
+  "ratio": 1.059,
+  "ci95": [
+   1.022,
+   1.099
+  ]
+ },
+ "YRI_mixture": {
+  "m0_fixed_kb": 25.05,
+  "w": 0.094,
+  "m1_kb": 71.88,
+  "LRT": 3229.7,
+  "note": "m0 fixed to the pooled non-African ghost excess; LRT is not calibrated for caller bias"
+ }
+}

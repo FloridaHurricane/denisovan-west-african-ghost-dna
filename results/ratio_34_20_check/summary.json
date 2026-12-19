@@ -1,0 +1,434 @@
+{
+ "task": "GD-89 Test D: 34:20 Denisovan-matching vs Neanderthal-only split",
+ "framing": "untested hypothesis",
+ "catalog": {
+  "Denisovan-looking": 34,
+  "both": 15,
+  "Neanderthal-only": 20,
+  "neither": 134
+ },
+ "test_D1": {
+  "how_africa_restriction_was_enforced": [
+   "Candidate discovery (catalog/tier1_scan.py, from followup/stageZ5/results/sites_2kb.npz): windows were picked by density of Africa-only variants, i.e. variants with AFR frequency >=10% (or >=8%) and EUR = EAS = SAS = 0% (columns afr10_ooa0 / afr08_ooa0). So the outside-Africa filter was applied at the variant level BEFORE any archaic scoring.",
+   "Block definition (tier1_scan.py): the deep block is built from Africa-private markers (AFR >= 2.5% and OOA <= 1%, or the mirror), so a block whose marker letters are common outside Africa cannot be defined.",
+   "Block-level outside-Africa cutoff: f_blk_ooa <= 1.5% (catalog/followup/check3a_neither_tier2.py; catalog README)."
+  ],
+  "block_level_ladder_catalog203": [
+   {
+    "cutoff": "strict 0%",
+    "tier1_callable_windows_passing": 405,
+    "Denisovan-looking": 34,
+    "Neanderthal-only": 20,
+    "both": 15,
+    "neither": 132,
+    "binom_p_Den_vs_Nea": 0.0759047294891014,
+    "fisher_p_vs_original": 1.0
+   },
+   {
+    "cutoff": "<=0.5%",
+    "tier1_callable_windows_passing": 407,
+    "Denisovan-looking": 34,
+    "Neanderthal-only": 20,
+    "both": 15,
+    "neither": 134,
+    "binom_p_Den_vs_Nea": 0.0759047294891014,
+    "fisher_p_vs_original": 1.0
+   },
+   {
+    "cutoff": "<=1%",
+    "tier1_callable_windows_passing": 407,
+    "Denisovan-looking": 34,
+    "Neanderthal-only": 20,
+    "both": 15,
+    "neither": 134,
+    "binom_p_Den_vs_Nea": 0.0759047294891014,
+    "fisher_p_vs_original": 1.0
+   },
+   {
+    "cutoff": "<=1.5% (original)",
+    "tier1_callable_windows_passing": 407,
+    "Denisovan-looking": 34,
+    "Neanderthal-only": 20,
+    "both": 15,
+    "neither": 134,
+    "binom_p_Den_vs_Nea": 0.0759047294891014,
+    "fisher_p_vs_original": 1.0
+   },
+   {
+    "cutoff": "<=2%",
+    "tier1_callable_windows_passing": 407,
+    "Denisovan-looking": 34,
+    "Neanderthal-only": 20,
+    "both": 15,
+    "neither": 134,
+    "binom_p_Den_vs_Nea": 0.0759047294891014,
+    "fisher_p_vs_original": 1.0
+   },
+   {
+    "cutoff": "<=5%",
+    "tier1_callable_windows_passing": 407,
+    "Denisovan-looking": 34,
+    "Neanderthal-only": 20,
+    "both": 15,
+    "neither": 134,
+    "binom_p_Den_vs_Nea": 0.0759047294891014,
+    "fisher_p_vs_original": 1.0
+   },
+   {
+    "cutoff": "unfiltered",
+    "tier1_callable_windows_passing": 407,
+    "Denisovan-looking": 34,
+    "Neanderthal-only": 20,
+    "both": 15,
+    "neither": 134,
+    "binom_p_Den_vs_Nea": 0.0759047294891014,
+    "fisher_p_vs_original": 1.0
+   }
+  ],
+  "tier1_f_blk_ooa_distribution": {
+   "0.0": 405,
+   "0.00468": 1,
+   "0.00033": 1
+  },
+  "tier1_callable": 407,
+  "discovery_level_ladder_window_counts": [
+   {
+    "discovery_rule": "OOA = 0% (afr10_ooa0, original main rule)",
+    "candidate_windows": 380,
+    "original_460_windows_overlapped": 381,
+    "new_windows_never_scored_for_archaic_match": 0,
+    "catalog_Denisovan-looking_overlapped": 27,
+    "catalog_Neanderthal-only_overlapped": 17,
+    "catalog_both_overlapped": 14,
+    "catalog_neither_overlapped": 103
+   },
+   {
+    "discovery_rule": "mean OOA <= 1% (afr08_ooa01)",
+    "candidate_windows": 4782,
+    "original_460_windows_overlapped": 459,
+    "new_windows_never_scored_for_archaic_match": 4295,
+    "catalog_Denisovan-looking_overlapped": 34,
+    "catalog_Neanderthal-only_overlapped": 20,
+    "catalog_both_overlapped": 15,
+    "catalog_neither_overlapped": 133
+   },
+   {
+    "discovery_rule": "mean OOA <= 3% (afr08_ooa03)",
+    "candidate_windows": 7606,
+    "original_460_windows_overlapped": 459,
+    "new_windows_never_scored_for_archaic_match": 7108,
+    "catalog_Denisovan-looking_overlapped": 34,
+    "catalog_Neanderthal-only_overlapped": 20,
+    "catalog_both_overlapped": 15,
+    "catalog_neither_overlapped": 133
+   },
+   {
+    "discovery_rule": "mean OOA <= 5% (afr10_ooa05)",
+    "candidate_windows": 5995,
+    "original_460_windows_overlapped": 417,
+    "new_windows_never_scored_for_archaic_match": 5548,
+    "catalog_Denisovan-looking_overlapped": 29,
+    "catalog_Neanderthal-only_overlapped": 18,
+    "catalog_both_overlapped": 14,
+    "catalog_neither_overlapped": 116
+   },
+   {
+    "discovery_rule": "AFR - OOA >= 15% and OOA <= 15% (afr_diff15)",
+    "candidate_windows": 4394,
+    "original_460_windows_overlapped": 222,
+    "new_windows_never_scored_for_archaic_match": 4159,
+    "catalog_Denisovan-looking_overlapped": 12,
+    "catalog_Neanderthal-only_overlapped": 12,
+    "catalog_both_overlapped": 6,
+    "catalog_neither_overlapped": 68
+   }
+  ],
+  "discovery_note": "Relaxing the discovery rule adds thousands of windows, but none of them was ever scored against the Denisovan or Neanderthal genomes, and no archaic genotype files are stored on disk, so Denisovan/Neanderthal counts cannot be recomputed for them without new downloads. The pre-OOA-filter candidate table with archaic labels does not exist on disk.",
+  "dense_chr19_22_block_ooa_ladder": [
+   {
+    "mask": "unmasked",
+    "cutoff": "strict 0%",
+    "windows_with_block": 5278,
+    "deep_dbo10_ge28": 285
+   },
+   {
+    "mask": "unmasked",
+    "cutoff": "<=0.5%",
+    "windows_with_block": 8832,
+    "deep_dbo10_ge28": 526
+   },
+   {
+    "mask": "unmasked",
+    "cutoff": "<=1%",
+    "windows_with_block": 9224,
+    "deep_dbo10_ge28": 546
+   },
+   {
+    "mask": "unmasked",
+    "cutoff": "<=2%",
+    "windows_with_block": 9224,
+    "deep_dbo10_ge28": 546
+   },
+   {
+    "mask": "unmasked",
+    "cutoff": "<=5%",
+    "windows_with_block": 9224,
+    "deep_dbo10_ge28": 546
+   },
+   {
+    "mask": "unmasked",
+    "cutoff": "unfiltered",
+    "windows_with_block": 9224,
+    "deep_dbo10_ge28": 546
+   },
+   {
+    "mask": "archaic+strict masked",
+    "cutoff": "strict 0%",
+    "windows_with_block": 3629,
+    "deep_dbo10_ge28": 135
+   },
+   {
+    "mask": "archaic+strict masked",
+    "cutoff": "<=0.5%",
+    "windows_with_block": 5682,
+    "deep_dbo10_ge28": 249
+   },
+   {
+    "mask": "archaic+strict masked",
+    "cutoff": "<=1%",
+    "windows_with_block": 5901,
+    "deep_dbo10_ge28": 261
+   },
+   {
+    "mask": "archaic+strict masked",
+    "cutoff": "<=2%",
+    "windows_with_block": 5901,
+    "deep_dbo10_ge28": 261
+   },
+   {
+    "mask": "archaic+strict masked",
+    "cutoff": "<=5%",
+    "windows_with_block": 5901,
+    "deep_dbo10_ge28": 261
+   },
+   {
+    "mask": "archaic+strict masked",
+    "cutoff": "unfiltered",
+    "windows_with_block": 5901,
+    "deep_dbo10_ge28": 261
+   }
+  ],
+  "dense_note": "Dense chr19-22 windows carry block depth and outside-Africa frequency but no archaic matching, so they cannot split Denisovan vs Neanderthal."
+ },
+ "test_D2": {
+  "exact_binomial_34_vs_20_two_sided": 0.0759047294891014,
+  "distance_rule_1on1_joint_callable": {
+   "vs_Vindija": {
+    "counts": {
+     "Den": 34,
+     "Nea": 20,
+     "Both": 15,
+     "Neither": 134
+    },
+    "binom_p_Den_vs_Nea": 0.0759047294891014,
+    "by_catalog_category": {
+     "Denisovan-looking": {
+      "Den": 34
+     },
+     "Neanderthal-only": {
+      "Nea": 20
+     },
+     "both": {
+      "Both": 15
+     },
+     "neither": {
+      "Neither": 134
+     }
+    }
+   },
+   "vs_AltaiNea": {
+    "counts": {
+     "Den": 34,
+     "Nea": 19,
+     "Both": 14,
+     "Neither": 136
+    },
+    "binom_p_Den_vs_Nea": 0.053438810537711046,
+    "by_catalog_category": {
+     "Denisovan-looking": {
+      "Den": 33,
+      "Nea": 1
+     },
+     "Neanderthal-only": {
+      "Nea": 18,
+      "Neither": 2
+     },
+     "both": {
+      "Both": 14,
+      "Den": 1
+     },
+     "neither": {
+      "Neither": 134
+     }
+    }
+   },
+   "vs_union_Vin_AltaiNea_closest": {
+    "counts": {
+     "Den": 33,
+     "Nea": 21,
+     "Both": 15,
+     "Neither": 134
+    },
+    "binom_p_Den_vs_Nea": 0.13367423536410522,
+    "by_catalog_category": {
+     "Denisovan-looking": {
+      "Den": 33,
+      "Nea": 1
+     },
+     "Neanderthal-only": {
+      "Nea": 20
+     },
+     "both": {
+      "Both": 15
+     },
+     "neither": {
+      "Neither": 134
+     }
+    }
+   },
+   "vs_nearer_of_Vin_AltaiNea": {
+    "counts": {
+     "Den": 33,
+     "Nea": 21,
+     "Both": 15,
+     "Neither": 134
+    },
+    "binom_p_Den_vs_Nea": 0.13367423536410522,
+    "by_catalog_category": {
+     "Denisovan-looking": {
+      "Den": 33,
+      "Nea": 1
+     },
+     "Neanderthal-only": {
+      "Nea": 20
+     },
+     "both": {
+      "Both": 15
+     },
+     "neither": {
+      "Neither": 134
+     }
+    }
+   }
+  },
+  "distance_rule_note": "Tier-2 distances d_blk_den, d_blk_vin, d_blk_alt were computed on the same jointly callable bases (called in Denisovan AND Vindija AND Altai Neanderthal; tier2_verify.py joint3), so callable-mask differences between these three genomes cannot bias this comparison. Chagyrskaya was not part of Tier 2 and has no genome-wide distances stored.",
+  "neanderthal_overlap_vin_vs_altai": {
+   "Denisovan-looking": {
+    "n": 34,
+    "corr_vin_adv_alt_adv": 0.9975168264657056,
+    "median_abs_d_vin_minus_d_alt": 0.5150000000000041,
+    "median_abs_d_den_minus_nearest_nea": 15.690000000000001,
+    "same_sign_vin_alt_adv": 34
+   },
+   "Neanderthal-only": {
+    "n": 20,
+    "corr_vin_adv_alt_adv": 0.5416704354484961,
+    "median_abs_d_vin_minus_d_alt": 0.915,
+    "median_abs_d_den_minus_nearest_nea": 14.379999999999999,
+    "same_sign_vin_alt_adv": 20
+   },
+   "both": {
+    "n": 15,
+    "corr_vin_adv_alt_adv": 0.8225260377125565,
+    "median_abs_d_vin_minus_d_alt": 0.5,
+    "median_abs_d_den_minus_nearest_nea": 0.9299999999999997,
+    "same_sign_vin_alt_adv": 14
+   },
+   "neither": {
+    "n": 134,
+    "corr_vin_adv_alt_adv": 0.9286277061385356,
+    "median_abs_d_vin_minus_d_alt": 0.6550000000000011,
+    "median_abs_d_den_minus_nearest_nea": 1.9450000000000003,
+    "same_sign_vin_alt_adv": 133
+   },
+   "all": {
+    "n": 203,
+    "corr_vin_adv_alt_adv": 0.9668535618957962,
+    "median_abs_d_vin_minus_d_alt": 0.6499999999999986,
+    "median_abs_d_den_minus_nearest_nea": 2.690000000000005,
+    "same_sign_vin_alt_adv": 201
+   }
+  },
+  "tier2_derived_sharing_sums": {
+   "Denisovan-looking": {
+    "sum_der_den_only": 653,
+    "sum_der_nea_only": 5,
+    "sum_der_both": 57
+   },
+   "Neanderthal-only": {
+    "sum_der_den_only": 4,
+    "sum_der_nea_only": 290,
+    "sum_der_both": 29
+   },
+   "both": {
+    "sum_der_den_only": 2,
+    "sum_der_nea_only": 3,
+    "sum_der_both": 306
+   },
+   "neither": {
+    "sum_der_den_only": 126,
+    "sum_der_nea_only": 117,
+    "sum_der_both": 66
+   }
+  },
+  "site_level_34_denisovan_looking": {
+   "n_stretches": 34,
+   "pooled": {
+    "Vindija_den_only": 663,
+    "Vindija_nea_only": 0,
+    "AltaiNea_den_only": 662,
+    "AltaiNea_nea_only": 5,
+    "Chagyrskaya_den_only": 721,
+    "Chagyrskaya_nea_only": 0,
+    "union_3Nea_den_only": 662,
+    "union_3Nea_nea_only": 5,
+    "vin_alt_both_called": 931,
+    "vin_alt_same_genotype": 924,
+    "vin_chag_both_called": 931,
+    "vin_chag_same": 931,
+    "alt_chag_both_called": 931,
+    "alt_chag_same": 931,
+    "derived_diag": 1469,
+    "den_called": 931,
+    "vin_called": 931,
+    "alt_called": 931,
+    "chag_called": 1414
+   },
+   "Vindija_stretches_still_den_only_rule": 33,
+   "Vindija_stretches_nea_only_ge_den": 1,
+   "AltaiNea_stretches_still_den_only_rule": 33,
+   "AltaiNea_stretches_nea_only_ge_den": 1,
+   "Chagyrskaya_stretches_still_den_only_rule": 33,
+   "Chagyrskaya_stretches_nea_only_ge_den": 1,
+   "union_3Nea_stretches_still_den_only_rule": 33,
+   "union_3Nea_stretches_nea_only_ge_den": 1,
+   "replica_union_matches_tier2": {
+    "replica_sum_den_only": 662,
+    "tier2_sum_den_only": 653,
+    "replica_sum_nea_only": 5,
+    "tier2_sum_nea_only": 5
+   },
+   "note": "Per-site archaic calls are stored only for the 34 Denisovan-looking stretches (catalog/denisovan_origin/scratch/step34/core_*.npz). The 20 Neanderthal-only, 15 both and 134 neither stretches have only Tier-2 summary numbers on disk."
+  }
+ },
+ "sources": [
+  "trace-zenodo/catalog203.tsv",
+  "catalog/results/tier1_eval.jsonl",
+  "catalog/results/tier2_verified.jsonl",
+  "catalog/followup/results/check3_neither_tier2.jsonl",
+  "followup/stageZ5/results/sites_2kb.npz (1000 Genomes Phase 3 sites)",
+  "catalog/followup6/baseline/results/dense_real_chr19-22.json",
+  "catalog/denisovan_origin/scratch/step34/core_*.npz (Altai Denisovan, Vindija 33.19, Altai Neanderthal VCFs and Chagyrskaya 8 reads, MPI-EVA)",
+  "1000 Genomes Project Consortium 2015 Nature; Meyer et al. 2012; Prufer et al. 2014, 2017; Mafessoni et al. 2020 (Chagyrskaya)"
+ ]
+}

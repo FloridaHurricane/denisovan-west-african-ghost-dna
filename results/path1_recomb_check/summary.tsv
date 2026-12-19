@@ -1,0 +1,5 @@
+condition	afr_pulse_ka	afr_pulse_pct	recombination	n_reps	den_looking_ge34.15	den_looking_ge34.15_se	den_looking_f1015	den_looking_f1015_se	all_types_ge34.15	all_types_ge34.15_se	den_tract_n	den_tract_median_kb	den_tract_iqr_kb	all_tract_n	all_tract_median_kb	all_tract_iqr_kb
+baseline_250ka_1.5pct_variable_map	250	1.5	pyrho_yri local map (variable)	120	12.36	6.91	0.0	0.0	294.8	43.1	3	152.5	[140.7, 155.9]	64	139.0	[96.0, 180.2]
+constR0.411_250ka_1.5pct	250	1.5	constant 4.11e-9 per bp (0.411 cM/Mb)	120	13.2	7.58	4.12	4.12	206.8	32.9	3	120.7	[101.4, 122.7]	45	114.8	[81.0, 135.6]
+constR0.411_250ka_3pct	250	3.0	constant 4.11e-9 per bp (0.411 cM/Mb)	120	32.57	12.11	9.26	6.59	489.3	52.0	7	113.9	[85.9, 118.1]	106	99.8	[74.7, 138.8]
+constR0.411_250ka_3pct_first60reps	250	3.0	constant 4.11e-9 per bp (0.411 cM/Mb)	60	28.14	16.56	20.0	14.42	467.7	78.5	3	113.9	[95.0, 135.8]	49	112.9	[72.5, 139.9]

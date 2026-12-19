@@ -1,0 +1,432 @@
+{
+ "status": "UNTESTED HYPOTHESIS. Older open ancient African skeletons checked at the 34 Denisovan-looking African stretches.",
+ "diagnostic_panel": "2,595 diagnostic sites (804 transversions) across the 34 stretches, reused from ../denisovan_origin/scratch/step34/core_*.npz (sites where African deep copies differ strongly from ordinary African copies). Panel: diagnostic_panel_34.tsv.",
+ "method": "Reads streamed by HTTP byte-range requests from indexed ENA BAMs (hg19/hs37d5), only the 34 windows. Reads kept: MAPQ>=30, baseQ>=30, no duplicates/secondary/supplementary/QC-fail (identical to the earlier Ballito Bay baseline; re-derived Ballito counts matched the cached ones exactly at all 13 windows re-fetched). Deep-copy share = deep-copy reads / (deep + ordinary reads). Call uses transversion sites when >=5 are covered; otherwise all sites (flagged with *). Present >=0.80, partial 0.25-0.80, absent <0.25, too low <5 covered diagnostic sites. Note: the earlier Ballito summary counted share >=0.35 as 'present', so its 6 present + 3 partial = these 2 present (both copies) + 5 partial (one copy).",
+ "samples_scored": {
+  "BallitoBayA": {
+   "label": "Ballito Bay A",
+   "place": "KwaZulu-Natal, South Africa",
+   "age": "~2,000 BP",
+   "data_type": "shotgun (cached read counts from earlier run)",
+   "present_high_confidence": [
+    "chr10:66426000",
+    "chr13:105866000"
+   ],
+   "partial_heterozygous": [
+    "chr3:143410000",
+    "chr6:94378000",
+    "chr8:13684000",
+    "chr8:122192000",
+    "chr10:57462000"
+   ],
+   "absent_ordinary": 26,
+   "too_low_coverage": [
+    "chr17:14566000"
+   ],
+   "n_present_or_partial": 7,
+   "stretches_called_on_damage_safe_transversions": 33,
+   "calls_that_change_if_damage_prone_sites_included": [],
+   "median_covered_diagnostic_sites": 73,
+   "spotlight": {
+    "chr3:22870000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.028",
+     "deep_reads_tv": "12/436",
+     "deep_fraction_all": "0.013",
+     "deep_reads_all": "13/1024",
+     "covered_sites": "100",
+     "covered_tv_sites": "38",
+     "highlight": "Papuan-shared"
+    },
+    "chr3:143410000": {
+     "call": "Partial/Heterozygous",
+     "deep_fraction_tv": "0.687",
+     "deep_reads_tv": "180/262",
+     "deep_fraction_all": "0.662",
+     "deep_reads_all": "519/784",
+     "covered_sites": "68",
+     "covered_tv_sites": "24",
+     "highlight": "Papuan-shared"
+    },
+    "chr6:94378000": {
+     "call": "Partial/Heterozygous",
+     "deep_fraction_tv": "0.516",
+     "deep_reads_tv": "126/244",
+     "deep_fraction_all": "0.571",
+     "deep_reads_all": "421/737",
+     "covered_sites": "61",
+     "covered_tv_sites": "21",
+     "highlight": "Papuan-shared"
+    },
+    "chr6:127044000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.0",
+     "deep_reads_tv": "0/230",
+     "deep_fraction_all": "0.002",
+     "deep_reads_all": "1/646",
+     "covered_sites": "53",
+     "covered_tv_sites": "18",
+     "highlight": "Papuan-shared"
+    },
+    "chr8:101694000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.002",
+     "deep_reads_tv": "1/437",
+     "deep_fraction_all": "0.006",
+     "deep_reads_all": "8/1432",
+     "covered_sites": "112",
+     "covered_tv_sites": "36",
+     "highlight": "Papuan-shared"
+    },
+    "chr10:57462000": {
+     "call": "Partial/Heterozygous",
+     "deep_fraction_tv": "0.457",
+     "deep_reads_tv": "222/486",
+     "deep_fraction_all": "0.479",
+     "deep_reads_all": "647/1351",
+     "covered_sites": "115",
+     "covered_tv_sites": "40",
+     "highlight": "chr10:57,462,000"
+    },
+    "chr10:66426000": {
+     "call": "Present (high-confidence)",
+     "deep_fraction_tv": "0.967",
+     "deep_reads_tv": "404/418",
+     "deep_fraction_all": "0.966",
+     "deep_reads_all": "1076/1114",
+     "covered_sites": "95",
+     "covered_tv_sites": "36",
+     "highlight": "chr10 Block D"
+    },
+    "chr13:105866000": {
+     "call": "Present (high-confidence)",
+     "deep_fraction_tv": "1.0",
+     "deep_reads_tv": "75/75",
+     "deep_fraction_all": "0.99",
+     "deep_reads_all": "386/390",
+     "covered_sites": "33",
+     "covered_tv_sites": "6",
+     "highlight": "chr13 hotspot; Papuan-shared"
+    },
+    "chr14:41646000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.024",
+     "deep_reads_tv": "8/332",
+     "deep_fraction_all": "0.059",
+     "deep_reads_all": "56/946",
+     "covered_sites": "71",
+     "covered_tv_sites": "25",
+     "highlight": "Papuan-shared"
+    },
+    "chr17:4586000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.0",
+     "deep_reads_tv": "0/161",
+     "deep_fraction_all": "0.012",
+     "deep_reads_all": "10/814",
+     "covered_sites": "65",
+     "covered_tv_sites": "16",
+     "highlight": "chr17 young-split"
+    }
+   }
+  },
+  "Mota_I5950": {
+   "label": "Mota",
+   "place": "Mota Cave, Ethiopia",
+   "age": "~4,500 BP",
+   "data_type": "shotgun WGS (Lipson 2022 release of Llorente 2015 genome)",
+   "present_high_confidence": [],
+   "partial_heterozygous": [
+    "chr3:143410000",
+    "chr5:29626000",
+    "chr8:13684000"
+   ],
+   "absent_ordinary": 30,
+   "too_low_coverage": [
+    "chr17:14566000"
+   ],
+   "n_present_or_partial": 3,
+   "stretches_called_on_damage_safe_transversions": 33,
+   "calls_that_change_if_damage_prone_sites_included": [],
+   "median_covered_diagnostic_sites": 72,
+   "spotlight": {
+    "chr3:22870000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.002",
+     "deep_reads_tv": "1/632",
+     "deep_fraction_all": "0.001",
+     "deep_reads_all": "2/1655",
+     "covered_sites": "100",
+     "covered_tv_sites": "36",
+     "highlight": "Papuan-shared"
+    },
+    "chr3:143410000": {
+     "call": "Partial/Heterozygous",
+     "deep_fraction_tv": "0.699",
+     "deep_reads_tv": "204/292",
+     "deep_fraction_all": "0.719",
+     "deep_reads_all": "699/972",
+     "covered_sites": "67",
+     "covered_tv_sites": "23",
+     "highlight": "Papuan-shared"
+    },
+    "chr6:94378000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.156",
+     "deep_reads_tv": "53/340",
+     "deep_fraction_all": "0.223",
+     "deep_reads_all": "246/1104",
+     "covered_sites": "60",
+     "covered_tv_sites": "21",
+     "highlight": "Papuan-shared"
+    },
+    "chr6:127044000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.0",
+     "deep_reads_tv": "0/305",
+     "deep_fraction_all": "0.001",
+     "deep_reads_all": "1/970",
+     "covered_sites": "51",
+     "covered_tv_sites": "17",
+     "highlight": "Papuan-shared"
+    },
+    "chr8:101694000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.007",
+     "deep_reads_tv": "5/722",
+     "deep_fraction_all": "0.005",
+     "deep_reads_all": "12/2400",
+     "covered_sites": "111",
+     "covered_tv_sites": "35",
+     "highlight": "Papuan-shared"
+    },
+    "chr10:57462000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.003",
+     "deep_reads_tv": "2/637",
+     "deep_fraction_all": "0.002",
+     "deep_reads_all": "4/1779",
+     "covered_sites": "111",
+     "covered_tv_sites": "39",
+     "highlight": "chr10:57,462,000"
+    },
+    "chr10:66426000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.0",
+     "deep_reads_tv": "0/541",
+     "deep_fraction_all": "0.003",
+     "deep_reads_all": "5/1557",
+     "covered_sites": "93",
+     "covered_tv_sites": "35",
+     "highlight": "chr10 Block D"
+    },
+    "chr13:105866000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.0",
+     "deep_reads_tv": "0/152",
+     "deep_fraction_all": "0.002",
+     "deep_reads_all": "1/608",
+     "covered_sites": "35",
+     "covered_tv_sites": "7",
+     "highlight": "chr13 hotspot; Papuan-shared"
+    },
+    "chr14:41646000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.0",
+     "deep_reads_tv": "0/480",
+     "deep_fraction_all": "0.001",
+     "deep_reads_all": "1/1297",
+     "covered_sites": "71",
+     "covered_tv_sites": "25",
+     "highlight": "Papuan-shared"
+    },
+    "chr17:4586000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.0",
+     "deep_reads_tv": "0/258",
+     "deep_fraction_all": "0.003",
+     "deep_reads_all": "4/1427",
+     "covered_sites": "66",
+     "covered_tv_sites": "16",
+     "highlight": "chr17 young-split"
+    }
+   }
+  },
+  "ShumLaka_I10872": {
+   "label": "Shum Laka I10872",
+   "place": "Shum Laka, Cameroon",
+   "age": "~7,800 BP",
+   "data_type": "1240k capture + off-target reads",
+   "present_high_confidence": [
+    "chr3:143410000",
+    "chr8:13684000"
+   ],
+   "partial_heterozygous": [
+    "chr7:50494000",
+    "chr11:452000",
+    "chr15:54534000",
+    "chr15:60426000",
+    "chr18:1252000"
+   ],
+   "absent_ordinary": 24,
+   "too_low_coverage": [
+    "chr3:164696000",
+    "chr13:111740000",
+    "chr17:14566000"
+   ],
+   "n_present_or_partial": 7,
+   "stretches_called_on_damage_safe_transversions": 16,
+   "calls_that_change_if_damage_prone_sites_included": [
+    {
+     "stretch": "chr1:197776000",
+     "damage_safe_call": "Absent (ordinary)",
+     "all_sites_call": "Partial/Heterozygous"
+    },
+    {
+     "stretch": "chr8:13684000",
+     "damage_safe_call": "Present (high-confidence)",
+     "all_sites_call": "Partial/Heterozygous"
+    },
+    {
+     "stretch": "chr10:66426000",
+     "damage_safe_call": "Absent (ordinary)",
+     "all_sites_call": "Partial/Heterozygous"
+    },
+    {
+     "stretch": "chr11:23046000",
+     "damage_safe_call": "Absent (ordinary)",
+     "all_sites_call": "Partial/Heterozygous"
+    }
+   ],
+   "median_covered_diagnostic_sites": 17,
+   "spotlight": {
+    "chr3:22870000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.0",
+     "deep_reads_tv": "0/37",
+     "deep_fraction_all": "0.0",
+     "deep_reads_all": "0/61",
+     "covered_sites": "17",
+     "covered_tv_sites": "8",
+     "highlight": "Papuan-shared"
+    },
+    "chr3:143410000": {
+     "call": "Present (high-confidence)",
+     "deep_fraction_tv": "0.95",
+     "deep_reads_tv": "19/20",
+     "deep_fraction_all": "0.977",
+     "deep_reads_all": "43/44",
+     "covered_sites": "16",
+     "covered_tv_sites": "9",
+     "highlight": "Papuan-shared"
+    },
+    "chr6:94378000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.0",
+     "deep_reads_tv": "0/3",
+     "deep_fraction_all": "0.0",
+     "deep_reads_all": "0/33",
+     "covered_sites": "8",
+     "covered_tv_sites": "3",
+     "highlight": "Papuan-shared"
+    },
+    "chr6:127044000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.0",
+     "deep_reads_tv": "0/2",
+     "deep_fraction_all": "0.0",
+     "deep_reads_all": "0/50",
+     "covered_sites": "11",
+     "covered_tv_sites": "2",
+     "highlight": "Papuan-shared"
+    },
+    "chr8:101694000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.0",
+     "deep_reads_tv": "0/58",
+     "deep_fraction_all": "0.006",
+     "deep_reads_all": "1/158",
+     "covered_sites": "48",
+     "covered_tv_sites": "15",
+     "highlight": "Papuan-shared"
+    },
+    "chr10:57462000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.0",
+     "deep_reads_tv": "0/15",
+     "deep_fraction_all": "0.0",
+     "deep_reads_all": "0/95",
+     "covered_sites": "21",
+     "covered_tv_sites": "4",
+     "highlight": "chr10:57,462,000"
+    },
+    "chr10:66426000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.0",
+     "deep_reads_tv": "0/5",
+     "deep_fraction_all": "0.476",
+     "deep_reads_all": "20/42",
+     "covered_sites": "19",
+     "covered_tv_sites": "5",
+     "highlight": "chr10 Block D"
+    },
+    "chr13:105866000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.0",
+     "deep_reads_tv": "0/11",
+     "deep_fraction_all": "0.071",
+     "deep_reads_all": "5/70",
+     "covered_sites": "9",
+     "covered_tv_sites": "1",
+     "highlight": "chr13 hotspot; Papuan-shared"
+    },
+    "chr14:41646000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.0",
+     "deep_reads_tv": "0/6",
+     "deep_fraction_all": "0.062",
+     "deep_reads_all": "1/16",
+     "covered_sites": "13",
+     "covered_tv_sites": "6",
+     "highlight": "Papuan-shared"
+    },
+    "chr17:4586000": {
+     "call": "Absent (ordinary)",
+     "deep_fraction_tv": "0.0",
+     "deep_reads_tv": "0/4",
+     "deep_fraction_all": "0.0",
+     "deep_reads_all": "0/103",
+     "covered_sites": "23",
+     "covered_tv_sites": "2",
+     "highlight": "chr17 young-split"
+    }
+   }
+  }
+ },
+ "not_scored": {
+  "Taforalt (~15,000 BP, Morocco)": "Not scored. The open Taforalt data are unaligned 1240k capture FASTQ (SRA PRJNA422662, van de Loosdrecht 2018) or archaic-admixture capture BAMs (PRJEB84057). AADR v66 1240K genotypes were tried instead, but only 120 of the 2,595 diagnostic sites are on the 1240K panel (21 transversions; Block D has 2, chr13 has 6), and AADR pseudo-haploid codes at those sites agreed with the read-level data for Ballito Bay A and Mota only ~60-70% of the time, so they were not trusted.",
+  "Shum Laka I10871 (~7,900 BP), I10873 and I10874 (~3,100 BP), Kisese II I8821 (~7,100 BP, Tanzania)": "Indexed BAMs located and indexes downloaded, but slices not fetched: the remaining download budget was used up (see downloads).",
+  "South African (Eland Cave, Newcastle, Faraoskop, St Helena Bay) and Moroccan shotgun genomes (Ifri Ouberrid, Skhirat)": "Indexes downloaded early on, but not sliced, per instruction to stop after the core skeletons and because of the download budget."
+ },
+ "downloads_MB": {
+  "logged_range_and_file_downloads": 304.99,
+  "pysam_cached_indexes_not_in_log": 25.95,
+  "aborted_proxy_whole_file_transfer_estimate": 157.2,
+  "total_estimate": 488.14,
+  "cap": 500,
+  "note": "Logged total includes ~54 MB of indexes for optional samples never sliced, ~39 MB re-fetching Ballito Bay slices before switching to the cached counts, and ~79 MB for the AADR 1240K .snp/.ind files used for the Taforalt attempt."
+ },
+ "sources": [
+  "Schlebusch et al. 2017 Science 358:652, doi:10.1126/science.aao6266; ENA PRJEB22660 (Ballito Bay A, ERR2126376)",
+  "Llorente et al. 2015 Science 350:820, doi:10.1126/science.aad2879 (Mota); Lipson et al. 2022 Nature 603:290, doi:10.1038/s41586-022-04430-9; ENA PRJEB49291 (Mota I5950 WGS ERR7720082; Shum Laka ERR7720085-88; Kisese II ERR7720083)",
+  "Lipson et al. 2020 Nature 577:665, doi:10.1038/s41586-020-1929-1 (Shum Laka)",
+  "van de Loosdrecht et al. 2018 Science 360:548, doi:10.1126/science.aar8380 (Taforalt; SRA PRJNA422662)",
+  "Allen Ancient DNA Resource v66.p1, Harvard Dataverse doi:10.7910/DVN/FFIDCW (Mallick et al. 2024 Sci Data 11:182)",
+  "Diagnostic sites and Ballito Bay baseline: /workspace/ghost-dna/catalog/denisovan_origin/ (denisovan_origin_step3_step4.tsv)"
+ ],
+ "limits": [
+  "One person carries at most two copies, and the deep copy is only ~10% of modern African copies at these stretches, so 'absent' in one skeleton is weak evidence that the stretch was missing from that population.",
+  "Shum Laka I10872 is 1240k capture: median 17 of the diagnostic sites covered per stretch, and 18 stretches had <5 damage-safe sites.",
+  "Capture data can be affected by reference bias; damage-safe transversion sites are the primary call."
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "genome_background_windows": 243695,
+ "genome_decode_median": 0.331,
+ "genome_decode_mean": 1.002,
+ "all clean archaic-closer >=1.8 Ma": {
+  "name": "all clean archaic-closer >=1.8 Ma",
+  "n": 71,
+  "decode_median": 0.283,
+  "decode_median_genome_percentile": 0.474,
+  "decode_n_below_genome_median": 37,
+  "hapmap_ucsc_median": 1.077,
+  "spearman_decode_vs_hapmap": 0.164
+ },
+ "deepest archaic-closer >=4 Ma": {
+  "name": "deepest archaic-closer >=4 Ma",
+  "n": 16,
+  "decode_median": 0.191,
+  "decode_median_genome_percentile": 0.417,
+  "decode_n_below_genome_median": 10,
+  "hapmap_ucsc_median": 0.678,
+  "spearman_decode_vs_hapmap": -0.155
+ },
+ "verified Denisovan-only": {
+  "name": "verified Denisovan-only",
+  "n": 28,
+  "decode_median": 0.203,
+  "decode_median_genome_percentile": 0.424,
+  "decode_n_below_genome_median": 15,
+  "hapmap_ucsc_median": 1.075,
+  "spearman_decode_vs_hapmap": 0.344
+ },
+ "verified deep neither/ghost + MUC7": {
+  "name": "verified deep neither/ghost + MUC7",
+  "n": 7,
+  "decode_median": 0.0,
+  "decode_median_genome_percentile": 0.0,
+  "decode_n_below_genome_median": 7,
+  "hapmap_ucsc_median": 0.636,
+  "spearman_decode_vs_hapmap": -0.334
+ },
+ "deep4_per_locus": [
+  {
+   "id": "34kb_afr10_ge50_chr4_77284000",
+   "verdict": "Verified-Both-archaic",
+   "age": 11.24,
+   "decode": 0.0,
+   "decode_pct": 0.0,
+   "hapmap_ucsc": 0.577
+  },
+  {
+   "id": "34kb_afr10_ge50_chr4_53350000",
+   "verdict": "Verified-Both-archaic",
+   "age": 6.96,
+   "decode": 0.141,
+   "decode_pct": 0.384,
+   "hapmap_ucsc": 0.319
+  },
+  {
+   "id": "34kb_afr10_ge50_chr1_24928000",
+   "verdict": "Neanderthal-closer-ancestral/mixed",
+   "age": 6.14,
+   "decode": 0.743,
+   "decode_pct": 0.656,
+   "hapmap_ucsc": 0.887
+  },
+  {
+   "id": "34kb_afr10_ge50_chr1_248140000",
+   "verdict": "Denisovan-closer-ancestral/mixed",
+   "age": 6.13,
+   "decode": NaN,
+   "decode_pct": 0.0,
+   "hapmap_ucsc": 1.096
+  },
+  {
+   "id": "34kb_afr10_ge50_chr3_14108000",
+   "verdict": "Neanderthal-closer-ancestral/mixed",
+   "age": 5.86,
+   "decode": 0.099,
+   "decode_pct": 0.358,
+   "hapmap_ucsc": 1.695
+  },
+  {
+   "id": "34kb_afr08_ge65_chr7_88156000",
+   "verdict": "Verified-Denisovan-derived",
+   "age": 5.48,
+   "decode": 0.673,
+   "decode_pct": 0.635,
+   "hapmap_ucsc": 0.562
+  },
+  {
+   "id": "34kb_afr08_ge65_chr1_197776000",
+   "verdict": "Verified-Denisovan-derived",
+   "age": 5.25,
+   "decode": 0.0,
+   "decode_pct": 0.0,
+   "hapmap_ucsc": 0.541
+  },
+  {
+   "id": "34kb_afr10_ge50_chr10_83134000",
+   "verdict": "Denisovan-closer-ancestral/mixed",
+   "age": 5.17,
+   "decode": 0.057,
+   "decode_pct": 0.331,
+   "hapmap_ucsc": 1.212
+  },
+  {
+   "id": "34kb_afr10_ge50_chr4_185636000",
+   "verdict": "Neanderthal-closer-ancestral/mixed",
+   "age": 5.08,
+   "decode": 0.817,
+   "decode_pct": 0.675,
+   "hapmap_ucsc": 3.394
+  },
+  {
+   "id": "34kb_afr10_ge50_chr5_85130000",
+   "verdict": "Verified-Both-archaic",
+   "age": 4.85,
+   "decode": 0.317,
+   "decode_pct": 0.493,
+   "hapmap_ucsc": 0.348
+  },
+  {
+   "id": "34kb_afr10_ge50_chr10_57462000",
+   "verdict": "Verified-Denisovan-derived",
+   "age": 4.71,
+   "decode": 0.0,
+   "decode_pct": 0.0,
+   "hapmap_ucsc": 0.886
+  },
+  {
+   "id": "34kb_afr10_ge50_chr10_66426000",
+   "verdict": "Verified-Denisovan-derived",
+   "age": 4.52,
+   "decode": 0.0,
+   "decode_pct": 0.0,
+   "hapmap_ucsc": 0.678
+  },
+  {
+   "id": "34kb_afr08_ge65_chr17_45270000",
+   "verdict": "Verified-Both-archaic",
+   "age": 4.51,
+   "decode": 1.852,
+   "decode_pct": 0.832,
+   "hapmap_ucsc": 0.382
+  },
+  {
+   "id": "34kb_afr10_ge50_chr4_77318000",
+   "verdict": "Verified-Both-archaic",
+   "age": 4.43,
+   "decode": 0.449,
+   "decode_pct": 0.553,
+   "hapmap_ucsc": 0.577
+  },
+  {
+   "id": "34kb_afr08_ge65_chr7_50494000",
+   "verdict": "Verified-Denisovan-derived",
+   "age": 4.32,
+   "decode": 0.0,
+   "decode_pct": 0.0,
+   "hapmap_ucsc": 1.227
+  },
+  {
+   "id": "34kb_afr10_ge50_chr5_29626000",
+   "verdict": "Verified-Denisovan-derived",
+   "age": 4.19,
+   "decode": 0.241,
+   "decode_pct": 0.449,
+   "hapmap_ucsc": 1.211
+  },
+  {
+   "id": "34kb_afr10_ge50_chr14_41646000",
+   "verdict": "Verified-Denisovan-derived",
+   "age": 4.02,
+   "decode": 0.535,
+   "decode_pct": 0.588,
+   "hapmap_ucsc": 0.254
+  }
+ ]
+}

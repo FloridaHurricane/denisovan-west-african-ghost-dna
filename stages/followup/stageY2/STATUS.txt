@@ -1,0 +1,1 @@
+Stage Y2 DONE Thu Dec 17 16:09:53 EST 2026. 96,294,159 bytes streamed. scratch deleted. Results in results/, README at ../README_stageY2_13loci_baseline.md. Untested hypothesis.

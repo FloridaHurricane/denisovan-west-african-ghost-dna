@@ -1,0 +1,2721 @@
+{
+ "status": "UNTESTED HYPOTHESIS",
+ "n_mystery_catalog": 134,
+ "n_denisovan_looking": 34,
+ "n_mystery_overlap_clusters": 128,
+ "overlapping_catalog_entries": {
+  "20": [
+   "34kb_afr10_ge50_chr3_145584000",
+   "34kb_afr10_ge50_chr3_145548000"
+  ],
+  "88": [
+   "34kb_afr10_ge50_chr12_34438000",
+   "34kb_afr10_ge50_chr12_34480000",
+   "34kb_afr10_ge50_chr12_34526000"
+  ],
+  "105": [
+   "34kb_afr10_ge50_chr14_88926000",
+   "34kb_afr10_ge50_chr14_88854000",
+   "34kb_afr10_ge50_chr14_88890000"
+  ],
+  "121": [
+   "34kb_afr10_ge50_chr19_50524000",
+   "34kb_afr10_ge50_chr19_50490000"
+  ]
+ },
+ "distributions": {
+  "length_kb": {
+   "mystery_134": {
+    "n": 134,
+    "min": 10.635,
+    "q25": 40.598,
+    "median": 60.28,
+    "q75": 82.5345,
+    "max": 331.956
+   },
+   "mystery_overlap_merged": {
+    "n": 128,
+    "min": 10.635,
+    "q25": 40.2308,
+    "median": 56.767,
+    "q75": 78.0938,
+    "max": 331.956
+   },
+   "denisovan_looking_34": {
+    "n": 34,
+    "min": 16.694,
+    "q25": 39.365,
+    "median": 59.7535,
+    "q75": 79.773,
+    "max": 139.311
+   }
+  },
+  "pyrhoYRI_cM": {
+   "mystery_134": {
+    "n": 134,
+    "min": 0.0022,
+    "q25": 0.0152,
+    "median": 0.025,
+    "q75": 0.0466,
+    "max": 0.1388
+   },
+   "mystery_overlap_merged": {
+    "n": 128,
+    "min": 0.0022,
+    "q25": 0.0151,
+    "median": 0.0254,
+    "q75": 0.0485,
+    "max": 0.1388
+   },
+   "denisovan_looking_34": {
+    "n": 34,
+    "min": 0.0026,
+    "q25": 0.0135,
+    "median": 0.0228,
+    "q75": 0.0687,
+    "max": 0.1262
+   }
+  },
+  "decode2019_cM": {
+   "mystery_134": {
+    "n": 133,
+    "min": 0.0,
+    "q25": 0.0091,
+    "median": 0.0209,
+    "q75": 0.0491,
+    "max": 0.2842
+   },
+   "mystery_overlap_merged": {
+    "n": 127,
+    "min": 0.0,
+    "q25": 0.0095,
+    "median": 0.0218,
+    "q75": 0.0501,
+    "max": 0.2842
+   },
+   "denisovan_looking_34": {
+    "n": 32,
+    "min": 0.0001,
+    "q25": 0.0097,
+    "median": 0.0253,
+    "q75": 0.0825,
+    "max": 0.2824
+   }
+  },
+  "length_age_years_pyrho": {
+   "mystery_134": {
+    "n": 134,
+    "min": 20894.0,
+    "q25": 62301.5,
+    "median": 115995.0,
+    "q75": 190239.75,
+    "max": 1307094.0
+   },
+   "mystery_overlap_merged": {
+    "n": 128,
+    "min": 20894.0,
+    "q25": 59825.25,
+    "median": 114368.5,
+    "q75": 192153.75,
+    "max": 1307094.0
+   },
+   "denisovan_looking_34": {
+    "n": 34,
+    "min": 22986.0,
+    "q25": 42966.5,
+    "median": 127068.0,
+    "q75": 215100.0,
+    "max": 1101528.0
+   }
+  },
+  "length_age_years_decode": {
+   "mystery_134": {
+    "n": 133,
+    "min": 10204.0,
+    "q25": 59059.0,
+    "median": 138508.0,
+    "q75": 319303.0,
+    "max": 214810369.0
+   },
+   "mystery_overlap_merged": {
+    "n": 127,
+    "min": 10204.0,
+    "q25": 57894.5,
+    "median": 132906.0,
+    "q75": 307309.0,
+    "max": 214810369.0
+   },
+   "denisovan_looking_34": {
+    "n": 32,
+    "min": 10271.0,
+    "q25": 36100.0,
+    "median": 114817.0,
+    "q75": 311698.5,
+    "max": 28447970.0
+   }
+  },
+  "midpoint_length_kb": {
+   "mystery_134": {
+    "n": 134,
+    "min": 10.716,
+    "q25": 40.6243,
+    "median": 60.3285,
+    "q75": 82.569,
+    "max": 332.009
+   },
+   "mystery_overlap_merged": {
+    "n": 128,
+    "min": 10.716,
+    "q25": 40.3128,
+    "median": 56.789,
+    "q75": 78.1072,
+    "max": 332.009
+   },
+   "denisovan_looking_34": {
+    "n": 34,
+    "min": 16.72,
+    "q25": 39.42,
+    "median": 59.847,
+    "q75": 79.7942,
+    "max": 139.332
+   }
+  },
+  "midpoint_length_age_years_pyrho": {
+   "mystery_134": {
+    "n": 134,
+    "min": 20885.0,
+    "q25": 62289.0,
+    "median": 115953.0,
+    "q75": 190149.0,
+    "max": 1299634.0
+   },
+   "mystery_overlap_merged": {
+    "n": 128,
+    "min": 20885.0,
+    "q25": 59462.25,
+    "median": 114297.0,
+    "q75": 192083.5,
+    "max": 1299634.0
+   },
+   "denisovan_looking_34": {
+    "n": 34,
+    "min": 22983.0,
+    "q25": 42949.75,
+    "median": 126863.0,
+    "q75": 215016.5,
+    "max": 1101189.0
+   }
+  }
+ },
+ "comparisons_all_134": {
+  "length_kb": {
+   "n_mystery": 134,
+   "n_denisovan_looking": 34,
+   "median_mystery": 60.28,
+   "median_denisovan_looking": 59.7535,
+   "mannwhitney_U": 2327.0,
+   "mannwhitney_p": 0.8482,
+   "ks_D": 0.1062,
+   "ks_p": 0.8829,
+   "rank_biserial_mystery_vs_den": 0.022
+  },
+  "pyrhoYRI_cM": {
+   "n_mystery": 134,
+   "n_denisovan_looking": 34,
+   "median_mystery": 0.025,
+   "median_denisovan_looking": 0.0228,
+   "mannwhitney_U": 2241.0,
+   "mannwhitney_p": 0.8854,
+   "ks_D": 0.1383,
+   "ks_p": 0.6174,
+   "rank_biserial_mystery_vs_den": -0.016
+  },
+  "decode2019_cM": {
+   "n_mystery": 133,
+   "n_denisovan_looking": 32,
+   "median_mystery": 0.0209,
+   "median_denisovan_looking": 0.0253,
+   "mannwhitney_U": 1902.5,
+   "mannwhitney_p": 0.3538,
+   "ks_D": 0.1586,
+   "ks_p": 0.4783,
+   "rank_biserial_mystery_vs_den": -0.106
+  },
+  "length_age_years_pyrho": {
+   "n_mystery": 134,
+   "n_denisovan_looking": 34,
+   "median_mystery": 115995.0,
+   "median_denisovan_looking": 127068.0,
+   "mannwhitney_U": 2315.0,
+   "mannwhitney_p": 0.8854,
+   "ks_D": 0.1383,
+   "ks_p": 0.6174,
+   "rank_biserial_mystery_vs_den": 0.016
+  },
+  "length_age_years_decode": {
+   "n_mystery": 133,
+   "n_denisovan_looking": 32,
+   "median_mystery": 138508.0,
+   "median_denisovan_looking": 114817.0,
+   "mannwhitney_U": 2353.0,
+   "mannwhitney_p": 0.3548,
+   "ks_D": 0.1586,
+   "ks_p": 0.4783,
+   "rank_biserial_mystery_vs_den": 0.106
+  },
+  "midpoint_length_kb": {
+   "n_mystery": 134,
+   "n_denisovan_looking": 34,
+   "median_mystery": 60.3285,
+   "median_denisovan_looking": 59.847,
+   "mannwhitney_U": 2328.0,
+   "mannwhitney_p": 0.8451,
+   "ks_D": 0.1062,
+   "ks_p": 0.8829,
+   "rank_biserial_mystery_vs_den": 0.022
+  },
+  "midpoint_length_age_years_pyrho": {
+   "n_mystery": 134,
+   "n_denisovan_looking": 34,
+   "median_mystery": 115953.0,
+   "median_denisovan_looking": 126863.0,
+   "mannwhitney_U": 2318.0,
+   "mannwhitney_p": 0.8761,
+   "ks_D": 0.1383,
+   "ks_p": 0.6174,
+   "rank_biserial_mystery_vs_den": 0.018
+  }
+ },
+ "comparisons_overlap_merged": {
+  "length_kb": {
+   "n_mystery": 128,
+   "n_denisovan_looking": 34,
+   "median_mystery": 56.767,
+   "median_denisovan_looking": 59.7535,
+   "mannwhitney_U": 2137.0,
+   "mannwhitney_p": 0.8742,
+   "ks_D": 0.114,
+   "ks_p": 0.8312,
+   "rank_biserial_mystery_vs_den": -0.018
+  },
+  "pyrhoYRI_cM": {
+   "n_mystery": 128,
+   "n_denisovan_looking": 34,
+   "median_mystery": 0.0254,
+   "median_denisovan_looking": 0.0228,
+   "mannwhitney_U": 2156.0,
+   "mannwhitney_p": 0.9361,
+   "ks_D": 0.1337,
+   "ks_p": 0.6669,
+   "rank_biserial_mystery_vs_den": -0.009
+  },
+  "decode2019_cM": {
+   "n_mystery": 127,
+   "n_denisovan_looking": 32,
+   "median_mystery": 0.0218,
+   "median_denisovan_looking": 0.0253,
+   "mannwhitney_U": 1855.5,
+   "mannwhitney_p": 0.4496,
+   "ks_D": 0.156,
+   "ks_p": 0.4986,
+   "rank_biserial_mystery_vs_den": -0.087
+  },
+  "length_age_years_pyrho": {
+   "n_mystery": 128,
+   "n_denisovan_looking": 34,
+   "median_mystery": 114368.5,
+   "median_denisovan_looking": 127068.0,
+   "mannwhitney_U": 2196.0,
+   "mannwhitney_p": 0.9361,
+   "ks_D": 0.1337,
+   "ks_p": 0.6669,
+   "rank_biserial_mystery_vs_den": 0.009
+  },
+  "length_age_years_decode": {
+   "n_mystery": 127,
+   "n_denisovan_looking": 32,
+   "median_mystery": 132906.0,
+   "median_denisovan_looking": 114817.0,
+   "mannwhitney_U": 2208.0,
+   "mannwhitney_p": 0.4509,
+   "ks_D": 0.156,
+   "ks_p": 0.4986,
+   "rank_biserial_mystery_vs_den": 0.087
+  },
+  "midpoint_length_kb": {
+   "n_mystery": 128,
+   "n_denisovan_looking": 34,
+   "median_mystery": 56.789,
+   "median_denisovan_looking": 59.847,
+   "mannwhitney_U": 2138.0,
+   "mannwhitney_p": 0.8774,
+   "ks_D": 0.114,
+   "ks_p": 0.8312,
+   "rank_biserial_mystery_vs_den": -0.017
+  },
+  "midpoint_length_age_years_pyrho": {
+   "n_mystery": 128,
+   "n_denisovan_looking": 34,
+   "median_mystery": 114297.0,
+   "median_denisovan_looking": 126863.0,
+   "mannwhitney_U": 2198.0,
+   "mannwhitney_p": 0.9295,
+   "ks_D": 0.1337,
+   "ks_p": 0.6669,
+   "rank_biserial_mystery_vs_den": 0.01
+  }
+ },
+ "modality": {
+  "length_kb": {
+   "mystery_134": {
+    "n": 134,
+    "gmm1": {
+     "loglik": -126.161,
+     "bic": 262.12,
+     "aic": 256.32,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      4.061
+     ],
+     "means_natural": [
+      58.0323
+     ],
+     "sds": [
+      0.62
+     ]
+    },
+    "gmm2": {
+     "loglik": -123.115,
+     "bic": 270.72,
+     "aic": 256.23,
+     "weights": [
+      0.568,
+      0.432
+     ],
+     "means_log": [
+      4.035,
+      4.096
+     ],
+     "means_natural": [
+      56.5429,
+      60.0994
+     ],
+     "sds": [
+      0.766,
+      0.344
+     ]
+    },
+    "delta_bic_1_minus_2": -8.6,
+    "shapiro_log_p": 0.1898,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "mystery_overlap_merged": {
+    "n": 128,
+    "gmm1": {
+     "loglik": -113.256,
+     "bic": 236.22,
+     "aic": 230.51,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      4.015
+     ],
+     "means_natural": [
+      55.4233
+     ],
+     "sds": [
+      0.586
+     ]
+    },
+    "gmm2": {
+     "loglik": -110.251,
+     "bic": 244.76,
+     "aic": 230.5,
+     "weights": [
+      0.495,
+      0.505
+     ],
+     "means_log": [
+      3.922,
+      4.107
+     ],
+     "means_natural": [
+      50.5013,
+      60.7642
+     ],
+     "sds": [
+      0.737,
+      0.361
+     ]
+    },
+    "delta_bic_1_minus_2": -8.54,
+    "shapiro_log_p": 0.1914,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "denisovan_looking_34": {
+    "n": 34,
+    "gmm1": {
+     "loglik": -25.898,
+     "bic": 58.85,
+     "aic": 55.8,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      4.018
+     ],
+     "means_natural": [
+      55.5898
+     ],
+     "sds": [
+      0.518
+     ]
+    },
+    "gmm2": {
+     "loglik": -24.065,
+     "bic": 65.76,
+     "aic": 58.13,
+     "weights": [
+      0.225,
+      0.775
+     ],
+     "means_log": [
+      3.294,
+      4.228
+     ],
+     "means_natural": [
+      26.9505,
+      68.5799
+     ],
+     "sds": [
+      0.333,
+      0.343
+     ]
+    },
+    "delta_bic_1_minus_2": -6.91,
+    "shapiro_log_p": 0.2946,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "pooled_mystery_plus_denisovan_looking": {
+    "n": 168,
+    "gmm1": {
+     "loglik": -152.945,
+     "bic": 316.14,
+     "aic": 309.89,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      4.053
+     ],
+     "means_natural": [
+      57.5699
+     ],
+     "sds": [
+      0.601
+     ]
+    },
+    "gmm2": {
+     "loglik": -149.378,
+     "bic": 324.38,
+     "aic": 308.76,
+     "weights": [
+      0.607,
+      0.393
+     ],
+     "means_log": [
+      3.998,
+      4.137
+     ],
+     "means_natural": [
+      54.4891,
+      62.6147
+     ],
+     "sds": [
+      0.721,
+      0.325
+     ]
+    },
+    "delta_bic_1_minus_2": -8.24,
+    "shapiro_log_p": 0.1291,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   }
+  },
+  "pyrhoYRI_cM": {
+   "mystery_134": {
+    "n": 134,
+    "gmm1": {
+     "loglik": -168.137,
+     "bic": 346.07,
+     "aic": 340.27,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      -3.689
+     ],
+     "means_natural": [
+      0.025
+     ],
+     "sds": [
+      0.849
+     ]
+    },
+    "gmm2": {
+     "loglik": -165.518,
+     "bic": 355.53,
+     "aic": 341.04,
+     "weights": [
+      0.878,
+      0.122
+     ],
+     "means_log": [
+      -3.853,
+      -2.516
+     ],
+     "means_natural": [
+      0.0212,
+      0.0808
+     ],
+     "sds": [
+      0.77,
+      0.263
+     ]
+    },
+    "delta_bic_1_minus_2": -9.46,
+    "shapiro_log_p": 0.2748,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "mystery_overlap_merged": {
+    "n": 128,
+    "gmm1": {
+     "loglik": -162.902,
+     "bic": 335.51,
+     "aic": 329.8,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      -3.678
+     ],
+     "means_natural": [
+      0.0253
+     ],
+     "sds": [
+      0.864
+     ]
+    },
+    "gmm2": {
+     "loglik": -160.156,
+     "bic": 344.57,
+     "aic": 330.31,
+     "weights": [
+      0.866,
+      0.134
+     ],
+     "means_log": [
+      -3.855,
+      -2.534
+     ],
+     "means_natural": [
+      0.0212,
+      0.0793
+     ],
+     "sds": [
+      0.785,
+      0.271
+     ]
+    },
+    "delta_bic_1_minus_2": -9.06,
+    "shapiro_log_p": 0.2328,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "denisovan_looking_34": {
+    "n": 34,
+    "gmm1": {
+     "loglik": -48.136,
+     "bic": 103.33,
+     "aic": 100.27,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      -3.674
+     ],
+     "means_natural": [
+      0.0254
+     ],
+     "sds": [
+      0.997
+     ]
+    },
+    "gmm2": {
+     "loglik": -43.216,
+     "bic": 104.06,
+     "aic": 96.43,
+     "weights": [
+      0.769,
+      0.231
+     ],
+     "means_log": [
+      -4.058,
+      -2.399
+     ],
+     "means_natural": [
+      0.0173,
+      0.0908
+     ],
+     "sds": [
+      0.806,
+      0.162
+     ]
+    },
+    "delta_bic_1_minus_2": -0.73,
+    "shapiro_log_p": 0.3399,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "pooled_mystery_plus_denisovan_looking": {
+    "n": 168,
+    "gmm1": {
+     "loglik": -217.026,
+     "bic": 444.3,
+     "aic": 438.05,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      -3.686
+     ],
+     "means_natural": [
+      0.0251
+     ],
+     "sds": [
+      0.881
+     ]
+    },
+    "gmm2": {
+     "loglik": -211.261,
+     "bic": 448.14,
+     "aic": 432.52,
+     "weights": [
+      0.861,
+      0.139
+     ],
+     "means_log": [
+      -3.883,
+      -2.463
+     ],
+     "means_natural": [
+      0.0206,
+      0.0852
+     ],
+     "sds": [
+      0.783,
+      0.227
+     ]
+    },
+    "delta_bic_1_minus_2": -3.84,
+    "shapiro_log_p": 0.0586,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   }
+  },
+  "decode2019_cM": {
+   "mystery_134": {
+    "n": 133,
+    "gmm1": {
+     "loglik": -246.469,
+     "bic": 502.72,
+     "aic": 496.94,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      -3.964
+     ],
+     "means_natural": [
+      0.019
+     ],
+     "sds": [
+      1.544
+     ]
+    },
+    "gmm2": {
+     "loglik": -231.804,
+     "bic": 488.06,
+     "aic": 473.61,
+     "weights": [
+      0.037,
+      0.963
+     ],
+     "means_log": [
+      -8.313,
+      -3.796
+     ],
+     "means_natural": [
+      0.0002,
+      0.0225
+     ],
+     "sds": [
+      2.446,
+      1.219
+     ]
+    },
+    "delta_bic_1_minus_2": 14.66,
+    "shapiro_log_p": 0.0,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "mystery_overlap_merged": {
+    "n": 127,
+    "gmm1": {
+     "loglik": -237.181,
+     "bic": 484.05,
+     "aic": 478.36,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      -3.931
+     ],
+     "means_natural": [
+      0.0196
+     ],
+     "sds": [
+      1.566
+     ]
+    },
+    "gmm2": {
+     "loglik": -222.513,
+     "bic": 469.25,
+     "aic": 455.03,
+     "weights": [
+      0.048,
+      0.952
+     ],
+     "means_log": [
+      -7.759,
+      -3.736
+     ],
+     "means_natural": [
+      0.0004,
+      0.0238
+     ],
+     "sds": [
+      2.563,
+      1.208
+     ]
+    },
+    "delta_bic_1_minus_2": 14.8,
+    "shapiro_log_p": 0.0,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "denisovan_looking_34": {
+    "n": 32,
+    "gmm1": {
+     "loglik": -64.145,
+     "bic": 135.22,
+     "aic": 132.29,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      -3.765
+     ],
+     "means_natural": [
+      0.0232
+     ],
+     "sds": [
+      1.796
+     ]
+    },
+    "gmm2": {
+     "loglik": -60.051,
+     "bic": 137.43,
+     "aic": 130.1,
+     "weights": [
+      0.062,
+      0.938
+     ],
+     "means_log": [
+      -8.636,
+      -3.445
+     ],
+     "means_natural": [
+      0.0002,
+      0.0319
+     ],
+     "sds": [
+      0.582,
+      1.324
+     ]
+    },
+    "delta_bic_1_minus_2": -2.21,
+    "shapiro_log_p": 0.0169,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "pooled_mystery_plus_denisovan_looking": {
+    "n": 165,
+    "gmm1": {
+     "loglik": -311.444,
+     "bic": 633.1,
+     "aic": 626.89,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      -3.926
+     ],
+     "means_natural": [
+      0.0197
+     ],
+     "sds": [
+      1.598
+     ]
+    },
+    "gmm2": {
+     "loglik": -294.619,
+     "bic": 614.77,
+     "aic": 599.24,
+     "weights": [
+      0.05,
+      0.95
+     ],
+     "means_log": [
+      -7.961,
+      -3.712
+     ],
+     "means_natural": [
+      0.0003,
+      0.0244
+     ],
+     "sds": [
+      2.202,
+      1.234
+     ]
+    },
+    "delta_bic_1_minus_2": 18.33,
+    "shapiro_log_p": 0.0,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   }
+  },
+  "length_age_years_pyrho": {
+   "mystery_134": {
+    "n": 134,
+    "gmm1": {
+     "loglik": -168.138,
+     "bic": 346.07,
+     "aic": 340.28,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      11.662
+     ],
+     "means_natural": [
+      116075.9503
+     ],
+     "sds": [
+      0.849
+     ]
+    },
+    "gmm2": {
+     "loglik": -165.519,
+     "bic": 355.53,
+     "aic": 341.04,
+     "weights": [
+      0.122,
+      0.878
+     ],
+     "means_log": [
+      10.489,
+      11.825
+     ],
+     "means_natural": [
+      35918.2212,
+      136625.6523
+     ],
+     "sds": [
+      0.262,
+      0.77
+     ]
+    },
+    "delta_bic_1_minus_2": -9.46,
+    "shapiro_log_p": 0.2742,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "mystery_overlap_merged": {
+    "n": 128,
+    "gmm1": {
+     "loglik": -162.902,
+     "bic": 335.51,
+     "aic": 329.8,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      11.651
+     ],
+     "means_natural": [
+      114806.1118
+     ],
+     "sds": [
+      0.864
+     ]
+    },
+    "gmm2": {
+     "loglik": -160.158,
+     "bic": 344.58,
+     "aic": 330.32,
+     "weights": [
+      0.134,
+      0.866
+     ],
+     "means_log": [
+      10.506,
+      11.828
+     ],
+     "means_natural": [
+      36534.0507,
+      137036.1447
+     ],
+     "sds": [
+      0.271,
+      0.785
+     ]
+    },
+    "delta_bic_1_minus_2": -9.07,
+    "shapiro_log_p": 0.2323,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "denisovan_looking_34": {
+    "n": 34,
+    "gmm1": {
+     "loglik": -48.134,
+     "bic": 103.32,
+     "aic": 100.27,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      11.647
+     ],
+     "means_natural": [
+      114347.8046
+     ],
+     "sds": [
+      0.997
+     ]
+    },
+    "gmm2": {
+     "loglik": -43.213,
+     "bic": 104.06,
+     "aic": 96.43,
+     "weights": [
+      0.231,
+      0.769
+     ],
+     "means_log": [
+      10.372,
+      12.03
+     ],
+     "means_natural": [
+      31952.3177,
+      167711.4127
+     ],
+     "sds": [
+      0.162,
+      0.805
+     ]
+    },
+    "delta_bic_1_minus_2": -0.74,
+    "shapiro_log_p": 0.3398,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "pooled_mystery_plus_denisovan_looking": {
+    "n": 168,
+    "gmm1": {
+     "loglik": -217.023,
+     "bic": 444.29,
+     "aic": 438.05,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      11.659
+     ],
+     "means_natural": [
+      115728.2443
+     ],
+     "sds": [
+      0.881
+     ]
+    },
+    "gmm2": {
+     "loglik": -211.258,
+     "bic": 448.14,
+     "aic": 432.52,
+     "weights": [
+      0.139,
+      0.861
+     ],
+     "means_log": [
+      10.436,
+      11.856
+     ],
+     "means_natural": [
+      34064.1231,
+      140927.3798
+     ],
+     "sds": [
+      0.227,
+      0.783
+     ]
+    },
+    "delta_bic_1_minus_2": -3.85,
+    "shapiro_log_p": 0.0586,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   }
+  },
+  "length_age_years_decode": {
+   "mystery_134": {
+    "n": 133,
+    "gmm1": {
+     "loglik": -245.509,
+     "bic": 500.8,
+     "aic": 495.02,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      11.934
+     ],
+     "means_natural": [
+      152359.7836
+     ],
+     "sds": [
+      1.533
+     ]
+    },
+    "gmm2": {
+     "loglik": -231.632,
+     "bic": 487.72,
+     "aic": 473.26,
+     "weights": [
+      0.962,
+      0.038
+     ],
+     "means_log": [
+      11.767,
+      16.232
+     ],
+     "means_natural": [
+      128926.7896,
+      11206449.29
+     ],
+     "sds": [
+      1.217,
+      2.331
+     ]
+    },
+    "delta_bic_1_minus_2": 13.08,
+    "shapiro_log_p": 0.0,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "mystery_overlap_merged": {
+    "n": 127,
+    "gmm1": {
+     "loglik": -236.244,
+     "bic": 482.18,
+     "aic": 476.49,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      11.901
+     ],
+     "means_natural": [
+      147413.9655
+     ],
+     "sds": [
+      1.555
+     ]
+    },
+    "gmm2": {
+     "loglik": -222.331,
+     "bic": 468.88,
+     "aic": 454.66,
+     "weights": [
+      0.95,
+      0.05
+     ],
+     "means_log": [
+      11.704,
+      15.616
+     ],
+     "means_natural": [
+      121054.9677,
+      6052609.1409
+     ],
+     "sds": [
+      1.204,
+      2.477
+     ]
+    },
+    "delta_bic_1_minus_2": 13.3,
+    "shapiro_log_p": 0.0,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "denisovan_looking_34": {
+    "n": 32,
+    "gmm1": {
+     "loglik": -64.124,
+     "bic": 135.18,
+     "aic": 132.25,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      11.737
+     ],
+     "means_natural": [
+      125116.4272
+     ],
+     "sds": [
+      1.795
+     ]
+    },
+    "gmm2": {
+     "loglik": -60.01,
+     "bic": 137.35,
+     "aic": 130.02,
+     "weights": [
+      0.938,
+      0.062
+     ],
+     "means_log": [
+      11.417,
+      16.602
+     ],
+     "means_natural": [
+      90853.1731,
+      16223964.5445
+     ],
+     "sds": [
+      1.324,
+      0.568
+     ]
+    },
+    "delta_bic_1_minus_2": -2.17,
+    "shapiro_log_p": 0.0171,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "pooled_mystery_plus_denisovan_looking": {
+    "n": 165,
+    "gmm1": {
+     "loglik": -310.518,
+     "bic": 631.25,
+     "aic": 625.04,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      11.896
+     ],
+     "means_natural": [
+      146678.7353
+     ],
+     "sds": [
+      1.589
+     ]
+    },
+    "gmm2": {
+     "loglik": -294.385,
+     "bic": 614.3,
+     "aic": 598.77,
+     "weights": [
+      0.953,
+      0.047
+     ],
+     "means_log": [
+      11.688,
+      16.125
+     ],
+     "means_natural": [
+      119133.5009,
+      10069282.3901
+     ],
+     "sds": [
+      1.236,
+      2.011
+     ]
+    },
+    "delta_bic_1_minus_2": 16.95,
+    "shapiro_log_p": 0.0,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   }
+  },
+  "midpoint_length_kb": {
+   "mystery_134": {
+    "n": 134,
+    "gmm1": {
+     "loglik": -126.056,
+     "bic": 261.91,
+     "aic": 256.11,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      4.062
+     ],
+     "means_natural": [
+      58.0904
+     ],
+     "sds": [
+      0.62
+     ]
+    },
+    "gmm2": {
+     "loglik": -123.016,
+     "bic": 270.52,
+     "aic": 256.03,
+     "weights": [
+      0.568,
+      0.432
+     ],
+     "means_log": [
+      4.036,
+      4.097
+     ],
+     "means_natural": [
+      56.5995,
+      60.1595
+     ],
+     "sds": [
+      0.765,
+      0.343
+     ]
+    },
+    "delta_bic_1_minus_2": -8.61,
+    "shapiro_log_p": 0.1889,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "mystery_overlap_merged": {
+    "n": 128,
+    "gmm1": {
+     "loglik": -113.148,
+     "bic": 236.0,
+     "aic": 230.3,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      4.016
+     ],
+     "means_natural": [
+      55.4787
+     ],
+     "sds": [
+      0.586
+     ]
+    },
+    "gmm2": {
+     "loglik": -110.154,
+     "bic": 244.57,
+     "aic": 230.31,
+     "weights": [
+      0.496,
+      0.504
+     ],
+     "means_log": [
+      3.924,
+      4.107
+     ],
+     "means_natural": [
+      50.6025,
+      60.7642
+     ],
+     "sds": [
+      0.736,
+      0.361
+     ]
+    },
+    "delta_bic_1_minus_2": -8.57,
+    "shapiro_log_p": 0.1914,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "denisovan_looking_34": {
+    "n": 34,
+    "gmm1": {
+     "loglik": -25.886,
+     "bic": 58.82,
+     "aic": 55.77,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      4.018
+     ],
+     "means_natural": [
+      55.5898
+     ],
+     "sds": [
+      0.518
+     ]
+    },
+    "gmm2": {
+     "loglik": -24.048,
+     "bic": 65.73,
+     "aic": 58.1,
+     "weights": [
+      0.225,
+      0.775
+     ],
+     "means_log": [
+      3.294,
+      4.229
+     ],
+     "means_natural": [
+      26.9505,
+      68.6485
+     ],
+     "sds": [
+      0.332,
+      0.343
+     ]
+    },
+    "delta_bic_1_minus_2": -6.91,
+    "shapiro_log_p": 0.2936,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "pooled_mystery_plus_denisovan_looking": {
+    "n": 168,
+    "gmm1": {
+     "loglik": -152.825,
+     "bic": 315.9,
+     "aic": 309.65,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      4.053
+     ],
+     "means_natural": [
+      57.5699
+     ],
+     "sds": [
+      0.601
+     ]
+    },
+    "gmm2": {
+     "loglik": -149.264,
+     "bic": 324.15,
+     "aic": 308.53,
+     "weights": [
+      0.607,
+      0.393
+     ],
+     "means_log": [
+      3.999,
+      4.137
+     ],
+     "means_natural": [
+      54.5436,
+      62.6147
+     ],
+     "sds": [
+      0.72,
+      0.324
+     ]
+    },
+    "delta_bic_1_minus_2": -8.25,
+    "shapiro_log_p": 0.1285,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   }
+  },
+  "midpoint_length_age_years_pyrho": {
+   "mystery_134": {
+    "n": 134,
+    "gmm1": {
+     "loglik": -167.99,
+     "bic": 345.78,
+     "aic": 339.98,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      11.659
+     ],
+     "means_natural": [
+      115728.2443
+     ],
+     "sds": [
+      0.848
+     ]
+    },
+    "gmm2": {
+     "loglik": -165.377,
+     "bic": 355.24,
+     "aic": 340.75,
+     "weights": [
+      0.123,
+      0.877
+     ],
+     "means_log": [
+      10.489,
+      11.823
+     ],
+     "means_natural": [
+      35918.2212,
+      136352.6741
+     ],
+     "sds": [
+      0.263,
+      0.769
+     ]
+    },
+    "delta_bic_1_minus_2": -9.46,
+    "shapiro_log_p": 0.2742,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "mystery_overlap_merged": {
+    "n": 128,
+    "gmm1": {
+     "loglik": -162.768,
+     "bic": 335.24,
+     "aic": 329.54,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      11.648
+     ],
+     "means_natural": [
+      114462.2096
+     ],
+     "sds": [
+      0.863
+     ]
+    },
+    "gmm2": {
+     "loglik": -160.027,
+     "bic": 344.31,
+     "aic": 330.05,
+     "weights": [
+      0.135,
+      0.865
+     ],
+     "means_log": [
+      10.507,
+      11.826
+     ],
+     "means_natural": [
+      36570.603,
+      136762.3463
+     ],
+     "sds": [
+      0.272,
+      0.784
+     ]
+    },
+    "delta_bic_1_minus_2": -9.07,
+    "shapiro_log_p": 0.2327,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "denisovan_looking_34": {
+    "n": 34,
+    "gmm1": {
+     "loglik": -48.125,
+     "bic": 103.3,
+     "aic": 100.25,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      11.643
+     ],
+     "means_natural": [
+      113891.3269
+     ],
+     "sds": [
+      0.996
+     ]
+    },
+    "gmm2": {
+     "loglik": -43.238,
+     "bic": 104.11,
+     "aic": 96.48,
+     "weights": [
+      0.23,
+      0.77
+     ],
+     "means_log": [
+      10.371,
+      12.024
+     ],
+     "means_natural": [
+      31920.3814,
+      166708.157
+     ],
+     "sds": [
+      0.161,
+      0.808
+     ]
+    },
+    "delta_bic_1_minus_2": -0.81,
+    "shapiro_log_p": 0.3354,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   },
+   "pooled_mystery_plus_denisovan_looking": {
+    "n": 168,
+    "gmm1": {
+     "loglik": -216.875,
+     "bic": 444.0,
+     "aic": 437.75,
+     "weights": [
+      1.0
+     ],
+     "means_log": [
+      11.656
+     ],
+     "means_natural": [
+      115381.5798
+     ],
+     "sds": [
+      0.88
+     ]
+    },
+    "gmm2": {
+     "loglik": -211.148,
+     "bic": 447.92,
+     "aic": 432.3,
+     "weights": [
+      0.138,
+      0.862
+     ],
+     "means_log": [
+      10.435,
+      11.852
+     ],
+     "means_natural": [
+      34030.076,
+      140364.7962
+     ],
+     "sds": [
+      0.227,
+      0.782
+     ]
+    },
+    "delta_bic_1_minus_2": -3.92,
+    "shapiro_log_p": 0.0591,
+    "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+   }
+  }
+ },
+ "censored_at_window_edge": {
+  "mystery": [
+   "34kb_afr10_ge50_chr12_34438000",
+   "34kb_afr10_ge50_chr12_34480000",
+   "34kb_afr10_ge50_chr12_34526000"
+  ],
+  "denisovan_looking": []
+ },
+ "decode_map_zero_or_missing": {
+  "mystery": [
+   "34kb_afr10_ge50_chr3_21884000"
+  ],
+  "denisovan_looking": [
+   "34kb_afr10_ge50_chr11_452000",
+   "34kb_afr10_ge50_chr18_77966000"
+  ]
+ },
+ "sensitivity_excluding_censored_mystery": {
+  "length_kb": {
+   "n_mystery": 131,
+   "n_denisovan_looking": 34,
+   "median_mystery": 58.952,
+   "median_denisovan_looking": 59.7535,
+   "mannwhitney_U": 2225.0,
+   "mannwhitney_p": 0.9952,
+   "ks_D": 0.104,
+   "ks_p": 0.897,
+   "rank_biserial_mystery_vs_den": -0.001
+  },
+  "pyrhoYRI_cM": {
+   "n_mystery": 131,
+   "n_denisovan_looking": 34,
+   "median_mystery": 0.0238,
+   "median_denisovan_looking": 0.0228,
+   "mannwhitney_U": 2183.0,
+   "mannwhitney_p": 0.8609,
+   "ks_D": 0.1361,
+   "ks_p": 0.6409,
+   "rank_biserial_mystery_vs_den": -0.02
+  },
+  "length_age_years_pyrho": {
+   "n_mystery": 131,
+   "n_denisovan_looking": 34,
+   "median_mystery": 121766.0,
+   "median_denisovan_looking": 127068.0,
+   "mannwhitney_U": 2271.0,
+   "mannwhitney_p": 0.8609,
+   "ks_D": 0.1361,
+   "ks_p": 0.6409,
+   "rank_biserial_mystery_vs_den": 0.02
+  }
+ },
+ "median_ratio_mystery_over_denisovan_looking": {
+  "length_age_years_pyrho": {
+   "ratio": 0.913,
+   "bootstrap95": [
+    0.62,
+    1.713
+   ]
+  },
+  "length_age_years_decode": {
+   "ratio": 1.206,
+   "bootstrap95": [
+    0.689,
+    2.869
+   ]
+  },
+  "length_kb": {
+   "ratio": 1.009,
+   "bootstrap95": [
+    0.767,
+    1.231
+   ]
+  }
+ },
+ "depth_split_from_ordinary_africans_chimpcal_Ma": {
+  "mystery_134": {
+   "n": 134,
+   "min": 2.05,
+   "q25": 2.8925,
+   "median": 3.4,
+   "q75": 4.1175,
+   "max": 7.71
+  },
+  "mystery_overlap_merged": {
+   "n": 128,
+   "min": 2.05,
+   "q25": 2.8375,
+   "median": 3.37,
+   "q75": 4.0425,
+   "max": 7.71
+  },
+  "denisovan_looking_34": {
+   "n": 34,
+   "min": 1.91,
+   "q25": 2.52,
+   "median": 2.95,
+   "q75": 3.8275,
+   "max": 5.48
+  },
+  "comparison_all_134": {
+   "n_mystery": 134,
+   "n_denisovan_looking": 34,
+   "median_mystery": 3.4,
+   "median_denisovan_looking": 2.95,
+   "mannwhitney_U": 2805.0,
+   "mannwhitney_p": 0.0377,
+   "ks_D": 0.2669,
+   "ks_p": 0.0334,
+   "rank_biserial_mystery_vs_den": 0.231
+  },
+  "comparison_overlap_merged": {
+   "n_mystery": 128,
+   "n_denisovan_looking": 34,
+   "median_mystery": 3.37,
+   "median_denisovan_looking": 2.95,
+   "mannwhitney_U": 2627.0,
+   "mannwhitney_p": 0.0639,
+   "ks_D": 0.2505,
+   "ks_p": 0.0561,
+   "rank_biserial_mystery_vs_den": 0.207
+  },
+  "n_mystery_ge_6Ma": 7,
+  "n_mystery_ge_4Ma": 39,
+  "n_den_ge_4Ma": 7,
+  "mystery_ge_6Ma_list": [
+   [
+    "34kb_afr10_ge50_chr5_99490000",
+    "6.74",
+    "intergenic"
+   ],
+   [
+    "34kb_afr10_ge50_chr12_34526000",
+    "6.11",
+    "intergenic"
+   ],
+   [
+    "34kb_afr10_ge50_chr14_88854000",
+    "7.71",
+    "SPATA7"
+   ],
+   [
+    "34kb_afr10_ge50_chr14_88890000",
+    "6.12",
+    "PTPN21,SPATA7"
+   ],
+   [
+    "34kb_afr08_ge65_chr18_14036000",
+    "7.1",
+    "ZNF519"
+   ],
+   [
+    "34kb_afr10_ge50_chr19_50490000",
+    "6.25",
+    "SIGLEC16,VRK3,ZNF473"
+   ],
+   [
+    "20kb_afr10_ge42_chr21_24032000",
+    "6.4",
+    "intergenic"
+   ]
+  ],
+  "note": "catalog Tier-2 chimp-calibrated split age between the deep African copies and ordinary African copies (same quantity for both sets)"
+ },
+ "depth_d_blk_ord_per10kb": {
+  "mystery_134": {
+   "n": 134,
+   "min": 28.03,
+   "q25": 30.72,
+   "median": 34.645,
+   "q75": 40.805,
+   "max": 66.72
+  },
+  "denisovan_looking_34": {
+   "n": 34,
+   "min": 22.66,
+   "q25": 25.0425,
+   "median": 31.6,
+   "q75": 37.085,
+   "max": 50.42
+  },
+  "comparison": {
+   "n_mystery": 134,
+   "n_denisovan_looking": 34,
+   "median_mystery": 34.645,
+   "median_denisovan_looking": 31.6,
+   "mannwhitney_U": 3020.5,
+   "mannwhitney_p": 0.0034,
+   "ks_D": 0.3824,
+   "ks_p": 0.0005,
+   "rank_biserial_mystery_vs_den": 0.326
+  }
+ },
+ "mystery_depth_vs_length": {
+  "length_age_years_pyrho": {
+   "spearman_rho": 0.13,
+   "p": 0.1352
+  },
+  "length_kb": {
+   "spearman_rho": 0.276,
+   "p": 0.0013
+  }
+ },
+ "mystery_depth_ge4Ma_vs_lt4Ma_length_age_pyrho": {
+  "n_mystery": 39,
+  "n_denisovan_looking": 95,
+  "median_mystery": 137385.0,
+  "median_denisovan_looking": 112308.0,
+  "mannwhitney_U": 1975.0,
+  "mannwhitney_p": 0.5501,
+  "ks_D": 0.1536,
+  "ks_p": 0.4751,
+  "rank_biserial_mystery_vs_den": 0.066
+ },
+ "geography_mystery_134": {
+  "present_in_all_5_1KG_AFR_subpops_YRI_ESN_GWD_MSL_LWK": 134,
+  "n": 134,
+  "median_freq_deep_west_YRI_ESN_GWD_MSL": 0.1389,
+  "median_freq_deep_LWK_east": 0.1289,
+  "median_west_to_east_ratio": 1.08,
+  "n_west_at_least_2x_east": 13,
+  "n_east_at_least_2x_west": 1,
+  "median_freq_by_subpop": {
+   "YRI": 0.1365,
+   "ESN": 0.1385,
+   "GWD": 0.1406,
+   "MSL": 0.148,
+   "LWK": 0.1289
+  },
+  "hunter_gatherer_groups_with_deep_copy_counts": {
+   "0": 1,
+   "1": 22,
+   "2": 49,
+   "3": 62
+  },
+  "present_in_any_hunter_gatherer_group": 133,
+  "present_in_all_3_hunter_gatherer_groups": 62,
+  "present_by_hunter_gatherer_group": {
+   "San": 77,
+   "Mbuti": 103,
+   "Biaka": 126
+  },
+  "median_freq_by_hunter_gatherer_group": {
+   "San": 0.0833,
+   "Mbuti": 0.0833,
+   "Biaka": 0.1053
+  },
+  "nonAfrican_EUR": {
+   "stretches_with_any_carrier": 33,
+   "stretches_with_2plus_carriers": 22,
+   "stretches_with_carrier_freq_ge_1pct": 9,
+   "max_carriers": 1181
+  },
+  "nonAfrican_EAS": {
+   "stretches_with_any_carrier": 20,
+   "stretches_with_2plus_carriers": 19,
+   "stretches_with_carrier_freq_ge_1pct": 9,
+   "max_carriers": 1065
+  },
+  "nonAfrican_SAS": {
+   "stretches_with_any_carrier": 71,
+   "stretches_with_2plus_carriers": 39,
+   "stretches_with_carrier_freq_ge_1pct": 9,
+   "max_carriers": 1147
+  },
+  "nonAfrican_AMR": {
+   "stretches_with_any_carrier": 133,
+   "stretches_with_2plus_carriers": 131,
+   "stretches_with_carrier_freq_ge_1pct": 9,
+   "max_carriers": 872
+  },
+  "nonAfrican_OCN": {
+   "stretches_with_any_carrier": 17,
+   "stretches_with_2plus_carriers": 14,
+   "stretches_with_carrier_freq_ge_1pct": 5,
+   "max_carriers": 42
+  },
+  "nonAfrican_MID": {
+   "stretches_with_any_carrier": 97,
+   "stretches_with_2plus_carriers": 73,
+   "stretches_with_carrier_freq_ge_1pct": 51,
+   "max_carriers": 203
+  },
+  "nonAfrican_1KG_EUR_EAS_SAS_AMR": {
+   "stretches_with_any_carrier": 134,
+   "stretches_with_2plus_carriers": 131,
+   "max_carriers": 4153
+  },
+  "nonAfrican_EUR_EAS_SAS_combined": {
+   "stretches_with_any_carrier": 74,
+   "stretches_with_2plus_carriers": 46,
+   "stretches_with_10plus_carriers": 20,
+   "list_2plus": [
+    [
+     "chr1_80100000",
+     2
+    ],
+    [
+     "chr1_101030000",
+     3
+    ],
+    [
+     "chr1_152962000",
+     2611
+    ],
+    [
+     "chr2_41620000",
+     1115
+    ],
+    [
+     "chr2_129332000",
+     2
+    ],
+    [
+     "chr3_19224000",
+     2
+    ],
+    [
+     "chr3_36300000",
+     3
+    ],
+    [
+     "chr3_58296000",
+     2
+    ],
+    [
+     "CTRL_MUC7",
+     765
+    ],
+    [
+     "chr5_29956000",
+     2
+    ],
+    [
+     "chr5_59596000",
+     7
+    ],
+    [
+     "chr5_98322000",
+     954
+    ],
+    [
+     "chr5_99490000",
+     3
+    ],
+    [
+     "chr5_102020000",
+     21
+    ],
+    [
+     "chr5_151662000",
+     1839
+    ],
+    [
+     "chr5_152292000",
+     2543
+    ],
+    [
+     "chr6_78870000",
+     3
+    ],
+    [
+     "chr6_82156000",
+     3
+    ],
+    [
+     "chr7_712000",
+     4
+    ],
+    [
+     "chr7_4594000",
+     3281
+    ],
+    [
+     "chr8_14244000",
+     6
+    ],
+    [
+     "chr8_126068000",
+     430
+    ],
+    [
+     "chr8_130126000",
+     4
+    ],
+    [
+     "chr9_1492000",
+     377
+    ],
+    [
+     "chr9_11024000",
+     691
+    ],
+    [
+     "chr10_55012000",
+     3
+    ],
+    [
+     "chr10_57426000",
+     2058
+    ],
+    [
+     "chr11_25652000",
+     390
+    ],
+    [
+     "chr11_37890000",
+     2
+    ],
+    [
+     "chr11_127642000",
+     3
+    ],
+    [
+     "chr12_129012000",
+     2055
+    ],
+    [
+     "chr12_132678000",
+     2
+    ],
+    [
+     "chr12_132832000",
+     2
+    ],
+    [
+     "chr13_94162000",
+     2
+    ],
+    [
+     "chr13_105396000",
+     2
+    ],
+    [
+     "chr14_58122000",
+     1672
+    ],
+    [
+     "chr14_92680000",
+     5
+    ],
+    [
+     "chr15_100898000",
+     174
+    ],
+    [
+     "chr16_83872000",
+     552
+    ],
+    [
+     "chr17_3608000",
+     2382
+    ],
+    [
+     "chr18_28806000",
+     1548
+    ],
+    [
+     "chr18_50360000",
+     3
+    ],
+    [
+     "chr20_8782000",
+     1187
+    ],
+    [
+     "chr20_20052000",
+     2
+    ],
+    [
+     "chr20_24744000",
+     2
+    ],
+    [
+     "chr22_50414000",
+     2
+    ]
+   ]
+  },
+  "n_haps_by_group": {
+   "EUR": 1534,
+   "EAS": 1604,
+   "SAS": 1572,
+   "AMR": 1094,
+   "OCN": 56,
+   "MID": 264
+  }
+ },
+ "geography_denisovan_looking_34": {
+  "present_in_all_5_1KG_AFR_subpops_YRI_ESN_GWD_MSL_LWK": 34,
+  "n": 34,
+  "median_freq_deep_west_YRI_ESN_GWD_MSL": 0.1266,
+  "median_freq_deep_LWK_east": 0.134,
+  "median_west_to_east_ratio": 0.982,
+  "n_west_at_least_2x_east": 3,
+  "n_east_at_least_2x_west": 2,
+  "median_freq_by_subpop": {
+   "YRI": 0.1178,
+   "ESN": 0.1318,
+   "GWD": 0.1179,
+   "MSL": 0.1327,
+   "LWK": 0.134
+  },
+  "hunter_gatherer_groups_with_deep_copy_counts": {
+   "1": 4,
+   "2": 16,
+   "3": 14
+  },
+  "present_in_any_hunter_gatherer_group": 34,
+  "present_in_all_3_hunter_gatherer_groups": 14,
+  "present_by_hunter_gatherer_group": {
+   "San": 21,
+   "Mbuti": 24,
+   "Biaka": 33
+  },
+  "median_freq_by_hunter_gatherer_group": {
+   "San": 0.0833,
+   "Mbuti": 0.0833,
+   "Biaka": 0.1316
+  },
+  "nonAfrican_EUR": {
+   "stretches_with_any_carrier": 7,
+   "stretches_with_2plus_carriers": 3,
+   "stretches_with_carrier_freq_ge_1pct": 0,
+   "max_carriers": 398
+  },
+  "nonAfrican_EAS": {
+   "stretches_with_any_carrier": 1,
+   "stretches_with_2plus_carriers": 1,
+   "stretches_with_carrier_freq_ge_1pct": 0,
+   "max_carriers": 225
+  },
+  "nonAfrican_SAS": {
+   "stretches_with_any_carrier": 14,
+   "stretches_with_2plus_carriers": 5,
+   "stretches_with_carrier_freq_ge_1pct": 0,
+   "max_carriers": 365
+  },
+  "nonAfrican_AMR": {
+   "stretches_with_any_carrier": 33,
+   "stretches_with_2plus_carriers": 33,
+   "stretches_with_carrier_freq_ge_1pct": 0,
+   "max_carriers": 189
+  },
+  "nonAfrican_OCN": {
+   "stretches_with_any_carrier": 8,
+   "stretches_with_2plus_carriers": 7,
+   "stretches_with_carrier_freq_ge_1pct": 0,
+   "max_carriers": 14
+  },
+  "nonAfrican_MID": {
+   "stretches_with_any_carrier": 25,
+   "stretches_with_2plus_carriers": 19,
+   "stretches_with_carrier_freq_ge_1pct": 11,
+   "max_carriers": 65
+  },
+  "nonAfrican_1KG_EUR_EAS_SAS_AMR": {
+   "stretches_with_any_carrier": 33,
+   "stretches_with_2plus_carriers": 33,
+   "max_carriers": 1177
+  },
+  "nonAfrican_EUR_EAS_SAS_combined": {
+   "stretches_with_any_carrier": 18,
+   "stretches_with_2plus_carriers": 7,
+   "stretches_with_10plus_carriers": 1,
+   "list_2plus": [
+    [
+     "chr3_143410000",
+     988
+    ],
+    [
+     "chr8_13684000",
+     2
+    ],
+    [
+     "chr8_122280000",
+     3
+    ],
+    [
+     "chr10_57462000",
+     2
+    ],
+    [
+     "chr17_14566000",
+     4
+    ],
+    [
+     "chr18_1252000",
+     3
+    ],
+    [
+     "chr18_77966000",
+     2
+    ]
+   ]
+  },
+  "n_haps_by_group": {
+   "EUR": 1534,
+   "EAS": 1604,
+   "SAS": 1572,
+   "AMR": 1094,
+   "OCN": 56,
+   "MID": 264
+  }
+ },
+ "geography_denisovan_looking_34_unpolarised_diag": {
+  "present_in_all_5_1KG_AFR_subpops_YRI_ESN_GWD_MSL_LWK": 34,
+  "n": 34,
+  "median_freq_deep_west_YRI_ESN_GWD_MSL": 0.1266,
+  "median_freq_deep_LWK_east": 0.134,
+  "median_west_to_east_ratio": 0.982,
+  "n_west_at_least_2x_east": 3,
+  "n_east_at_least_2x_west": 2,
+  "median_freq_by_subpop": {
+   "YRI": 0.1178,
+   "ESN": 0.1318,
+   "GWD": 0.1179,
+   "MSL": 0.1327,
+   "LWK": 0.134
+  },
+  "hunter_gatherer_groups_with_deep_copy_counts": {
+   "1": 4,
+   "2": 16,
+   "3": 14
+  },
+  "present_in_any_hunter_gatherer_group": 34,
+  "present_in_all_3_hunter_gatherer_groups": 14,
+  "present_by_hunter_gatherer_group": {
+   "San": 21,
+   "Mbuti": 24,
+   "Biaka": 33
+  },
+  "median_freq_by_hunter_gatherer_group": {
+   "San": 0.0833,
+   "Mbuti": 0.0833,
+   "Biaka": 0.1316
+  },
+  "nonAfrican_EUR": {
+   "stretches_with_any_carrier": 7,
+   "stretches_with_2plus_carriers": 3,
+   "stretches_with_carrier_freq_ge_1pct": 0,
+   "max_carriers": 398
+  },
+  "nonAfrican_EAS": {
+   "stretches_with_any_carrier": 1,
+   "stretches_with_2plus_carriers": 1,
+   "stretches_with_carrier_freq_ge_1pct": 0,
+   "max_carriers": 225
+  },
+  "nonAfrican_SAS": {
+   "stretches_with_any_carrier": 14,
+   "stretches_with_2plus_carriers": 5,
+   "stretches_with_carrier_freq_ge_1pct": 0,
+   "max_carriers": 365
+  },
+  "nonAfrican_AMR": {
+   "stretches_with_any_carrier": 33,
+   "stretches_with_2plus_carriers": 33,
+   "stretches_with_carrier_freq_ge_1pct": 0,
+   "max_carriers": 189
+  },
+  "nonAfrican_OCN": {
+   "stretches_with_any_carrier": 8,
+   "stretches_with_2plus_carriers": 7,
+   "stretches_with_carrier_freq_ge_1pct": 0,
+   "max_carriers": 14
+  },
+  "nonAfrican_MID": {
+   "stretches_with_any_carrier": 25,
+   "stretches_with_2plus_carriers": 19,
+   "stretches_with_carrier_freq_ge_1pct": 11,
+   "max_carriers": 65
+  },
+  "nonAfrican_1KG_EUR_EAS_SAS_AMR": {
+   "stretches_with_any_carrier": 33,
+   "stretches_with_2plus_carriers": 33,
+   "max_carriers": 1177
+  },
+  "nonAfrican_EUR_EAS_SAS_combined": {
+   "stretches_with_any_carrier": 18,
+   "stretches_with_2plus_carriers": 7,
+   "stretches_with_10plus_carriers": 1,
+   "list_2plus": [
+    [
+     "chr3_143410000",
+     988
+    ],
+    [
+     "chr8_13684000",
+     2
+    ],
+    [
+     "chr8_122280000",
+     3
+    ],
+    [
+     "chr10_57462000",
+     2
+    ],
+    [
+     "chr17_14566000",
+     4
+    ],
+    [
+     "chr18_1252000",
+     3
+    ],
+    [
+     "chr18_77966000",
+     2
+    ]
+   ]
+  },
+  "n_haps_by_group": {
+   "EUR": 1534,
+   "EAS": 1604,
+   "SAS": 1572,
+   "AMR": 1094,
+   "OCN": 56,
+   "MID": 264
+  }
+ },
+ "geography_tests": {
+  "present_in_any_hunter_gatherer": {
+   "mystery": "133/134",
+   "denisovan_looking": "34/34",
+   "odds_ratio": 0.0,
+   "p": 1.0
+  },
+  "present_in_all_3_hunter_gatherers": {
+   "mystery": "62/134",
+   "denisovan_looking": "14/34",
+   "odds_ratio": 1.23,
+   "p": 0.7005
+  },
+  "EUR_EAS_SAS_2plus_carriers": {
+   "mystery": "46/134",
+   "denisovan_looking": "7/34",
+   "odds_ratio": 2.016,
+   "p": 0.1502
+  },
+  "freq_deep_all_african": {
+   "n_mystery": 134,
+   "n_denisovan_looking": 34,
+   "median_mystery": 0.1346,
+   "median_denisovan_looking": 0.1296,
+   "mannwhitney_U": 2500.0,
+   "mannwhitney_p": 0.3819,
+   "ks_D": 0.1975,
+   "ks_p": 0.2059,
+   "rank_biserial_mystery_vs_den": 0.097
+  }
+ },
+ "mystery_shared_outside_africa_vs_not__length_age_pyrho": {
+  "n_mystery": 46,
+  "n_denisovan_looking": 88,
+  "median_mystery": 101052.0,
+  "median_denisovan_looking": 129286.5,
+  "mannwhitney_U": 1823.0,
+  "mannwhitney_p": 0.3474,
+  "ks_D": 0.1458,
+  "ks_p": 0.4856,
+  "rank_biserial_mystery_vs_den": -0.099
+ },
+ "mystery_shared_outside_africa_vs_not__depth_Ma": {
+  "n_mystery": 46,
+  "n_denisovan_looking": 88,
+  "median_mystery": 3.535,
+  "median_denisovan_looking": 3.375,
+  "mannwhitney_U": 2107.5,
+  "mannwhitney_p": 0.6973,
+  "ks_D": 0.1215,
+  "ks_p": 0.7065,
+  "rank_biserial_mystery_vs_den": 0.041
+ },
+ "mystery_in_hunter_gatherers_vs_not__length_age_pyrho": {
+  "n_mystery": 133,
+  "n_denisovan_looking": 1,
+  "median_mystery": 117362.0,
+  "median_denisovan_looking": 74612.0,
+  "mannwhitney_U": 93.0,
+  "mannwhitney_p": 0.5015,
+  "ks_D": 0.6992,
+  "ks_p": 0.6119,
+  "rank_biserial_mystery_vs_den": 0.398
+ },
+ "mystery_in_hunter_gatherers_vs_not__depth_Ma": {
+  "n_mystery": 133,
+  "n_denisovan_looking": 1,
+  "median_mystery": 3.41,
+  "median_denisovan_looking": 2.2,
+  "mannwhitney_U": 130.0,
+  "mannwhitney_p": 0.1034,
+  "ks_D": 0.9774,
+  "ks_p": 0.0597,
+  "rank_biserial_mystery_vs_den": 0.955
+ },
+ "crosscheck_check3b_neither_freq": {
+  "n_ok": 133,
+  "not_scored": [
+   "20kb_afr10_ge42_chr17_3608000"
+  ],
+  "present_by_group": {
+   "1KG_YRI": 133,
+   "1KG_ESN": 133,
+   "1KG_GWD": 133,
+   "1KG_MSL": 133,
+   "1KG_LWK": 133,
+   "HGDP_San": 78,
+   "HGDP_Mbuti": 103,
+   "HGDP_Biaka": 125,
+   "OOA": 63
+  },
+  "loci_with_any_OOA_carrier": 63
+ },
+ "nonAfrican_sharing_africa_private_diagnostic_sites": {
+  "mystery_134": {
+   "n": 134,
+   "n_scoreable_private_diag_ge5": 119,
+   "unscoreable": [
+    "34kb_afr08_ge65_chr10_57426000",
+    "34kb_afr10_ge50_chr8_126068000",
+    "34kb_afr08_ge65_chr18_28806000",
+    "34kb_afr10_ge50_chr5_151662000",
+    "20kb_afr10_ge42_chr7_4594000",
+    "34kb_afr08_ge65_chr16_83872000",
+    "34kb_afr08_ge65_chr9_1492000",
+    "34kb_afr10_ge50_chr5_152292000",
+    "20kb_afr10_ge42_chr17_3608000",
+    "34kb_afr10_ge50_chr5_98322000",
+    "34kb_afr10_ge50_chr2_41620000",
+    "34kb_afr10_ge50_chr20_8782000",
+    "34kb_afr10_ge50_chr12_129012000",
+    "34kb_afr10_ge50_chr14_58122000",
+    "34kb_afr10_ge50_chr9_11024000"
+   ],
+   "n_marker_letters_mostly_shared_outside_africa": 21,
+   "median_frac_diag_africa_private": 0.962,
+   "EUR_EAS_SAS_any_carrier": 58,
+   "EUR_EAS_SAS_2plus_carriers": 28,
+   "EUR_EAS_SAS_2plus_list": [
+    [
+     "chr5_99490000",
+     3
+    ],
+    [
+     "chr1_80100000",
+     2
+    ],
+    [
+     "chr12_132678000",
+     2
+    ],
+    [
+     "chr3_36300000",
+     3
+    ],
+    [
+     "chr13_105396000",
+     2
+    ],
+    [
+     "chr5_102020000",
+     21
+    ],
+    [
+     "chr1_101030000",
+     3
+    ],
+    [
+     "chr22_50414000",
+     2
+    ],
+    [
+     "chr11_37890000",
+     2
+    ],
+    [
+     "chr6_82156000",
+     3
+    ],
+    [
+     "chr7_712000",
+     4
+    ],
+    [
+     "chr18_50360000",
+     3
+    ],
+    [
+     "chr5_29956000",
+     2
+    ],
+    [
+     "chr3_58296000",
+     2
+    ],
+    [
+     "chr14_92680000",
+     5
+    ],
+    [
+     "chr20_24744000",
+     2
+    ],
+    [
+     "chr13_94162000",
+     2
+    ],
+    [
+     "chr10_55012000",
+     3
+    ],
+    [
+     "chr5_59596000",
+     7
+    ],
+    [
+     "chr12_132832000",
+     2
+    ],
+    [
+     "chr7_70858000",
+     2
+    ],
+    [
+     "chr11_127642000",
+     3
+    ],
+    [
+     "chr3_19224000",
+     2
+    ],
+    [
+     "chr8_130126000",
+     4
+    ],
+    [
+     "chr20_20052000",
+     2
+    ],
+    [
+     "chr2_129332000",
+     2
+    ],
+    [
+     "chr8_14244000",
+     6
+    ],
+    [
+     "chr6_78870000",
+     3
+    ]
+   ],
+   "by_group": {
+    "EUR": {
+     "any": 14,
+     "two_plus": 3
+    },
+    "EAS": {
+     "any": 1,
+     "two_plus": 0
+    },
+    "SAS": {
+     "any": 55,
+     "two_plus": 21
+    },
+    "AMR": {
+     "any": 118,
+     "two_plus": 116
+    },
+    "OCN": {
+     "any": 1,
+     "two_plus": 1
+    },
+    "MID": {
+     "any": 80,
+     "two_plus": 55
+    }
+   },
+   "median_recovery_of_deep_haps": 1.0
+  },
+  "denisovan_looking_34": {
+   "n": 34,
+   "n_scoreable_private_diag_ge5": 32,
+   "unscoreable": [
+    "34kb_afr10_ge50_chr3_143410000",
+    "34kb_afr10_ge50_chr17_14566000"
+   ],
+   "n_marker_letters_mostly_shared_outside_africa": 2,
+   "median_frac_diag_africa_private": 0.982,
+   "EUR_EAS_SAS_any_carrier": 16,
+   "EUR_EAS_SAS_2plus_carriers": 5,
+   "EUR_EAS_SAS_2plus_list": [
+    [
+     "chr10_57462000",
+     2
+    ],
+    [
+     "chr18_1252000",
+     3
+    ],
+    [
+     "chr18_77966000",
+     2
+    ],
+    [
+     "chr8_122280000",
+     3
+    ],
+    [
+     "chr8_13684000",
+     2
+    ]
+   ],
+   "by_group": {
+    "EUR": {
+     "any": 5,
+     "two_plus": 1
+    },
+    "EAS": {
+     "any": 0,
+     "two_plus": 0
+    },
+    "SAS": {
+     "any": 13,
+     "two_plus": 4
+    },
+    "AMR": {
+     "any": 31,
+     "two_plus": 31
+    },
+    "OCN": {
+     "any": 7,
+     "two_plus": 6
+    },
+    "MID": {
+     "any": 23,
+     "two_plus": 17
+    }
+   },
+   "median_recovery_of_deep_haps": 0.998
+  },
+  "test_2plus_carriers_EUR_EAS_SAS": {
+   "mystery": "28/119",
+   "denisovan_looking": "5/32",
+   "odds_ratio": 1.662,
+   "p": 0.4706
+  },
+  "test_marker_letters_mostly_shared_outside_africa": {
+   "mystery": "21/134",
+   "denisovan_looking": "2/34",
+   "odds_ratio": 2.973,
+   "p": 0.1707
+  },
+  "note": "Carrier = haplotype matching the deep-copy letter at >=70% of diagnostic sites (rule of denisovan_origin/analyze_step3_step4.py). Diagnostic sites restricted to those where the deep letter is in <=1% of EUR/EAS/SAS haplotypes (Africa-private), because at some 'neither' stretches many deep-vs-ordinary marker letters are also common outside Africa, which made the plain rule over-call non-African carriers. Stretches with <5 Africa-private diagnostic sites cannot be scored this way. AMR (1000 Genomes admixed Americans) carries African-ancestry segments, so AMR carriers are not counted as non-African sharing. The plain-rule counts are kept in the table (carriers_EUR etc.) for reference."
+ },
+ "mystery_subset_marker_letters_mostly_shared_outside_africa_vs_rest": {
+  "length_kb": {
+   "n_a": 21,
+   "n_b": 113,
+   "median_a": 66.144,
+   "median_b": 56.823,
+   "mannwhitney_p": 0.8208
+  },
+  "length_age_years_pyrho": {
+   "n_a": 21,
+   "n_b": 113,
+   "median_a": 80057.0,
+   "median_b": 127005.0,
+   "mannwhitney_p": 0.1592
+  },
+  "depth_age_chimpcal_Ma": {
+   "n_a": 21,
+   "n_b": 113,
+   "median_a": 3.54,
+   "median_b": 3.38,
+   "mannwhitney_p": 0.809
+  },
+  "freq_deep_all_african": {
+   "n_a": 21,
+   "n_b": 113,
+   "median_a": 0.1492,
+   "median_b": 0.134,
+   "mannwhitney_p": 0.4739
+  }
+ },
+ "downloads": {
+  "new_MB_downloaded": 384.538,
+  "cap_MB": 400,
+  "note": "gnomAD HGDP+1KG haplotype slices, +/-150 kb around each of the 134 stretches; nothing re-downloaded after the interruption"
+ },
+ "methods": {
+  "length": "primary per-SNP method of catalog/traits_and_two_waves/partB_two_waves.py; validate_34.py reproduces all 34 earlier lengths exactly",
+  "groups": "PCA deep/ordinary grouping of catalog/ape_check/groups.py; fallback for chr3:145,548,000",
+  "maps": "pyrho YRI and deCODE 2019, hg38",
+  "age": "E[L]=1/(r t), 29 yr/generation",
+  "depth": "catalog Tier-2 chimp-calibrated split age deep vs ordinary Africans"
+ },
+ "limitations": [
+  "Ballito Bay cached counts exist only for the 34, not the 134, so ancient genomes were not scored here",
+  "catalog windows are +/-150 kb; 3 chr12 entries are censored at the window edge",
+  "ape-calibrated multi-ape ages were not computed for the 134; depth uses the chimp-calibrated catalog age",
+  "length ages are noisy per stretch; medians are the comparison"
+ ]
+}

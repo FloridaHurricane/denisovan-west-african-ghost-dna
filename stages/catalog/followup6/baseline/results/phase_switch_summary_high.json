@@ -1,0 +1,64 @@
+{
+ "0.05": {
+  "mean_obs_switch_per_het": 0.04999444952583991,
+  "M": {
+   "deep_all": 1239.76,
+   "ge_all": 0.0,
+   "ge_den": 0.0,
+   "windows_counted_per_genome": 66799.53,
+   "dbo10": {
+    "n": 4844,
+    "p50": 13.48,
+    "p90": 17.57,
+    "p99": 21.8,
+    "frac_ge20": 0.0299,
+    "frac_ge34.15": 0.0
+   }
+  },
+  "U": {
+   "deep_all": 1147.19,
+   "ge_all": 0.0,
+   "ge_den": 0.0,
+   "windows_counted_per_genome": 114364.31,
+   "dbo10": {
+    "n": 8137,
+    "p50": 12.72,
+    "p90": 16.61,
+    "p99": 20.94,
+    "frac_ge20": 0.0163,
+    "frac_ge34.15": 0.0
+   }
+  }
+ },
+ "0.1": {
+  "mean_obs_switch_per_het": 0.09998929583942892,
+  "M": {
+   "deep_all": 954.33,
+   "ge_all": 0.0,
+   "ge_den": 0.0,
+   "windows_counted_per_genome": 67199.48,
+   "dbo10": {
+    "n": 4888,
+    "p50": 13.11,
+    "p90": 17.08,
+    "p99": 21.21,
+    "frac_ge20": 0.0215,
+    "frac_ge34.15": 0.0
+   }
+  },
+  "U": {
+   "deep_all": 944.15,
+   "ge_all": 0.0,
+   "ge_den": 0.0,
+   "windows_counted_per_genome": 115540.05,
+   "dbo10": {
+    "n": 8217,
+    "p50": 12.41,
+    "p90": 16.13,
+    "p99": 20.28,
+    "frac_ge20": 0.0118,
+    "frac_ge34.15": 0.0
+   }
+  }
+ }
+}

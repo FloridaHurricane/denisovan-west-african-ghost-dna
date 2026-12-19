@@ -1,0 +1,136 @@
+{
+ "what": "Check (b): msprime shared-ancestry (incomplete lineage sorting) sims, 34-kb sliding windows (17-kb step), 150 x 5 Mb = 750 Mb per scenario, real sample sizes. UNTESTED HYPOTHESIS WORK.",
+ "age_definition": "age (Ma) = (block-vs-ordinary diffs per 10 kb) x 0.116 Ma, i.e. the uncalibrated pairwise clock with mu 1.25e-8 per generation. The catalog calls a stretch >=4 Ma on its d_HC-calibrated clock; block D has d_blk_ord 34.15 per 10 kb = 3.42 Ma uncalibrated = 4.52 Ma calibrated (hc_fac 0.755).",
+ "blockD_equivalents": {
+  "d_blk_ord_per10kb": 34.15,
+  "uncal_Ma": 3.42,
+  "cal_Ma": 4.52
+ },
+ "deep_threshold": "deep = d_blk_ord >= 20 per 10 kb = 2.32 Ma on the sim clock",
+ "scenarios": {
+  "ILS_noNeaFlow_r1.0": {
+   "Mb_simulated": 750,
+   "windows_evaluated": 23283,
+   "strict_counts": {
+    "Den": 0,
+    "DenLean": 8,
+    "Nea": 0,
+    "NeaLean": 5,
+    "Both": 23,
+    "Neither": 1
+   },
+   "strict_relaxed_nofilter_identical": true,
+   "den_types_vs_nea_types": [
+    8,
+    5
+   ],
+   "deep_africa_only_age_Ma": {
+    "n": 37,
+    "median": 2.41,
+    "max": 2.83
+   },
+   "den_only_deep_age_Ma": {
+    "n": 8,
+    "median": 2.46,
+    "max": 2.59
+   },
+   "max_dbo10_any_deep": 24.38,
+   "n_deep_with_dbo10_ge_34.15": 0,
+   "n_den_only_africa_only_dbo10_ge_34.15": 0,
+   "n_den_only_africa_only_ge4Ma_simclock": 0
+  },
+  "ILS_NeaFlow2pct_r1.0": {
+   "Mb_simulated": 750,
+   "windows_evaluated": 23183,
+   "strict_counts": {
+    "Den": 0,
+    "DenLean": 3,
+    "Nea": 0,
+    "NeaLean": 3,
+    "Both": 26,
+    "Neither": 0
+   },
+   "strict_relaxed_nofilter_identical": true,
+   "den_types_vs_nea_types": [
+    3,
+    3
+   ],
+   "deep_africa_only_age_Ma": {
+    "n": 32,
+    "median": 2.41,
+    "max": 2.95
+   },
+   "den_only_deep_age_Ma": {
+    "n": 3,
+    "median": 2.37,
+    "max": 2.53
+   },
+   "max_dbo10_any_deep": 25.39,
+   "n_deep_with_dbo10_ge_34.15": 0,
+   "n_den_only_africa_only_dbo10_ge_34.15": 0,
+   "n_den_only_africa_only_ge4Ma_simclock": 0
+  },
+  "ILS_NeaFlow2pct_r0.68": {
+   "Mb_simulated": 750,
+   "windows_evaluated": 23308,
+   "strict_counts": {
+    "Den": 0,
+    "DenLean": 24,
+    "Nea": 0,
+    "NeaLean": 22,
+    "Both": 99,
+    "Neither": 4
+   },
+   "strict_relaxed_nofilter_identical": true,
+   "den_types_vs_nea_types": [
+    24,
+    22
+   ],
+   "deep_africa_only_age_Ma": {
+    "n": 149,
+    "median": 2.45,
+    "max": 3.36
+   },
+   "den_only_deep_age_Ma": {
+    "n": 24,
+    "median": 2.49,
+    "max": 3.36
+   },
+   "max_dbo10_any_deep": 29.0,
+   "n_deep_with_dbo10_ge_34.15": 0,
+   "n_den_only_africa_only_dbo10_ge_34.15": 0,
+   "n_den_only_africa_only_ge4Ma_simclock": 0
+  },
+  "ILS_noNeaFlow_r0.68": {
+   "Mb_simulated": 750,
+   "windows_evaluated": 22988,
+   "strict_counts": {
+    "Den": 0,
+    "DenLean": 16,
+    "Nea": 1,
+    "NeaLean": 21,
+    "Both": 103,
+    "Neither": 1
+   },
+   "strict_relaxed_nofilter_identical": true,
+   "den_types_vs_nea_types": [
+    16,
+    22
+   ],
+   "deep_africa_only_age_Ma": {
+    "n": 142,
+    "median": 2.47,
+    "max": 3.42
+   },
+   "den_only_deep_age_Ma": {
+    "n": 16,
+    "median": 2.41,
+    "max": 2.81
+   },
+   "max_dbo10_any_deep": 29.44,
+   "n_deep_with_dbo10_ge_34.15": 0,
+   "n_den_only_africa_only_dbo10_ge_34.15": 0,
+   "n_den_only_africa_only_ge4Ma_simclock": 0
+  }
+ }
+}

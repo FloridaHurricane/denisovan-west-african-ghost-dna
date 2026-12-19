@@ -1,0 +1,1119 @@
+{
+ "sources": {
+  "genes": "UCSC Genome Browser REST API, hg19 ncbiRefSeqCurated (NCBI RefSeq curated), +/-500 kb",
+  "recomb": "UCSC hg19 recombRate track (deCODE sex-averaged, 1-Mb bins; Kong et al. 2002)",
+  "liftover": "Ensembl REST /map GRCh37->GRCh38"
+ },
+ "bytes": 172467,
+ "windows": [
+  {
+   "ch": "1",
+   "s0": 153465000,
+   "e0": 153475000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [
+    "S100A7",
+    "S100A6",
+    "S100A5",
+    "S100A4",
+    "LOC101928034",
+    "S100A3"
+   ],
+   "nearest": [
+    [
+     "S100A7",
+     31873
+    ],
+    [
+     "S100A6",
+     32074
+    ],
+    [
+     "S100A5",
+     34622
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.610109,
+   "hg38": [
+    [
+     "1",
+     153492525,
+     153502524
+    ]
+   ],
+   "trace": {
+    "wafr": {
+     "nhap": 216,
+     "DEN": 3
+    },
+    "eafr": {
+     "nhap": 198
+    },
+    "eur": {
+     "nhap": 182
+    },
+    "eas": {
+     "nhap": 206
+    },
+    "sas": {
+     "nhap": 204
+    },
+    "ocn": {
+     "nhap": 184
+    },
+    "den": {
+     "nhap": 184
+    }
+   },
+   "trace_sets": {
+    "shared_all6_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_2pct": false
+   },
+   "ds2020_YRI_freq": 0.0,
+   "ds2020_MSL_freq": 0.0
+  },
+  {
+   "ch": "2",
+   "s0": 140710000,
+   "e0": 140720000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "LINC01853",
+     117146
+    ],
+    [
+     "LRP1B",
+     268991
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.379476,
+   "hg38": [
+    [
+     "2",
+     139952432,
+     139962431
+    ]
+   ],
+   "trace": {
+    "wafr": {
+     "nhap": 216,
+     "Ghost": 1
+    },
+    "eafr": {
+     "nhap": 198
+    },
+    "eur": {
+     "nhap": 182,
+     "NEA": 8
+    },
+    "eas": {
+     "nhap": 206,
+     "Ghost": 1
+    },
+    "sas": {
+     "nhap": 204,
+     "NEA": 4
+    },
+    "ocn": {
+     "nhap": 184
+    },
+    "den": {
+     "nhap": 184
+    }
+   },
+   "trace_sets": {
+    "shared_all6_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_2pct": false
+   },
+   "ds2020_YRI_freq": 0.0,
+   "ds2020_MSL_freq": 0.01
+  },
+  {
+   "ch": "2",
+   "s0": 214385000,
+   "e0": 214395000,
+   "trunc": false,
+   "genes_overlap": [
+    "SPAG16"
+   ],
+   "genes_50kb": [
+    "SPAG16"
+   ],
+   "nearest": [
+    [
+     "SPAG16",
+     0
+    ],
+    [
+     "MIR4438",
+     227790
+    ],
+    [
+     "SPAG16-DT",
+     236067
+    ]
+   ],
+   "recomb_decode_cM_Mb": 1.01787,
+   "hg38": [
+    [
+     "2",
+     213520277,
+     213530276
+    ]
+   ],
+   "trace": {
+    "wafr": {
+     "nhap": 216
+    },
+    "eafr": {
+     "nhap": 198
+    },
+    "eur": {
+     "nhap": 182
+    },
+    "eas": {
+     "nhap": 206
+    },
+    "sas": {
+     "nhap": 204
+    },
+    "ocn": {
+     "nhap": 184
+    },
+    "den": {
+     "nhap": 184
+    }
+   },
+   "trace_sets": {
+    "shared_all6_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_2pct": false
+   },
+   "ds2020_YRI_freq": 0.0,
+   "ds2020_MSL_freq": 0.0
+  },
+  {
+   "ch": "5",
+   "s0": 35535000,
+   "e0": 35545000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "SPEF2",
+     72964
+    ],
+    [
+     "PRLR",
+     304411
+    ],
+    [
+     "IL7R",
+     311992
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.752122,
+   "hg38": [
+    [
+     "5",
+     35534899,
+     35544898
+    ]
+   ],
+   "trace": {
+    "wafr": {
+     "nhap": 216
+    },
+    "eafr": {
+     "nhap": 198
+    },
+    "eur": {
+     "nhap": 182
+    },
+    "eas": {
+     "nhap": 206
+    },
+    "sas": {
+     "nhap": 204,
+     "NEA": 8
+    },
+    "ocn": {
+     "nhap": 184,
+     "NEA": 1
+    },
+    "den": {
+     "nhap": 184
+    }
+   },
+   "trace_sets": {
+    "shared_all6_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_2pct": false
+   },
+   "ds2020_YRI_freq": 0.0,
+   "ds2020_MSL_freq": 0.0
+  },
+  {
+   "ch": "5",
+   "s0": 104420000,
+   "e0": 104430000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [
+    "RAB9BP1"
+   ],
+   "nearest": [
+    [
+     "RAB9BP1",
+     5174
+    ],
+    [
+     "LOC105379109",
+     310496
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.434415,
+   "hg38": [
+    [
+     "5",
+     105084300,
+     105094299
+    ]
+   ],
+   "trace": {
+    "wafr": {
+     "nhap": 216
+    },
+    "eafr": {
+     "nhap": 198
+    },
+    "eur": {
+     "nhap": 182
+    },
+    "eas": {
+     "nhap": 206
+    },
+    "sas": {
+     "nhap": 204,
+     "DEN": 1,
+     "Ghost": 1
+    },
+    "ocn": {
+     "nhap": 184,
+     "Ghost": 1
+    },
+    "den": {
+     "nhap": 184
+    }
+   },
+   "trace_sets": {
+    "shared_all6_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_2pct": false
+   },
+   "ds2020_YRI_freq": 0.0,
+   "ds2020_MSL_freq": 0.0
+  },
+  {
+   "ch": "9",
+   "s0": 120650000,
+   "e0": 120660000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "TLR4",
+     162987
+    ],
+    [
+     "LOC101928797",
+     230695
+    ],
+    [
+     "ASTN2",
+     472665
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.544346,
+   "hg38": [
+    [
+     "9",
+     117887723,
+     117897722
+    ]
+   ],
+   "trace": {
+    "wafr": {
+     "nhap": 216,
+     "NEA": 9
+    },
+    "eafr": {
+     "nhap": 198
+    },
+    "eur": {
+     "nhap": 182
+    },
+    "eas": {
+     "nhap": 206,
+     "DEN": 1
+    },
+    "sas": {
+     "nhap": 204,
+     "DEN": 6
+    },
+    "ocn": {
+     "nhap": 184,
+     "DEN": 11
+    },
+    "den": {
+     "nhap": 184
+    }
+   },
+   "trace_sets": {
+    "shared_all6_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_2pct": false
+   },
+   "ds2020_YRI_freq": 0.0,
+   "ds2020_MSL_freq": 0.0
+  },
+  {
+   "ch": "9",
+   "s0": 120830000,
+   "e0": 120840000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "TLR4",
+     342987
+    ],
+    [
+     "LOC101928797",
+     410695
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.544346,
+   "hg38": [
+    [
+     "9",
+     118067723,
+     118077722
+    ]
+   ],
+   "trace": {
+    "wafr": {
+     "nhap": 216
+    },
+    "eafr": {
+     "nhap": 198
+    },
+    "eur": {
+     "nhap": 182
+    },
+    "eas": {
+     "nhap": 206
+    },
+    "sas": {
+     "nhap": 204,
+     "DEN": 2
+    },
+    "ocn": {
+     "nhap": 184,
+     "DEN": 4
+    },
+    "den": {
+     "nhap": 184
+    }
+   },
+   "trace_sets": {
+    "shared_all6_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_2pct": false
+   },
+   "ds2020_YRI_freq": 0.0,
+   "ds2020_MSL_freq": 0.0
+  },
+  {
+   "ch": "10",
+   "s0": 66440000,
+   "e0": 66450000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "ANXA2P3",
+     135284
+    ],
+    [
+     "LINC02671",
+     210893
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.515895,
+   "hg38": [
+    [
+     "10",
+     64680244,
+     64690243
+    ]
+   ],
+   "trace": {
+    "wafr": {
+     "nhap": 216,
+     "Ghost": 14,
+     "DEN": 6
+    },
+    "eafr": {
+     "nhap": 198,
+     "Ghost": 8
+    },
+    "eur": {
+     "nhap": 182,
+     "Ghost": 5
+    },
+    "eas": {
+     "nhap": 206,
+     "NEA": 9,
+     "Ghost": 1
+    },
+    "sas": {
+     "nhap": 204,
+     "Ghost": 51,
+     "NEA": 8,
+     "DEN": 1
+    },
+    "ocn": {
+     "nhap": 184
+    },
+    "den": {
+     "nhap": 184
+    }
+   },
+   "trace_sets": {
+    "shared_all6_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_2pct": false
+   },
+   "ds2020_YRI_freq": null,
+   "ds2020_MSL_freq": null
+  },
+  {
+   "ch": "10",
+   "s0": 66500000,
+   "e0": 66510000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "ANXA2P3",
+     75284
+    ],
+    [
+     "LINC02671",
+     150893
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.515895,
+   "hg38": [
+    [
+     "10",
+     64740244,
+     64750243
+    ]
+   ],
+   "trace": {
+    "wafr": {
+     "nhap": 216,
+     "Ghost": 7,
+     "DEN": 3
+    },
+    "eafr": {
+     "nhap": 198,
+     "Ghost": 4
+    },
+    "eur": {
+     "nhap": 182,
+     "Ghost": 7,
+     "NEA": 6
+    },
+    "eas": {
+     "nhap": 206,
+     "NEA": 23,
+     "Ghost": 2
+    },
+    "sas": {
+     "nhap": 204,
+     "Ghost": 6,
+     "NEA": 10,
+     "DEN": 1
+    },
+    "ocn": {
+     "nhap": 184,
+     "NEA": 20
+    },
+    "den": {
+     "nhap": 184
+    }
+   },
+   "trace_sets": {
+    "shared_all6_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_2pct": false
+   },
+   "ds2020_YRI_freq": 0.0,
+   "ds2020_MSL_freq": 0.0
+  },
+  {
+   "ch": "10",
+   "s0": 122415000,
+   "e0": 122425000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "LINC01561",
+     55365
+    ],
+    [
+     "PLPP4",
+     63423
+    ],
+    [
+     "WDR11-DT",
+     96323
+    ]
+   ],
+   "recomb_decode_cM_Mb": 1.55046,
+   "hg38": [
+    [
+     "10",
+     120655489,
+     120665488
+    ]
+   ],
+   "trace": {
+    "wafr": {
+     "nhap": 216,
+     "Ghost": 8,
+     "DEN": 1
+    },
+    "eafr": {
+     "nhap": 198,
+     "DEN": 1,
+     "Ghost": 1
+    },
+    "eur": {
+     "nhap": 182,
+     "NEA": 1
+    },
+    "eas": {
+     "nhap": 206
+    },
+    "sas": {
+     "nhap": 204
+    },
+    "ocn": {
+     "nhap": 184
+    },
+    "den": {
+     "nhap": 184
+    }
+   },
+   "trace_sets": {
+    "shared_all6_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_any1hap": true,
+    "yri_only_absent_outside_YRI_LWK_2pct": true
+   },
+   "ds2020_YRI_freq": 0.0,
+   "ds2020_MSL_freq": 0.0
+  },
+  {
+   "ch": "11",
+   "s0": 127535000,
+   "e0": 127545000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "LINC02712",
+     328072
+    ],
+    [
+     "LINC02725",
+     420653
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.187962,
+   "hg38": [
+    [
+     "11",
+     127665106,
+     127675105
+    ]
+   ],
+   "trace": {
+    "wafr": {
+     "nhap": 216,
+     "Ghost": 1
+    },
+    "eafr": {
+     "nhap": 198,
+     "DEN": 11,
+     "Ghost": 2,
+     "NEA": 2
+    },
+    "eur": {
+     "nhap": 182
+    },
+    "eas": {
+     "nhap": 206
+    },
+    "sas": {
+     "nhap": 204
+    },
+    "ocn": {
+     "nhap": 184
+    },
+    "den": {
+     "nhap": 184
+    }
+   },
+   "trace_sets": {
+    "shared_all6_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_any1hap": true,
+    "yri_only_absent_outside_YRI_LWK_2pct": false
+   },
+   "ds2020_YRI_freq": 0.0,
+   "ds2020_MSL_freq": 0.0
+  },
+  {
+   "ch": "15",
+   "s0": 60020000,
+   "e0": 60030000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [
+    "BNIP2"
+   ],
+   "nearest": [
+    [
+     "BNIP2",
+     38481
+    ],
+    [
+     "GTF2A2",
+     70286
+    ],
+    [
+     "GCNT3",
+     105078
+    ]
+   ],
+   "recomb_decode_cM_Mb": 1.68568,
+   "hg38": [
+    [
+     "15",
+     59727802,
+     59737801
+    ]
+   ],
+   "trace": {
+    "wafr": {
+     "nhap": 216,
+     "Ghost": 2
+    },
+    "eafr": {
+     "nhap": 198,
+     "Ghost": 1
+    },
+    "eur": {
+     "nhap": 182
+    },
+    "eas": {
+     "nhap": 206,
+     "Ghost": 1
+    },
+    "sas": {
+     "nhap": 204,
+     "Ghost": 2
+    },
+    "ocn": {
+     "nhap": 184,
+     "NONE": 5,
+     "NEA": 5
+    },
+    "den": {
+     "nhap": 184
+    }
+   },
+   "trace_sets": {
+    "shared_all6_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_2pct": false
+   },
+   "ds2020_YRI_freq": 0.0,
+   "ds2020_MSL_freq": 0.0
+  },
+  {
+   "ch": "15",
+   "s0": 60435000,
+   "e0": 60445000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "FOXB1",
+     135357
+    ],
+    [
+     "ANXA2",
+     194349
+    ],
+    [
+     "ICE2",
+     266807
+    ]
+   ],
+   "recomb_decode_cM_Mb": 1.68568,
+   "hg38": [
+    [
+     "15",
+     60142802,
+     60152801
+    ]
+   ],
+   "trace": {
+    "wafr": {
+     "nhap": 216,
+     "Ghost": 10
+    },
+    "eafr": {
+     "nhap": 198,
+     "Ghost": 4
+    },
+    "eur": {
+     "nhap": 182
+    },
+    "eas": {
+     "nhap": 206
+    },
+    "sas": {
+     "nhap": 204
+    },
+    "ocn": {
+     "nhap": 184
+    },
+    "den": {
+     "nhap": 184
+    }
+   },
+   "trace_sets": {
+    "shared_all6_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_any1hap": true,
+    "yri_only_absent_outside_YRI_LWK_2pct": true
+   },
+   "ds2020_YRI_freq": 0.0,
+   "ds2020_MSL_freq": 0.0
+  },
+  {
+   "ch": "17",
+   "s0": 37160000,
+   "e0": 37170000,
+   "trunc": false,
+   "genes_overlap": [
+    "LOC105371767"
+   ],
+   "genes_50kb": [
+    "LOC105371767",
+    "LINC02079",
+    "LRRC37A11P",
+    "FBXO47",
+    "RDM1P5",
+    "PLXDC1"
+   ],
+   "nearest": [
+    [
+     "LOC105371767",
+     0
+    ],
+    [
+     "LINC02079",
+     12967
+    ],
+    [
+     "LRRC37A11P",
+     16158
+    ]
+   ],
+   "recomb_decode_cM_Mb": 1.44809,
+   "hg38": [
+    [
+     "17",
+     39003748,
+     39013747
+    ]
+   ],
+   "trace": {
+    "wafr": {
+     "nhap": 216
+    },
+    "eafr": {
+     "nhap": 198
+    },
+    "eur": {
+     "nhap": 182
+    },
+    "eas": {
+     "nhap": 206,
+     "NEA": 11
+    },
+    "sas": {
+     "nhap": 204,
+     "NEA": 4
+    },
+    "ocn": {
+     "nhap": 184,
+     "DEN": 3,
+     "NEA": 1
+    },
+    "den": {
+     "nhap": 184
+    }
+   },
+   "trace_sets": {
+    "shared_all6_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_2pct": false
+   },
+   "ds2020_YRI_freq": 0.03,
+   "ds2020_MSL_freq": 0.0
+  },
+  {
+   "ch": "20",
+   "s0": 6340000,
+   "e0": 6350000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "CASC20",
+     57378
+    ],
+    [
+     "FERMT1",
+     236323
+    ],
+    [
+     "LRRN4",
+     305294
+    ]
+   ],
+   "recomb_decode_cM_Mb": 2.45486,
+   "err": "HttpFetchError: HTTP request timed out.",
+   "hg38": [
+    [
+     "20",
+     6359355,
+     6369354
+    ]
+   ],
+   "hg38_inferred": true,
+   "trace": {
+    "wafr": {
+     "nhap": 216
+    },
+    "eafr": {
+     "nhap": 198
+    },
+    "eur": {
+     "nhap": 182,
+     "Ghost": 1
+    },
+    "eas": {
+     "nhap": 206
+    },
+    "sas": {
+     "nhap": 204
+    },
+    "ocn": {
+     "nhap": 184
+    },
+    "den": {
+     "nhap": 184
+    }
+   },
+   "trace_sets": {
+    "shared_all6_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_2pct": false
+   },
+   "ds2020_YRI_freq": 0.0,
+   "ds2020_MSL_freq": 0.0
+  },
+  {
+   "ch": "20",
+   "s0": 6355000,
+   "e0": 6365000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [
+    "CASC20"
+   ],
+   "nearest": [
+    [
+     "CASC20",
+     42378
+    ],
+    [
+     "FERMT1",
+     251323
+    ],
+    [
+     "LRRN4",
+     320294
+    ]
+   ],
+   "recomb_decode_cM_Mb": 2.45486,
+   "hg38": [
+    [
+     "20",
+     6374354,
+     6384353
+    ]
+   ],
+   "trace": {
+    "wafr": {
+     "nhap": 216,
+     "Ghost": 4
+    },
+    "eafr": {
+     "nhap": 198,
+     "Ghost": 1
+    },
+    "eur": {
+     "nhap": 182,
+     "Ghost": 1
+    },
+    "eas": {
+     "nhap": 206
+    },
+    "sas": {
+     "nhap": 204
+    },
+    "ocn": {
+     "nhap": 184
+    },
+    "den": {
+     "nhap": 184
+    }
+   },
+   "trace_sets": {
+    "shared_all6_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_2pct": false
+   },
+   "ds2020_YRI_freq": 0.0,
+   "ds2020_MSL_freq": 0.0
+  },
+  {
+   "ch": "21",
+   "s0": 26185000,
+   "e0": 26195000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [
+    "LINC01692"
+   ],
+   "nearest": [
+    [
+     "LINC01692",
+     17863
+    ],
+    [
+     "LINC01684",
+     264744
+    ],
+    [
+     "LINC01689",
+     491310
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.727566,
+   "hg38": [
+    [
+     "21",
+     24812687,
+     24822686
+    ]
+   ],
+   "trace": {
+    "wafr": {
+     "nhap": 216,
+     "DEN": 1
+    },
+    "eafr": {
+     "nhap": 198,
+     "Ghost": 2
+    },
+    "eur": {
+     "nhap": 182
+    },
+    "eas": {
+     "nhap": 206
+    },
+    "sas": {
+     "nhap": 204
+    },
+    "ocn": {
+     "nhap": 184,
+     "DEN": 7
+    },
+    "den": {
+     "nhap": 184
+    }
+   },
+   "trace_sets": {
+    "shared_all6_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_any1hap": false,
+    "yri_only_absent_outside_YRI_LWK_2pct": false
+   },
+   "ds2020_YRI_freq": 0.0,
+   "ds2020_MSL_freq": 0.0
+  }
+ ],
+ "ds2020_YRI_genome": {
+  "mean": 0.006844577560386993,
+  "p95": 0.04,
+  "p99": 0.15
+ },
+ "trace_background_per10kb": {
+  "wafr": {
+   "NONE": 0.15492187500000112,
+   "Ghost": 1.9747767361111828,
+   "NEA": 0.13666284722222327,
+   "DEN": 0.07843472222222221
+  },
+  "eafr": {
+   "Ghost": 1.374765277777823,
+   "NEA": 0.14421041666666704,
+   "NONE": 0.11917013888888915,
+   "DEN": 0.06055138888888869
+  }
+ }
+}

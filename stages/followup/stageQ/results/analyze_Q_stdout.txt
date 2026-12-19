@@ -1,0 +1,41 @@
+== Yoruba Africa-private, Vindija 33.19 (150 windows, stage I/N rows)
+ A +0.602 [+0.44,+0.76] (blocks 50) R 3.49 | implied excess vs Den +0.26 (se 0.13)
+ LOO A range +0.593..+0.637 | leave-chrom-out +0.572..+0.662
+  drop top  1: A +0.593 (se 0.085) excess +0.25 (se 0.14)
+  drop top  3: A +0.577 (se 0.085) excess +0.24 (se 0.14)
+  drop top  5: A +0.562 (se 0.087) excess +0.22 (se 0.14)
+  drop top 10: A +0.525 (se 0.092) excess +0.18 (se 0.14)
+  drop top 15: A +0.484 (se 0.096) excess +0.14 (se 0.14)
+  drop top 20: A +0.443 (se 0.099) excess +0.10 (se 0.15)
+ breakdown k (A<=Den): 32 | k until excess CI includes 0: 1 | site share top1/5/10 {1: 0.023, 5: 0.105, 10: 0.184} | pos-contrib share {1: 0.031, 5: 0.125, 10: 0.222}
+ heterogeneity {'chi2': 635.439, 'df': 143, 'p_boot': 0.0, 'max_contrib': 6.763, 'p_max_contrib': 0.026} | flags {'segdup': 3, 'hwe2': 1, 'mhc': 1} clean {'n': 145, 'A': 0.596, 'se': np.float64(0.081), 'excess': 0.256} | max win/1Mb 7
+ per chrom: 1:n21 A+0.54 w/o+0.61 2:n27 A+0.58 w/o+0.61 3:n3 A-0.43 w/o+0.61 4:n3 A+0.11 w/o+0.61 5:n8 A+0.22 w/o+0.63 6:n8 A+0.73 w/o+0.60 7:n10 A+0.76 w/o+0.59 9:n3 A+1.00 w/o+0.59 10:n9 A+0.93 w/o+0.57 11:n7 A+1.00 w/o+0.59 12:n6 A+1.00 w/o+0.59 13:n5 A+0.85 w/o+0.59 14:n4 A+1.00 w/o+0.59 15:n13 A+0.72 w/o+0.59 17:n2 A+1.00 w/o+0.60 19:n1 A-0.50 w/o+0.61 20:n10 A+0.60 w/o+0.60 21:n10 A-0.03 w/o+0.66
+   top chr2:140770000 out17 in0 H0 contrib+6.8 loo+0.009 segdupFalse hwe0 mhcFalse dxy0.0035 nmin13
+   top chr14:69850000 out14 in0 H0 contrib+5.6 loo+0.008 segdupFalse hwe0 mhcFalse dxy0.0050 nmin3
+   top chr10:66440000 out13 in0 H0 contrib+5.2 loo+0.007 segdupFalse hwe0 mhcFalse dxy0.0041 nmin22
+   top chr13:61835000 out12 in0 H0 contrib+4.8 loo+0.007 segdupFalse hwe0 mhcFalse dxy0.0058 nmin6
+   top chr9:120650000 out12 in0 H0 contrib+4.8 loo+0.007 segdupFalse hwe0 mhcFalse dxy0.0045 nmin8
+   top chr14:69835000 out11 in0 H0 contrib+4.4 loo+0.006 segdupFalse hwe0 mhcFalse dxy0.0032 nmin3
+   top chr11:129385000 out11 in0 H0 contrib+4.4 loo+0.006 segdupFalse hwe0 mhcFalse dxy0.0040 nmin10
+   top chr1:153465000 out11 in0 H0 contrib+4.4 loo+0.006 segdupFalse hwe0 mhcFalse dxy0.0039 nmin17
+   top chr2:22460000 out10 in0 H0 contrib+4.0 loo+0.005 segdupFalse hwe0 mhcFalse dxy0.0027 nmin16
+   top chr20:6355000 out10 in0 H0 contrib+4.0 loo+0.005 segdupFalse hwe0 mhcFalse dxy0.0035 nmin66
+== San+Mbuti Africa-private, Vindija (stage L rows; 16 of 87 windows)
+ A +0.667 [+0.48,+0.86] (blocks 7) R 4.64 | implied excess vs Den +0.37 (se 0.16)
+ LOO A range +0.623..+0.806 | leave-chrom-out +0.587..+0.741
+  drop top  1: A +0.623 (se 0.127) excess +0.32 (se 0.18)
+  drop top  3: A +0.509 (se 0.178) excess +0.21 (se 0.22)
+  drop top  5: A +0.381 (se 0.159) excess +0.08 (se 0.21)
+ breakdown k (A<=Den): 6 | k until excess CI includes 0: 1 | site share top1/5/10 {1: 0.115, 5: 0.487, 10: 0.808} | pos-contrib share {1: 0.158, 5: 0.632, 10: 0.965}
+ heterogeneity {'chi2': 59.074, 'df': 14, 'p_boot': 0.0, 'max_contrib': 3.0, 'p_max_contrib': 0.347} | flags {'segdup': 0, 'hwe2': 0, 'mhc': 0} clean {'n': 16, 'A': 0.667, 'se': np.float64(0.097), 'excess': 0.367} | max win/1Mb 5
+ per chrom: 2:n1 A+0.43 w/o+0.69 11:n4 A+1.00 w/o+0.59 13:n2 A+0.50 w/o+0.70 15:n5 A+0.80 w/o+0.62 20:n4 A+0.50 w/o+0.74
+   top chr13:96785000 out9 in0 H0 contrib+3.0 loo+0.043 segdupFalse hwe0 mhcFalse dxy0.0028 nmin8
+   top chr20:6610000 out9 in0 H0 contrib+3.0 loo+0.043 segdupFalse hwe0 mhcFalse dxy0.0022 nmin13
+   top chr15:96520000 out7 in0 H0 contrib+2.3 loo+0.033 segdupFalse hwe0 mhcFalse dxy0.0022 nmin8
+   top chr11:127520000 out6 in0 H3 contrib+2.0 loo+0.028 segdupFalse hwe0 mhcFalse dxy0.0026 nmin4
+   top chr15:96835000 out5 in0 H0 contrib+1.7 loo+0.023 segdupFalse hwe0 mhcFalse dxy0.0018 nmin3
+   top chr20:6340000 out5 in0 H0 contrib+1.7 loo+0.023 segdupFalse hwe0 mhcFalse dxy0.0027 nmin11
+   top chr11:102335000 out4 in0 H0 contrib+1.3 loo+0.018 segdupFalse hwe0 mhcFalse dxy0.0026 nmin5
+   top chr20:6885000 out4 in0 H0 contrib+1.3 loo+0.018 segdupFalse hwe0 mhcFalse dxy0.0019 nmin3
+   top chr15:96985000 out3 in0 H0 contrib+1.0 loo+0.013 segdupFalse hwe0 mhcFalse dxy0.0023 nmin3
+   top chr11:124930000 out3 in0 H0 contrib+1.0 loo+0.013 segdupFalse hwe0 mhcFalse dxy0.0026 nmin3

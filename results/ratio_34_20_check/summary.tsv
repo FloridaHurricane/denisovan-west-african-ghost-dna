@@ -1,0 +1,34 @@
+test	setting	Denisovan-matching	Neanderthal-only	both	neither	p_value	note
+D1 block-level OOA cutoff	strict 0%	34	20	15	132	0.0759	Tier-1 windows passing: 405
+D1 block-level OOA cutoff	<=0.5%	34	20	15	134	0.0759	Tier-1 windows passing: 407
+D1 block-level OOA cutoff	<=1%	34	20	15	134	0.0759	Tier-1 windows passing: 407
+D1 block-level OOA cutoff	<=1.5% (original)	34	20	15	134	0.0759	Tier-1 windows passing: 407
+D1 block-level OOA cutoff	<=2%	34	20	15	134	0.0759	Tier-1 windows passing: 407
+D1 block-level OOA cutoff	<=5%	34	20	15	134	0.0759	Tier-1 windows passing: 407
+D1 block-level OOA cutoff	unfiltered	34	20	15	134	0.0759	Tier-1 windows passing: 407
+D1 discovery-level OOA rule (window counts)	OOA = 0% (afr10_ooa0, original main rule)						candidate windows 380; original windows overlapped 381; new unscored windows 0
+D1 discovery-level OOA rule (window counts)	mean OOA <= 1% (afr08_ooa01)						candidate windows 4782; original windows overlapped 459; new unscored windows 4295
+D1 discovery-level OOA rule (window counts)	mean OOA <= 3% (afr08_ooa03)						candidate windows 7606; original windows overlapped 459; new unscored windows 7108
+D1 discovery-level OOA rule (window counts)	mean OOA <= 5% (afr10_ooa05)						candidate windows 5995; original windows overlapped 417; new unscored windows 5548
+D1 discovery-level OOA rule (window counts)	AFR - OOA >= 15% and OOA <= 15% (afr_diff15)						candidate windows 4394; original windows overlapped 222; new unscored windows 4159
+D1 dense chr19-22 block OOA ladder (unmasked)	strict 0%						windows with block 5278; deep dbo10>=28 285; no archaic labels
+D1 dense chr19-22 block OOA ladder (unmasked)	<=0.5%						windows with block 8832; deep dbo10>=28 526; no archaic labels
+D1 dense chr19-22 block OOA ladder (unmasked)	<=1%						windows with block 9224; deep dbo10>=28 546; no archaic labels
+D1 dense chr19-22 block OOA ladder (unmasked)	<=2%						windows with block 9224; deep dbo10>=28 546; no archaic labels
+D1 dense chr19-22 block OOA ladder (unmasked)	<=5%						windows with block 9224; deep dbo10>=28 546; no archaic labels
+D1 dense chr19-22 block OOA ladder (unmasked)	unfiltered						windows with block 9224; deep dbo10>=28 546; no archaic labels
+D1 dense chr19-22 block OOA ladder (archaic+strict masked)	strict 0%						windows with block 3629; deep dbo10>=28 135; no archaic labels
+D1 dense chr19-22 block OOA ladder (archaic+strict masked)	<=0.5%						windows with block 5682; deep dbo10>=28 249; no archaic labels
+D1 dense chr19-22 block OOA ladder (archaic+strict masked)	<=1%						windows with block 5901; deep dbo10>=28 261; no archaic labels
+D1 dense chr19-22 block OOA ladder (archaic+strict masked)	<=2%						windows with block 5901; deep dbo10>=28 261; no archaic labels
+D1 dense chr19-22 block OOA ladder (archaic+strict masked)	<=5%						windows with block 5901; deep dbo10>=28 261; no archaic labels
+D1 dense chr19-22 block OOA ladder (archaic+strict masked)	unfiltered						windows with block 5901; deep dbo10>=28 261; no archaic labels
+D2 catalog original (union of Neanderthals)	34 vs 20	34	20	15	134	0.0759	two-sided exact binomial vs 1:1
+D2 distance rule on joint callable bases	vs_Vindija	34	20	15	134	0.0759	Tier-1 distance rule re-applied
+D2 distance rule on joint callable bases	vs_AltaiNea	34	19	14	136	0.05344	Tier-1 distance rule re-applied
+D2 distance rule on joint callable bases	vs_union_Vin_AltaiNea_closest	33	21	15	134	0.1337	Tier-1 distance rule re-applied
+D2 distance rule on joint callable bases	vs_nearer_of_Vin_AltaiNea	33	21	15	134	0.1337	Tier-1 distance rule re-applied
+D2 site-level, 34 Denisovan-looking only, shared callable	Denisovan vs Vindija	33	1				pooled derived sites: Den-only 663, Nea-only 0
+D2 site-level, 34 Denisovan-looking only, shared callable	Denisovan vs AltaiNea	33	1				pooled derived sites: Den-only 662, Nea-only 5
+D2 site-level, 34 Denisovan-looking only, shared callable	Denisovan vs Chagyrskaya	33	1				pooled derived sites: Den-only 721, Nea-only 0
+D2 site-level, 34 Denisovan-looking only, shared callable	Denisovan vs union_3Nea	33	1				pooled derived sites: Den-only 662, Nea-only 5

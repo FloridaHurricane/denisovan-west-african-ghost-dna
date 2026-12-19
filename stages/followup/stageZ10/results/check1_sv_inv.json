@@ -1,0 +1,340 @@
+{
+  "target_hg19": "chr10:66424408-66458668",
+  "target_hg38": "chr10:64664651-64698911",
+  "bytes_downloaded": 10529752,
+  "ucsc_tracks": {
+    "hg19_genomicSuperDups": {
+      "in_tract_count": 0,
+      "within_1Mb_count": 12,
+      "nearest_bp": 126605
+    },
+    "hg38_genomicSuperDups": {
+      "in_tract_count": 0,
+      "within_1Mb_count": 12,
+      "nearest_bp": 126605
+    },
+    "hg19_gnomadSvFull": {
+      "ok": true,
+      "within_100kb": 41,
+      "in_tract": 11,
+      "inversions_within_100kb": [],
+      "inversions_in_tract": [],
+      "large_svs_in_tract_ge10kb": [
+        {
+          "name": "CPX_10_3184",
+          "start": 8718068,
+          "end": 114609729,
+          "overlap_bp": 34260,
+          "type": "CPX",
+          "af": "4.6e-05"
+        },
+        {
+          "name": "CPX_10_3256",
+          "start": 43905893,
+          "end": 92001956,
+          "overlap_bp": 34260,
+          "type": "CPX",
+          "af": "4.6e-05"
+        }
+      ]
+    },
+    "hg38_dbVar_common_global": {
+      "ok": true,
+      "within_100kb": 18,
+      "in_tract": 2,
+      "inversions_within_100kb": [],
+      "inversions_in_tract": [],
+      "large_svs_in_tract_ge10kb": []
+    },
+    "hg38_dbVar_common_african": {
+      "ok": true,
+      "within_100kb": 9,
+      "in_tract": 1,
+      "inversions_within_100kb": [],
+      "inversions_in_tract": [],
+      "large_svs_in_tract_ge10kb": []
+    },
+    "hg38_dbVar_common_byrska_bishop": {
+      "ok": true,
+      "within_100kb": 3,
+      "in_tract": 0,
+      "inversions_within_100kb": [],
+      "inversions_in_tract": [],
+      "large_svs_in_tract_ge10kb": []
+    },
+    "hg19_dbVar_common_gnomad": {
+      "ok": true,
+      "within_100kb": 6,
+      "in_tract": 1,
+      "inversions_within_100kb": [],
+      "inversions_in_tract": [],
+      "large_svs_in_tract_ge10kb": []
+    },
+    "hg19_dbVar_common_1000g": {
+      "ok": true,
+      "within_100kb": 4,
+      "in_tract": 0,
+      "inversions_within_100kb": [],
+      "inversions_in_tract": [],
+      "large_svs_in_tract_ge10kb": []
+    },
+    "hg38_dgvMerged": {
+      "ok": true,
+      "within_100kb": 96,
+      "in_tract": 28,
+      "inversions_within_100kb": [],
+      "inversions_in_tract": [],
+      "large_svs_in_tract_ge10kb": [
+        {
+          "name": "nsv4339713",
+          "start": 8676105,
+          "end": 112849970,
+          "overlap_bp": 34260,
+          "type": "sequence alteration",
+          "af": 0
+        },
+        {
+          "name": "nsv4343722",
+          "start": 43410445,
+          "end": 90242199,
+          "overlap_bp": 34260,
+          "type": "sequence alteration",
+          "af": 0
+        },
+        {
+          "name": "nsv551189",
+          "start": 63701879,
+          "end": 64962179,
+          "overlap_bp": 34260,
+          "type": "gain",
+          "af": 1
+        },
+        {
+          "name": "esv3891832",
+          "start": 64320596,
+          "end": 65091394,
+          "overlap_bp": 34260,
+          "type": "gain",
+          "af": 10
+        },
+        {
+          "name": "nsv1050207",
+          "start": 64496958,
+          "end": 65546388,
+          "overlap_bp": 34260,
+          "type": "gain",
+          "af": 1
+        },
+        {
+          "name": "nsv831896",
+          "start": 64558921,
+          "end": 64723972,
+          "overlap_bp": 34260,
+          "type": "gain",
+          "af": 1
+        },
+        {
+          "name": "esv3623535",
+          "start": 64641817,
+          "end": 64698654,
+          "overlap_bp": 34003,
+          "type": "gain",
+          "af": 1
+        },
+        {
+          "name": "nsv437685",
+          "start": 64672341,
+          "end": 64690727,
+          "overlap_bp": 18386,
+          "type": "loss",
+          "af": 0
+        },
+        {
+          "name": "nsv551231",
+          "start": 64677699,
+          "end": 64701275,
+          "overlap_bp": 21212,
+          "type": "loss",
+          "af": 0
+        }
+      ]
+    },
+    "hg38_bismap100": {
+      "n_pts": 34241,
+      "mean": 0.9957361058380304,
+      "min": 0.01
+    }
+  },
+  "stageX_edge_4kb_bins": {
+    "homD": {
+      "left_disc": {
+        "mean": 0.00399,
+        "sd": 0.00224
+      },
+      "right_disc": {
+        "mean": 0.00751,
+        "sd": 0.0029
+      },
+      "left_far": {
+        "mean": 0.00015,
+        "sd": 0.0004
+      },
+      "right_far": {
+        "mean": 0.00015,
+        "sd": 0.00041
+      },
+      "left_clip": {
+        "mean": 0.00795,
+        "sd": 0.00469
+      },
+      "right_clip": {
+        "mean": 0.01303,
+        "sd": 0.00466
+      },
+      "left_sa": {
+        "mean": 0.00012,
+        "sd": 0.00031
+      },
+      "right_sa": {
+        "mean": 0.00059,
+        "sd": 0.0006
+      },
+      "left_dep": {
+        "mean": 31.287,
+        "sd": 3.57955
+      },
+      "right_dep": {
+        "mean": 31.60944,
+        "sd": 3.66965
+      }
+    },
+    "noD": {
+      "left_disc": {
+        "mean": 0.00506,
+        "sd": 0.00252
+      },
+      "right_disc": {
+        "mean": 0.00715,
+        "sd": 0.00295
+      },
+      "left_far": {
+        "mean": 0.0,
+        "sd": 0.0
+      },
+      "right_far": {
+        "mean": 0.00014,
+        "sd": 0.00038
+      },
+      "left_clip": {
+        "mean": 0.00535,
+        "sd": 0.00368
+      },
+      "right_clip": {
+        "mean": 0.00834,
+        "sd": 0.00329
+      },
+      "left_sa": {
+        "mean": 0.00037,
+        "sd": 0.00072
+      },
+      "right_sa": {
+        "mean": 0.00096,
+        "sd": 0.00096
+      },
+      "left_dep": {
+        "mean": 32.46006,
+        "sd": 1.59736
+      },
+      "right_dep": {
+        "mean": 30.11794,
+        "sd": 2.17244
+      }
+    }
+  },
+  "cram_inversion_check": {
+    "NA18504": {
+      "group": "homD",
+      "total_paired": 8827,
+      "ff_rr_all": 3,
+      "ff_rr_left_edge": 0,
+      "ff_rr_right_edge": 0,
+      "span_15to50kb": 0,
+      "span_15to50kb_ff_rr": 0,
+      "sa_left_edge": 1,
+      "sa_right_edge": 1,
+      "sa_spanning_edges": 0,
+      "clip_ge15bp_left_1kb": 1,
+      "clip_ge15bp_right_1kb": 3
+    },
+    "NA19324": {
+      "group": "homD",
+      "total_paired": 8751,
+      "ff_rr_all": 0,
+      "ff_rr_left_edge": 0,
+      "ff_rr_right_edge": 0,
+      "span_15to50kb": 0,
+      "span_15to50kb_ff_rr": 0,
+      "sa_left_edge": 0,
+      "sa_right_edge": 0,
+      "sa_spanning_edges": 0,
+      "clip_ge15bp_left_1kb": 0,
+      "clip_ge15bp_right_1kb": 0
+    },
+    "NA18923": {
+      "group": "noD",
+      "total_paired": 9024,
+      "ff_rr_all": 1,
+      "ff_rr_left_edge": 1,
+      "ff_rr_right_edge": 0,
+      "span_15to50kb": 0,
+      "span_15to50kb_ff_rr": 0,
+      "sa_left_edge": 0,
+      "sa_right_edge": 0,
+      "sa_spanning_edges": 0,
+      "clip_ge15bp_left_1kb": 0,
+      "clip_ge15bp_right_1kb": 1
+    },
+    "NA19385": {
+      "group": "noD",
+      "total_paired": 9038,
+      "ff_rr_all": 2,
+      "ff_rr_left_edge": 0,
+      "ff_rr_right_edge": 2,
+      "span_15to50kb": 0,
+      "span_15to50kb_ff_rr": 0,
+      "sa_left_edge": 0,
+      "sa_right_edge": 1,
+      "sa_spanning_edges": 0,
+      "clip_ge15bp_left_1kb": 2,
+      "clip_ge15bp_right_1kb": 1
+    }
+  },
+  "prior_stages_cited": {
+    "stageT_mappability": {
+      "mean_CRG100": 0.99974,
+      "frac_unique": 0.99953,
+      "repeat_bp": 20139,
+      "repeat_pct": 58.78
+    },
+    "stageV_1000G_phase3_SV": {
+      "n_inv_within_100kb": 0,
+      "max_AFR_hap_r2": 0.0007
+    },
+    "stageX_30x_SV_and_depth": {
+      "n_inv_within_100kb": 0,
+      "max_AFR_geno_r2": 0.0357,
+      "tract_flank_depth_ratio_homD": 0.996,
+      "tract_flank_depth_ratio_noD": 1.0,
+      "depth_p": 0.48,
+      "mean_MAPQ_homD": 59.94,
+      "mean_MAPQ_noD": 59.94,
+      "discordant_homD_pct": 0.67,
+      "discordant_noD_pct": 0.65,
+      "discordant_p": 0.54,
+      "split_SA_homD_pct": 0.07,
+      "split_SA_noD_pct": 0.08,
+      "split_SA_p": 0.96,
+      "allele_balance_83_sites_homD": 0.9999
+    }
+  }
+}

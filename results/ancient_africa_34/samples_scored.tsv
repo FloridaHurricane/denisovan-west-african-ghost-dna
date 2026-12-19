@@ -1,0 +1,4 @@
+id	label	place	age	data_type
+BallitoBayA	Ballito Bay A	KwaZulu-Natal, South Africa	~2,000 BP	shotgun (cached read counts from earlier run)
+Mota_I5950	Mota	Mota Cave, Ethiopia	~4,500 BP	shotgun WGS (Lipson 2022 release of Llorente 2015 genome)
+ShumLaka_I10872	Shum Laka I10872	Shum Laka, Cameroon	~7,800 BP	1240k capture + off-target reads

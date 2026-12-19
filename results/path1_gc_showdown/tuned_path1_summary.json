@@ -1,0 +1,498 @@
+{
+ "note": "UNTESTED HYPOTHESIS WORK. Tuned Path 1: ghost split 2.75 Ma, 1.5% pulse into Africans at 250 ka, 5% pulse into Denisovans at 350 ka, full gene conversion 5.9e-8. Same followup6 pipeline (pyrho_yri, strict+archaic mask, simrule, catalog metric, 120 stratified 5-Mb reps, seeds 9000+41*i). Counts per genome (2.8 Gb, stratum-reweighted).",
+ "real_1000G_AFR": {
+  "ultra_deep_den_looking": 12,
+  "ultra_deep_den_looking_f1015": 8,
+  "ultra_deep_all_verified": 93,
+  "ultra_deep_all_dense_baseline": 530.7,
+  "median_unbroken_length_kb_34": 59.8,
+  "median_length_age_yr_34": 127000,
+  "deep_neither_over_both": 8.93
+ },
+ "tuned_runs": {
+  "tuned_fullgc_100bp": {
+   "label": "Tuned Path 1 Ghost 2.75Ma (1.5% AFR 250ka, 5% DEN 350ka), full GC 5.9e-8, tract 100 bp",
+   "n_reps": 120,
+   "gc": [
+    5.9e-08,
+    100.0
+   ],
+   "params": {
+    "model_name": "path1_tuned_ghost_2.75Ma_afr1.5pct250ka_den5pct350ka",
+    "split_ma": 2.75,
+    "f_afr": 0.015,
+    "afr_pulse_ka": 250.0,
+    "f_den": 0.05,
+    "den_pulse_ka": 350.0,
+    "ghost_ne": 5000,
+    "gen_time_yr": 29.0,
+    "mutation_rate": 1.25e-08,
+    "recomb_map": "pyrho_yri"
+   },
+   "elapsed_sec": 1035.9,
+   "per_genome": {
+    "deep_den": 252.41,
+    "deep_nea": 225.82,
+    "deep_neither": 2180.73,
+    "deep_both": 411.8,
+    "deep_all": 2861.56,
+    "ge_all": 294.83,
+    "ge_den": 12.36,
+    "ge_nea": 0.0,
+    "ge_neither": 273.25,
+    "ge_both": 13.34,
+    "ge_den_f1015": 0.0,
+    "ge_den_f1015_cold": 0.0,
+    "n_ge_windows": 484.92,
+    "n_den_ge_windows": 20.61,
+    "n_den_ge_f_windows": 0.0,
+    "windows": 55734.83
+   },
+   "per_genome_se": {
+    "deep_den": 36.57,
+    "deep_nea": 31.77,
+    "deep_neither": 121.62,
+    "deep_both": 48.05,
+    "deep_all": 140.51,
+    "ge_all": 43.06,
+    "ge_den": 6.91,
+    "ge_nea": 0.0,
+    "ge_neither": 41.46,
+    "ge_both": 7.73,
+    "ge_den_f1015": 0.0,
+    "ge_den_f1015_cold": 0.0,
+    "n_ge_windows": 83.65,
+    "n_den_ge_windows": 12.02,
+    "n_den_ge_f_windows": 0.0,
+    "windows": 1410.63
+   },
+   "ratios": {
+    "deep_Den:Nea:neither:both": [
+     1.0,
+     0.89,
+     8.64,
+     1.63
+    ],
+    "deep_neither_over_both": 5.296,
+    "fraction_deep_reaching_ge34.15": 0.096,
+    "ge_Den:Nea:neither:both": [
+     1.0,
+     0.0,
+     22.11,
+     1.08
+    ]
+   },
+   "max_dbo10_africa_only": 46.5,
+   "tracts_den_looking_ge34.15": {
+    "n_clusters": 3,
+    "length_kb_median": 152.5,
+    "length_kb_iqr": [
+     140.7,
+     155.9
+    ],
+    "length_age_yr_median": 101518.0,
+    "length_age_yr_iqr": [
+     78066.0,
+     139564.0
+    ],
+    "lengths_kb": [
+     128.94,
+     152.5,
+     159.23
+    ]
+   },
+   "tracts_all_types_ge34.15": {
+    "n_clusters": 64,
+    "length_kb_median": 139.0,
+    "length_kb_iqr": [
+     96.0,
+     180.2
+    ],
+    "length_age_yr_median": 79989.0,
+    "length_age_yr_iqr": [
+     52255.0,
+     114222.0
+    ],
+    "lengths_kb": [
+     124.81,
+     136.41,
+     43.95,
+     143.54,
+     193.73,
+     125.55,
+     56.89,
+     107.83,
+     162.5,
+     96.39,
+     128.94,
+     106.99,
+     151.6,
+     66.37,
+     147.94,
+     82.98,
+     267.28,
+     94.91,
+     128.12,
+     128.76,
+     135.5,
+     71.8,
+     270.71,
+     38.82,
+     148.67,
+     179.55,
+     165.71,
+     141.63,
+     74.08,
+     249.35,
+     82.05,
+     152.5,
+     289.3,
+     154.12,
+     201.34,
+     211.71,
+     147.26,
+     65.22,
+     143.71,
+     101.79,
+     106.97,
+     157.08,
+     182.34,
+     211.96,
+     221.25,
+     61.68,
+     73.38,
+     125.57,
+     229.58,
+     175.04,
+     331.27,
+     120.14,
+     302.68,
+     229.68,
+     80.97,
+     92.87,
+     174.84,
+     125.36,
+     89.83,
+     68.42,
+     185.25,
+     159.23,
+     193.11,
+     104.4
+    ]
+   }
+  },
+  "tuned_fullgc_300bp": {
+   "label": "Tuned Path 1 Ghost 2.75Ma (1.5% AFR 250ka, 5% DEN 350ka), full GC 5.9e-8, tract 300 bp",
+   "n_reps": 120,
+   "gc": [
+    5.9e-08,
+    300.0
+   ],
+   "params": {
+    "model_name": "path1_tuned_ghost_2.75Ma_afr1.5pct250ka_den5pct350ka",
+    "split_ma": 2.75,
+    "f_afr": 0.015,
+    "afr_pulse_ka": 250.0,
+    "f_den": 0.05,
+    "den_pulse_ka": 350.0,
+    "ghost_ne": 5000,
+    "gen_time_yr": 29.0,
+    "mutation_rate": 1.25e-08,
+    "recomb_map": "pyrho_yri"
+   },
+   "elapsed_sec": 950.8,
+   "per_genome": {
+    "deep_den": 117.17,
+    "deep_nea": 44.05,
+    "deep_neither": 1574.36,
+    "deep_both": 98.07,
+    "deep_all": 1696.54,
+    "ge_all": 90.27,
+    "ge_den": 4.96,
+    "ge_nea": 0.0,
+    "ge_neither": 85.31,
+    "ge_both": 0.0,
+    "ge_den_f1015": 4.96,
+    "ge_den_f1015_cold": 0.0,
+    "n_ge_windows": 127.62,
+    "n_den_ge_windows": 9.92,
+    "n_den_ge_f_windows": 9.92,
+    "windows": 53603.44
+   },
+   "per_genome_se": {
+    "deep_den": 26.6,
+    "deep_nea": 13.36,
+    "deep_neither": 119.33,
+    "deep_both": 23.44,
+    "deep_all": 125.45,
+    "ge_all": 20.45,
+    "ge_den": 4.96,
+    "ge_nea": 0.0,
+    "ge_neither": 20.05,
+    "ge_both": 0.0,
+    "ge_den_f1015": 4.96,
+    "ge_den_f1015_cold": 0.0,
+    "n_ge_windows": 30.5,
+    "n_den_ge_windows": 9.92,
+    "n_den_ge_f_windows": 9.92,
+    "windows": 1340.11
+   },
+   "ratios": {
+    "deep_Den:Nea:neither:both": [
+     1.0,
+     0.38,
+     13.44,
+     0.84
+    ],
+    "deep_neither_over_both": 16.053,
+    "fraction_deep_reaching_ge34.15": 0.0492,
+    "ge_Den:Nea:neither:both": [
+     1.0,
+     0.0,
+     17.2,
+     0.0
+    ]
+   },
+   "max_dbo10_africa_only": 47.09,
+   "tracts_den_looking_ge34.15": {
+    "n_clusters": 1,
+    "length_kb_median": 135.8,
+    "length_kb_iqr": [
+     135.8,
+     135.8
+    ],
+    "length_age_yr_median": 28769.0,
+    "length_age_yr_iqr": [
+     28769.0,
+     28769.0
+    ],
+    "lengths_kb": [
+     135.83
+    ]
+   },
+   "tracts_all_types_ge34.15": {
+    "n_clusters": 19,
+    "length_kb_median": 135.8,
+    "length_kb_iqr": [
+     100.4,
+     178.3
+    ],
+    "length_age_yr_median": 55324.0,
+    "length_age_yr_iqr": [
+     40044.0,
+     77615.0
+    ],
+    "lengths_kb": [
+     207.59,
+     117.62,
+     98.04,
+     135.83,
+     102.69,
+     145.2,
+     136.98,
+     159.0,
+     230.79,
+     186.74,
+     123.26,
+     80.22,
+     219.51,
+     182.96,
+     41.1,
+     102.96,
+     56.85,
+     173.58,
+     72.58
+    ]
+   }
+  },
+  "original_5pct_127ka_fullgc_100bp": {
+   "label": "Path 1 Ghost 2.75Ma (5% AFR 127ka, 5% DEN 350ka), full GC 5.9e-8",
+   "n_reps": 120,
+   "gc": [
+    5.9e-08,
+    100
+   ],
+   "params": {
+    "model_name": "path1_superarchaic_ghost_2.75Ma_afr5pct127ka_den5pct350ka",
+    "split_ma": 2.75,
+    "f_afr": 0.05,
+    "afr_pulse_ka": 127.0,
+    "f_den": 0.05,
+    "den_pulse_ka": 350.0,
+    "ghost_ne": 5000,
+    "gen_time_yr": 29.0,
+    "mutation_rate": 1.25e-08,
+    "recomb_map": "pyrho_yri"
+   },
+   "elapsed_sec": 1025.9,
+   "per_genome": {
+    "deep_den": 558.05,
+    "deep_nea": 211.77,
+    "deep_neither": 6414.02,
+    "deep_both": 392.84,
+    "deep_all": 6857.41,
+    "ge_all": 1848.39,
+    "ge_den": 89.87,
+    "ge_nea": 0.0,
+    "ge_neither": 1787.1,
+    "ge_both": 4.25,
+    "ge_den_f1015": 33.02,
+    "ge_den_f1015_cold": 0.0,
+    "n_ge_windows": 3587.9,
+    "n_den_ge_windows": 162.15,
+    "n_den_ge_f_windows": 33.02,
+    "windows": 68877.61
+   },
+   "per_genome_se": {
+    "deep_den": 56.94,
+    "deep_nea": 33.88,
+    "deep_neither": 214.21,
+    "deep_both": 48.29,
+    "deep_all": 220.39,
+    "ge_all": 108.76,
+    "ge_den": 20.46,
+    "ge_nea": 0.0,
+    "ge_neither": 104.81,
+    "ge_both": 4.25,
+    "ge_den_f1015": 13.69,
+    "ge_den_f1015_cold": 0.0,
+    "n_ge_windows": 262.25,
+    "n_den_ge_windows": 44.92,
+    "n_den_ge_f_windows": 13.69,
+    "windows": 1629.84
+   },
+   "ratios": {
+    "deep_Den:Nea:neither:both": [
+     1.0,
+     0.38,
+     11.49,
+     0.7
+    ],
+    "deep_neither_over_both": 16.327,
+    "fraction_deep_reaching_ge34.15": 0.244,
+    "ge_Den:Nea:neither:both": [
+     1.0,
+     0.0,
+     19.89,
+     0.05
+    ]
+   },
+   "max_dbo10_africa_only": 61.05,
+   "tracts_den_looking_ge34.15": {
+    "n_clusters": 19,
+    "length_kb_median": 163.2,
+    "length_kb_iqr": [
+     118.9,
+     192.4
+    ],
+    "length_age_yr_median": 51854.0,
+    "length_age_yr_iqr": [
+     37873.0,
+     78487.0
+    ],
+    "lengths_kb": [
+     179.71,
+     131.81,
+     111.48,
+     190.44,
+     200.36,
+     220.95,
+     163.24,
+     115.81,
+     194.28,
+     201.5,
+     148.97,
+     121.93,
+     255.18,
+     64.87,
+     28.77,
+     39.34,
+     163.41,
+     122.63,
+     184.5
+    ]
+   },
+   "tracts_all_types_ge34.15": null
+  }
+ },
+ "path2_full_gc": {
+  "ragsdale_gcfull": {
+   "label": "Ragsdale 2023 merger, full GC 5.9e-8",
+   "n_reps": 600,
+   "gc": [
+    5.9e-08,
+    100.0
+   ],
+   "deep_all": 2775.66,
+   "deep_den": 177.26,
+   "deep_neither": 2227.98,
+   "ge_all": 4.31,
+   "ge_all_se": 2.6,
+   "ge_den": 0.22,
+   "ge_den_se": 0.22,
+   "ge_den_f1015": 0.0,
+   "ge_den_f1015_se": 0.0,
+   "max_dbo10_africa_only": 37.24
+  },
+  "cousins_gcfull": {
+   "label": "Cousins 2025, full GC 5.9e-8",
+   "n_reps": 600,
+   "gc": [
+    5.9e-08,
+    100.0
+   ],
+   "deep_all": 5704.03,
+   "deep_den": 71.0,
+   "deep_neither": 5218.33,
+   "ge_all": 71.48,
+   "ge_all_se": 10.46,
+   "ge_den": 0.0,
+   "ge_den_se": 0.0,
+   "ge_den_f1015": 0.0,
+   "ge_den_f1015_se": 0.0,
+   "max_dbo10_africa_only": 46.13
+  }
+ },
+ "quarter_gc_bump_diagnosis": {
+  "observation": "Original Path 1 (5% AFR at 127 ka) ultra-deep Denisovan-looking per genome: no GC 104.53, quarter GC 169.46, half 98.64, full 89.87.",
+  "raw_den_looking_clusters": {
+   "nogc": 23,
+   "gcquarter": 37,
+   "gchalf": 21,
+   "gcfull": 19
+  },
+  "raw_den_looking_hit_windows": {
+   "nogc": 36,
+   "gcquarter": 59,
+   "gchalf": 34,
+   "gcfull": 35
+  },
+  "windows_per_cluster": {
+   "nogc": 1.565,
+   "gcquarter": 1.595,
+   "gchalf": 1.619,
+   "gcfull": 1.842
+  },
+  "paired_by_replicate_quarter_minus_nogc": {
+   "mean_clusters_per_rep": 0.117,
+   "se": 0.072,
+   "t": 1.62,
+   "reps_higher": 23,
+   "reps_lower": 17,
+   "reps_equal": 80
+  },
+  "all_type_ultra_deep_clusters_paired_diff": {
+   "mean_per_rep": 0.28,
+   "se": 0.32
+  },
+  "excluding_rep_113": {
+   "nogc": 105.94,
+   "gcquarter": 154.52
+  },
+  "leave_one_out_difference_range": [
+   48.6,
+   74.1
+  ],
+  "conclusion": "Not tract splitting: windows per counted stretch are unchanged (1.57 vs 1.60), and both hit windows (36 -> 59) and clusters rose together. The bump is sampling noise on a rare count (23 vs 37 raw clusters), paired t = 1.62 (not significant). One replicate (113: 0 -> 4 clusters) contributes part of it; excluding it still leaves 105.9 vs 154.5. Half and full GC return to ~99 and ~90, so there is no upward trend with DNA-copying."
+ }
+}

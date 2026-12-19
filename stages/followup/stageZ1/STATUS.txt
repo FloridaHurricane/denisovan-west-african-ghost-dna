@@ -1,0 +1,1 @@
+Stage Z1 done 17 Dec 2026. ~68.8 MB logged by bytes_Z1.log (+~10 MB pysam wheel). Scratch deleted. See ../README_stageZ1_ancient_africa.md

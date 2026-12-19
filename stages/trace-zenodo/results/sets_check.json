@@ -1,0 +1,49 @@
+{
+ "prev_bed_comparison": {
+  "any1hap": {
+   "prev_bins": 24820,
+   "recomputed_bins": 24820,
+   "common_bins": 24820
+  },
+  "2pct": {
+   "prev_bins": 5327,
+   "recomputed_bins": 5327,
+   "common_bins": 5327
+  },
+  "5pct": {
+   "prev_bins": 1646,
+   "recomputed_bins": 1646,
+   "common_bins": 1646
+  },
+  "10pct": {
+   "prev_bins": 554,
+   "recomputed_bins": 554,
+   "common_bins": 554
+  }
+ },
+ "callable_bp": 2714361000,
+ "set_bp": {
+  "shared_all6_ghost_any1hap": 24820000,
+  "shared_all6_anylabelafr_any1hap": 97996000,
+  "shared_all6_ghost_2pct": 5327000,
+  "shared_all6_anylabelafr_2pct": 14482000,
+  "shared_all6_ghost_5pct": 1646000,
+  "shared_all6_anylabelafr_5pct": 3959000,
+  "shared_all6_ghost_10pct": 554000,
+  "shared_all6_anylabelafr_10pct": 1121000,
+  "wafr_ghost_absent_outside_Africa_any1hap": 763677000,
+  "wafr_ghost_absent_outside_wAFR_any1hap": 416801000,
+  "wafr_ghost_absent_outside_Africa_2pct": 162715000,
+  "wafr_ghost_absent_outside_wAFR_2pct": 56472000,
+  "wafr_ghost_absent_outside_Africa_5pct": 38977000,
+  "wafr_ghost_absent_outside_wAFR_5pct": 10826000
+ },
+ "n_haplotypes": {
+  "wafr": 216,
+  "eafr": 198,
+  "eur": 182,
+  "eas": 206,
+  "sas": 204,
+  "ocn": 184
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "proxy_prediction_all_human_gap": {
+  "A_T830_f0.01": {
+   "truth": {
+    "any": 1.3617284488583716,
+    "f5": 1.066742128894906
+   },
+   "span": {
+    "any": 0.934202351331308,
+    "f5": 0.43861273964516245
+   },
+   "span100kb": {
+    "any": 0.9551808356138016,
+    "f5": 0.09478947212931788
+   },
+   "span_rec70": {
+    "any": 0.9433278153017448,
+    "f5": 0.1753987761138991
+   }
+  },
+  "A_T830_f0.01_adm120": {
+   "truth": {
+    "any": 1.1561882400503398,
+    "f5": 0.8382746299846882
+   },
+   "span": {
+    "any": 0.8378701791600502,
+    "f5": 0.3280402934889859
+   },
+   "span100kb": {
+    "any": 0.7813298846971726,
+    "f5": 0.07328781624803105
+   },
+   "span_rec70": {
+    "any": 0.7759053784824892,
+    "f5": 0.032182238863345924
+   }
+  },
+  "B_Y625f0.005_A830f0.005": {
+   "truth": {
+    "any": 1.2616719450651266,
+    "f5": 1.134769990889043
+   },
+   "span": {
+    "any": 0.9968199804360425,
+    "f5": 0.6718925968987877
+   },
+   "span100kb": {
+    "any": 0.8997430742127572,
+    "f5": 0.11334585270168107
+   },
+   "span_rec70": {
+    "any": 0.9508006910624247,
+    "f5": 0.45139506421969244
+   }
+  }
+ },
+ "mixture_curve": {
+  "pi": [
+   0.0,
+   0.05,
+   0.1,
+   0.15,
+   0.2,
+   0.25,
+   0.3,
+   0.35,
+   0.4,
+   0.45,
+   0.5,
+   0.55,
+   0.6,
+   0.65,
+   0.7,
+   0.75,
+   0.8,
+   0.85,
+   0.9,
+   0.95,
+   1.0
+  ],
+  "gap": [
+   0.886,
+   0.793,
+   0.704,
+   0.618,
+   0.536,
+   0.456,
+   0.379,
+   0.304,
+   0.232,
+   0.162,
+   0.095,
+   0.03,
+   -0.033,
+   -0.095,
+   -0.154,
+   -0.212,
+   -0.267,
+   -0.322,
+   -0.374,
+   -0.425,
+   -0.475
+  ]
+ },
+ "implied_contamination": {
+  "post_mean_low": {
+   "gap": -0.12,
+   "implied_pi": 0.67,
+   "implied_pi_if_ci_hi": 0.51,
+   "implied_pi_if_ci_lo": 0.83
+  },
+  "post_mean_mid": {
+   "gap": -0.229,
+   "implied_pi": 0.77,
+   "implied_pi_if_ci_hi": 0.46,
+   "implied_pi_if_ci_lo": 1.0
+  },
+  "post_mean_high": {
+   "gap": -0.372,
+   "implied_pi": 0.9,
+   "implied_pi_if_ci_hi": 0.61,
+   "implied_pi_if_ci_lo": 1.0
+  },
+  "post_minpop_low": {
+   "gap": -0.274,
+   "implied_pi": 0.81,
+   "implied_pi_if_ci_hi": 0.63,
+   "implied_pi_if_ci_lo": 0.99
+  },
+  "post_minpop_mid": {
+   "gap": -0.132,
+   "implied_pi": 0.68,
+   "implied_pi_if_ci_hi": 0.52,
+   "implied_pi_if_ci_lo": 0.87
+  },
+  "post_minpop_high": {
+   "gap": -0.298,
+   "implied_pi": 0.83,
+   "implied_pi_if_ci_hi": 0.44,
+   "implied_pi_if_ci_lo": 1.0
+  },
+  "len_mean_low": {
+   "gap": -0.129,
+   "implied_pi": 0.68,
+   "implied_pi_if_ci_hi": 0.51,
+   "implied_pi_if_ci_lo": 0.86
+  },
+  "len_mean_mid": {
+   "gap": -0.233,
+   "implied_pi": 0.77,
+   "implied_pi_if_ci_hi": 0.58,
+   "implied_pi_if_ci_lo": 0.99
+  },
+  "len_mean_high": {
+   "gap": -0.306,
+   "implied_pi": 0.84,
+   "implied_pi_if_ci_hi": 0.49,
+   "implied_pi_if_ci_lo": 1.0
+  },
+  "n_minpop_low": {
+   "gap": -0.095,
+   "implied_pi": 0.65,
+   "implied_pi_if_ci_hi": 0.48,
+   "implied_pi_if_ci_lo": 0.82
+  },
+  "n_minpop_mid": {
+   "gap": -0.305,
+   "implied_pi": 0.83,
+   "implied_pi_if_ci_hi": 0.63,
+   "implied_pi_if_ci_lo": 1.0
+  },
+  "n_minpop_high": {
+   "gap": -0.28,
+   "implied_pi": 0.81,
+   "implied_pi_if_ci_hi": 0.47,
+   "implied_pi_if_ci_lo": 1.0
+  },
+  "strict_all3_aboveMedian": {
+   "gap": -0.334,
+   "implied_pi": 0.86,
+   "implied_pi_if_ci_hi": 0.52,
+   "implied_pi_if_ci_lo": 1.0
+  },
+  "not_strict": {
+   "gap": -0.166,
+   "implied_pi": 0.71,
+   "implied_pi_if_ci_hi": 0.59,
+   "implied_pi_if_ci_lo": 0.84
+  },
+  "post_mean_ge0.97": {
+   "gap": -0.374,
+   "implied_pi": 0.9,
+   "implied_pi_if_ci_hi": 0.61,
+   "implied_pi_if_ci_lo": 1.0
+  },
+  "post_mean_lt0.97": {
+   "gap": -0.18,
+   "implied_pi": 0.72,
+   "implied_pi_if_ci_hi": 0.54,
+   "implied_pi_if_ci_lo": 0.9
+  },
+  "post_minpop_ge0.95": {
+   "gap": -0.513,
+   "implied_pi": 1.0,
+   "implied_pi_if_ci_hi": 0.68,
+   "implied_pi_if_ci_lo": 1.0
+  },
+  "post_minpop_lt0.95": {
+   "gap": -0.124,
+   "implied_pi": 0.67,
+   "implied_pi_if_ci_hi": 0.53,
+   "implied_pi_if_ci_lo": 0.83
+  },
+  "all": {
+   "gap": -0.237,
+   "implied_pi": 0.77,
+   "implied_pi_if_ci_hi": 0.61,
+   "implied_pi_if_ci_lo": 0.93
+  }
+ }
+}

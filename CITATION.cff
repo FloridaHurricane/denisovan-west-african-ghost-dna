@@ -1,0 +1,49 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below. All results are untested hypotheses."
+title: "West African Ghost DNA and the Denisovan Match: open-data tests of untested hypotheses"
+type: software
+authors:
+  - family-names: Taylor
+    given-names: R.
+    affiliation: Independent Researcher
+version: "1.0.0"
+date-released: "2026-12-19"
+repository-code: "https://github.com/FloridaHurricane/denisovan-west-african-ghost-dna"
+url: "https://github.com/FloridaHurricane/denisovan-west-african-ghost-dna"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - ghost population
+  - archaic introgression
+  - West Africa
+  - Denisovan-looking DNA
+  - incomplete lineage sorting
+  - untested hypothesis
+abstract: >-
+  Independent, exploratory open-data analyses of West African ghost-population
+  hypotheses and of deep, Africa-only stretches of DNA that match the Altai
+  Denisovan, including chr10 block D. All interpretations are untested
+  hypotheses and have not been peer reviewed.
+references:
+  - type: article
+    title: "Recovering signatures of archaic hominin introgression using ancestral recombination graphs"
+    authors:
+      - family-names: Zhang
+        given-names: Y.
+    journal: Science
+    year: 2026
+    doi: 10.1126/science.aef8874
+  - type: data
+    title: "TRACE data"
+    doi: 10.5281/zenodo.19685110
+  - type: article
+    title: "Recovering signals of ghost archaic introgression in African populations"
+    authors:
+      - family-names: Durvasula
+        given-names: A.
+      - family-names: Sankararaman
+        given-names: S.
+    journal: Science Advances
+    year: 2020
+    doi: 10.1126/sciadv.aax5097

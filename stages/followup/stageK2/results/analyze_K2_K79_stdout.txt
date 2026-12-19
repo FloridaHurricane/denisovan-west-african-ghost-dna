@@ -1,0 +1,13 @@
+stageK2_gap_full_K79.json {"pieces_streamed": 534, "P_pieces_used": 79, "P_Mb": 20.25, "sub_units": 557, "S_units": 514, "denisova_called_frac_of_1kg_sites": 0.5236069471764664, "denisova_derived_per_called_S_over_ctrl": 1.3378032748512452, "control_pieces_total": 233, "control_pieces_streamed": 138, "ksub": 79}
+unfiltered_all_derived|vindija_cov                   gap -0.067 [-0.157, +0.028]  S 0.722 ctrl 0.789
+denisova_filtered|vindija_cov                        gap -0.210 [-0.492, +0.101]  S 1.857 ctrl 2.067
+vindija_filtered_AFR|vindija_cov                     gap -0.354 [-0.650, -0.042]  S 1.774 ctrl 2.129
+denisova_only_not_vindija|vindija_cov                gap +0.089 [-0.104, +0.305]  S 0.789 ctrl 0.700
+denisova_and_vindija|vindija_cov                     gap -0.446 [-0.828, -0.026]  S 2.250 ctrl 2.696
+vindija_only_not_denisova|vindija_cov                gap -0.411 [-0.634, -0.167]  S 0.659 ctrl 1.070
+unfiltered_all_derived|denisova_cov                  gap -0.061 [-0.151, +0.034]  S 0.722 ctrl 0.783
+denisova_filtered|denisova_cov                       gap -0.190 [-0.472, +0.114]  S 1.857 ctrl 2.047
+vindija_filtered_AFR|denisova_cov                    gap -0.330 [-0.625, -0.020]  S 1.774 ctrl 2.105
+denisova_only_not_vindija|denisova_cov               gap +0.088 [-0.106, +0.305]  S 0.789 ctrl 0.701
+denisova_and_vindija|denisova_cov                    gap -0.412 [-0.791, +0.014]  S 2.250 ctrl 2.661
+vindija_only_not_denisova|denisova_cov               gap -0.397 [-0.614, -0.154]  S 0.659 ctrl 1.056

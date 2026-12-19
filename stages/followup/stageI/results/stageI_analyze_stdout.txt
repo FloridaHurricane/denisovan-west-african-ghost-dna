@@ -1,0 +1,46 @@
+real pi_genome 6.45e-04 callrate 0.69 flags {'S_bimodal': 386, 'S_segdup': 12, 'S_hwe2': 1, 'X_bimodal': 985, 'X_segdup': 33, 'X_hwe2': 4}
+q50
+  REAL TRACE_shared_all6            n=287 out=1015 in=632 H=612 A=+0.23[+0.08,+0.39] out/H=1.66 pimin/dxy=0.16 depth=4.6
+  REAL TRACE_shared_all6_clean      n=281 out=976 in=612 H=590 A=+0.23[+0.07,+0.38] out/H=1.65 pimin/dxy=0.16 depth=4.6
+  REAL scan_private                 n=150 out=596 in=148 H=171 A=+0.60[+0.45,+0.74] out/H=3.49 pimin/dxy=0.07 depth=3.7
+  REAL scan_shared                  n=324 out=1028 in=689 H=730 A=+0.20[+0.07,+0.33] out/H=1.41 pimin/dxy=0.16 depth=3.7
+  REAL scan_private_clean           n=146 out=589 in=148 H=170 A=+0.60[+0.44,+0.74] out/H=3.46 pimin/dxy=0.07 depth=3.7
+  REAL scan_shared_clean            n=313 out=1012 in=681 H=714 A=+0.20[+0.06,+0.32] out/H=1.42 pimin/dxy=0.16 depth=3.7
+  SIM N_base   scan_private n=332 out=625 in=668 H=811 A=-0.03[-0.14,+0.08] out/H=0.77 pimin/dxy=0.08 depth=3.8
+  SIM N_base   scan_shared  n=1557 out=2808 in=3235 H=3949 A=-0.07[-0.12,-0.02] out/H=0.71 pimin/dxy=0.14 depth=3.7
+  SIM A1_Ragsd scan_private n=520 out=698 in=419 H=549 A=+0.25[+0.14,+0.35] out/H=1.27 pimin/dxy=0.11 depth=2.5
+  SIM A1_Ragsd scan_shared  n=1345 out=1821 in=1478 H=2239 A=+0.10[+0.04,+0.17] out/H=0.81 pimin/dxy=0.23 depth=2.5
+  SIM COUS     scan_private n=357 out=1025 in=409 H=611 A=+0.43[+0.31,+0.55] out/H=1.68 pimin/dxy=0.05 depth=3.3
+  SIM COUS     scan_shared  n=1534 out=4018 in=2336 H=3597 A=+0.26[+0.21,+0.31] out/H=1.12 pimin/dxy=0.13 depth=3.3
+  SIM G450     scan_private n=827 out=1832 in=1459 H=1847 A=+0.11[+0.05,+0.18] out/H=0.99 pimin/dxy=0.08 depth=3.6
+  SIM G450     scan_shared  n=1062 out=2034 in=2032 H=2817 A=+0.00[-0.06,+0.06] out/H=0.72 pimin/dxy=0.18 depth=3.6
+q90
+  REAL TRACE_shared_all6            n=117 out=637 in=419 H=382 A=+0.21[-0.01,+0.43] out/H=1.67 pimin/dxy=0.15 depth=6.5
+  REAL TRACE_shared_all6_clean      n=114 out=600 in=406 H=365 A=+0.19[-0.02,+0.42] out/H=1.64 pimin/dxy=0.15 depth=6.5
+  REAL scan_private                 n=32 out=213 in=50 H=55 A=+0.62[+0.29,+0.88] out/H=3.87 pimin/dxy=0.04 depth=6.0
+  REAL scan_shared                  n=64 out=424 in=256 H=270 A=+0.25[-0.01,+0.49] out/H=1.57 pimin/dxy=0.08 depth=6.1
+  REAL scan_private_clean           n=31 out=213 in=50 H=55 A=+0.62[+0.29,+0.88] out/H=3.87 pimin/dxy=0.05 depth=6.0
+  REAL scan_shared_clean            n=61 out=416 in=256 H=267 A=+0.24[-0.02,+0.47] out/H=1.56 pimin/dxy=0.08 depth=6.2
+  SIM N_base   scan_private n=75 out=185 in=199 H=234 A=-0.04[-0.26,+0.20] out/H=0.79 pimin/dxy=0.08 depth=4.8
+  SIM N_base   scan_shared  n=302 out=802 in=974 H=1049 A=-0.10[-0.21,+0.01] out/H=0.76 pimin/dxy=0.11 depth=4.9
+  SIM A1_Ragsd scan_private n=84 out=187 in=95 H=116 A=+0.33[+0.09,+0.55] out/H=1.61 pimin/dxy=0.06 depth=3.0
+  SIM A1_Ragsd scan_shared  n=288 out=495 in=444 H=586 A=+0.05[-0.07,+0.18] out/H=0.84 pimin/dxy=0.20 depth=3.0
+  SIM COUS     scan_private n=71 out=260 in=146 H=153 A=+0.28[+0.01,+0.55] out/H=1.70 pimin/dxy=0.04 depth=4.1
+  SIM COUS     scan_shared  n=303 out=1169 in=560 H=840 A=+0.35[+0.26,+0.45] out/H=1.39 pimin/dxy=0.10 depth=4.1
+  SIM G450     scan_private n=164 out=551 in=420 H=448 A=+0.13[+0.00,+0.27] out/H=1.23 pimin/dxy=0.05 depth=4.5
+  SIM G450     scan_shared  n=213 out=597 in=599 H=737 A=-0.00[-0.13,+0.13] out/H=0.81 pimin/dxy=0.16 depth=4.6
+q98
+  REAL TRACE_shared_all6            n=44 out=299 in=229 H=218 A=+0.13[-0.23,+0.51] out/H=1.37 pimin/dxy=0.15 depth=8.6
+  REAL TRACE_shared_all6_clean      n=41 out=262 in=216 H=201 A=+0.10[-0.23,+0.48] out/H=1.30 pimin/dxy=0.15 depth=8.5
+  REAL scan_private                 n=5 out=34 in=10 H=11 A=+0.55[-0.33,+1.00] out/H=3.09 pimin/dxy=0.06 depth=7.4
+  REAL scan_shared                  n=15 out=111 in=95 H=127 A=+0.08[-0.46,+0.58] out/H=0.87 pimin/dxy=0.07 depth=7.8
+  REAL scan_private_clean           n=5 out=34 in=10 H=11 A=+0.55[-0.33,+1.00] out/H=3.09 pimin/dxy=0.06 depth=7.4
+  REAL scan_shared_clean            n=15 out=111 in=95 H=127 A=+0.08[-0.46,+0.58] out/H=0.87 pimin/dxy=0.07 depth=7.8
+  SIM N_base   scan_private n=15 out=37 in=53 H=55 A=-0.18[-0.63,+0.42] out/H=0.67 pimin/dxy=0.11 depth=5.7
+  SIM N_base   scan_shared  n=61 out=175 in=293 H=273 A=-0.25[-0.48,-0.02] out/H=0.64 pimin/dxy=0.10 depth=5.8
+  SIM A1_Ragsd scan_private n=22 out=57 in=24 H=33 A=+0.41[+0.04,+0.69] out/H=1.73 pimin/dxy=0.08 depth=3.4
+  SIM A1_Ragsd scan_shared  n=49 out=109 in=109 H=128 A=+0.00[-0.27,+0.30] out/H=0.85 pimin/dxy=0.17 depth=3.5
+  SIM COUS     scan_private n=14 out=69 in=45 H=37 A=+0.21[-0.35,+0.80] out/H=1.86 pimin/dxy=0.02 depth=4.8
+  SIM COUS     scan_shared  n=62 out=303 in=141 H=211 A=+0.36[+0.14,+0.58] out/H=1.44 pimin/dxy=0.09 depth=4.7
+  SIM G450     scan_private n=24 out=81 in=97 H=102 A=-0.09[-0.43,+0.27] out/H=0.79 pimin/dxy=0.02 depth=5.3
+  SIM G450     scan_shared  n=49 out=183 in=146 H=189 A=+0.11[-0.14,+0.37] out/H=0.97 pimin/dxy=0.14 depth=5.3

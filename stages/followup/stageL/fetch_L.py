@@ -1,0 +1,171 @@
+# Stage L streaming (UNTESTED-HYPOTHESIS WORK): San + Mbuti (and Biaka, Mandenka, Yoruba-HGDP, 1KG YRI, 1KG EUR+EAS frequencies) from the open gnomAD HGDP+1KG
+# phased v2 BCFs (Koenig et al. 2024; HGDP: Bergstrom et al. 2020, "freely available with no restrictions"), GRCh38, read by region with cyvcf2/htslib (local .csi
+# copies from stage H, so no index is cached in the working directory). Regions are stage I hg19 regions (scan 1-Mb blocks, TRACE shared_all6 units),
+# lifted hg19->hg38 with the UCSC chain (same-strand blocks). Ancestral allele = chimpanzee panTro4 base (UCSC hg19ToPanTro4 chain, UCSC REST sequence API).
+# Vindija33.19 genotypes (Pruefer et al. 2017, hg19). CpG context from the hg19 sequence (UCSC REST). All bytes logged to stageL/bytes_L.log.
+import sys, os, gzip, json, time, random, numpy as np
+sys.path.insert(0, "/workspace/ghost-dna/followup/stageL"); import bcfrange as BR
+os.environ.setdefault("CURL_CA_BUNDLE", "/etc/ssl/certs/ca-certificates.crt")
+sys.path.insert(0, "/workspace/ghost-dna/followup/stageE"); import elib as L
+sys.path.insert(0, "/workspace/ghost-dna/followup/stageI"); import fetch_I as FI
+LD = "/workspace/ghost-dna/followup/stageL/"; SC = LD + "scratch/"; L.LOG = LD + "bytes_L.log"; L.LIMIT = float(os.environ.get("L_LIMIT", 2.0e9))
+URL = "https://storage.googleapis.com/gcp-public-data--gnomad/resources/hgdp_1kg/phased_haplotypes_v2/hgdp1kgp_chr%s.filtered.SNV_INDEL.phased.shapeit5.bcf"
+CSI = "/workspace/ghost-dna/followup/stageH/hgdp1kgp_chr%s.filtered.SNV_INDEL.phased.shapeit5.bcf.csi"
+os.makedirs(SC + "reg", exist_ok=True); os.makedirs(SC + "idx", exist_ok=True)
+def rchar():
+    for l in open("/proc/self/io"):
+        if l.startswith("rchar"): return int(l.split()[1])
+def get(url, fn, tag):
+    if not os.path.exists(fn): open(fn, "wb").write(L.http(url, tag=tag))
+    return fn
+def chain(fn, plus_only_same=False):
+    B = {}
+    with gzip.open(fn, "rt") as f:
+        cur = None; cid = 0
+        for line in f:
+            t = line.split()
+            if not t: continue
+            if t[0] == "chain": cur = (t[2], t[7], t[9], t[4]); tp, qp = int(t[5]), int(t[10]); cid += 1; continue
+            sz = int(t[0])
+            if cur[2] == "+" and cur[3] == "+" and (not plus_only_same or cur[0] == cur[1]): B.setdefault(cur[0], []).append((tp, qp, sz, cid, cur[1]))
+            if len(t) == 3: tp += sz + int(t[1]); qp += sz + int(t[2])
+    return B
+CH38 = CHPT = None; GRP = {}; IDX = {}
+def init():
+    global CH38, CHPT, GRP, IDX
+    CH38 = {k: np.array([b[:4] for b in sorted(v)], np.int64) for k, v in chain(SC + "hg19ToHg38.over.chain.gz", True).items()}
+    raw = chain(SC + "hg19ToPanTro4.over.chain.gz"); CHPT = {k: (np.array([b[:4] for b in sorted(v)], np.int64), [b[4] for b in sorted(v)]) for k, v in raw.items()}
+    G = json.load(open(SC + "groups.json"))
+    GRP = G
+def seqapi(genome, ch, s0, s1):
+    out = []
+    for a in range(s0, s1, 500000):
+        b = min(s1, a + 500000); time.sleep(1.0)
+        txt = L.http("https://api.genome.ucsc.edu/getData/sequence?genome=%s;chrom=%s;start=%d;end=%d" % (genome, ch, a, b), tag="ucsc_%s_%s_%d" % (genome, ch, a)); out.append(json.loads(txt)["dna"])
+    return "".join(out).upper()
+def worker(a):
+    ch, beg, end, cls = a; fn = SC + "reg/%s_%s_%d_%d.npz" % (cls, ch, beg, end)
+    if os.path.exists(fn): return fn, "exists"
+    import cyvcf2
+    try:
+        if L.used() > L.LIMIT: return fn, "BUDGET"
+        S19 = None if cls == "W" else seqapi("hg19", "chr" + ch, beg - 1, end + 1)
+        # hg19 -> hg38 spans
+        b = CH38["chr" + ch]; m = (b[:, 0] < end) & (b[:, 0] + b[:, 2] > beg); bb = b[m]
+        if len(bb) == 0: return fn, "nolift"
+        spans = []
+        for tp, qp, sz, cid in bb:
+            qs = qp + max(0, beg - tp); qe = qp + min(sz, end - tp)          # clip each chain block to the hg19 region (bug fix 17 Dec: unclipped blocks over-fetched)
+            if spans and qs - spans[-1][1] < 20000 and qs >= spans[-1][0]: spans[-1][1] = max(spans[-1][1], qe)
+            else: spans.append([qs, qe])
+        bq = bb[np.argsort(bb[:, 1])]
+        hdr, rid = header(ch); idx = csi(ch); tmp = SC + "tmp_%d.bcf" % os.getpid(); recs = []; gi = None
+        for s, e in spans:
+            BR.fetch(URL % ch, idx, rid, s, e, hdr, tmp, "gnomad_%s_%d" % (ch, beg))
+            v = cyvcf2.VCF(tmp, samples=GRP["all"], threads=1)
+            if gi is None: col = {s_: i for i, s_ in enumerate(v.samples)}; gi = {k: np.array([col[s_] for s_ in GRP[k] if s_ in col]) for k in GRP if k != "all"}
+            for x in v:
+                if x.POS <= s or x.POS > e: continue
+                if len(x.REF) != 1 or len(x.ALT) != 1 or len(x.ALT[0]) != 1: continue
+                q0 = x.POS - 1; j = np.searchsorted(bq[:, 1], q0, "right") - 1
+                if j < 0 or q0 >= bq[j, 1] + bq[j, 2]: continue
+                p19 = int(bq[j, 0] + q0 - bq[j, 1]) + 1
+                if p19 <= beg or p19 > end: continue
+                if S19 is not None and S19[p19 - beg] not in (x.REF, x.ALT[0]): continue
+                recs.append((p19, x.REF, x.ALT[0], x.genotype.array()[:, :2]))
+            v.close(); os.remove(tmp)
+        if not recs: return fn, "novar"
+        recs.sort(key=lambda r: r[0])
+        pos = np.array([r[0] for r in recs]); G = np.stack([r[3] for r in recs])          # sites x samples x 2 (ALT=1)
+        if cls == "W":
+            fr = {k: G[:, gi[k], :].reshape(len(pos), -1).mean(1).astype(np.float32) for k in gi}
+            np.savez_compressed(fn, pos=pos, ch=ch, beg=beg, end=end, cls=cls, **{"f_" + k: v_ for k, v_ in fr.items()}); return fn, "ok W %d sites" % len(pos)
+        # chimp
+        anc = np.full(len(pos), -1, np.int8); cb, cq = CHPT.get("chr" + ch, (np.zeros((0, 4), np.int64), []))
+        mm = np.where((cb[:, 0] < end) & (cb[:, 0] + cb[:, 2] > beg))[0]
+        if len(mm):
+            cids = cb[mm, 3]; top = np.bincount(cids - cids.min(), weights=cb[mm, 2]).argmax() + cids.min(); sel = mm[cids == top]; qc = cq[sel[0]]
+            tb = cb[sel]; qs, qe = int(tb[:, 1].min()), int((tb[:, 1] + tb[:, 2]).max())
+            if qe - qs < 2.5 * (end - beg) + 100000:
+                CS = seqapi("panTro4", qc, qs, qe)
+                j = np.searchsorted(tb[:, 0], pos - 1, "right") - 1; ok = (j >= 0) & (pos - 1 < tb[np.maximum(j, 0), 0] + tb[np.maximum(j, 0), 2])
+                for k in np.where(ok)[0]:
+                    c = CS[int(tb[j[k], 1] + (pos[k] - 1 - tb[j[k], 0])) - qs]
+                    if c == recs[k][1]: anc[k] = 0
+                    elif c == recs[k][2]: anc[k] = 1
+        # Vindija ALT-allele count at these sites
+        vin = np.full(len(pos), -1, np.int8); pi = {int(p): k for k, p in enumerate(pos)}
+        refs = L.parse_tbi(open(get_idx(ch), "rb").read()); v1, vl = L.start_voff(refs, ch, beg, end)
+        if v1 is not None:
+            for l in L.fetch_until(L.VIN % ch, v1, vl, end, "vin_%s_%d" % (ch, beg)).split(b"\n"):
+                f = l.split(b"\t", 9)
+                if len(f) < 10: continue
+                try: p = int(f[1])
+                except: continue
+                if p <= beg: continue
+                if p > end: break
+                k = pi.get(p)
+                if k is None: continue
+                gt = f[9].split(b":", 1)[0].decode()
+                if "." in gt: continue
+                als = [f[3].decode()] + [y for y in f[4].decode().split(",") if y != "."]
+                try: gg = [als[int(y)] for y in gt.replace("|", "/").split("/")]
+                except: continue
+                vin[k] = (gg[0] == recs[k][2]) + (gg[1] == recs[k][2])
+        cpg = np.array([(S19[p - beg] == "C" and S19[p - beg + 1] == "G") or (S19[p - beg] == "G" and S19[p - beg - 1] == "C") or
+                        (r[2] == "C" and S19[p - beg + 1] == "G") or (r[2] == "G" and S19[p - beg - 1] == "C") for p, r in zip(pos, recs)])
+        fr = {k: G[:, gi[k], :].reshape(len(pos), -1).mean(1).astype(np.float32) for k in gi}
+        T = G[:, gi["target"], :].reshape(len(pos), -1).astype(np.uint8)
+        np.savez_compressed(fn, pos=pos, T=np.packbits(T, axis=1), nT=T.shape[1], anc=anc, vin=vin, cpg=cpg, ch=ch, beg=beg, end=end, cls=cls, **{"f_" + k: v_ for k, v_ in fr.items()})
+        return fn, "ok %d sites, anc %d, vin called %d" % (len(pos), int((anc >= 0).sum()), int((vin >= 0).sum()))
+    except L.BudgetStop: return fn, "BUDGET"
+    except Exception as e: return fn, "ERR %r" % (e,)
+def header(ch):
+    hf = SC + "idx/hdr%s.bin" % ch
+    if not os.path.exists(hf):
+        tmp = hf + ".%d" % os.getpid(); open(tmp, "wb").write(BR.header(URL % ch, "gnomad_hdr%s" % ch)); os.replace(tmp, hf)
+    h = open(hf, "rb").read(); t = h[9:].split(b"\x00")[0].decode(); names = []
+    for l in t.split("\n"):
+        if l.startswith("##contig=<ID="): names.append(l[13:].split(",")[0].rstrip(">"))
+    return h, names.index("chr" + ch)
+def csi(ch):
+    d = open(CSI % ch, "rb").read()
+    if d[:2] == b"\x1f\x8b": d = gzip.decompress(d)
+    return BR.parse_csi(d)
+def get_idx(ch):
+    t = SC + "idx/vin%s.tbi" % ch
+    if not os.path.exists(t):
+        tmp = t + ".%d" % os.getpid(); open(tmp, "wb").write(gzip.decompress(L.http(L.VIN % ch + ".tbi", tag="index_vin" + ch))); os.replace(tmp, t)
+    return t
+if __name__ == "__main__":
+    from multiprocessing import Pool
+    get("https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToHg38.over.chain.gz", SC + "hg19ToHg38.over.chain.gz", "chain38")
+    get("https://hgdownload.soe.ucsc.edu/goldenPath/hg19/liftOver/hg19ToPanTro4.over.chain.gz", SC + "hg19ToPanTro4.over.chain.gz", "chainPT4")
+    meta = get("https://ngs.sanger.ac.uk/production/hgdp/hgdp_wgs.20190516/metadata/hgdp_wgs.20190516.metadata.txt", SC + "hgdp_meta.txt", "hgdp_meta")
+    if not os.path.exists(SC + "groups.json"):
+        import cyvcf2; vs = cyvcf2.VCF(URL % "21").samples; S = set(vs); pop = {}
+        for l in list(open(meta))[1:]:
+            t = l.rstrip("\n").split("\t"); ids = [t[0]] + ([t[1].split(".", 1)[1]] if "." in t[1] else [])
+            for i in ids:
+                if i in S: pop[i] = t[5]
+        pan = [l.rstrip("\n").split("\t") for l in open("/workspace/ghost-dna/followup/stageK/scratch/panel.txt")][1:]
+        g = {k: sorted(s for s, p in pop.items() if p == k) for k in ("San", "Mbuti", "Biaka", "Mandenka", "Yoruba")}
+        g["YRI"] = [p[0] for p in pan if p[1] == "YRI" and p[0] in S]; g["nonAfr"] = [p[0] for p in pan if p[2] in ("EUR", "EAS") and p[0] in S]
+        g["target"] = g["San"] + g["Mbuti"]; g["all"] = sorted(set(sum((g[k] for k in g), [])))
+        json.dump(g, open(SC + "groups.json", "w")); print({k: len(v) for k, v in g.items()}, flush=True)
+    J = FI.jobs(); Sj = [j for j in J if j[3] == "S"]; Xj = [j for j in J if j[3] == "X"]; NX = int(os.environ.get("NX_FIRST", 40))
+    keep = json.load(open("/workspace/ghost-dna/followup/stageK/scratch/keep_windows.json"))["keep"]
+    Wj = sorted({(w["ch"], w["s0"] - 1, w["s0"] + 10000, "W") for w in keep})
+    J = Wj if os.environ.get("ONLY_W") else Wj + Xj   # L1 windows first (gnomAD only), then scan blocks for L2 (TRACE units skipped: byte cap)
+    print(len(J), "regions; first", NX, "scan blocks, then", len(Sj), "TRACE units, then", len(Xj) - NX, "more scan blocks", flush=True)
+    if os.environ.get("TEST"):
+        init(); print(worker(Wj[0])); print(worker(("21", 30000000, 30200000, "T"))); sys.exit()
+    n = 0; bad = 0
+    with Pool(int(os.environ.get("NPROC", 3)), initializer=init) as pool:
+        for fn, st in pool.imap(worker, J):
+            n += 1; print(n, len(J), os.path.basename(fn), st, "used %.3f GB" % (L.used() / 1e9), flush=True)
+            if st.startswith("BUDGET"): pool.terminate(); break
+            if st.startswith("ERR"):
+                bad += 1
+                if bad >= 2: print("STOP: second error"); pool.terminate(); break
+    print("FINISHED", flush=True)

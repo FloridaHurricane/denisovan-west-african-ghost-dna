@@ -1,0 +1,715 @@
+{
+ "note": "UNTESTED HYPOTHESIS WORK",
+ "real_1000G_random_34kb": {
+  "U|simrule|all": {
+   "n": 246,
+   "p50": 13.37,
+   "p90": 22.83,
+   "p95": 26.92,
+   "p99": 36.77,
+   "max": 41.25,
+   "frac_ge20": 0.1748,
+   "frac_ge34.15": 0.02033,
+   "windows_considered": 400,
+   "not_counted": {
+    "no_clean_cluster": 59,
+    "few_poly": 31,
+    "block_rule": 60,
+    "few_priv": 4
+   }
+  },
+  "U|simrule|africa_only": {
+   "n": 246,
+   "p50": 13.37,
+   "p90": 22.83,
+   "p95": 26.92,
+   "p99": 36.77,
+   "max": 41.25,
+   "frac_ge20": 0.1748,
+   "frac_ge34.15": 0.02033,
+   "windows_considered": 400,
+   "not_counted": {
+    "no_clean_cluster": 59,
+    "few_poly": 31,
+    "block_rule": 60,
+    "few_priv": 4
+   }
+  },
+  "U|catrule|all": {
+   "n": 306,
+   "p50": 13.48,
+   "p90": 23.99,
+   "p95": 27.6,
+   "p99": 39.73,
+   "max": 61.95,
+   "frac_ge20": 0.1863,
+   "frac_ge34.15": 0.02288,
+   "windows_considered": 400,
+   "not_counted": {
+    "no_clean_cluster": 59,
+    "few_poly": 31,
+    "few_priv": 4
+   }
+  },
+  "U|catrule|africa_only": {
+   "n": 306,
+   "p50": 13.48,
+   "p90": 23.99,
+   "p95": 27.6,
+   "p99": 39.73,
+   "max": 61.95,
+   "frac_ge20": 0.1863,
+   "frac_ge34.15": 0.02288,
+   "windows_considered": 400,
+   "not_counted": {
+    "no_clean_cluster": 59,
+    "few_poly": 31,
+    "few_priv": 4
+   }
+  },
+  "M|simrule|all": {
+   "n": 156,
+   "p50": 13.34,
+   "p90": 20.94,
+   "p95": 24.37,
+   "p99": 31.34,
+   "max": 32.29,
+   "frac_ge20": 0.1282,
+   "frac_ge34.15": 0.0,
+   "windows_considered": 357,
+   "not_counted": {
+    "no_clean_cluster": 114,
+    "few_priv": 23,
+    "block_rule": 55,
+    "low_call": 9
+   }
+  },
+  "M|simrule|africa_only": {
+   "n": 156,
+   "p50": 13.34,
+   "p90": 20.94,
+   "p95": 24.37,
+   "p99": 31.34,
+   "max": 32.29,
+   "frac_ge20": 0.1282,
+   "frac_ge34.15": 0.0,
+   "windows_considered": 357,
+   "not_counted": {
+    "no_clean_cluster": 114,
+    "few_priv": 23,
+    "block_rule": 55,
+    "low_call": 9
+   }
+  },
+  "M|catrule|all": {
+   "n": 197,
+   "p50": 13.31,
+   "p90": 21.65,
+   "p95": 26.03,
+   "p99": 32.42,
+   "max": 54.54,
+   "frac_ge20": 0.1523,
+   "frac_ge34.15": 0.01015,
+   "windows_considered": 357,
+   "not_counted": {
+    "no_clean_cluster": 114,
+    "few_priv": 23,
+    "low_call": 9,
+    "block_rule": 14
+   }
+  },
+  "M|catrule|africa_only": {
+   "n": 197,
+   "p50": 13.31,
+   "p90": 21.65,
+   "p95": 26.03,
+   "p99": 32.42,
+   "max": 54.54,
+   "frac_ge20": 0.1523,
+   "frac_ge34.15": 0.01015,
+   "windows_considered": 357,
+   "not_counted": {
+    "no_clean_cluster": 114,
+    "few_priv": 23,
+    "low_call": 9,
+    "block_rule": 14
+   }
+  }
+ },
+ "simulated": {
+  "decode2019_cousins2025_structured_split1.5Ma_merge290ka_80_20|cousins2025_structured_split1.5Ma_merge290ka_80_20": {
+   "U|simrule|all": {
+    "n": 107625,
+    "p50": 13.96,
+    "p90": 22.89,
+    "p95": 26.58,
+    "p99": 35.87,
+    "max": 88.27,
+    "frac_ge20": 0.1711,
+    "frac_ge34.15": 0.01355
+   },
+   "U|simrule|africa_only": {
+    "n": 107625,
+    "p50": 13.96,
+    "p90": 22.89,
+    "p95": 26.58,
+    "p99": 35.87,
+    "max": 88.27,
+    "frac_ge20": 0.1711,
+    "frac_ge34.15": 0.01355
+   },
+   "U|catrule|all": {
+    "n": 142683,
+    "p50": 13.96,
+    "p90": 22.96,
+    "p95": 26.63,
+    "p99": 35.95,
+    "max": 88.27,
+    "frac_ge20": 0.1731,
+    "frac_ge34.15": 0.01357
+   },
+   "U|catrule|africa_only": {
+    "n": 142683,
+    "p50": 13.96,
+    "p90": 22.96,
+    "p95": 26.63,
+    "p99": 35.95,
+    "max": 88.27,
+    "frac_ge20": 0.1731,
+    "frac_ge34.15": 0.01357
+   },
+   "M|simrule|all": {
+    "n": 68803,
+    "p50": 15.07,
+    "p90": 23.92,
+    "p95": 27.78,
+    "p99": 37.31,
+    "max": 86.14,
+    "frac_ge20": 0.2089,
+    "frac_ge34.15": 0.01687
+   },
+   "M|simrule|africa_only": {
+    "n": 68803,
+    "p50": 15.07,
+    "p90": 23.92,
+    "p95": 27.78,
+    "p99": 37.31,
+    "max": 86.14,
+    "frac_ge20": 0.2089,
+    "frac_ge34.15": 0.01687
+   },
+   "M|catrule|all": {
+    "n": 96488,
+    "p50": 14.92,
+    "p90": 23.78,
+    "p95": 27.6,
+    "p99": 36.92,
+    "max": 86.14,
+    "frac_ge20": 0.2039,
+    "frac_ge34.15": 0.01623
+   },
+   "M|catrule|africa_only": {
+    "n": 96488,
+    "p50": 14.92,
+    "p90": 23.78,
+    "p95": 27.6,
+    "p99": 36.92,
+    "max": 86.14,
+    "frac_ge20": 0.2039,
+    "frac_ge34.15": 0.01623
+   }
+  },
+  "decode2019_ragsdale_continuous_migration|ragsdale_continuous_migration": {
+   "U|simrule|all": {
+    "n": 100952,
+    "p50": 10.55,
+    "p90": 14.63,
+    "p95": 16.26,
+    "p99": 20.54,
+    "max": 33.9,
+    "frac_ge20": 0.0121,
+    "frac_ge34.15": 0.0
+   },
+   "U|simrule|africa_only": {
+    "n": 100951,
+    "p50": 10.55,
+    "p90": 14.63,
+    "p95": 16.26,
+    "p99": 20.54,
+    "max": 33.9,
+    "frac_ge20": 0.0121,
+    "frac_ge34.15": 0.0
+   },
+   "U|catrule|all": {
+    "n": 125511,
+    "p50": 10.59,
+    "p90": 14.73,
+    "p95": 16.37,
+    "p99": 20.59,
+    "max": 34.04,
+    "frac_ge20": 0.0125,
+    "frac_ge34.15": 0.0
+   },
+   "U|catrule|africa_only": {
+    "n": 125509,
+    "p50": 10.59,
+    "p90": 14.73,
+    "p95": 16.37,
+    "p99": 20.59,
+    "max": 34.04,
+    "frac_ge20": 0.0125,
+    "frac_ge34.15": 0.0
+   },
+   "M|simrule|all": {
+    "n": 55502,
+    "p50": 11.33,
+    "p90": 15.65,
+    "p95": 17.38,
+    "p99": 21.61,
+    "max": 38.13,
+    "frac_ge20": 0.018,
+    "frac_ge34.15": 5e-05
+   },
+   "M|simrule|africa_only": {
+    "n": 55502,
+    "p50": 11.33,
+    "p90": 15.65,
+    "p95": 17.38,
+    "p99": 21.61,
+    "max": 38.13,
+    "frac_ge20": 0.018,
+    "frac_ge34.15": 5e-05
+   },
+   "M|catrule|all": {
+    "n": 76427,
+    "p50": 11.28,
+    "p90": 15.62,
+    "p95": 17.35,
+    "p99": 21.63,
+    "max": 38.13,
+    "frac_ge20": 0.0178,
+    "frac_ge34.15": 8e-05
+   },
+   "M|catrule|africa_only": {
+    "n": 76427,
+    "p50": 11.28,
+    "p90": 15.62,
+    "p95": 17.35,
+    "p99": 21.63,
+    "max": 38.13,
+    "frac_ge20": 0.0178,
+    "frac_ge34.15": 8e-05
+   }
+  },
+  "decode2019_ragsdale_merger_with_stem_migration|ragsdale_merger_with_stem_migration": {
+   "U|simrule|all": {
+    "n": 118310,
+    "p50": 13.89,
+    "p90": 19.92,
+    "p95": 22.28,
+    "p99": 28.28,
+    "max": 53.56,
+    "frac_ge20": 0.0974,
+    "frac_ge34.15": 0.00254
+   },
+   "U|simrule|africa_only": {
+    "n": 118305,
+    "p50": 13.89,
+    "p90": 19.92,
+    "p95": 22.28,
+    "p99": 28.28,
+    "max": 53.56,
+    "frac_ge20": 0.0974,
+    "frac_ge34.15": 0.00254
+   },
+   "U|catrule|all": {
+    "n": 141510,
+    "p50": 14.08,
+    "p90": 20.18,
+    "p95": 22.55,
+    "p99": 28.66,
+    "max": 53.56,
+    "frac_ge20": 0.1052,
+    "frac_ge34.15": 0.00269
+   },
+   "U|catrule|africa_only": {
+    "n": 141505,
+    "p50": 14.08,
+    "p90": 20.18,
+    "p95": 22.55,
+    "p99": 28.66,
+    "max": 53.56,
+    "frac_ge20": 0.1052,
+    "frac_ge34.15": 0.00269
+   },
+   "M|simrule|all": {
+    "n": 68013,
+    "p50": 14.86,
+    "p90": 20.99,
+    "p95": 23.46,
+    "p99": 29.65,
+    "max": 54.75,
+    "frac_ge20": 0.1347,
+    "frac_ge34.15": 0.00369
+   },
+   "M|simrule|africa_only": {
+    "n": 68013,
+    "p50": 14.86,
+    "p90": 20.99,
+    "p95": 23.46,
+    "p99": 29.65,
+    "max": 54.75,
+    "frac_ge20": 0.1347,
+    "frac_ge34.15": 0.00369
+   },
+   "M|catrule|all": {
+    "n": 87507,
+    "p50": 14.94,
+    "p90": 21.12,
+    "p95": 23.63,
+    "p99": 29.84,
+    "max": 54.75,
+    "frac_ge20": 0.1385,
+    "frac_ge34.15": 0.00385
+   },
+   "M|catrule|africa_only": {
+    "n": 87507,
+    "p50": 14.94,
+    "p90": 21.12,
+    "p95": 23.63,
+    "p99": 29.84,
+    "max": 54.75,
+    "frac_ge20": 0.1385,
+    "frac_ge34.15": 0.00385
+   }
+  },
+  "pyrho_yri_cousins2025_structured_split1.5Ma_merge290ka_80_20|cousins2025_structured_split1.5Ma_merge290ka_80_20": {
+   "U|simrule|all": {
+    "n": 110444,
+    "p50": 14.05,
+    "p90": 21.77,
+    "p95": 24.83,
+    "p99": 32.07,
+    "max": 68.1,
+    "frac_ge20": 0.1504,
+    "frac_ge34.15": 0.0066
+   },
+   "U|simrule|africa_only": {
+    "n": 110444,
+    "p50": 14.05,
+    "p90": 21.77,
+    "p95": 24.83,
+    "p99": 32.07,
+    "max": 68.1,
+    "frac_ge20": 0.1504,
+    "frac_ge34.15": 0.0066
+   },
+   "U|catrule|all": {
+    "n": 145012,
+    "p50": 14.09,
+    "p90": 21.91,
+    "p95": 24.97,
+    "p99": 32.34,
+    "max": 68.1,
+    "frac_ge20": 0.1543,
+    "frac_ge34.15": 0.00689
+   },
+   "U|catrule|africa_only": {
+    "n": 145012,
+    "p50": 14.09,
+    "p90": 21.91,
+    "p95": 24.97,
+    "p99": 32.34,
+    "max": 68.1,
+    "frac_ge20": 0.1543,
+    "frac_ge34.15": 0.00689
+   },
+   "M|simrule|all": {
+    "n": 69796,
+    "p50": 15.16,
+    "p90": 23.07,
+    "p95": 26.2,
+    "p99": 33.86,
+    "max": 71.44,
+    "frac_ge20": 0.198,
+    "frac_ge34.15": 0.0094
+   },
+   "M|simrule|africa_only": {
+    "n": 69796,
+    "p50": 15.16,
+    "p90": 23.07,
+    "p95": 26.2,
+    "p99": 33.86,
+    "max": 71.44,
+    "frac_ge20": 0.198,
+    "frac_ge34.15": 0.0094
+   },
+   "M|catrule|all": {
+    "n": 96706,
+    "p50": 15.08,
+    "p90": 23.03,
+    "p95": 26.12,
+    "p99": 33.68,
+    "max": 71.44,
+    "frac_ge20": 0.1951,
+    "frac_ge34.15": 0.00919
+   },
+   "M|catrule|africa_only": {
+    "n": 96706,
+    "p50": 15.08,
+    "p90": 23.03,
+    "p95": 26.12,
+    "p99": 33.68,
+    "max": 71.44,
+    "frac_ge20": 0.1951,
+    "frac_ge34.15": 0.00919
+   }
+  },
+  "pyrho_yri_gc_ragsdale_merger_with_stem_migration|ragsdale_merger_with_stem_migration": {
+   "U|simrule|all": {
+    "n": 125743,
+    "p50": 13.57,
+    "p90": 17.96,
+    "p95": 19.43,
+    "p99": 22.65,
+    "max": 34.37,
+    "frac_ge20": 0.0381,
+    "frac_ge34.15": 1e-05
+   },
+   "U|simrule|africa_only": {
+    "n": 125742,
+    "p50": 13.57,
+    "p90": 17.96,
+    "p95": 19.43,
+    "p99": 22.65,
+    "max": 34.37,
+    "frac_ge20": 0.0381,
+    "frac_ge34.15": 1e-05
+   },
+   "U|catrule|all": {
+    "n": 145973,
+    "p50": 13.68,
+    "p90": 18.1,
+    "p95": 19.57,
+    "p99": 22.81,
+    "max": 35.59,
+    "frac_ge20": 0.0407,
+    "frac_ge34.15": 1e-05
+   },
+   "U|catrule|africa_only": {
+    "n": 145971,
+    "p50": 13.68,
+    "p90": 18.1,
+    "p95": 19.57,
+    "p99": 22.81,
+    "max": 35.59,
+    "frac_ge20": 0.0407,
+    "frac_ge34.15": 1e-05
+   },
+   "M|simrule|all": {
+    "n": 71488,
+    "p50": 14.44,
+    "p90": 19.12,
+    "p95": 20.7,
+    "p99": 24.26,
+    "max": 37.24,
+    "frac_ge20": 0.068,
+    "frac_ge34.15": 0.0001
+   },
+   "M|simrule|africa_only": {
+    "n": 71486,
+    "p50": 14.44,
+    "p90": 19.12,
+    "p95": 20.7,
+    "p99": 24.26,
+    "max": 37.24,
+    "frac_ge20": 0.068,
+    "frac_ge34.15": 0.0001
+   },
+   "M|catrule|all": {
+    "n": 88981,
+    "p50": 14.51,
+    "p90": 19.2,
+    "p95": 20.79,
+    "p99": 24.35,
+    "max": 38.88,
+    "frac_ge20": 0.0706,
+    "frac_ge34.15": 0.0001
+   },
+   "M|catrule|africa_only": {
+    "n": 88979,
+    "p50": 14.51,
+    "p90": 19.2,
+    "p95": 20.79,
+    "p99": 24.35,
+    "max": 38.88,
+    "frac_ge20": 0.0706,
+    "frac_ge34.15": 0.0001
+   }
+  },
+  "pyrho_yri_ragsdale_continuous_migration|ragsdale_continuous_migration": {
+   "U|simrule|all": {
+    "n": 104284,
+    "p50": 10.41,
+    "p90": 14.12,
+    "p95": 15.51,
+    "p99": 18.81,
+    "max": 38.25,
+    "frac_ge20": 0.0058,
+    "frac_ge34.15": 3e-05
+   },
+   "U|simrule|africa_only": {
+    "n": 104284,
+    "p50": 10.41,
+    "p90": 14.12,
+    "p95": 15.51,
+    "p99": 18.81,
+    "max": 38.25,
+    "frac_ge20": 0.0058,
+    "frac_ge34.15": 3e-05
+   },
+   "U|catrule|all": {
+    "n": 128517,
+    "p50": 10.46,
+    "p90": 14.23,
+    "p95": 15.65,
+    "p99": 19.03,
+    "max": 38.25,
+    "frac_ge20": 0.0064,
+    "frac_ge34.15": 2e-05
+   },
+   "U|catrule|africa_only": {
+    "n": 128517,
+    "p50": 10.46,
+    "p90": 14.23,
+    "p95": 15.65,
+    "p99": 19.03,
+    "max": 38.25,
+    "frac_ge20": 0.0064,
+    "frac_ge34.15": 2e-05
+   },
+   "M|simrule|all": {
+    "n": 56361,
+    "p50": 11.17,
+    "p90": 15.25,
+    "p95": 16.77,
+    "p99": 20.3,
+    "max": 36.74,
+    "frac_ge20": 0.0114,
+    "frac_ge34.15": 9e-05
+   },
+   "M|simrule|africa_only": {
+    "n": 56360,
+    "p50": 11.17,
+    "p90": 15.25,
+    "p95": 16.77,
+    "p99": 20.3,
+    "max": 36.74,
+    "frac_ge20": 0.0114,
+    "frac_ge34.15": 9e-05
+   },
+   "M|catrule|all": {
+    "n": 77044,
+    "p50": 11.16,
+    "p90": 15.25,
+    "p95": 16.78,
+    "p99": 20.34,
+    "max": 36.74,
+    "frac_ge20": 0.0118,
+    "frac_ge34.15": 6e-05
+   },
+   "M|catrule|africa_only": {
+    "n": 77043,
+    "p50": 11.16,
+    "p90": 15.25,
+    "p95": 16.78,
+    "p99": 20.34,
+    "max": 36.74,
+    "frac_ge20": 0.0118,
+    "frac_ge34.15": 6e-05
+   }
+  },
+  "pyrho_yri_ragsdale_merger_with_stem_migration|ragsdale_merger_with_stem_migration": {
+   "U|simrule|all": {
+    "n": 122640,
+    "p50": 13.78,
+    "p90": 19.09,
+    "p95": 21.07,
+    "p99": 25.85,
+    "max": 44.58,
+    "frac_ge20": 0.073,
+    "frac_ge34.15": 0.00085
+   },
+   "U|simrule|africa_only": {
+    "n": 122639,
+    "p50": 13.78,
+    "p90": 19.09,
+    "p95": 21.07,
+    "p99": 25.85,
+    "max": 44.58,
+    "frac_ge20": 0.073,
+    "frac_ge34.15": 0.00085
+   },
+   "U|catrule|all": {
+    "n": 144567,
+    "p50": 13.9,
+    "p90": 19.27,
+    "p95": 21.29,
+    "p99": 26.07,
+    "max": 47.01,
+    "frac_ge20": 0.0779,
+    "frac_ge34.15": 0.00089
+   },
+   "U|catrule|africa_only": {
+    "n": 144566,
+    "p50": 13.9,
+    "p90": 19.27,
+    "p95": 21.29,
+    "p99": 26.07,
+    "max": 47.01,
+    "frac_ge20": 0.0779,
+    "frac_ge34.15": 0.00089
+   },
+   "M|simrule|all": {
+    "n": 71444,
+    "p50": 14.73,
+    "p90": 20.39,
+    "p95": 22.53,
+    "p99": 27.71,
+    "max": 49.31,
+    "frac_ge20": 0.1139,
+    "frac_ge34.15": 0.00158
+   },
+   "M|simrule|africa_only": {
+    "n": 71441,
+    "p50": 14.73,
+    "p90": 20.39,
+    "p95": 22.53,
+    "p99": 27.71,
+    "max": 49.31,
+    "frac_ge20": 0.1139,
+    "frac_ge34.15": 0.00158
+   },
+   "M|catrule|all": {
+    "n": 89976,
+    "p50": 14.79,
+    "p90": 20.49,
+    "p95": 22.64,
+    "p99": 27.76,
+    "max": 49.31,
+    "frac_ge20": 0.1168,
+    "frac_ge34.15": 0.00161
+   },
+   "M|catrule|africa_only": {
+    "n": 89972,
+    "p50": 14.79,
+    "p90": 20.49,
+    "p95": 22.64,
+    "p99": 27.76,
+    "max": 49.31,
+    "frac_ge20": 0.1168,
+    "frac_ge34.15": 0.00161
+   }
+  }
+ }
+}

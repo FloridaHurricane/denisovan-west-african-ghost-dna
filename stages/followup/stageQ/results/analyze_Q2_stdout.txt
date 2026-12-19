@@ -1,0 +1,46 @@
+yri windows 150 usable 150 missing 0
+san windows 87 usable 87 missing 0
+== Yoruba Africa-private (1000 Genomes) n 150
+ dA +0.263 [+0.02,+0.50] (blocks 50) | A vin +0.60 den +0.34
+ LOO range +0.235..+0.303 | leave-chrom-out +0.206..+0.352
+  drop top  1: dA +0.235 [+0.01,+0.46]
+  drop top  3: dA +0.180 [-0.04,+0.40]
+  drop top  5: dA +0.125 [-0.07,+0.32]
+  drop top 10: dA +0.021 [-0.15,+0.19]
+  drop top 15: dA -0.064 [-0.23,+0.10]
+  drop top 20: dA -0.133 [-0.28,+0.02]
+ breakdown k dA<=0: 12 | k CI incl 0: 2 | pos share {1: 0.081, 5: 0.377, 10: 0.626}
+ flags {'segdup': 3, 'hwe2': 1, 'mhc': 1, 'flag_unknown': 0} clean n145 +0.267 (0.125) | split-match only n150 +0.263 (0.124)
+ per chrom: 1:n21 +0.02 w/o+0.30 2:n27 +0.22 w/o+0.27 3:n3 +0.39 w/o+0.26 4:n3 -0.89 w/o+0.27 5:n8 +0.53 w/o+0.24 6:n8 -0.11 w/o+0.28 7:n10 +0.31 w/o+0.26 9:n3 +2.00 w/o+0.21 10:n9 +1.00 w/o+0.21 11:n7 +0.48 w/o+0.25 12:n6 +0.00 w/o+0.27 13:n5 +0.02 w/o+0.27 14:n4 +0.00 w/o+0.27 15:n13 +0.40 w/o+0.25 17:n2 +1.50 w/o+0.25 19:n1 +0.50 w/o+0.26 20:n10 +0.39 w/o+0.25 21:n10 -0.69 w/o+0.35
+   chr9:120830000 vin[4, 0, 0] den[0, 14, 4] contrib+0.0272 loo+0.028 segdupFalse hwe0 mhcFalse
+   chr9:120650000 vin[12, 0, 0] den[0, 11, 12] contrib+0.0261 loo+0.027 segdupFalse hwe0 mhcFalse
+   chr1:153465000 vin[11, 0, 0] den[0, 11, 11] contrib+0.0256 loo+0.026 segdupFalse hwe0 mhcFalse
+   chr20:6355000 vin[10, 0, 0] den[0, 11, 10] contrib+0.0250 loo+0.025 segdupFalse hwe0 mhcFalse
+   chr10:66500000 vin[10, 0, 0] den[0, 10, 10] contrib+0.0233 loo+0.024 segdupFalse hwe0 mhcFalse
+   chr17:37160000 vin[3, 0, 1] den[0, 9, 4] contrib+0.0177 loo+0.018 segdupFalse hwe0 mhcFalse
+   chr11:127535000 vin[8, 0, 1] den[1, 8, 8] contrib+0.0177 loo+0.018 segdupFalse hwe0 mhcFalse
+   chr10:66440000 vin[13, 0, 0] den[0, 6, 13] contrib+0.0177 loo+0.018 segdupFalse hwe0 mhcFalse
+   chr5:35535000 vin[4, 0, 0] den[1, 8, 3] contrib+0.0156 loo+0.016 segdupFalse hwe0 mhcFalse
+   chr15:60020000 vin[2, 0, 0] den[0, 8, 2] contrib+0.0154 loo+0.016 segdupFalse hwe0 mhcFalse
+== San+Mbuti Africa-private (gnomAD HGDP+1KG) n 87
+ dA +0.246 [+0.05,+0.44] (blocks 37) | A vin +0.54 den +0.30
+ LOO range +0.207..+0.275 | leave-chrom-out +0.180..+0.293
+  drop top  1: dA +0.207 [+0.05,+0.37]
+  drop top  3: dA +0.147 [+0.00,+0.29]
+  drop top  5: dA +0.094 [-0.03,+0.21]
+  drop top 10: dA -0.012 [-0.11,+0.09]
+  drop top 15: dA -0.073 [-0.16,+0.01]
+  drop top 20: dA -0.097 [-0.19,-0.00]
+ breakdown k dA<=0: 10 | k CI incl 0: 4 | pos share {1: 0.14, 5: 0.519, 10: 0.829}
+ flags {'segdup': 1, 'hwe2': 1, 'mhc': 0, 'flag_unknown': 0} clean n85 +0.250 (0.101) | split-match only n87 +0.246 (0.099)
+ per chrom: 1:n10 +0.13 w/o+0.28 2:n13 +0.41 w/o+0.23 3:n2 +0.00 w/o+0.25 4:n1 +1.17 w/o+0.24 5:n4 +0.36 w/o+0.24 6:n4 +0.00 w/o+0.26 7:n8 +0.14 w/o+0.25 10:n10 +0.64 w/o+0.18 11:n6 -0.20 w/o+0.26 13:n6 -0.01 w/o+0.27 14:n3 -0.43 w/o+0.29 15:n9 +0.55 w/o+0.22 20:n6 +0.36 w/o+0.24 21:n5 +0.53 w/o+0.23
+   chr10:66500000 vin[10, 0, 0] den[0, 10, 10] contrib+0.0379 loo+0.039 segdupFalse hwe0 mhcFalse
+   chr10:66440000 vin[12, 0, 0] den[0, 6, 12] contrib+0.0283 loo+0.029 segdupFalse hwe0 mhcFalse
+   chr21:26185000 vin[11, 0, 0] den[0, 6, 11] contrib+0.0274 loo+0.028 segdupFalse hwe0 mhcFalse
+   chr15:60020000 vin[2, 0, 0] den[0, 8, 2] contrib+0.0248 loo+0.025 segdupFalse hwe0 mhcFalse
+   chr20:6340000 vin[5, 0, 0] den[0, 6, 5] contrib+0.0218 loo+0.022 segdupFalse hwe0 mhcFalse
+   chr2:140710000 vin[5, 2, 2] den[0, 8, 7] contrib+0.0213 loo+0.022 segdupFalse hwe0 mhcFalse
+   chr5:104420000 vin[6, 0, 0] den[0, 4, 6] contrib+0.0170 loo+0.017 segdupFalse hwe0 mhcFalse
+   chr2:214385000 vin[5, 0, 0] den[0, 4, 5] contrib+0.0161 loo+0.016 segdupFalse hwe0 mhcFalse
+   chr15:60435000 vin[8, 0, 1] den[0, 3, 9] contrib+0.0160 loo+0.016 segdupFalse hwe0 mhcFalse
+   chr10:122415000 vin[8, 0, 0] den[0, 2, 8] contrib+0.0131 loo+0.013 segdupFalse hwe0 mhcFalse

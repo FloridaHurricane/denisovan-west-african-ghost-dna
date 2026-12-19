@@ -1,0 +1,644 @@
+{
+  "note": "UNTESTED HYPOTHESIS WORK. Head-to-head Path 1 (Super-Archaic Ghost 2.75 Ma, 5% AFR at 127 ka, 5% DEN at 350 ka) vs Path 2 (African Stem: Ragsdale 2023 & Cousins 2025) under pyrho_yri recombination map, archaic+strict mask, sim block rule, catalog metric, 100 bp GC tract. Counts per genome (2.8 Gb, stratum-reweighted).",
+  "real_1000G_AFR": {
+    "verified_catalog": {
+      "deep": {
+        "den": 34,
+        "nea": 20,
+        "neither": 134,
+        "both": 15,
+        "all": 203
+      },
+      "ge34.15": {
+        "den": 12,
+        "nea": 4,
+        "neither": 70,
+        "both": 7,
+        "all": 93
+      },
+      "den_f1015": 8
+    },
+    "genomewide_dense_baseline_ge34.15_all": 530.7,
+    "real_34_stretches_length_kb_median": 59.8,
+    "real_34_stretches_length_kb_range": [
+      16.7,
+      139.3
+    ],
+    "real_34_stretches_length_age_yr_median": 127000
+  },
+  "path1_superarchaic_ghost": {
+    "nogc": {
+      "label": "Path 1 Ghost 2.75Ma (5% AFR 127ka, 5% DEN 350ka), no GC",
+      "short_label": "No GC (0)",
+      "gc_rate": 0.0,
+      "gc": null,
+      "n_reps": 120,
+      "Mb_simulated": 600,
+      "elapsed_sec": 84.8,
+      "params": {
+        "model_name": "path1_superarchaic_ghost_2.75Ma_afr5pct127ka_den5pct350ka",
+        "split_ma": 2.75,
+        "f_afr": 0.05,
+        "afr_pulse_ka": 127.0,
+        "f_den": 0.05,
+        "den_pulse_ka": 350.0,
+        "ghost_ne": 5000,
+        "gen_time_yr": 29.0,
+        "mutation_rate": 1.25e-08,
+        "recomb_map": "pyrho_yri"
+      },
+      "masked_archaic_plus_strict|blockrule_sim|catalog_metric": {
+        "n_reps": 120,
+        "Mb_simulated": 600,
+        "reps_by_stratum": {
+          "0": 28,
+          "3": 18,
+          "1": 41,
+          "2": 33
+        },
+        "max_dbo10_africa_only": 63.05,
+        "max_dbo10_africa_only_den_type_deep": 54.23,
+        "africa_only_ge34.15_windows": 935,
+        "africa_only_den_type_ge34.15_windows": 36,
+        "africa_only_den_type_ge34.15_freq10to15_windows": 11,
+        "per_genome_2.8Gb_reweighted": {
+          "deep_den": 593.38,
+          "deep_nea": 231.05,
+          "deep_neither": 6309.06,
+          "deep_both": 693.09,
+          "deep_all": 7031.31,
+          "ge_all": 2314.42,
+          "ge_den": 104.53,
+          "ge_nea": 12.5,
+          "ge_neither": 2201.69,
+          "ge_both": 17.33,
+          "ge_den_f1015": 36.51,
+          "ge_den_f1015_cold": 0.0,
+          "n_ge_windows": 4339.34,
+          "n_den_ge_windows": 163.51,
+          "n_den_ge_f_windows": 48.88,
+          "windows": 67851.08
+        },
+        "per_genome_se": {
+          "deep_den": 58.71,
+          "deep_nea": 32.71,
+          "deep_neither": 208.36,
+          "deep_both": 61.57,
+          "deep_all": 226.22,
+          "ge_all": 115.51,
+          "ge_den": 22.25,
+          "ge_nea": 7.14,
+          "ge_neither": 112.56,
+          "ge_both": 8.51,
+          "ge_den_f1015": 12.58,
+          "ge_den_f1015_cold": 0.0,
+          "n_ge_windows": 271.79,
+          "n_den_ge_windows": 38.11,
+          "n_den_ge_f_windows": 20.08,
+          "windows": 1593.58
+        },
+        "ratios": {
+          "deep_Den:Nea:neither:both": [
+            1.0,
+            0.39,
+            10.63,
+            1.17
+          ],
+          "deep_neither_over_both": 9.103,
+          "fraction_deep_reaching_ge34.15": 0.2957,
+          "ge_Den:Nea:neither:both": [
+            1.0,
+            0.12,
+            21.06,
+            0.17
+          ]
+        }
+      },
+      "ge28_summary": {
+        "ge28_all": 4839.22,
+        "ge28_all_se": 213.56,
+        "ge28_den": 260.73,
+        "ge28_den_se": 36.28
+      },
+      "dbo10_M_strict_simrule": {
+        "n": 14509,
+        "p50": 17.76,
+        "p90": 31.86,
+        "p95": 35.51,
+        "p99": 43.34,
+        "max": 63.05,
+        "frac_ge20": 0.426,
+        "frac_ge28": 0.19588,
+        "frac_ge34.15": 0.06444,
+        "counted_fraction_of_nominal": 0.4127
+      },
+      "tract_lengths_ge34.15_den": {
+        "n_clusters": 23,
+        "length_kb_median": 155.0,
+        "length_kb_iqr": [
+          97.9,
+          225.2
+        ],
+        "length_kb_range": [
+          37.5,
+          333.8
+        ],
+        "pyrho_cM_median": 0.04956,
+        "length_age_yr_median": 58517.0,
+        "length_age_yr_iqr": [
+          43631.0,
+          83851.0
+        ],
+        "n_markers_median": 399.0
+      }
+    },
+    "gcquarter": {
+      "label": "Path 1 Ghost 2.75Ma (5% AFR 127ka, 5% DEN 350ka), quarter GC 1.5e-8",
+      "short_label": "Quarter GC (1.5e-8)",
+      "gc_rate": 1.5e-08,
+      "gc": [
+        1.5e-08,
+        100
+      ],
+      "n_reps": 120,
+      "Mb_simulated": 600,
+      "elapsed_sec": 221.9,
+      "params": {
+        "model_name": "path1_superarchaic_ghost_2.75Ma_afr5pct127ka_den5pct350ka",
+        "split_ma": 2.75,
+        "f_afr": 0.05,
+        "afr_pulse_ka": 127.0,
+        "f_den": 0.05,
+        "den_pulse_ka": 350.0,
+        "ghost_ne": 5000,
+        "gen_time_yr": 29.0,
+        "mutation_rate": 1.25e-08,
+        "recomb_map": "pyrho_yri"
+      },
+      "masked_archaic_plus_strict|blockrule_sim|catalog_metric": {
+        "n_reps": 120,
+        "Mb_simulated": 600,
+        "reps_by_stratum": {
+          "0": 28,
+          "3": 18,
+          "1": 41,
+          "2": 33
+        },
+        "max_dbo10_africa_only": 64.7,
+        "max_dbo10_africa_only_den_type_deep": 63.3,
+        "africa_only_ge34.15_windows": 1045,
+        "africa_only_den_type_ge34.15_windows": 59,
+        "africa_only_den_type_ge34.15_freq10to15_windows": 12,
+        "per_genome_2.8Gb_reweighted": {
+          "deep_den": 775.74,
+          "deep_nea": 346.18,
+          "deep_neither": 6871.47,
+          "deep_both": 697.37,
+          "deep_all": 7581.61,
+          "ge_all": 2452.3,
+          "ge_den": 169.46,
+          "ge_nea": 4.96,
+          "ge_neither": 2313.81,
+          "ge_both": 17.51,
+          "ge_den_f1015": 41.0,
+          "ge_den_f1015_cold": 4.12,
+          "n_ge_windows": 4794.59,
+          "n_den_ge_windows": 270.31,
+          "n_den_ge_f_windows": 54.2,
+          "windows": 71308.48
+        },
+        "per_genome_se": {
+          "deep_den": 75.01,
+          "deep_nea": 42.19,
+          "deep_neither": 233.06,
+          "deep_both": 63.8,
+          "deep_all": 244.44,
+          "ge_all": 153.46,
+          "ge_den": 32.46,
+          "ge_nea": 4.96,
+          "ge_neither": 150.37,
+          "ge_both": 8.61,
+          "ge_den_f1015": 14.4,
+          "ge_den_f1015_cold": 4.12,
+          "n_ge_windows": 370.97,
+          "n_den_ge_windows": 55.67,
+          "n_den_ge_f_windows": 20.22,
+          "windows": 1820.39
+        },
+        "ratios": {
+          "deep_Den:Nea:neither:both": [
+            1.0,
+            0.45,
+            8.86,
+            0.9
+          ],
+          "deep_neither_over_both": 9.853,
+          "fraction_deep_reaching_ge34.15": 0.2822,
+          "ge_Den:Nea:neither:both": [
+            1.0,
+            0.03,
+            13.65,
+            0.1
+          ]
+        }
+      },
+      "ge28_summary": {
+        "ge28_all": 5267.61,
+        "ge28_all_se": 222.3,
+        "ge28_den": 359.49,
+        "ge28_den_se": 47.99
+      },
+      "dbo10_M_strict_simrule": {
+        "n": 15272,
+        "p50": 18.83,
+        "p90": 32.44,
+        "p95": 35.74,
+        "p99": 42.94,
+        "max": 64.7,
+        "frac_ge20": 0.4627,
+        "frac_ge28": 0.20947,
+        "frac_ge34.15": 0.06843,
+        "counted_fraction_of_nominal": 0.4344
+      },
+      "tract_lengths_ge34.15_den": {
+        "n_clusters": 37,
+        "length_kb_median": 119.7,
+        "length_kb_iqr": [
+          73.6,
+          183.0
+        ],
+        "length_kb_range": [
+          40.1,
+          333.7
+        ],
+        "pyrho_cM_median": 0.04492,
+        "length_age_yr_median": 64564.0,
+        "length_age_yr_iqr": [
+          45488.0,
+          90653.0
+        ],
+        "n_markers_median": 336.0
+      }
+    },
+    "gchalf": {
+      "label": "Path 1 Ghost 2.75Ma (5% AFR 127ka, 5% DEN 350ka), half GC 3.0e-8",
+      "short_label": "Half GC (3.0e-8)",
+      "gc_rate": 3e-08,
+      "gc": [
+        3e-08,
+        100
+      ],
+      "n_reps": 120,
+      "Mb_simulated": 600,
+      "elapsed_sec": 426.3,
+      "params": {
+        "model_name": "path1_superarchaic_ghost_2.75Ma_afr5pct127ka_den5pct350ka",
+        "split_ma": 2.75,
+        "f_afr": 0.05,
+        "afr_pulse_ka": 127.0,
+        "f_den": 0.05,
+        "den_pulse_ka": 350.0,
+        "ghost_ne": 5000,
+        "gen_time_yr": 29.0,
+        "mutation_rate": 1.25e-08,
+        "recomb_map": "pyrho_yri"
+      },
+      "masked_archaic_plus_strict|blockrule_sim|catalog_metric": {
+        "n_reps": 120,
+        "Mb_simulated": 600,
+        "reps_by_stratum": {
+          "0": 28,
+          "3": 18,
+          "1": 41,
+          "2": 33
+        },
+        "max_dbo10_africa_only": 64.06,
+        "max_dbo10_africa_only_den_type_deep": 48.51,
+        "africa_only_ge34.15_windows": 796,
+        "africa_only_den_type_ge34.15_windows": 34,
+        "africa_only_den_type_ge34.15_freq10to15_windows": 11,
+        "per_genome_2.8Gb_reweighted": {
+          "deep_den": 564.1,
+          "deep_nea": 269.2,
+          "deep_neither": 6414.83,
+          "deep_both": 559.4,
+          "deep_all": 6978.86,
+          "ge_all": 1992.08,
+          "ge_den": 98.64,
+          "ge_nea": 4.96,
+          "ge_neither": 1907.19,
+          "ge_both": 22.42,
+          "ge_den_f1015": 28.09,
+          "ge_den_f1015_cold": 4.96,
+          "n_ge_windows": 3666.61,
+          "n_den_ge_windows": 156.55,
+          "n_den_ge_f_windows": 52.06,
+          "windows": 67695.32
+        },
+        "per_genome_se": {
+          "deep_den": 57.18,
+          "deep_nea": 37.35,
+          "deep_neither": 227.45,
+          "deep_both": 55.53,
+          "deep_all": 238.85,
+          "ge_all": 127.74,
+          "ge_den": 25.32,
+          "ge_nea": 4.96,
+          "ge_neither": 126.44,
+          "ge_both": 9.95,
+          "ge_den_f1015": 13.21,
+          "ge_den_f1015_cold": 4.96,
+          "n_ge_windows": 287.16,
+          "n_den_ge_windows": 47.35,
+          "n_den_ge_f_windows": 26.45,
+          "windows": 1601.92
+        },
+        "ratios": {
+          "deep_Den:Nea:neither:both": [
+            1.0,
+            0.48,
+            11.37,
+            0.99
+          ],
+          "deep_neither_over_both": 11.467,
+          "fraction_deep_reaching_ge34.15": 0.2551,
+          "ge_Den:Nea:neither:both": [
+            1.0,
+            0.05,
+            19.33,
+            0.23
+          ]
+        }
+      },
+      "ge28_summary": {
+        "ge28_all": 4606.55,
+        "ge28_all_se": 209.94,
+        "ge28_den": 253.18,
+        "ge28_den_se": 37.84
+      },
+      "dbo10_M_strict_simrule": {
+        "n": 14466,
+        "p50": 17.39,
+        "p90": 31.29,
+        "p95": 34.56,
+        "p99": 41.52,
+        "max": 64.06,
+        "frac_ge20": 0.4153,
+        "frac_ge28": 0.17946,
+        "frac_ge34.15": 0.05503,
+        "counted_fraction_of_nominal": 0.4114
+      },
+      "tract_lengths_ge34.15_den": {
+        "n_clusters": 21,
+        "length_kb_median": 132.7,
+        "length_kb_iqr": [
+          81.5,
+          183.4
+        ],
+        "length_kb_range": [
+          49.0,
+          263.2
+        ],
+        "pyrho_cM_median": 0.04509,
+        "length_age_yr_median": 64316.0,
+        "length_age_yr_iqr": [
+          35615.0,
+          82442.0
+        ],
+        "n_markers_median": 372.0
+      }
+    },
+    "gcfull": {
+      "label": "Path 1 Ghost 2.75Ma (5% AFR 127ka, 5% DEN 350ka), full GC 5.9e-8",
+      "short_label": "Full GC (5.9e-8)",
+      "gc_rate": 5.9e-08,
+      "gc": [
+        5.9e-08,
+        100
+      ],
+      "n_reps": 120,
+      "Mb_simulated": 600,
+      "elapsed_sec": 1025.9,
+      "params": {
+        "model_name": "path1_superarchaic_ghost_2.75Ma_afr5pct127ka_den5pct350ka",
+        "split_ma": 2.75,
+        "f_afr": 0.05,
+        "afr_pulse_ka": 127.0,
+        "f_den": 0.05,
+        "den_pulse_ka": 350.0,
+        "ghost_ne": 5000,
+        "gen_time_yr": 29.0,
+        "mutation_rate": 1.25e-08,
+        "recomb_map": "pyrho_yri"
+      },
+      "masked_archaic_plus_strict|blockrule_sim|catalog_metric": {
+        "n_reps": 120,
+        "Mb_simulated": 600,
+        "reps_by_stratum": {
+          "0": 28,
+          "3": 18,
+          "1": 41,
+          "2": 33
+        },
+        "max_dbo10_africa_only": 61.05,
+        "max_dbo10_africa_only_den_type_deep": 61.05,
+        "africa_only_ge34.15_windows": 775,
+        "africa_only_den_type_ge34.15_windows": 35,
+        "africa_only_den_type_ge34.15_freq10to15_windows": 7,
+        "per_genome_2.8Gb_reweighted": {
+          "deep_den": 558.05,
+          "deep_nea": 211.77,
+          "deep_neither": 6414.02,
+          "deep_both": 392.84,
+          "deep_all": 6857.41,
+          "ge_all": 1848.39,
+          "ge_den": 89.87,
+          "ge_nea": 0.0,
+          "ge_neither": 1787.1,
+          "ge_both": 4.25,
+          "ge_den_f1015": 33.02,
+          "ge_den_f1015_cold": 0.0,
+          "n_ge_windows": 3587.9,
+          "n_den_ge_windows": 162.15,
+          "n_den_ge_f_windows": 33.02,
+          "windows": 68877.61
+        },
+        "per_genome_se": {
+          "deep_den": 56.94,
+          "deep_nea": 33.88,
+          "deep_neither": 214.21,
+          "deep_both": 48.29,
+          "deep_all": 220.39,
+          "ge_all": 108.76,
+          "ge_den": 20.46,
+          "ge_nea": 0.0,
+          "ge_neither": 104.81,
+          "ge_both": 4.25,
+          "ge_den_f1015": 13.69,
+          "ge_den_f1015_cold": 0.0,
+          "n_ge_windows": 262.25,
+          "n_den_ge_windows": 44.92,
+          "n_den_ge_f_windows": 13.69,
+          "windows": 1629.84
+        },
+        "ratios": {
+          "deep_Den:Nea:neither:both": [
+            1.0,
+            0.38,
+            11.49,
+            0.7
+          ],
+          "deep_neither_over_both": 16.327,
+          "fraction_deep_reaching_ge34.15": 0.244,
+          "ge_Den:Nea:neither:both": [
+            1.0,
+            0.0,
+            19.89,
+            0.05
+          ]
+        }
+      },
+      "ge28_summary": {
+        "ge28_all": 4563.23,
+        "ge28_all_se": 200.11,
+        "ge28_den": 287.11,
+        "ge28_den_se": 40.98
+      },
+      "dbo10_M_strict_simrule": {
+        "n": 14709,
+        "p50": 17.05,
+        "p90": 31.19,
+        "p95": 34.34,
+        "p99": 40.5,
+        "max": 61.05,
+        "frac_ge20": 0.4052,
+        "frac_ge28": 0.17595,
+        "frac_ge34.15": 0.05269,
+        "counted_fraction_of_nominal": 0.4183
+      },
+      "tract_lengths_ge34.15_den": {
+        "n_clusters": 19,
+        "length_kb_median": 163.2,
+        "length_kb_iqr": [
+          118.9,
+          192.4
+        ],
+        "length_kb_range": [
+          28.8,
+          255.2
+        ],
+        "pyrho_cM_median": 0.05593,
+        "length_age_yr_median": 51854.0,
+        "length_age_yr_iqr": [
+          37873.0,
+          78487.0
+        ],
+        "n_markers_median": 371.0
+      }
+    }
+  },
+  "path2_african_stem_followup6": {
+    "ragsdale_nogc": {
+      "label": "Ragsdale 2023 merger, no GC",
+      "n_reps": 600,
+      "gc": null,
+      "deep_all": 4127.41,
+      "deep_den": 341.03,
+      "deep_neither": 3220.41,
+      "ge_all": 61.2,
+      "ge_all_se": 9.47,
+      "ge_den": 10.74,
+      "ge_den_se": 4.2,
+      "ge_den_f1015": 2.01,
+      "ge_den_f1015_se": 1.8,
+      "max_dbo10_africa_only": 49.31
+    },
+    "ragsdale_gcquarter": {
+      "label": "Ragsdale 2023 merger, quarter GC 1.5e-8",
+      "n_reps": 600,
+      "gc": [
+        1.5e-08,
+        100.0
+      ],
+      "deep_all": 3911.57,
+      "deep_den": 314.66,
+      "deep_neither": 3088.08,
+      "ge_all": 24.99,
+      "ge_all_se": 5.72,
+      "ge_den": 4.18,
+      "ge_den_se": 2.66,
+      "ge_den_f1015": 2.01,
+      "ge_den_f1015_se": 1.8,
+      "max_dbo10_africa_only": 45.2
+    },
+    "ragsdale_gchalf": {
+      "label": "Ragsdale 2023 merger, half GC 3.0e-8",
+      "n_reps": 600,
+      "gc": [
+        3e-08,
+        100.0
+      ],
+      "deep_all": 3371.39,
+      "deep_den": 232.58,
+      "deep_neither": 2681.3,
+      "ge_all": 18.85,
+      "ge_all_se": 6.06,
+      "ge_den": 0.67,
+      "ge_den_se": 0.39,
+      "ge_den_f1015": 0.22,
+      "ge_den_f1015_se": 0.22,
+      "max_dbo10_africa_only": 39.57
+    },
+    "ragsdale_gcfull": {
+      "label": "Ragsdale 2023 merger, full GC 5.9e-8",
+      "n_reps": 600,
+      "gc": [
+        5.9e-08,
+        100.0
+      ],
+      "deep_all": 2775.66,
+      "deep_den": 177.26,
+      "deep_neither": 2227.98,
+      "ge_all": 4.31,
+      "ge_all_se": 2.6,
+      "ge_den": 0.22,
+      "ge_den_se": 0.22,
+      "ge_den_f1015": 0.0,
+      "ge_den_f1015_se": 0.0,
+      "max_dbo10_africa_only": 37.24
+    },
+    "cousins_nogc": {
+      "label": "Cousins 2025, no GC",
+      "n_reps": 600,
+      "gc": null,
+      "deep_all": 6469.28,
+      "deep_den": 138.86,
+      "deep_neither": 5801.54,
+      "ge_all": 375.63,
+      "ge_all_se": 26.17,
+      "ge_den": 11.26,
+      "ge_den_se": 4.15,
+      "ge_den_f1015": 4.25,
+      "ge_den_f1015_se": 2.54,
+      "max_dbo10_africa_only": 71.44
+    },
+    "cousins_gcfull": {
+      "label": "Cousins 2025, full GC 5.9e-8",
+      "n_reps": 600,
+      "gc": [
+        5.9e-08,
+        100.0
+      ],
+      "deep_all": 5704.03,
+      "deep_den": 71.0,
+      "deep_neither": 5218.33,
+      "ge_all": 71.48,
+      "ge_all_se": 10.46,
+      "ge_den": 0.0,
+      "ge_den_se": 0.0,
+      "ge_den_f1015": 0.0,
+      "ge_den_f1015_se": 0.0,
+      "max_dbo10_africa_only": 46.13
+    }
+  }
+}

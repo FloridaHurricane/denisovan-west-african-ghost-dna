@@ -1,0 +1,37 @@
+@page { size: letter; margin: 0.42in 0.44in 0.5in 0.44in; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Liberation Serif', serif; color: #1a1a1a; font-size: 8pt; line-height: 1.3; }
+h1 { font-family: 'Liberation Sans', sans-serif; font-size: 13pt; color: #112140; margin: 0 0 6pt 0; line-height: 1.2; }
+p.meta { font-family: 'Liberation Sans', sans-serif; font-size: 7pt; color: #333; margin: 0; line-height: 1.35; }
+p.meta a { color: #1b4e80; text-decoration: none; }
+blockquote { margin: 6pt 0 8pt 0; padding: 3pt 8pt; border-left: 2.5pt solid #8aa4c8; background: #f3f6fa; font-family: 'Liberation Serif', serif; font-size: 6.6pt; color: #2b3d4f; }
+blockquote p { margin: 0; }
+h2 { font-family: 'Liberation Sans', sans-serif; font-size: 9.5pt; color: #112140; margin: 8pt 0 3pt 0; }
+h2.abstract { font-size: 8.2pt; color: #1b345d; margin: 2pt 0 3pt 0; }
+.front { }
+.front p:not(.meta) { text-align: justify; hyphens: auto; margin: 0 0 4pt 0; font-size: 7.6pt; }
+.front { border: 0; }
+.abstractbox { }
+hr { border: 0; border-top: 0.5pt solid #bbb; margin: 5pt 0; }
+h3 { font-family: 'Liberation Sans', sans-serif; font-size: 8.2pt; color: #1b4e80; margin: 6pt 0 2pt 0; }
+.cols { column-count: 2; column-gap: 16pt; text-align: justify; hyphens: auto; }
+.cols p { margin: 0 0 4pt 0; }
+.cols ul, .cols ol { margin: 0 0 4pt 0; padding-left: 12pt; }
+.cols li { margin: 0 0 2.5pt 0; }
+code { font-family: 'Liberation Mono', monospace; font-size: 0.9em; }
+figure { column-span: all; margin: 5pt 0 2pt 0; text-align: center; break-inside: avoid; }
+figure img { max-width: 100%; max-height: 3.3in; }
+p.caption { column-span: all; font-size: 6.6pt; font-style: italic; color: #333; margin: 0 0 6pt 0; text-align: left; }
+table { column-span: all; border-collapse: collapse; width: 100%; font-size: 6.4pt; margin: 4pt 0 2pt 0; }
+th { background: #1b345d; color: white; font-family: 'Liberation Sans', sans-serif; padding: 2pt 3pt; border: 0.4pt solid #1b345d; }
+td { padding: 1.5pt 3pt; border: 0.4pt solid #c5ccd6; }
+tr:nth-child(even) td { background: #f3f6fa; }
+.refs { column-count: 2; column-gap: 16pt; font-size: 6.3pt; line-height: 1.25; }
+.refs h2 { column-span: all; }
+ol.reflist { padding-left: 14pt; margin: 0; }
+ol.reflist li { margin: 0 0 1.5pt 0; break-inside: avoid; }
+.refs a { color: #1b4e80; text-decoration: none; word-break: break-all; }
+.caveat { }
+.cols figure, .cols p.caption, .cols table { break-inside: avoid; }
+.cols a, .front a { overflow-wrap: anywhere; }
+a { overflow-wrap: anywhere; word-break: break-all; }

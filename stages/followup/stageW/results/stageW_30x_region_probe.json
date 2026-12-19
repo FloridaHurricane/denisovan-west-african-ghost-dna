@@ -1,0 +1,46 @@
+{
+ "regions_probe_sample_NA19144": {
+  "D_tract": {
+   "hg38": [
+    "chr10",
+    64664651,
+    64698911
+   ],
+   "n_slices": 2,
+   "bytes": 365471,
+   "mb_per_sample": 0.365
+  },
+  "tract_pm10kb": {
+   "hg38": [
+    "chr10",
+    64654651,
+    64708911
+   ],
+   "n_slices": 2,
+   "bytes": 365471,
+   "mb_per_sample": 0.365
+  },
+  "tract_pm100kb": {
+   "hg38": [
+    "chr10",
+    64564651,
+    64798911
+   ],
+   "n_slices": 8,
+   "bytes": 1419944,
+   "mb_per_sample": 1.42
+  },
+  "wide_66.35-66.65": {
+   "hg38": [
+    "chr10",
+    64590243,
+    64890243
+   ],
+   "n_slices": 10,
+   "bytes": 1758702,
+   "mb_per_sample": 1.759
+  }
+ },
+ "chr10_mean_slice_bytes": 184964,
+ "crai_bytes": 1388667
+}

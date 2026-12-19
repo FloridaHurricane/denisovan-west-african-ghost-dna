@@ -1,0 +1,21 @@
+{
+ "S_TRACE_shared": {
+  "segments": 514,
+  "bp": 24812032
+ },
+ "W_DS_westafr_ge10pct": {
+  "segments": 787,
+  "bp": 44362795
+ },
+ "T_TRACE_YRIonly_2pct": {
+  "segments": 1769,
+  "bp": 55079093
+ },
+ "R_random_rest": {
+  "segments": 245,
+  "bp": 47758282
+ },
+ "random_windows_drawn": 200,
+ "jobs": 2941,
+ "fetch_span_bp": 174527362
+}

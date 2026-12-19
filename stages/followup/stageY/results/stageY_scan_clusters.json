@@ -1,0 +1,6367 @@
+{
+ "chr10_120660": {
+  "name": "chr10_120660",
+  "n_sites": 978,
+  "window_kb": 39.92,
+  "cut": 23.863200000000003,
+  "clusters": [
+   {
+    "cluster": 1,
+    "n": 15,
+    "ratio": 3.3525548021716607,
+    "d_between_per_kb": 2.86391111079581,
+    "d_nonmember_per_kb": 0.8542473664981329,
+    "d_within_per_kb": 0.06632312146838537,
+    "PanAfrican": [
+     14,
+     1340
+    ],
+    "AFR1KG": [
+     14,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 25.54,
+    "tract_start": 120654909,
+    "tract_end": 120680449,
+    "n_diag_sites": 83,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 2,
+    "n": 10,
+    "ratio": 3.070558240841307,
+    "d_between_per_kb": 2.7569138215395634,
+    "d_nonmember_per_kb": 0.8978542679536319,
+    "d_within_per_kb": 0.2961478395786935,
+    "PanAfrican": [
+     7,
+     1340
+    ],
+    "AFR1KG": [
+     4,
+     1304
+    ],
+    "SanMbuti": [
+     3,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 22.826,
+    "tract_start": 120657516,
+    "tract_end": 120680342,
+    "n_diag_sites": 79,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 29,
+    "n": 17,
+    "ratio": 2.376294470913429,
+    "d_between_per_kb": 2.07404880103224,
+    "d_nonmember_per_kb": 0.8728079900951805,
+    "d_within_per_kb": 0.344438877755511,
+    "PanAfrican": [
+     14,
+     1340
+    ],
+    "AFR1KG": [
+     14,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 8.365,
+    "tract_start": 120655902,
+    "tract_end": 120664267,
+    "n_diag_sites": 38,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 31,
+    "n": 18,
+    "ratio": 2.3211005391086035,
+    "d_between_per_kb": 2.060029788581068,
+    "d_nonmember_per_kb": 0.8875228598982633,
+    "d_within_per_kb": 0.15946926478154672,
+    "PanAfrican": [
+     15,
+     1340
+    ],
+    "AFR1KG": [
+     15,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     1,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 8.302,
+    "tract_start": 120656630,
+    "tract_end": 120664932,
+    "n_diag_sites": 38,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 27,
+    "n": 117,
+    "ratio": 2.252822772815644,
+    "d_between_per_kb": 1.8831725110988577,
+    "d_nonmember_per_kb": 0.8359168478864467,
+    "d_within_per_kb": 0.3920618900077376,
+    "PanAfrican": [
+     94,
+     1340
+    ],
+    "AFR1KG": [
+     91,
+     1304
+    ],
+    "SanMbuti": [
+     3,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     4,
+     312
+    ],
+    "AMR1KG": [
+     9,
+     690
+    ],
+    "HGDPOther": [
+     1,
+     1234
+    ],
+    "tract_kb": 9.596,
+    "tract_start": 120655566,
+    "tract_end": 120665162,
+    "n_diag_sites": 32,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 33,
+    "n": 15,
+    "ratio": 2.168900884195615,
+    "d_between_per_kb": 1.8844730629471833,
+    "d_nonmember_per_kb": 0.8688608486810045,
+    "d_within_per_kb": 0.1908579068575689,
+    "PanAfrican": [
+     13,
+     1340
+    ],
+    "AFR1KG": [
+     10,
+     1304
+    ],
+    "SanMbuti": [
+     3,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 15.376,
+    "tract_start": 120657516,
+    "tract_end": 120672892,
+    "n_diag_sites": 37,
+    "touches_window_edge": false
+   }
+  ],
+  "n_clusters_ge8": 20
+ },
+ "chr10_64745": {
+  "name": "chr10_64745",
+  "n_sites": 1046,
+  "window_kb": 39.95,
+  "cut": 25.5224,
+  "clusters": [
+   {
+    "cluster": 2,
+    "n": 12,
+    "ratio": 1.7780579900138862,
+    "d_between_per_kb": 2.9030766684063085,
+    "d_nonmember_per_kb": 1.632723277143304,
+    "d_within_per_kb": 0.20062958642150341,
+    "PanAfrican": [
+     11,
+     1340
+    ],
+    "AFR1KG": [
+     11,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 16.791,
+    "tract_start": 64735167,
+    "tract_end": 64751958,
+    "n_diag_sites": 57,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 3,
+    "n": 64,
+    "ratio": 1.7092559333913977,
+    "d_between_per_kb": 2.8449800226357165,
+    "d_nonmember_per_kb": 1.6644552562651556,
+    "d_within_per_kb": 0.3208872254411031,
+    "PanAfrican": [
+     53,
+     1340
+    ],
+    "AFR1KG": [
+     49,
+     1304
+    ],
+    "SanMbuti": [
+     4,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 14.614,
+    "tract_start": 64735167,
+    "tract_end": 64749781,
+    "n_diag_sites": 53,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 5,
+    "n": 47,
+    "ratio": 1.7006318253469006,
+    "d_between_per_kb": 2.7771376131174708,
+    "d_nonmember_per_kb": 1.6330034353855405,
+    "d_within_per_kb": 0.047006028166998906,
+    "PanAfrican": [
+     36,
+     1340
+    ],
+    "AFR1KG": [
+     35,
+     1304
+    ],
+    "SanMbuti": [
+     1,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     3,
+     690
+    ],
+    "HGDPOther": [
+     1,
+     1234
+    ],
+    "tract_kb": 13.544,
+    "tract_start": 64737206,
+    "tract_end": 64750750,
+    "n_diag_sites": 53,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 4,
+    "n": 56,
+    "ratio": 1.6272490092009677,
+    "d_between_per_kb": 2.76292020298811,
+    "d_nonmember_per_kb": 1.6979086712394398,
+    "d_within_per_kb": 0.2519708043791922,
+    "PanAfrican": [
+     47,
+     1340
+    ],
+    "AFR1KG": [
+     47,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 13.996,
+    "tract_start": 64735785,
+    "tract_end": 64749781,
+    "n_diag_sites": 51,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 14,
+    "n": 1686,
+    "ratio": 1.5451739708536718,
+    "d_between_per_kb": 2.2460549823632077,
+    "d_nonmember_per_kb": 1.4535935918738754,
+    "d_within_per_kb": 0.39137810431374176,
+    "PanAfrican": [
+     269,
+     1340
+    ],
+    "AFR1KG": [
+     257,
+     1304
+    ],
+    "SanMbuti": [
+     12,
+     36
+    ],
+    "OutOfAfrica": [
+     771,
+     3018
+    ],
+    "EUR": [
+     163,
+     984
+    ],
+    "EAS": [
+     361,
+     1004
+    ],
+    "SAS": [
+     224,
+     974
+    ],
+    "Papuan": [
+     11,
+     34
+    ],
+    "Bougainville": [
+     12,
+     22
+    ],
+    "MiddleEast": [
+     62,
+     312
+    ],
+    "AMR1KG": [
+     195,
+     690
+    ],
+    "HGDPOther": [
+     360,
+     1234
+    ],
+    "tract_kb": 10.648,
+    "tract_start": 64726921,
+    "tract_end": 64737569,
+    "n_diag_sites": 11,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 35,
+    "n": 2638,
+    "ratio": 1.4067804210552062,
+    "d_between_per_kb": 2.174797201335654,
+    "d_nonmember_per_kb": 1.5459393440408908,
+    "d_within_per_kb": 0.38518855509083616,
+    "PanAfrican": [
+     439,
+     1340
+    ],
+    "AFR1KG": [
+     433,
+     1304
+    ],
+    "SanMbuti": [
+     6,
+     36
+    ],
+    "OutOfAfrica": [
+     1252,
+     3018
+    ],
+    "EUR": [
+     439,
+     984
+    ],
+    "EAS": [
+     407,
+     1004
+    ],
+    "SAS": [
+     384,
+     974
+    ],
+    "Papuan": [
+     18,
+     34
+    ],
+    "Bougainville": [
+     4,
+     22
+    ],
+    "MiddleEast": [
+     140,
+     312
+    ],
+    "AMR1KG": [
+     277,
+     690
+    ],
+    "HGDPOther": [
+     493,
+     1234
+    ],
+    "tract_kb": 16.559,
+    "tract_start": 64731686,
+    "tract_end": 64748245,
+    "n_diag_sites": 12,
+    "touches_window_edge": false
+   }
+  ],
+  "n_clusters_ge8": 18
+ },
+ "chr10_D": {
+  "name": "chr10_D",
+  "n_sites": 1839,
+  "window_kb": 78.928,
+  "cut": 44.8716,
+  "clusters": [
+   {
+    "cluster": 25,
+    "n": 72,
+    "ratio": 3.0621419059955337,
+    "d_between_per_kb": 2.2834137538227086,
+    "d_nonmember_per_kb": 0.7456916837694194,
+    "d_within_per_kb": 0.09369982465778431,
+    "PanAfrican": [
+     55,
+     1340
+    ],
+    "AFR1KG": [
+     52,
+     1304
+    ],
+    "SanMbuti": [
+     3,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     8,
+     312
+    ],
+    "AMR1KG": [
+     4,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 51.486,
+    "tract_start": 64658866,
+    "tract_end": 64710352,
+    "n_diag_sites": 126,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 29,
+    "n": 8,
+    "ratio": 2.5661536817855035,
+    "d_between_per_kb": 1.992036961358869,
+    "d_nonmember_per_kb": 0.7762734459351749,
+    "d_within_per_kb": 0.22805594972633286,
+    "PanAfrican": [
+     7,
+     1340
+    ],
+    "AFR1KG": [
+     3,
+     1304
+    ],
+    "SanMbuti": [
+     4,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     0,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 42.409,
+    "tract_start": 64658866,
+    "tract_end": 64701275,
+    "n_diag_sites": 111,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 28,
+    "n": 135,
+    "ratio": 2.5555047431636395,
+    "d_between_per_kb": 1.9894143086573959,
+    "d_nonmember_per_kb": 0.7784819472471648,
+    "d_within_per_kb": 0.187330946293028,
+    "PanAfrican": [
+     111,
+     1340
+    ],
+    "AFR1KG": [
+     111,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     3,
+     312
+    ],
+    "AMR1KG": [
+     7,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 40.045,
+    "tract_start": 64658866,
+    "tract_end": 64698911,
+    "n_diag_sites": 102,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 3,
+    "n": 17,
+    "ratio": 1.5052456987357814,
+    "d_between_per_kb": 1.2128310103989652,
+    "d_nonmember_per_kb": 0.8057362405470364,
+    "d_within_per_kb": 0.21240504837268123,
+    "PanAfrican": [
+     14,
+     1340
+    ],
+    "AFR1KG": [
+     14,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 13.435,
+    "tract_start": 64695524,
+    "tract_end": 64708959,
+    "n_diag_sites": 22,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 4,
+    "n": 26,
+    "ratio": 1.4512862482919637,
+    "d_between_per_kb": 1.1296809722510648,
+    "d_nonmember_per_kb": 0.7783998322733368,
+    "d_within_per_kb": 0.10689391631662495,
+    "PanAfrican": [
+     19,
+     1340
+    ],
+    "AFR1KG": [
+     18,
+     1304
+    ],
+    "SanMbuti": [
+     1,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     1,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 15.804,
+    "tract_start": 64692796,
+    "tract_end": 64708600,
+    "n_diag_sites": 23,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 5,
+    "n": 35,
+    "ratio": 1.434850728942186,
+    "d_between_per_kb": 1.1317366981467682,
+    "d_nonmember_per_kb": 0.788748735543465,
+    "d_within_per_kb": 0.30795004941521564,
+    "PanAfrican": [
+     27,
+     1340
+    ],
+    "AFR1KG": [
+     26,
+     1304
+    ],
+    "SanMbuti": [
+     1,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 13.732,
+    "tract_start": 64695524,
+    "tract_end": 64709256,
+    "n_diag_sites": 22,
+    "touches_window_edge": false
+   }
+  ],
+  "n_clusters_ge8": 15
+ },
+ "chr11_127670": {
+  "name": "chr11_127670",
+  "n_sites": 978,
+  "window_kb": 39.899,
+  "cut": 23.863200000000003,
+  "clusters": [
+   {
+    "cluster": 11,
+    "n": 141,
+    "ratio": 6.969664620643299,
+    "d_between_per_kb": 2.046177837136915,
+    "d_nonmember_per_kb": 0.29358340013612494,
+    "d_within_per_kb": 0.032394929483016394,
+    "PanAfrican": [
+     122,
+     1340
+    ],
+    "AFR1KG": [
+     122,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     5,
+     690
+    ],
+    "HGDPOther": [
+     1,
+     1234
+    ],
+    "tract_kb": 34.432,
+    "tract_start": 127654571,
+    "tract_end": 127689003,
+    "n_diag_sites": 70,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 2,
+    "n": 16,
+    "ratio": 3.719323697956952,
+    "d_between_per_kb": 1.515999740011253,
+    "d_nonmember_per_kb": 0.4076009143393465,
+    "d_within_per_kb": 0.05660125428194533,
+    "PanAfrican": [
+     12,
+     1340
+    ],
+    "AFR1KG": [
+     12,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     2,
+     312
+    ],
+    "AMR1KG": [
+     0,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 38.51,
+    "tract_start": 127650493,
+    "tract_end": 127689003,
+    "n_diag_sites": 49,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 10,
+    "n": 8,
+    "ratio": 3.600203473790948,
+    "d_between_per_kb": 1.4073034794325399,
+    "d_nonmember_per_kb": 0.3908955395653444,
+    "d_within_per_kb": 0.0,
+    "PanAfrican": [
+     7,
+     1340
+    ],
+    "AFR1KG": [
+     7,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 37.563,
+    "tract_start": 127652307,
+    "tract_end": 127689870,
+    "n_diag_sites": 45,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 5,
+    "n": 12,
+    "ratio": 2.459229694865279,
+    "d_between_per_kb": 1.0181541636957048,
+    "d_nonmember_per_kb": 0.4140134473089473,
+    "d_within_per_kb": 0.24721511859559644,
+    "PanAfrican": [
+     9,
+     1340
+    ],
+    "AFR1KG": [
+     7,
+     1304
+    ],
+    "SanMbuti": [
+     2,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 10.847,
+    "tract_start": 127658662,
+    "tract_end": 127669509,
+    "n_diag_sites": 11,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 3,
+    "n": 39,
+    "ratio": 1.96737977054653,
+    "d_between_per_kb": 0.7560404145528494,
+    "d_nonmember_per_kb": 0.3842879884562524,
+    "d_within_per_kb": 0.04498538327021701,
+    "PanAfrican": [
+     28,
+     1340
+    ],
+    "AFR1KG": [
+     26,
+     1304
+    ],
+    "SanMbuti": [
+     2,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     4,
+     690
+    ],
+    "HGDPOther": [
+     1,
+     1234
+    ],
+    "tract_kb": 5.551,
+    "tract_start": 127651669,
+    "tract_end": 127657220,
+    "n_diag_sites": 7,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 9,
+    "n": 6518,
+    "ratio": 1.4636643101150284,
+    "d_between_per_kb": 1.6531254815626253,
+    "d_nonmember_per_kb": 1.1294430492963972,
+    "d_within_per_kb": 0.2879087762242974,
+    "PanAfrican": [
+     1147,
+     1340
+    ],
+    "AFR1KG": [
+     1123,
+     1304
+    ],
+    "SanMbuti": [
+     24,
+     36
+    ],
+    "OutOfAfrica": [
+     3015,
+     3018
+    ],
+    "EUR": [
+     984,
+     984
+    ],
+    "EAS": [
+     1004,
+     1004
+    ],
+    "SAS": [
+     974,
+     974
+    ],
+    "Papuan": [
+     34,
+     34
+    ],
+    "Bougainville": [
+     19,
+     22
+    ],
+    "MiddleEast": [
+     310,
+     312
+    ],
+    "AMR1KG": [
+     679,
+     690
+    ],
+    "HGDPOther": [
+     1231,
+     1234
+    ],
+    "tract_kb": 6.795,
+    "tract_start": 127664181,
+    "tract_end": 127670976,
+    "n_diag_sites": 3,
+    "touches_window_edge": false
+   }
+  ],
+  "n_clusters_ge8": 6
+ },
+ "chr15_59732": {
+  "name": "chr15_59732",
+  "n_sites": 1166,
+  "window_kb": 39.959,
+  "cut": 28.450400000000002,
+  "clusters": [
+   {
+    "cluster": 11,
+    "n": 19,
+    "ratio": 2.345944836917344,
+    "d_between_per_kb": 2.1809427798869816,
+    "d_nonmember_per_kb": 0.9296649885224151,
+    "d_within_per_kb": 0.3000151189515151,
+    "PanAfrican": [
+     17,
+     1340
+    ],
+    "AFR1KG": [
+     17,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 24.584,
+    "tract_start": 59728076,
+    "tract_end": 59752660,
+    "n_diag_sites": 53,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 8,
+    "n": 36,
+    "ratio": 2.134329149301108,
+    "d_between_per_kb": 1.9836026736364734,
+    "d_nonmember_per_kb": 0.9293799291857161,
+    "d_within_per_kb": 0.610625881992299,
+    "PanAfrican": [
+     30,
+     1340
+    ],
+    "AFR1KG": [
+     30,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 22.971,
+    "tract_start": 59729689,
+    "tract_end": 59752660,
+    "n_diag_sites": 36,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 10,
+    "n": 41,
+    "ratio": 2.117490948071934,
+    "d_between_per_kb": 1.9274116168046855,
+    "d_nonmember_per_kb": 0.9102336983115212,
+    "d_within_per_kb": 0.24488515874645533,
+    "PanAfrican": [
+     38,
+     1340
+    ],
+    "AFR1KG": [
+     37,
+     1304
+    ],
+    "SanMbuti": [
+     1,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     0,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 24.42,
+    "tract_start": 59728076,
+    "tract_end": 59752496,
+    "n_diag_sites": 44,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 13,
+    "n": 33,
+    "ratio": 2.0967534423528345,
+    "d_between_per_kb": 1.9310778655543805,
+    "d_nonmember_per_kb": 0.9209847121497776,
+    "d_within_per_kb": 0.37273052424358744,
+    "PanAfrican": [
+     28,
+     1340
+    ],
+    "AFR1KG": [
+     28,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 22.971,
+    "tract_start": 59729689,
+    "tract_end": 59752660,
+    "n_diag_sites": 36,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 21,
+    "n": 89,
+    "ratio": 2.067919833456572,
+    "d_between_per_kb": 1.9494967464331603,
+    "d_nonmember_per_kb": 0.9427332311884329,
+    "d_within_per_kb": 0.4487618206947033,
+    "PanAfrican": [
+     77,
+     1340
+    ],
+    "AFR1KG": [
+     75,
+     1304
+    ],
+    "SanMbuti": [
+     2,
+     36
+    ],
+    "OutOfAfrica": [
+     1,
+     3018
+    ],
+    "EUR": [
+     1,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     2,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     1,
+     1234
+    ],
+    "tract_kb": 11.993,
+    "tract_start": 59730125,
+    "tract_end": 59742118,
+    "n_diag_sites": 36,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 22,
+    "n": 139,
+    "ratio": 2.001838469850344,
+    "d_between_per_kb": 1.8197214308973337,
+    "d_nonmember_per_kb": 0.9090251078216988,
+    "d_within_per_kb": 0.19864806416735234,
+    "PanAfrican": [
+     111,
+     1340
+    ],
+    "AFR1KG": [
+     110,
+     1304
+    ],
+    "SanMbuti": [
+     1,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     6,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     2,
+     1234
+    ],
+    "tract_kb": 12.456,
+    "tract_start": 59729662,
+    "tract_end": 59742118,
+    "n_diag_sites": 38,
+    "touches_window_edge": false
+   }
+  ],
+  "n_clusters_ge8": 20
+ },
+ "chr15_60147": {
+  "name": "chr15_60147",
+  "n_sites": 1174,
+  "window_kb": 39.834,
+  "cut": 28.6456,
+  "clusters": [
+   {
+    "cluster": 1,
+    "n": 35,
+    "ratio": 4.839210869953619,
+    "d_between_per_kb": 2.730006283890646,
+    "d_nonmember_per_kb": 0.5641428648710263,
+    "d_within_per_kb": 0.028606111603388433,
+    "PanAfrican": [
+     30,
+     1340
+    ],
+    "AFR1KG": [
+     29,
+     1304
+    ],
+    "SanMbuti": [
+     1,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     1,
+     312
+    ],
+    "AMR1KG": [
+     0,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 38.322,
+    "tract_start": 60128730,
+    "tract_end": 60167052,
+    "n_diag_sites": 97,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 4,
+    "n": 154,
+    "ratio": 4.50452371181945,
+    "d_between_per_kb": 2.5166101997238735,
+    "d_nonmember_per_kb": 0.5586850820921472,
+    "d_within_per_kb": 0.24132980677643026,
+    "PanAfrican": [
+     133,
+     1340
+    ],
+    "AFR1KG": [
+     128,
+     1304
+    ],
+    "SanMbuti": [
+     5,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     3,
+     312
+    ],
+    "AMR1KG": [
+     4,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 32.274,
+    "tract_start": 60134918,
+    "tract_end": 60167192,
+    "n_diag_sites": 80,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 5,
+    "n": 8,
+    "ratio": 3.809574232728505,
+    "d_between_per_kb": 2.3028693620762493,
+    "d_nonmember_per_kb": 0.6044952063913139,
+    "d_within_per_kb": 0.31021595743398334,
+    "PanAfrican": [
+     8,
+     1340
+    ],
+    "AFR1KG": [
+     8,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     0,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 23.402,
+    "tract_start": 60134918,
+    "tract_end": 60158320,
+    "n_diag_sites": 73,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 2,
+    "n": 71,
+    "ratio": 3.3792618731428066,
+    "d_between_per_kb": 2.1580765391830194,
+    "d_nonmember_per_kb": 0.6386236462863853,
+    "d_within_per_kb": 0.3209698479739503,
+    "PanAfrican": [
+     59,
+     1340
+    ],
+    "AFR1KG": [
+     58,
+     1304
+    ],
+    "SanMbuti": [
+     1,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     3,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 28.11,
+    "tract_start": 60128730,
+    "tract_end": 60156840,
+    "n_diag_sites": 65,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 14,
+    "n": 48,
+    "ratio": 3.0745461418665863,
+    "d_between_per_kb": 1.8712343649852943,
+    "d_nonmember_per_kb": 0.6086213309679751,
+    "d_within_per_kb": 0.09011244291449284,
+    "PanAfrican": [
+     45,
+     1340
+    ],
+    "AFR1KG": [
+     45,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 27.696,
+    "tract_start": 60132014,
+    "tract_end": 60159710,
+    "n_diag_sites": 55,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 15,
+    "n": 8,
+    "ratio": 3.045192145033256,
+    "d_between_per_kb": 1.8445611712312149,
+    "d_nonmember_per_kb": 0.6057289929109123,
+    "d_within_per_kb": 0.10131330394826273,
+    "PanAfrican": [
+     5,
+     1340
+    ],
+    "AFR1KG": [
+     5,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 22.605,
+    "tract_start": 60144065,
+    "tract_end": 60166670,
+    "n_diag_sites": 53,
+    "touches_window_edge": true
+   }
+  ],
+  "n_clusters_ge8": 15
+ },
+ "chr17_39008": {
+  "name": "chr17_39008",
+  "n_sites": 928,
+  "window_kb": 39.861,
+  "cut": 22.6432,
+  "clusters": [
+   {
+    "cluster": 14,
+    "n": 179,
+    "ratio": 4.586864597466998,
+    "d_between_per_kb": 1.8167293561312083,
+    "d_nonmember_per_kb": 0.39607215724973877,
+    "d_within_per_kb": 0.06338186951403259,
+    "PanAfrican": [
+     146,
+     1340
+    ],
+    "AFR1KG": [
+     146,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     3,
+     312
+    ],
+    "AMR1KG": [
+     6,
+     690
+    ],
+    "HGDPOther": [
+     1,
+     1234
+    ],
+    "tract_kb": 19.3,
+    "tract_start": 39004440,
+    "tract_end": 39023740,
+    "n_diag_sites": 41,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 13,
+    "n": 40,
+    "ratio": 2.805843558733557,
+    "d_between_per_kb": 1.400632789611625,
+    "d_nonmember_per_kb": 0.4991842062084935,
+    "d_within_per_kb": 0.06014490112012229,
+    "PanAfrican": [
+     32,
+     1340
+    ],
+    "AFR1KG": [
+     32,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     3,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 14.802,
+    "tract_start": 39005784,
+    "tract_end": 39020586,
+    "n_diag_sites": 38,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 10,
+    "n": 9,
+    "ratio": 2.7083800805639355,
+    "d_between_per_kb": 1.3147493225910725,
+    "d_nonmember_per_kb": 0.4854375248238116,
+    "d_within_per_kb": 0.1797914379398647,
+    "PanAfrican": [
+     9,
+     1340
+    ],
+    "AFR1KG": [
+     9,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     0,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 34.197,
+    "tract_start": 38991582,
+    "tract_end": 39025779,
+    "n_diag_sites": 33,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 1,
+    "n": 126,
+    "ratio": 2.487720568580271,
+    "d_between_per_kb": 1.1760869287803928,
+    "d_nonmember_per_kb": 0.47275684561774534,
+    "d_within_per_kb": 0.0357961084051901,
+    "PanAfrican": [
+     1,
+     1340
+    ],
+    "AFR1KG": [
+     1,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     96,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     86,
+     1004
+    ],
+    "SAS": [
+     10,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     0,
+     690
+    ],
+    "HGDPOther": [
+     29,
+     1234
+    ],
+    "tract_kb": 14.44,
+    "tract_start": 39011284,
+    "tract_end": 39025724,
+    "n_diag_sites": 18,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 2,
+    "n": 38,
+    "ratio": 2.015856919186321,
+    "d_between_per_kb": 0.9589837518016711,
+    "d_nonmember_per_kb": 0.47572014793031764,
+    "d_within_per_kb": 0.22464266137020975,
+    "PanAfrican": [
+     29,
+     1340
+    ],
+    "AFR1KG": [
+     27,
+     1304
+    ],
+    "SanMbuti": [
+     2,
+     36
+    ],
+    "OutOfAfrica": [
+     2,
+     3018
+    ],
+    "EUR": [
+     2,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     1,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     1,
+     1234
+    ],
+    "tract_kb": 14.664,
+    "tract_start": 38991471,
+    "tract_end": 39006135,
+    "n_diag_sites": 20,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 5,
+    "n": 30,
+    "ratio": 1.7648893293517065,
+    "d_between_per_kb": 0.7738223601857764,
+    "d_nonmember_per_kb": 0.43845375872379666,
+    "d_within_per_kb": 0.26990342094142133,
+    "PanAfrican": [
+     21,
+     1340
+    ],
+    "AFR1KG": [
+     21,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 6.897,
+    "tract_start": 39018882,
+    "tract_end": 39025779,
+    "n_diag_sites": 10,
+    "touches_window_edge": true
+   }
+  ],
+  "n_clusters_ge8": 8
+ },
+ "chr1_153520": {
+  "name": "chr1_153520",
+  "n_sites": 1290,
+  "window_kb": 49.776,
+  "cut": 31.476000000000003,
+  "clusters": [
+   {
+    "cluster": 2,
+    "n": 68,
+    "ratio": 3.563817498167222,
+    "d_between_per_kb": 2.4849147667880227,
+    "d_nonmember_per_kb": 0.6972620702563892,
+    "d_within_per_kb": 0.24545434125938892,
+    "PanAfrican": [
+     61,
+     1340
+    ],
+    "AFR1KG": [
+     61,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 31.193,
+    "tract_start": 153494211,
+    "tract_end": 153525404,
+    "n_diag_sites": 87,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 4,
+    "n": 11,
+    "ratio": 3.35933503390976,
+    "d_between_per_kb": 2.2177628787220653,
+    "d_nonmember_per_kb": 0.6601791296002183,
+    "d_within_per_kb": 0.10154583338409787,
+    "PanAfrican": [
+     8,
+     1340
+    ],
+    "AFR1KG": [
+     8,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 16.607,
+    "tract_start": 153490909,
+    "tract_end": 153507516,
+    "n_diag_sites": 62,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 15,
+    "n": 36,
+    "ratio": 2.8799020976912892,
+    "d_between_per_kb": 1.9914188096853591,
+    "d_nonmember_per_kb": 0.6914883708310103,
+    "d_within_per_kb": 0.09292423514375653,
+    "PanAfrican": [
+     31,
+     1340
+    ],
+    "AFR1KG": [
+     31,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     1,
+     3018
+    ],
+    "EUR": [
+     1,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     2,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 32.128,
+    "tract_start": 153494353,
+    "tract_end": 153526481,
+    "n_diag_sites": 72,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 11,
+    "n": 14,
+    "ratio": 2.8709558298984668,
+    "d_between_per_kb": 2.0371263565951243,
+    "d_nonmember_per_kb": 0.709563809857419,
+    "d_within_per_kb": 0.0,
+    "PanAfrican": [
+     13,
+     1340
+    ],
+    "AFR1KG": [
+     13,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     0,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 17.386,
+    "tract_start": 153494211,
+    "tract_end": 153511597,
+    "n_diag_sites": 59,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 9,
+    "n": 10,
+    "ratio": 2.8054163269399663,
+    "d_between_per_kb": 2.0987223444625673,
+    "d_nonmember_per_kb": 0.7480965745828421,
+    "d_within_per_kb": 0.21429337400671217,
+    "PanAfrican": [
+     9,
+     1340
+    ],
+    "AFR1KG": [
+     9,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     0,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 24.183,
+    "tract_start": 153487414,
+    "tract_end": 153511597,
+    "n_diag_sites": 67,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 24,
+    "n": 46,
+    "ratio": 2.6527954338604314,
+    "d_between_per_kb": 1.978435074926687,
+    "d_nonmember_per_kb": 0.7457925513870499,
+    "d_within_per_kb": 0.05312689781495514,
+    "PanAfrican": [
+     40,
+     1340
+    ],
+    "AFR1KG": [
+     40,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 13.54,
+    "tract_start": 153513648,
+    "tract_end": 153527188,
+    "n_diag_sites": 32,
+    "touches_window_edge": true
+   }
+  ],
+  "n_clusters_ge8": 22
+ },
+ "chr20_6371": {
+  "name": "chr20_6371",
+  "n_sites": 1235,
+  "window_kb": 54.967,
+  "cut": 30.134,
+  "clusters": [
+   {
+    "cluster": 5,
+    "n": 470,
+    "ratio": 2.7377482764866716,
+    "d_between_per_kb": 1.7905361858361466,
+    "d_nonmember_per_kb": 0.6540178296208905,
+    "d_within_per_kb": 0.24584447615146682,
+    "PanAfrican": [
+     352,
+     1340
+    ],
+    "AFR1KG": [
+     342,
+     1304
+    ],
+    "SanMbuti": [
+     10,
+     36
+    ],
+    "OutOfAfrica": [
+     10,
+     3018
+    ],
+    "EUR": [
+     9,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     1,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     15,
+     312
+    ],
+    "AMR1KG": [
+     38,
+     690
+    ],
+    "HGDPOther": [
+     8,
+     1234
+    ],
+    "tract_kb": 13.096,
+    "tract_start": 6360962,
+    "tract_end": 6374058,
+    "n_diag_sites": 56,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 8,
+    "n": 1234,
+    "ratio": 2.236009433866952,
+    "d_between_per_kb": 1.3977122401814668,
+    "d_nonmember_per_kb": 0.6250922822647779,
+    "d_within_per_kb": 0.06762551474532624,
+    "PanAfrican": [
+     68,
+     1340
+    ],
+    "AFR1KG": [
+     68,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     707,
+     3018
+    ],
+    "EUR": [
+     289,
+     984
+    ],
+    "EAS": [
+     127,
+     1004
+    ],
+    "SAS": [
+     273,
+     974
+    ],
+    "Papuan": [
+     16,
+     34
+    ],
+    "Bougainville": [
+     2,
+     22
+    ],
+    "MiddleEast": [
+     62,
+     312
+    ],
+    "AMR1KG": [
+     141,
+     690
+    ],
+    "HGDPOther": [
+     251,
+     1234
+    ],
+    "tract_kb": 19.17,
+    "tract_start": 6379818,
+    "tract_end": 6398988,
+    "n_diag_sites": 29,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 18,
+    "n": 92,
+    "ratio": 1.1844857196700773,
+    "d_between_per_kb": 0.9709808151403626,
+    "d_nonmember_per_kb": 0.8197488572600237,
+    "d_within_per_kb": 0.28522520325383266,
+    "PanAfrican": [
+     14,
+     1340
+    ],
+    "AFR1KG": [
+     14,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     44,
+     3018
+    ],
+    "EUR": [
+     27,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     12,
+     974
+    ],
+    "Papuan": [
+     3,
+     34
+    ],
+    "Bougainville": [
+     2,
+     22
+    ],
+    "MiddleEast": [
+     4,
+     312
+    ],
+    "AMR1KG": [
+     19,
+     690
+    ],
+    "HGDPOther": [
+     9,
+     1234
+    ]
+   },
+   {
+    "cluster": 12,
+    "n": 40,
+    "ratio": 1.1335812729554213,
+    "d_between_per_kb": 0.905372769116015,
+    "d_nonmember_per_kb": 0.7986835974764902,
+    "d_within_per_kb": 0.16074913030870724,
+    "PanAfrican": [
+     36,
+     1340
+    ],
+    "AFR1KG": [
+     36,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     2,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 7.849,
+    "tract_start": 6361773,
+    "tract_end": 6369622,
+    "n_diag_sites": 5,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 11,
+    "n": 104,
+    "ratio": 1.1314708188446891,
+    "d_between_per_kb": 1.0321329100061245,
+    "d_nonmember_per_kb": 0.9122046214678381,
+    "d_within_per_kb": 0.11036925069747992,
+    "PanAfrican": [
+     85,
+     1340
+    ],
+    "AFR1KG": [
+     84,
+     1304
+    ],
+    "SanMbuti": [
+     1,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     1,
+     1234
+    ],
+    "tract_kb": 15.261,
+    "tract_start": 6374056,
+    "tract_end": 6389317,
+    "n_diag_sites": 7,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 16,
+    "n": 4277,
+    "ratio": 1.1272497490495965,
+    "d_between_per_kb": 1.2339384943110754,
+    "d_nonmember_per_kb": 1.094645171002637,
+    "d_within_per_kb": 0.28725407088735666,
+    "PanAfrican": [
+     554,
+     1340
+    ],
+    "AFR1KG": [
+     551,
+     1304
+    ],
+    "SanMbuti": [
+     3,
+     36
+    ],
+    "OutOfAfrica": [
+     2077,
+     3018
+    ],
+    "EUR": [
+     599,
+     984
+    ],
+    "EAS": [
+     872,
+     1004
+    ],
+    "SAS": [
+     574,
+     974
+    ],
+    "Papuan": [
+     14,
+     34
+    ],
+    "Bougainville": [
+     18,
+     22
+    ],
+    "MiddleEast": [
+     215,
+     312
+    ],
+    "AMR1KG": [
+     467,
+     690
+    ],
+    "HGDPOther": [
+     906,
+     1234
+    ],
+    "tract_kb": 6.36,
+    "tract_start": 6344876,
+    "tract_end": 6351236,
+    "n_diag_sites": 8,
+    "touches_window_edge": true
+   }
+  ],
+  "n_clusters_ge8": 10
+ },
+ "chr21_24805": {
+  "name": "chr21_24805",
+  "n_sites": 1839,
+  "window_kb": 64.99,
+  "cut": 44.8716,
+  "clusters": [
+   {
+    "cluster": 45,
+    "n": 11,
+    "ratio": 2.2459148588627347,
+    "d_between_per_kb": 2.091874326443852,
+    "d_nonmember_per_kb": 0.9314130133602285,
+    "d_within_per_kb": 0.1840842652456598,
+    "PanAfrican": [
+     10,
+     1340
+    ],
+    "AFR1KG": [
+     10,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     0,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 27.783,
+    "tract_start": 24775593,
+    "tract_end": 24803376,
+    "n_diag_sites": 52,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 48,
+    "n": 13,
+    "ratio": 2.2257815827070075,
+    "d_between_per_kb": 2.1360949968114085,
+    "d_nonmember_per_kb": 0.9597055764175559,
+    "d_within_per_kb": 0.48567629131945783,
+    "PanAfrican": [
+     11,
+     1340
+    ],
+    "AFR1KG": [
+     10,
+     1304
+    ],
+    "SanMbuti": [
+     1,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 24.425,
+    "tract_start": 24773294,
+    "tract_end": 24797719,
+    "n_diag_sites": 41,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 47,
+    "n": 15,
+    "ratio": 2.1427614277165308,
+    "d_between_per_kb": 2.066412880377029,
+    "d_nonmember_per_kb": 0.9643690863798758,
+    "d_within_per_kb": 0.1893331572025955,
+    "PanAfrican": [
+     8,
+     1340
+    ],
+    "AFR1KG": [
+     6,
+     1304
+    ],
+    "SanMbuti": [
+     2,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     1,
+     312
+    ],
+    "AMR1KG": [
+     3,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 32.844,
+    "tract_start": 24773294,
+    "tract_end": 24806138,
+    "n_diag_sites": 42,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 32,
+    "n": 473,
+    "ratio": 2.0943970388546425,
+    "d_between_per_kb": 1.7511008867650313,
+    "d_nonmember_per_kb": 0.8360883129030068,
+    "d_within_per_kb": 0.128433120711104,
+    "PanAfrican": [
+     15,
+     1340
+    ],
+    "AFR1KG": [
+     15,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     275,
+     3018
+    ],
+    "EUR": [
+     98,
+     984
+    ],
+    "EAS": [
+     59,
+     1004
+    ],
+    "SAS": [
+     118,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     28,
+     312
+    ],
+    "AMR1KG": [
+     34,
+     690
+    ],
+    "HGDPOther": [
+     121,
+     1234
+    ],
+    "tract_kb": 25.556,
+    "tract_start": 24772724,
+    "tract_end": 24798280,
+    "n_diag_sites": 46,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 40,
+    "n": 57,
+    "ratio": 2.043288039579852,
+    "d_between_per_kb": 1.9796554300120692,
+    "d_nonmember_per_kb": 0.9688577389309895,
+    "d_within_per_kb": 0.24686658688739074,
+    "PanAfrican": [
+     43,
+     1340
+    ],
+    "AFR1KG": [
+     43,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     2,
+     3018
+    ],
+    "EUR": [
+     2,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     2,
+     312
+    ],
+    "AMR1KG": [
+     3,
+     690
+    ],
+    "HGDPOther": [
+     1,
+     1234
+    ],
+    "tract_kb": 32.155,
+    "tract_start": 24773294,
+    "tract_end": 24805449,
+    "n_diag_sites": 51,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 33,
+    "n": 26,
+    "ratio": 1.97114154127882,
+    "d_between_per_kb": 1.8888645785499454,
+    "d_nonmember_per_kb": 0.958259231513382,
+    "d_within_per_kb": 0.19799495297297093,
+    "PanAfrican": [
+     24,
+     1340
+    ],
+    "AFR1KG": [
+     24,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     1,
+     312
+    ],
+    "AMR1KG": [
+     0,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 25.124,
+    "tract_start": 24773097,
+    "tract_end": 24798221,
+    "n_diag_sites": 39,
+    "touches_window_edge": true
+   }
+  ],
+  "n_clusters_ge8": 27
+ },
+ "chr2_114362": {
+  "name": "chr2_114362",
+  "n_sites": 874,
+  "window_kb": 39.943,
+  "cut": 21.3256,
+  "clusters": [
+   {
+    "cluster": 1,
+    "n": 28,
+    "ratio": 2.336536624307101,
+    "d_between_per_kb": 1.2729791755314313,
+    "d_nonmember_per_kb": 0.5448145611280254,
+    "d_within_per_kb": 0.029473217243431143,
+    "PanAfrican": [
+     24,
+     1340
+    ],
+    "AFR1KG": [
+     24,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 27.836,
+    "tract_start": 114354345,
+    "tract_end": 114382181,
+    "n_diag_sites": 28,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 14,
+    "n": 71,
+    "ratio": 1.9438519273822583,
+    "d_between_per_kb": 1.0652635946470304,
+    "d_nonmember_per_kb": 0.548016842044958,
+    "d_within_per_kb": 0.08339851813362545,
+    "PanAfrican": [
+     62,
+     1340
+    ],
+    "AFR1KG": [
+     62,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     2,
+     312
+    ],
+    "AMR1KG": [
+     3,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 11.66,
+    "tract_start": 114344977,
+    "tract_end": 114356637,
+    "n_diag_sites": 8,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 16,
+    "n": 495,
+    "ratio": 1.9001469511108329,
+    "d_between_per_kb": 0.9626705573753146,
+    "d_nonmember_per_kb": 0.5066295303173967,
+    "d_within_per_kb": 0.14195481475531344,
+    "PanAfrican": [
+     47,
+     1340
+    ],
+    "AFR1KG": [
+     44,
+     1304
+    ],
+    "SanMbuti": [
+     3,
+     36
+    ],
+    "OutOfAfrica": [
+     257,
+     3018
+    ],
+    "EUR": [
+     136,
+     984
+    ],
+    "EAS": [
+     22,
+     1004
+    ],
+    "SAS": [
+     97,
+     974
+    ],
+    "Papuan": [
+     2,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     27,
+     312
+    ],
+    "AMR1KG": [
+     54,
+     690
+    ],
+    "HGDPOther": [
+     106,
+     1234
+    ],
+    "tract_kb": 0.509,
+    "tract_start": 114356056,
+    "tract_end": 114356565,
+    "n_diag_sites": 3,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 15,
+    "n": 57,
+    "ratio": 1.7318215216321973,
+    "d_between_per_kb": 0.9534155973592937,
+    "d_nonmember_per_kb": 0.5505276296951916,
+    "d_within_per_kb": 0.27705519832619396,
+    "PanAfrican": [
+     43,
+     1340
+    ],
+    "AFR1KG": [
+     40,
+     1304
+    ],
+    "SanMbuti": [
+     3,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 0.0,
+    "tract_start": 114347535,
+    "tract_end": 114347535,
+    "n_diag_sites": 1,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 18,
+    "n": 914,
+    "ratio": 1.614326782305626,
+    "d_between_per_kb": 0.7884973422331901,
+    "d_nonmember_per_kb": 0.4884372550067196,
+    "d_within_per_kb": 0.1261241744660091,
+    "PanAfrican": [
+     151,
+     1340
+    ],
+    "AFR1KG": [
+     151,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     380,
+     3018
+    ],
+    "EUR": [
+     153,
+     984
+    ],
+    "EAS": [
+     86,
+     1004
+    ],
+    "SAS": [
+     127,
+     974
+    ],
+    "Papuan": [
+     6,
+     34
+    ],
+    "Bougainville": [
+     8,
+     22
+    ],
+    "MiddleEast": [
+     24,
+     312
+    ],
+    "AMR1KG": [
+     177,
+     690
+    ],
+    "HGDPOther": [
+     168,
+     1234
+    ],
+    "tract_kb": 1.436,
+    "tract_start": 114373018,
+    "tract_end": 114374454,
+    "n_diag_sites": 4,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 13,
+    "n": 72,
+    "ratio": 1.5915158417888284,
+    "d_between_per_kb": 0.8698401768540679,
+    "d_nonmember_per_kb": 0.5465482366021484,
+    "d_within_per_kb": 0.11671562090725378,
+    "PanAfrican": [
+     57,
+     1340
+    ],
+    "AFR1KG": [
+     57,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     4,
+     690
+    ],
+    "HGDPOther": [
+     2,
+     1234
+    ],
+    "tract_kb": 9.214,
+    "tract_start": 114372967,
+    "tract_end": 114382181,
+    "n_diag_sites": 10,
+    "touches_window_edge": true
+   }
+  ],
+  "n_clusters_ge8": 14
+ },
+ "chr2_139957": {
+  "name": "chr2_139957",
+  "n_sites": 1111,
+  "window_kb": 39.962,
+  "cut": 27.108400000000003,
+  "clusters": [
+   {
+    "cluster": 14,
+    "n": 139,
+    "ratio": 3.109066709726137,
+    "d_between_per_kb": 1.9997322346365765,
+    "d_nonmember_per_kb": 0.643193736686571,
+    "d_within_per_kb": 0.20339019925832616,
+    "PanAfrican": [
+     117,
+     1340
+    ],
+    "AFR1KG": [
+     115,
+     1304
+    ],
+    "SanMbuti": [
+     2,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     4,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 26.731,
+    "tract_start": 139937792,
+    "tract_end": 139964523,
+    "n_diag_sites": 56,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 17,
+    "n": 28,
+    "ratio": 2.4482075261838605,
+    "d_between_per_kb": 1.656229637638178,
+    "d_nonmember_per_kb": 0.6765070444088632,
+    "d_within_per_kb": 0.22336034754256776,
+    "PanAfrican": [
+     26,
+     1340
+    ],
+    "AFR1KG": [
+     21,
+     1304
+    ],
+    "SanMbuti": [
+     5,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     0,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 20.454,
+    "tract_start": 139950214,
+    "tract_end": 139970668,
+    "n_diag_sites": 43,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 1,
+    "n": 81,
+    "ratio": 2.2114613250437576,
+    "d_between_per_kb": 1.3408672343645895,
+    "d_nonmember_per_kb": 0.6063263323576586,
+    "d_within_per_kb": 0.059732672008485574,
+    "PanAfrican": [
+     1,
+     1340
+    ],
+    "AFR1KG": [
+     1,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     56,
+     3018
+    ],
+    "EUR": [
+     40,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     16,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     3,
+     312
+    ],
+    "AMR1KG": [
+     6,
+     690
+    ],
+    "HGDPOther": [
+     15,
+     1234
+    ],
+    "tract_kb": 20.687,
+    "tract_start": 139950519,
+    "tract_end": 139971206,
+    "n_diag_sites": 28,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 4,
+    "n": 726,
+    "ratio": 1.9258119542001642,
+    "d_between_per_kb": 1.0798020761630287,
+    "d_nonmember_per_kb": 0.560699643497382,
+    "d_within_per_kb": 0.1897256920021591,
+    "PanAfrican": [
+     272,
+     1340
+    ],
+    "AFR1KG": [
+     270,
+     1304
+    ],
+    "SanMbuti": [
+     2,
+     36
+    ],
+    "OutOfAfrica": [
+     212,
+     3018
+    ],
+    "EUR": [
+     100,
+     984
+    ],
+    "EAS": [
+     15,
+     1004
+    ],
+    "SAS": [
+     97,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     47,
+     312
+    ],
+    "AMR1KG": [
+     90,
+     690
+    ],
+    "HGDPOther": [
+     73,
+     1234
+    ],
+    "tract_kb": 21.963,
+    "tract_start": 139954600,
+    "tract_end": 139976563,
+    "n_diag_sites": 21,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 2,
+    "n": 13,
+    "ratio": 1.724078991288671,
+    "d_between_per_kb": 1.213397906233578,
+    "d_nonmember_per_kb": 0.7037948448792466,
+    "d_within_per_kb": 0.16105043166786645,
+    "PanAfrican": [
+     8,
+     1340
+    ],
+    "AFR1KG": [
+     4,
+     1304
+    ],
+    "SanMbuti": [
+     4,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 18.349,
+    "tract_start": 139937792,
+    "tract_end": 139956141,
+    "n_diag_sites": 18,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 5,
+    "n": 9,
+    "ratio": 1.6834830779829555,
+    "d_between_per_kb": 1.0217067435377083,
+    "d_nonmember_per_kb": 0.6069005129305213,
+    "d_within_per_kb": 0.041706286645569204,
+    "PanAfrican": [
+     1,
+     1340
+    ],
+    "AFR1KG": [
+     1,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     8,
+     3018
+    ],
+    "EUR": [
+     3,
+     984
+    ],
+    "EAS": [
+     1,
+     1004
+    ],
+    "SAS": [
+     4,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     0,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 14.592,
+    "tract_start": 139960395,
+    "tract_end": 139974987,
+    "n_diag_sites": 14,
+    "touches_window_edge": true
+   }
+  ],
+  "n_clusters_ge8": 12
+ },
+ "chr2_213525": {
+  "name": "chr2_213525",
+  "n_sites": 828,
+  "window_kb": 39.905,
+  "cut": 20.203200000000002,
+  "clusters": [
+   {
+    "cluster": 1,
+    "n": 22,
+    "ratio": 5.599419331225412,
+    "d_between_per_kb": 2.1666514964618115,
+    "d_nonmember_per_kb": 0.3869421753036753,
+    "d_within_per_kb": 0.235949995344167,
+    "PanAfrican": [
+     19,
+     1340
+    ],
+    "AFR1KG": [
+     8,
+     1304
+    ],
+    "SanMbuti": [
+     11,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     1,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 38.928,
+    "tract_start": 213505378,
+    "tract_end": 213544306,
+    "n_diag_sites": 67,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 2,
+    "n": 386,
+    "ratio": 3.7910172420634582,
+    "d_between_per_kb": 1.1165017129305146,
+    "d_nonmember_per_kb": 0.29451243337600874,
+    "d_within_per_kb": 0.14411500635160238,
+    "PanAfrican": [
+     329,
+     1340
+    ],
+    "AFR1KG": [
+     327,
+     1304
+    ],
+    "SanMbuti": [
+     2,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     5,
+     312
+    ],
+    "AMR1KG": [
+     15,
+     690
+    ],
+    "HGDPOther": [
+     1,
+     1234
+    ],
+    "tract_kb": 21.782,
+    "tract_start": 213505298,
+    "tract_end": 213527080,
+    "n_diag_sites": 20,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 3,
+    "n": 169,
+    "ratio": 2.6841537350308258,
+    "d_between_per_kb": 1.0170542137796994,
+    "d_nonmember_per_kb": 0.3789105670461976,
+    "d_within_per_kb": 0.23820714803585027,
+    "PanAfrican": [
+     76,
+     1340
+    ],
+    "AFR1KG": [
+     68,
+     1304
+    ],
+    "SanMbuti": [
+     8,
+     36
+    ],
+    "OutOfAfrica": [
+     49,
+     3018
+    ],
+    "EUR": [
+     16,
+     984
+    ],
+    "EAS": [
+     4,
+     1004
+    ],
+    "SAS": [
+     29,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     8,
+     312
+    ],
+    "AMR1KG": [
+     8,
+     690
+    ],
+    "HGDPOther": [
+     21,
+     1234
+    ],
+    "tract_kb": 7.529,
+    "tract_start": 213508294,
+    "tract_end": 213515823,
+    "n_diag_sites": 12,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 6,
+    "n": 2131,
+    "ratio": 1.702727829678258,
+    "d_between_per_kb": 0.5575416411034312,
+    "d_nonmember_per_kb": 0.32744025873400007,
+    "d_within_per_kb": 0.1468082610085978,
+    "PanAfrican": [
+     383,
+     1340
+    ],
+    "AFR1KG": [
+     372,
+     1304
+    ],
+    "SanMbuti": [
+     11,
+     36
+    ],
+    "OutOfAfrica": [
+     897,
+     3018
+    ],
+    "EUR": [
+     346,
+     984
+    ],
+    "EAS": [
+     312,
+     1004
+    ],
+    "SAS": [
+     238,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     1,
+     22
+    ],
+    "MiddleEast": [
+     143,
+     312
+    ],
+    "AMR1KG": [
+     223,
+     690
+    ],
+    "HGDPOther": [
+     433,
+     1234
+    ],
+    "tract_kb": 0.355,
+    "tract_start": 213519833,
+    "tract_end": 213520188,
+    "n_diag_sites": 2,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 4,
+    "n": 117,
+    "ratio": 1.5049385664781885,
+    "d_between_per_kb": 0.5898270955316973,
+    "d_nonmember_per_kb": 0.39192768972091185,
+    "d_within_per_kb": 0.03520482286387048,
+    "PanAfrican": [
+     9,
+     1340
+    ],
+    "AFR1KG": [
+     7,
+     1304
+    ],
+    "SanMbuti": [
+     2,
+     36
+    ],
+    "OutOfAfrica": [
+     56,
+     3018
+    ],
+    "EUR": [
+     27,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     28,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     1,
+     22
+    ],
+    "MiddleEast": [
+     18,
+     312
+    ],
+    "AMR1KG": [
+     12,
+     690
+    ],
+    "HGDPOther": [
+     20,
+     1234
+    ],
+    "tract_kb": 5.956,
+    "tract_start": 213539169,
+    "tract_end": 213545125,
+    "n_diag_sites": 4,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 5,
+    "n": 3929,
+    "ratio": 1.2900787798626105,
+    "d_between_per_kb": 0.616309965721812,
+    "d_nonmember_per_kb": 0.4777304885112885,
+    "d_within_per_kb": 0.05850764447742649,
+    "PanAfrican": [
+     524,
+     1340
+    ],
+    "AFR1KG": [
+     522,
+     1304
+    ],
+    "SanMbuti": [
+     2,
+     36
+    ],
+    "OutOfAfrica": [
+     2016,
+     3018
+    ],
+    "EUR": [
+     595,
+     984
+    ],
+    "EAS": [
+     688,
+     1004
+    ],
+    "SAS": [
+     679,
+     974
+    ],
+    "Papuan": [
+     34,
+     34
+    ],
+    "Bougainville": [
+     20,
+     22
+    ],
+    "MiddleEast": [
+     137,
+     312
+    ],
+    "AMR1KG": [
+     431,
+     690
+    ],
+    "HGDPOther": [
+     759,
+     1234
+    ],
+    "tract_kb": 6.417,
+    "tract_start": 213537060,
+    "tract_end": 213543477,
+    "n_diag_sites": 4,
+    "touches_window_edge": true
+   }
+  ],
+  "n_clusters_ge8": 6
+ },
+ "chr5_105089": {
+  "name": "chr5_105089",
+  "n_sites": 996,
+  "window_kb": 39.851,
+  "cut": 24.302400000000002,
+  "clusters": [
+   {
+    "cluster": 1,
+    "n": 353,
+    "ratio": 2.5576486627681208,
+    "d_between_per_kb": 0.8854997767991922,
+    "d_nonmember_per_kb": 0.34621634694767794,
+    "d_within_per_kb": 0.2014270908922112,
+    "PanAfrican": [
+     297,
+     1340
+    ],
+    "AFR1KG": [
+     290,
+     1304
+    ],
+    "SanMbuti": [
+     7,
+     36
+    ],
+    "OutOfAfrica": [
+     1,
+     3018
+    ],
+    "EUR": [
+     1,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     4,
+     312
+    ],
+    "AMR1KG": [
+     16,
+     690
+    ],
+    "HGDPOther": [
+     2,
+     1234
+    ],
+    "tract_kb": 5.829,
+    "tract_start": 105084934,
+    "tract_end": 105090763,
+    "n_diag_sites": 17,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 4,
+    "n": 63,
+    "ratio": 2.0947008453561216,
+    "d_between_per_kb": 0.7959390589381481,
+    "d_nonmember_per_kb": 0.37997743720909705,
+    "d_within_per_kb": 0.05522362635649031,
+    "PanAfrican": [
+     9,
+     1340
+    ],
+    "AFR1KG": [
+     9,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     41,
+     3018
+    ],
+    "EUR": [
+     9,
+     984
+    ],
+    "EAS": [
+     8,
+     1004
+    ],
+    "SAS": [
+     23,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     1,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     11,
+     1234
+    ],
+    "tract_kb": 7.031,
+    "tract_start": 105089569,
+    "tract_end": 105096600,
+    "n_diag_sites": 7,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 3,
+    "n": 147,
+    "ratio": 2.0706988581877788,
+    "d_between_per_kb": 0.8191538528320239,
+    "d_nonmember_per_kb": 0.39559294177084053,
+    "d_within_per_kb": 0.2700970261486611,
+    "PanAfrican": [
+     117,
+     1340
+    ],
+    "AFR1KG": [
+     111,
+     1304
+    ],
+    "SanMbuti": [
+     6,
+     36
+    ],
+    "OutOfAfrica": [
+     1,
+     3018
+    ],
+    "EUR": [
+     1,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     1,
+     312
+    ],
+    "AMR1KG": [
+     4,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 7.112,
+    "tract_start": 105089255,
+    "tract_end": 105096367,
+    "n_diag_sites": 6,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 5,
+    "n": 65,
+    "ratio": 1.7984941140815267,
+    "d_between_per_kb": 0.747553877619793,
+    "d_nonmember_per_kb": 0.415655448503684,
+    "d_within_per_kb": 0.022584125270586487,
+    "PanAfrican": [
+     54,
+     1340
+    ],
+    "AFR1KG": [
+     52,
+     1304
+    ],
+    "SanMbuti": [
+     2,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     2,
+     312
+    ],
+    "AMR1KG": [
+     0,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 24.33,
+    "tract_start": 105084466,
+    "tract_end": 105108796,
+    "n_diag_sites": 15,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 7,
+    "n": 163,
+    "ratio": 1.7793015573005406,
+    "d_between_per_kb": 0.6481016634375157,
+    "d_nonmember_per_kb": 0.3642449818460117,
+    "d_within_per_kb": 0.12460557469962451,
+    "PanAfrican": [
+     31,
+     1340
+    ],
+    "AFR1KG": [
+     30,
+     1304
+    ],
+    "SanMbuti": [
+     1,
+     36
+    ],
+    "OutOfAfrica": [
+     62,
+     3018
+    ],
+    "EUR": [
+     55,
+     984
+    ],
+    "EAS": [
+     2,
+     1004
+    ],
+    "SAS": [
+     5,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     23,
+     312
+    ],
+    "AMR1KG": [
+     16,
+     690
+    ],
+    "HGDPOther": [
+     25,
+     1234
+    ],
+    "tract_kb": 11.261,
+    "tract_start": 105070808,
+    "tract_end": 105082069,
+    "n_diag_sites": 9,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 8,
+    "n": 5948,
+    "ratio": 0.84115163069942,
+    "d_between_per_kb": 0.7662706005866726,
+    "d_nonmember_per_kb": 0.9109779647570991,
+    "d_within_per_kb": 0.2926811424451222,
+    "PanAfrican": [
+     825,
+     1340
+    ],
+    "AFR1KG": [
+     805,
+     1304
+    ],
+    "SanMbuti": [
+     20,
+     36
+    ],
+    "OutOfAfrica": [
+     2912,
+     3018
+    ],
+    "EUR": [
+     917,
+     984
+    ],
+    "EAS": [
+     994,
+     1004
+    ],
+    "SAS": [
+     946,
+     974
+    ],
+    "Papuan": [
+     34,
+     34
+    ],
+    "Bougainville": [
+     21,
+     22
+    ],
+    "MiddleEast": [
+     278,
+     312
+    ],
+    "AMR1KG": [
+     652,
+     690
+    ],
+    "HGDPOther": [
+     1196,
+     1234
+    ]
+   }
+  ],
+  "n_clusters_ge8": 6
+ },
+ "chr5_35539": {
+  "name": "chr5_35539",
+  "n_sites": 1042,
+  "window_kb": 39.964,
+  "cut": 25.4248,
+  "clusters": [
+   {
+    "cluster": 23,
+    "n": 20,
+    "ratio": 2.658170067082568,
+    "d_between_per_kb": 1.8500525747831251,
+    "d_nonmember_per_kb": 0.6959872875303349,
+    "d_within_per_kb": 0.1565882923629069,
+    "PanAfrican": [
+     0,
+     1340
+    ],
+    "AFR1KG": [
+     0,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     20,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     14,
+     34
+    ],
+    "Bougainville": [
+     6,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     0,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 23.629,
+    "tract_start": 35527451,
+    "tract_end": 35551080,
+    "n_diag_sites": 48,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 22,
+    "n": 67,
+    "ratio": 2.3878286681220473,
+    "d_between_per_kb": 1.604514894704062,
+    "d_nonmember_per_kb": 0.671955620654292,
+    "d_within_per_kb": 0.16147503801776703,
+    "PanAfrican": [
+     58,
+     1340
+    ],
+    "AFR1KG": [
+     58,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 16.049,
+    "tract_start": 35531157,
+    "tract_end": 35547206,
+    "n_diag_sites": 39,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 6,
+    "n": 14,
+    "ratio": 1.7211351128186405,
+    "d_between_per_kb": 1.1315183970749456,
+    "d_nonmember_per_kb": 0.6574256655666614,
+    "d_within_per_kb": 0.403385001991905,
+    "PanAfrican": [
+     8,
+     1340
+    ],
+    "AFR1KG": [
+     2,
+     1304
+    ],
+    "SanMbuti": [
+     6,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 10.38,
+    "tract_start": 35544027,
+    "tract_end": 35554407,
+    "n_diag_sites": 11,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 21,
+    "n": 1782,
+    "ratio": 1.6779203102027034,
+    "d_between_per_kb": 1.01123888468005,
+    "d_nonmember_per_kb": 0.6026739640322286,
+    "d_within_per_kb": 0.21843902581017985,
+    "PanAfrican": [
+     208,
+     1340
+    ],
+    "AFR1KG": [
+     205,
+     1304
+    ],
+    "SanMbuti": [
+     3,
+     36
+    ],
+    "OutOfAfrica": [
+     895,
+     3018
+    ],
+    "EUR": [
+     101,
+     984
+    ],
+    "EAS": [
+     471,
+     1004
+    ],
+    "SAS": [
+     306,
+     974
+    ],
+    "Papuan": [
+     8,
+     34
+    ],
+    "Bougainville": [
+     9,
+     22
+    ],
+    "MiddleEast": [
+     53,
+     312
+    ],
+    "AMR1KG": [
+     223,
+     690
+    ],
+    "HGDPOther": [
+     367,
+     1234
+    ],
+    "tract_kb": 13.788,
+    "tract_start": 35529376,
+    "tract_end": 35543164,
+    "n_diag_sites": 11,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 11,
+    "n": 38,
+    "ratio": 1.5975907532171658,
+    "d_between_per_kb": 1.1231852250704835,
+    "d_nonmember_per_kb": 0.7030494028640669,
+    "d_within_per_kb": 0.04602292912964014,
+    "PanAfrican": [
+     31,
+     1340
+    ],
+    "AFR1KG": [
+     31,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 3.381,
+    "tract_start": 35541054,
+    "tract_end": 35544435,
+    "n_diag_sites": 11,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 16,
+    "n": 60,
+    "ratio": 1.5297081916683217,
+    "d_between_per_kb": 1.034082777924204,
+    "d_nonmember_per_kb": 0.6760000263817758,
+    "d_within_per_kb": 0.03216171417373781,
+    "PanAfrican": [
+     51,
+     1340
+    ],
+    "AFR1KG": [
+     51,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     1,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 13.759,
+    "tract_start": 35545806,
+    "tract_end": 35559565,
+    "n_diag_sites": 10,
+    "touches_window_edge": true
+   }
+  ],
+  "n_clusters_ge8": 15
+ },
+ "chr9_117892": {
+  "name": "chr9_117892",
+  "n_sites": 1005,
+  "window_kb": 39.986,
+  "cut": 24.522000000000002,
+  "clusters": [
+   {
+    "cluster": 21,
+    "n": 42,
+    "ratio": 3.520961334496717,
+    "d_between_per_kb": 4.054139209343387,
+    "d_nonmember_per_kb": 1.1514296307723817,
+    "d_within_per_kb": 0.07142453233494395,
+    "PanAfrican": [
+     36,
+     1340
+    ],
+    "AFR1KG": [
+     36,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     0,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 38.61,
+    "tract_start": 117872801,
+    "tract_end": 117911411,
+    "n_diag_sites": 125,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 19,
+    "n": 53,
+    "ratio": 3.209887696101937,
+    "d_between_per_kb": 3.665012612812922,
+    "d_nonmember_per_kb": 1.1417884237083078,
+    "d_within_per_kb": 0.024101324295595746,
+    "PanAfrican": [
+     0,
+     1340
+    ],
+    "AFR1KG": [
+     0,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     39,
+     3018
+    ],
+    "EUR": [
+     3,
+     984
+    ],
+    "EAS": [
+     1,
+     1004
+    ],
+    "SAS": [
+     30,
+     974
+    ],
+    "Papuan": [
+     4,
+     34
+    ],
+    "Bougainville": [
+     1,
+     22
+    ],
+    "MiddleEast": [
+     3,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     9,
+     1234
+    ],
+    "tract_kb": 25.228,
+    "tract_start": 117874618,
+    "tract_end": 117899846,
+    "n_diag_sites": 102,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 9,
+    "n": 2557,
+    "ratio": 2.2513693652426454,
+    "d_between_per_kb": 1.7606799815848635,
+    "d_nonmember_per_kb": 0.7820484762592933,
+    "d_within_per_kb": 0.17460656727749,
+    "PanAfrican": [
+     536,
+     1340
+    ],
+    "AFR1KG": [
+     532,
+     1304
+    ],
+    "SanMbuti": [
+     4,
+     36
+    ],
+    "OutOfAfrica": [
+     1018,
+     3018
+    ],
+    "EUR": [
+     399,
+     984
+    ],
+    "EAS": [
+     320,
+     1004
+    ],
+    "SAS": [
+     274,
+     974
+    ],
+    "Papuan": [
+     15,
+     34
+    ],
+    "Bougainville": [
+     10,
+     22
+    ],
+    "MiddleEast": [
+     157,
+     312
+    ],
+    "AMR1KG": [
+     343,
+     690
+    ],
+    "HGDPOther": [
+     434,
+     1234
+    ],
+    "tract_kb": 29.17,
+    "tract_start": 117873891,
+    "tract_end": 117903061,
+    "n_diag_sites": 47,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 3,
+    "n": 136,
+    "ratio": 1.9640993703500047,
+    "d_between_per_kb": 2.2616440076536555,
+    "d_nonmember_per_kb": 1.1514916413066352,
+    "d_within_per_kb": 0.08332714433221183,
+    "PanAfrican": [
+     44,
+     1340
+    ],
+    "AFR1KG": [
+     43,
+     1304
+    ],
+    "SanMbuti": [
+     1,
+     36
+    ],
+    "OutOfAfrica": [
+     53,
+     3018
+    ],
+    "EUR": [
+     2,
+     984
+    ],
+    "EAS": [
+     40,
+     1004
+    ],
+    "SAS": [
+     9,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     2,
+     22
+    ],
+    "MiddleEast": [
+     5,
+     312
+    ],
+    "AMR1KG": [
+     0,
+     690
+    ],
+    "HGDPOther": [
+     33,
+     1234
+    ],
+    "tract_kb": 36.759,
+    "tract_start": 117875692,
+    "tract_end": 117912451,
+    "n_diag_sites": 53,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 5,
+    "n": 12,
+    "ratio": 1.6796263261743507,
+    "d_between_per_kb": 1.9303631270944832,
+    "d_nonmember_per_kb": 1.1492812996633783,
+    "d_within_per_kb": 0.0670689302966396,
+    "PanAfrican": [
+     2,
+     1340
+    ],
+    "AFR1KG": [
+     2,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     7,
+     3018
+    ],
+    "EUR": [
+     4,
+     984
+    ],
+    "EAS": [
+     2,
+     1004
+    ],
+    "SAS": [
+     1,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     1,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     1,
+     1234
+    ],
+    "tract_kb": 11.113,
+    "tract_start": 117901338,
+    "tract_end": 117912451,
+    "n_diag_sites": 33,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 17,
+    "n": 31,
+    "ratio": 1.447940407795913,
+    "d_between_per_kb": 1.7269653311154023,
+    "d_nonmember_per_kb": 1.1927047009788387,
+    "d_within_per_kb": 0.11391083522680816,
+    "PanAfrican": [
+     25,
+     1340
+    ],
+    "AFR1KG": [
+     25,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     1,
+     3018
+    ],
+    "EUR": [
+     1,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 20.532,
+    "tract_start": 117874245,
+    "tract_end": 117894777,
+    "n_diag_sites": 24,
+    "touches_window_edge": true
+   }
+  ],
+  "n_clusters_ge8": 14
+ },
+ "chr9_118072": {
+  "name": "chr9_118072",
+  "n_sites": 1084,
+  "window_kb": 39.923,
+  "cut": 26.4496,
+  "clusters": [
+   {
+    "cluster": 3,
+    "n": 36,
+    "ratio": 4.034452364740761,
+    "d_between_per_kb": 2.5721040866216294,
+    "d_nonmember_per_kb": 0.6375348756378,
+    "d_within_per_kb": 0.046796431788801475,
+    "PanAfrican": [
+     30,
+     1340
+    ],
+    "AFR1KG": [
+     29,
+     1304
+    ],
+    "SanMbuti": [
+     1,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     1,
+     312
+    ],
+    "AMR1KG": [
+     4,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 38.012,
+    "tract_start": 118052835,
+    "tract_end": 118090847,
+    "n_diag_sites": 84,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 2,
+    "n": 22,
+    "ratio": 3.7314753850319766,
+    "d_between_per_kb": 2.3022842225678963,
+    "d_nonmember_per_kb": 0.6169903282232604,
+    "d_within_per_kb": 0.13207242665810273,
+    "PanAfrican": [
+     0,
+     1340
+    ],
+    "AFR1KG": [
+     0,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     20,
+     3018
+    ],
+    "EUR": [
+     1,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     9,
+     974
+    ],
+    "Papuan": [
+     9,
+     34
+    ],
+    "Bougainville": [
+     1,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     1,
+     690
+    ],
+    "HGDPOther": [
+     1,
+     1234
+    ],
+    "tract_kb": 22.82,
+    "tract_start": 118069339,
+    "tract_end": 118092159,
+    "n_diag_sites": 66,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 4,
+    "n": 141,
+    "ratio": 3.4846729606328966,
+    "d_between_per_kb": 1.9915951273829073,
+    "d_nonmember_per_kb": 0.5715299971855,
+    "d_within_per_kb": 0.38544399461272516,
+    "PanAfrican": [
+     118,
+     1340
+    ],
+    "AFR1KG": [
+     108,
+     1304
+    ],
+    "SanMbuti": [
+     10,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     4,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 17.865,
+    "tract_start": 118068740,
+    "tract_end": 118086605,
+    "n_diag_sites": 43,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 5,
+    "n": 35,
+    "ratio": 2.29557830935999,
+    "d_between_per_kb": 1.3685308375727767,
+    "d_nonmember_per_kb": 0.5961595089101207,
+    "d_within_per_kb": 0.1190527047464318,
+    "PanAfrican": [
+     31,
+     1340
+    ],
+    "AFR1KG": [
+     30,
+     1304
+    ],
+    "SanMbuti": [
+     1,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     2,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 14.704,
+    "tract_start": 118077874,
+    "tract_end": 118092578,
+    "n_diag_sites": 22,
+    "touches_window_edge": true
+   },
+   {
+    "cluster": 11,
+    "n": 1346,
+    "ratio": 1.7129285286652791,
+    "d_between_per_kb": 0.9610900580785982,
+    "d_nonmember_per_kb": 0.5610800695972314,
+    "d_within_per_kb": 0.3147675381142023,
+    "PanAfrican": [
+     285,
+     1340
+    ],
+    "AFR1KG": [
+     275,
+     1304
+    ],
+    "SanMbuti": [
+     10,
+     36
+    ],
+    "OutOfAfrica": [
+     553,
+     3018
+    ],
+    "EUR": [
+     309,
+     984
+    ],
+    "EAS": [
+     71,
+     1004
+    ],
+    "SAS": [
+     152,
+     974
+    ],
+    "Papuan": [
+     11,
+     34
+    ],
+    "Bougainville": [
+     10,
+     22
+    ],
+    "MiddleEast": [
+     103,
+     312
+    ],
+    "AMR1KG": [
+     160,
+     690
+    ],
+    "HGDPOther": [
+     208,
+     1234
+    ],
+    "tract_kb": 18.48,
+    "tract_start": 118063584,
+    "tract_end": 118082064,
+    "n_diag_sites": 12,
+    "touches_window_edge": false
+   },
+   {
+    "cluster": 10,
+    "n": 23,
+    "ratio": 1.4961651535237857,
+    "d_between_per_kb": 0.9600274313148024,
+    "d_nonmember_per_kb": 0.6416587293546668,
+    "d_within_per_kb": 0.008712423751604024,
+    "PanAfrican": [
+     20,
+     1340
+    ],
+    "AFR1KG": [
+     20,
+     1304
+    ],
+    "SanMbuti": [
+     0,
+     36
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "EUR": [
+     0,
+     984
+    ],
+    "EAS": [
+     0,
+     1004
+    ],
+    "SAS": [
+     0,
+     974
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "AMR1KG": [
+     0,
+     690
+    ],
+    "HGDPOther": [
+     0,
+     1234
+    ],
+    "tract_kb": 9.001,
+    "tract_start": 118057128,
+    "tract_end": 118066129,
+    "n_diag_sites": 7,
+    "touches_window_edge": false
+   }
+  ],
+  "n_clusters_ge8": 7
+ }
+}

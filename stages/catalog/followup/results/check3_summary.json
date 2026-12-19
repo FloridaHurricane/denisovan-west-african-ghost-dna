@@ -1,0 +1,74 @@
+{
+ "check3a_tier2_new_neither": {
+  "Verified-Deep-Ghost": 127,
+  "SegDup-artifact": 9,
+  "Shallow-after-dHC": 3
+ },
+ "earlier_tier2_neither_incl_MUC7": {
+  "Verified-Deep-Ghost": 7
+ },
+ "n_verified_deep_ghost_total_analysed": 134,
+ "check3b": {
+  "n_ok": 133,
+  "not_scored": [
+   "20kb_afr10_ge42_chr17_3608000"
+  ],
+  "loci_by_n_african_groups_with_carriers_of_14": {
+   "10": 2,
+   "11": 7,
+   "12": 30,
+   "13": 45,
+   "14": 49
+  },
+  "n_present_in_at_least_10_of_14_groups": 133,
+  "n_present_in_all_7_1KG_AFR_subpops": 133,
+  "group_presence": {
+   "1KG_YRI": 133,
+   "1KG_ESN": 133,
+   "1KG_GWD": 133,
+   "1KG_MSL": 133,
+   "1KG_LWK": 133,
+   "1KG_ASW": 133,
+   "1KG_ACB": 133,
+   "HGDP_San": 78,
+   "HGDP_Mbuti": 103,
+   "HGDP_Biaka": 125,
+   "HGDP_Mandenka": 133,
+   "HGDP_Yoruba": 133,
+   "HGDP_BantuKenya": 111,
+   "HGDP_BantuSouthAfrica": 114,
+   "AFR_all": 133,
+   "OOA": 63
+  },
+  "group_median_freq": {
+   "1KG_YRI": 0.1368,
+   "1KG_ESN": 0.1378,
+   "1KG_GWD": 0.1327,
+   "1KG_MSL": 0.1529,
+   "1KG_LWK": 0.1289,
+   "1KG_ASW": 0.1034,
+   "1KG_ACB": 0.1211,
+   "HGDP_San": 0.0833,
+   "HGDP_Mbuti": 0.0833,
+   "HGDP_Biaka": 0.1053,
+   "HGDP_Mandenka": 0.1429,
+   "HGDP_Yoruba": 0.1429,
+   "HGDP_BantuKenya": 0.0909,
+   "HGDP_BantuSouthAfrica": 0.125,
+   "AFR_all": 0.126,
+   "OOA": 0.0
+  },
+  "absent_in_San_Mbuti_Biaka": [
+   "34kb_afr10_ge50_chr9_91228000"
+  ],
+  "present_in_all_three_San_Mbuti_Biaka": 65,
+  "loci_with_any_OOA_carrier": 63,
+  "max_OOA_freq": 0.0015,
+  "tajimaD_AFR_locus_median": -0.745,
+  "tajimaD_AFR_locus_n_positive": 14,
+  "tajimaD_AFR_noncarriers_locus_median": -1.292,
+  "tajimaD_OOA_locus_median": -1.702,
+  "calibrated_age_Ma_median": 3.39,
+  "n_age_ge4Ma": 39
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "Mandenka_m12": 0.012,
+ "YRI_m12": -0.055,
+ "Mandenka_m24": 0.017,
+ "YRI_m24": -0.129,
+ "pseudoYRI42_m12": {
+  "mean": -0.056,
+  "sd": 0.02,
+  "q025": -0.1,
+  "q975": -0.017,
+  "frac_ge_mandenka": 0.005,
+  "reps": 200
+ },
+ "pseudoYRI42_m24": {
+  "mean": -0.129,
+  "sd": 0.03,
+  "q025": -0.196,
+  "q975": -0.075,
+  "frac_ge_mandenka": 0.0,
+  "reps": 200
+ }
+}

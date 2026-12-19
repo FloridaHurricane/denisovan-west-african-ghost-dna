@@ -1,0 +1,38 @@
+{
+ "note": "UNTESTED HYPOTHESIS WORK. Rates in cM/Mb. block D = hg38 chr10:64,664,651-64,698,911.",
+ "maps": {
+  "decode2010": {
+   "windows_34kb_step10kb": 254873,
+   "fraction_le_0.05": 0.3244,
+   "fraction_le_0.1": 0.3645,
+   "fraction_le_0.2": 0.4336,
+   "median_rate": 0.31,
+   "total_genetic_length_cM_autosomes": 2449.2,
+   "blockD_rate_cM_Mb": 0.0,
+   "blockD_rate_genome_percentile": 0.0,
+   "blockD_34kb_windows_overlapping_max": 2.7342
+  },
+  "decode2019": {
+   "windows_34kb_step10kb": 275327,
+   "fraction_le_0.05": 0.2372,
+   "fraction_le_0.1": 0.3092,
+   "fraction_le_0.2": 0.4054,
+   "median_rate": 0.352,
+   "total_genetic_length_cM_autosomes": 3391.4,
+   "blockD_rate_cM_Mb": 0.0979,
+   "blockD_rate_genome_percentile": 0.3064,
+   "blockD_34kb_windows_overlapping_max": 2.5299
+  },
+  "pyrho_yri": {
+   "windows_34kb_step10kb": 280020,
+   "fraction_le_0.05": 0.0384,
+   "fraction_le_0.1": 0.1439,
+   "fraction_le_0.2": 0.3025,
+   "median_rate": 0.415,
+   "total_genetic_length_cM_autosomes": 2404.4,
+   "blockD_rate_cM_Mb": 0.1818,
+   "blockD_rate_genome_percentile": 0.2788,
+   "blockD_34kb_windows_overlapping_max": 1.2496
+  }
+ }
+}

@@ -1,0 +1,1222 @@
+{
+ "status": "UNTESTED HYPOTHESIS. Free local Python (msprime 1.4.5) only; 0 MB downloaded; no paid APIs.",
+ "question": "Do real flanking recombination maps around the 34 Denisovan-matching stretches plus non-crossover gene conversion close the ~1.5-2x tract-length gap of the 250 ka single-pulse Path 1 ghost model?",
+ "important_note": "The locked baseline in path1_recomb_check (medians 114-121 kb) already INCLUDED full gene conversion (5.9e-8 initiation, 100 bp tracts); it was not a no-gene-conversion run. The no-gene-conversion runs here are new.",
+ "method": "Same Path 1 demography (ghost split 2.75 Ma, 5% into Denisovans at 350 ka, African pulse at 250 ka, ghost Ne 5000, 29 yr/generation), mutation rate 1.25e-8, 1,322 AFR + 2,992 OOA + 1 Denisovan + 3 Neanderthal haplotypes, 5-Mb segments, archaic joint mask + 1000G strict mask, simrule, stratum reweighting, and per-SNP consensus-marker unbroken-tract caller (marker = majority allele differs between deep and ordinary African groups, clusters with gaps <= 5 kb) as path1_recomb_check. Constant-rate conditions reuse the same design.json segments and seeds 9000+41*i (120 reps). Empirical conditions simulate 5-Mb segments centred on each of the 34 stretches (pyrho YRI GRCh38 map, Spence & Song 2019) x 6 seeds = 204 reps; strata assigned by the followup4 cold-fraction rule. TRUE ghost tract = genomic span where a carrier haplotype descends from a lineage that moved AFR -> GHOST at the 250 ka pulse (recorded migrations), pieces joined across gaps <= 5 kb (same gap rule as the caller); median over the carrier haplotypes of the called stretch. Strict pieces (gap 0) are also given; with gene conversion these are short fragments (~13-14 kb) because conversion copies short patches in and out.",
+ "observed": {
+  "shortread_all34_same_people_kb": 64.59,
+  "longread_all34_kb": 70.32,
+  "shortread_ultra12_same_people_kb": 67.59,
+  "longread_ultra12_kb": 79.3,
+  "shortread_all34_all_people_kb": 59.75
+ },
+ "empirical_flank_profiles_summary": {
+  "pyrho_yri": {
+   "core_cM_Mb_median_all34": 0.407,
+   "core_cM_Mb_median_ultra12": 0.415,
+   "flank200_cM_Mb_median_all34": 0.647,
+   "flank200_cM_Mb_median_ultra12": 0.597,
+   "flank50_cM_Mb_median_all34": 0.765,
+   "flank50_cM_Mb_median_ultra12": 0.764,
+   "seg5Mb_cM_Mb_median_all34": 0.702,
+   "seg5Mb_cM_Mb_median_ultra12": 0.596,
+   "max_flank10kb_cM_Mb_median_all34": 5.516,
+   "max_flank10kb_cM_Mb_median_ultra12": 5.693,
+   "n_loci_flank200_gt_core": 23,
+   "n_loci_flank50_gt_core": 22,
+   "median_ratio_flank200_over_core": 1.701
+  },
+  "decode2010": {
+   "core_cM_Mb_median_all34": 0.542,
+   "core_cM_Mb_median_ultra12": 0.566,
+   "flank200_cM_Mb_median_all34": 0.912,
+   "flank200_cM_Mb_median_ultra12": 0.871,
+   "flank50_cM_Mb_median_all34": 0.917,
+   "flank50_cM_Mb_median_ultra12": 0.781,
+   "seg5Mb_cM_Mb_median_all34": 0.827,
+   "seg5Mb_cM_Mb_median_ultra12": 0.747,
+   "max_flank10kb_cM_Mb_median_all34": 5.856,
+   "max_flank10kb_cM_Mb_median_ultra12": 5.784,
+   "n_loci_flank200_gt_core": 20,
+   "n_loci_flank50_gt_core": 20,
+   "median_ratio_flank200_over_core": 2.465
+  },
+  "decode2019": {
+   "core_cM_Mb_median_all34": 0.451,
+   "core_cM_Mb_median_ultra12": 0.817,
+   "flank200_cM_Mb_median_all34": 1.071,
+   "flank200_cM_Mb_median_ultra12": 0.91,
+   "flank50_cM_Mb_median_all34": 0.896,
+   "flank50_cM_Mb_median_ultra12": 0.905,
+   "seg5Mb_cM_Mb_median_all34": 1.159,
+   "seg5Mb_cM_Mb_median_ultra12": 0.963,
+   "max_flank10kb_cM_Mb_median_all34": 9.948,
+   "max_flank10kb_cM_Mb_median_ultra12": 9.114,
+   "n_loci_flank200_gt_core": 24,
+   "n_loci_flank50_gt_core": 21,
+   "median_ratio_flank200_over_core": 2.106
+  }
+ },
+ "conditions": {
+  "baseline_locked_constR0.411_fullGC5.9e-8_100bp_1.5pct": {
+   "n_reps": 120,
+   "gc": [
+    5.9e-08,
+    100.0
+   ],
+   "params": {
+    "model_name": "path1_tuned_ghost_2.75Ma_afr1.5pct250ka_den5pct350ka",
+    "split_ma": 2.75,
+    "f_afr": 0.015,
+    "afr_pulse_ka": 250.0,
+    "f_den": 0.05,
+    "den_pulse_ka": 350.0,
+    "ghost_ne": 5000,
+    "gen_time_yr": 29.0,
+    "mutation_rate": 1.25e-08,
+    "recomb_map": "constant 4.11e-09 per bp",
+    "gc": [
+     5.9e-08,
+     100.0
+    ],
+    "const_recomb_rate_per_bp": 4.11e-09
+   },
+   "elapsed_sec": 771.7,
+   "den_looking_ge34.15": 13.2,
+   "den_looking_ge34.15_se": 7.58,
+   "den_looking_f1015": 4.12,
+   "den_looking_f1015_se": 4.12,
+   "all_types_ge34.15": 206.8,
+   "all_types_ge34.15_se": 32.9,
+   "ge_by_type": {
+    "ge_den": 13.2,
+    "ge_nea": 0.0,
+    "ge_neither": 193.6,
+    "ge_both": 0.0
+   },
+   "den_looking": {
+    "caller_measured": {
+     "n": 3,
+     "median_kb": 120.7,
+     "median_boot95": [
+      82.0,
+      124.7
+     ],
+     "iqr_kb": [
+      101.4,
+      122.7
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 0
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 0
+    },
+    "caller_median_over_longread_all34": 1.72,
+    "caller_median_over_longread_ultra12": 1.52
+   },
+   "all_types": {
+    "caller_measured": {
+     "n": 45,
+     "median_kb": 114.8,
+     "median_boot95": [
+      95.0,
+      122.5
+     ],
+     "iqr_kb": [
+      81.0,
+      135.6
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 0
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 0
+    },
+    "caller_median_over_longread_all34": 1.63,
+    "caller_median_over_longread_ultra12": 1.45
+   },
+   "afr_pulse_pct": 1.5,
+   "recombination": "constant 0.411 cM/Mb",
+   "gene_conversion": "5.9e-8, 100 bp (locked baseline)",
+   "source_file": "../path1_recomb_check/results/recomb_c250ka_1.5pct_constR0.411.json"
+  },
+  "baseline_locked_constR0.411_fullGC5.9e-8_100bp_3.0pct": {
+   "n_reps": 120,
+   "gc": [
+    5.9e-08,
+    100.0
+   ],
+   "params": {
+    "model_name": "path1_tuned_ghost_2.75Ma_afr1.5pct250ka_den5pct350ka",
+    "split_ma": 2.75,
+    "f_afr": 0.03,
+    "afr_pulse_ka": 250.0,
+    "f_den": 0.05,
+    "den_pulse_ka": 350.0,
+    "ghost_ne": 5000,
+    "gen_time_yr": 29.0,
+    "mutation_rate": 1.25e-08,
+    "recomb_map": "constant 4.11e-09 per bp",
+    "gc": [
+     5.9e-08,
+     100.0
+    ],
+    "const_recomb_rate_per_bp": 4.11e-09
+   },
+   "elapsed_sec": 796.4,
+   "den_looking_ge34.15": 32.57,
+   "den_looking_ge34.15_se": 12.11,
+   "den_looking_f1015": 9.26,
+   "den_looking_f1015_se": 6.59,
+   "all_types_ge34.15": 489.3,
+   "all_types_ge34.15_se": 52.0,
+   "ge_by_type": {
+    "ge_den": 32.6,
+    "ge_nea": 0.0,
+    "ge_neither": 471.0,
+    "ge_both": 0.0
+   },
+   "den_looking": {
+    "caller_measured": {
+     "n": 7,
+     "median_kb": 113.9,
+     "median_boot95": [
+      79.3,
+      122.0
+     ],
+     "iqr_kb": [
+      85.9,
+      118.1
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 0
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 0
+    },
+    "caller_median_over_longread_all34": 1.62,
+    "caller_median_over_longread_ultra12": 1.44
+   },
+   "all_types": {
+    "caller_measured": {
+     "n": 106,
+     "median_kb": 99.8,
+     "median_boot95": [
+      91.1,
+      114.2
+     ],
+     "iqr_kb": [
+      74.7,
+      138.8
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 0
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 0
+    },
+    "caller_median_over_longread_all34": 1.42,
+    "caller_median_over_longread_ultra12": 1.26
+   },
+   "afr_pulse_pct": 3.0,
+   "recombination": "constant 0.411 cM/Mb",
+   "gene_conversion": "5.9e-8, 100 bp (locked baseline)",
+   "source_file": "../path1_recomb_check/results/recomb_c250ka_3pct_constR0.411.json"
+  },
+  "constR0.411_noGC_1.5pct": {
+   "n_reps": 120,
+   "gc": null,
+   "params": {
+    "model_name": "path1_tuned_ghost_2.75Ma_afr1.5pct250ka_den5pct350ka",
+    "split_ma": 2.75,
+    "f_afr": 0.015,
+    "afr_pulse_ka": 250.0,
+    "f_den": 0.05,
+    "den_pulse_ka": 350.0,
+    "ghost_ne": 5000,
+    "gen_time_yr": 29.0,
+    "mutation_rate": 1.25e-08,
+    "recomb_map": "constant 4.11e-09 per bp",
+    "gc": null,
+    "segments": "design"
+   },
+   "elapsed_sec": 145.1,
+   "den_looking_ge34.15": 18.35,
+   "den_looking_ge34.15_se": 9.16,
+   "den_looking_f1015": 4.12,
+   "den_looking_f1015_se": 4.12,
+   "all_types_ge34.15": 410.3,
+   "all_types_ge34.15_se": 56.8,
+   "ge_by_type": {
+    "ge_den": 18.4,
+    "ge_nea": 0.0,
+    "ge_neither": 396.9,
+    "ge_both": 0.0
+   },
+   "den_looking": {
+    "caller_measured": {
+     "n": 4,
+     "median_kb": 73.4,
+     "median_boot95": [
+      41.3,
+      125.2
+     ],
+     "iqr_kb": [
+      53.3,
+      98.4
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 4,
+     "median_kb": 50.2,
+     "median_boot95": [
+      10.6,
+      92.2
+     ],
+     "iqr_kb": [
+      33.8,
+      67.2
+     ]
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 4,
+     "median_kb": 50.2,
+     "median_boot95": [
+      10.6,
+      78.4
+     ],
+     "iqr_kb": [
+      33.8,
+      63.8
+     ]
+    },
+    "caller_median_over_longread_all34": 1.04,
+    "caller_median_over_longread_ultra12": 0.93,
+    "true_span_median_over_longread_all34": 0.71,
+    "true_span_median_over_longread_ultra12": 0.63
+   },
+   "all_types": {
+    "caller_measured": {
+     "n": 88,
+     "median_kb": 96.8,
+     "median_boot95": [
+      85.3,
+      103.4
+     ],
+     "iqr_kb": [
+      75.4,
+      126.0
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 87,
+     "median_kb": 76.7,
+     "median_boot95": [
+      65.8,
+      84.9
+     ],
+     "iqr_kb": [
+      51.4,
+      99.3
+     ]
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 87,
+     "median_kb": 76.7,
+     "median_boot95": [
+      65.8,
+      83.4
+     ],
+     "iqr_kb": [
+      51.4,
+      99.3
+     ]
+    },
+    "median_ghost_coverage_within_true_span": 1.0,
+    "caller_median_over_longread_all34": 1.38,
+    "caller_median_over_longread_ultra12": 1.22,
+    "true_span_median_over_longread_all34": 1.09,
+    "true_span_median_over_longread_ultra12": 0.97
+   },
+   "afr_pulse_pct": 1.5,
+   "recombination": "constant 0.411 cM/Mb",
+   "gene_conversion": "none",
+   "source_file": "results/gc_const_nogc_1.5pct.json"
+  },
+  "constR0.411_noGC_3.0pct": {
+   "n_reps": 120,
+   "gc": null,
+   "params": {
+    "model_name": "path1_tuned_ghost_2.75Ma_afr1.5pct250ka_den5pct350ka",
+    "split_ma": 2.75,
+    "f_afr": 0.03,
+    "afr_pulse_ka": 250.0,
+    "f_den": 0.05,
+    "den_pulse_ka": 350.0,
+    "ghost_ne": 5000,
+    "gen_time_yr": 29.0,
+    "mutation_rate": 1.25e-08,
+    "recomb_map": "constant 4.11e-09 per bp",
+    "gc": null,
+    "segments": "design"
+   },
+   "elapsed_sec": 157.0,
+   "den_looking_ge34.15": 14.04,
+   "den_looking_ge34.15_se": 8.06,
+   "den_looking_f1015": 4.96,
+   "den_looking_f1015_se": 4.96,
+   "all_types_ge34.15": 782.7,
+   "all_types_ge34.15_se": 73.3,
+   "ge_by_type": {
+    "ge_den": 14.0,
+    "ge_nea": 0.0,
+    "ge_neither": 750.3,
+    "ge_both": 18.4
+   },
+   "den_looking": {
+    "caller_measured": {
+     "n": 3,
+     "median_kb": 70.3,
+     "median_boot95": [
+      36.6,
+      101.7
+     ],
+     "iqr_kb": [
+      53.5,
+      86.0
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 3,
+     "median_kb": 36.4,
+     "median_boot95": [
+      36.3,
+      55.6
+     ],
+     "iqr_kb": [
+      36.3,
+      46.0
+     ]
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 3,
+     "median_kb": 36.4,
+     "median_boot95": [
+      36.3,
+      55.6
+     ],
+     "iqr_kb": [
+      36.3,
+      46.0
+     ]
+    },
+    "caller_median_over_longread_all34": 1.0,
+    "caller_median_over_longread_ultra12": 0.89,
+    "true_span_median_over_longread_all34": 0.52,
+    "true_span_median_over_longread_ultra12": 0.46
+   },
+   "all_types": {
+    "caller_measured": {
+     "n": 169,
+     "median_kb": 94.8,
+     "median_boot95": [
+      89.2,
+      103.2
+     ],
+     "iqr_kb": [
+      70.9,
+      132.3
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 163,
+     "median_kb": 72.2,
+     "median_boot95": [
+      66.4,
+      81.3
+     ],
+     "iqr_kb": [
+      53.9,
+      100.6
+     ]
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 163,
+     "median_kb": 72.2,
+     "median_boot95": [
+      66.4,
+      81.3
+     ],
+     "iqr_kb": [
+      51.6,
+      99.7
+     ]
+    },
+    "median_ghost_coverage_within_true_span": 1.0,
+    "caller_median_over_longread_all34": 1.35,
+    "caller_median_over_longread_ultra12": 1.2,
+    "true_span_median_over_longread_all34": 1.03,
+    "true_span_median_over_longread_ultra12": 0.91
+   },
+   "afr_pulse_pct": 3.0,
+   "recombination": "constant 0.411 cM/Mb",
+   "gene_conversion": "none",
+   "source_file": "results/gc_const_nogc_3pct.json"
+  },
+  "constR0.411_GC2e-8_300bp_1.5pct": {
+   "n_reps": 120,
+   "gc": [
+    2e-08,
+    300.0
+   ],
+   "params": {
+    "model_name": "path1_tuned_ghost_2.75Ma_afr1.5pct250ka_den5pct350ka",
+    "split_ma": 2.75,
+    "f_afr": 0.015,
+    "afr_pulse_ka": 250.0,
+    "f_den": 0.05,
+    "den_pulse_ka": 350.0,
+    "ghost_ne": 5000,
+    "gen_time_yr": 29.0,
+    "mutation_rate": 1.25e-08,
+    "recomb_map": "constant 4.11e-09 per bp",
+    "gc": [
+     2e-08,
+     300.0
+    ],
+    "segments": "design"
+   },
+   "elapsed_sec": 436.1,
+   "den_looking_ge34.15": 13.2,
+   "den_looking_ge34.15_se": 7.58,
+   "den_looking_f1015": 0.0,
+   "den_looking_f1015_se": 0.0,
+   "all_types_ge34.15": 261.9,
+   "all_types_ge34.15_se": 42.3,
+   "ge_by_type": {
+    "ge_den": 13.2,
+    "ge_nea": 0.0,
+    "ge_neither": 248.7,
+    "ge_both": 4.1
+   },
+   "den_looking": {
+    "caller_measured": {
+     "n": 3,
+     "median_kb": 127.9,
+     "median_boot95": [
+      36.4,
+      209.8
+     ],
+     "iqr_kb": [
+      82.2,
+      168.8
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 3,
+     "median_kb": 94.1,
+     "median_boot95": [
+      30.6,
+      210.8
+     ],
+     "iqr_kb": [
+      62.3,
+      152.4
+     ]
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 3,
+     "median_kb": 17.8,
+     "median_boot95": [
+      10.1,
+      24.6
+     ],
+     "iqr_kb": [
+      14.0,
+      21.2
+     ]
+    },
+    "caller_median_over_longread_all34": 1.82,
+    "caller_median_over_longread_ultra12": 1.61,
+    "true_span_median_over_longread_all34": 1.34,
+    "true_span_median_over_longread_ultra12": 1.19
+   },
+   "all_types": {
+    "caller_measured": {
+     "n": 56,
+     "median_kb": 100.5,
+     "median_boot95": [
+      84.8,
+      114.6
+     ],
+     "iqr_kb": [
+      73.7,
+      144.3
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 56,
+     "median_kb": 73.1,
+     "median_boot95": [
+      59.1,
+      87.2
+     ],
+     "iqr_kb": [
+      53.0,
+      97.7
+     ]
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 56,
+     "median_kb": 12.7,
+     "median_boot95": [
+      11.7,
+      14.1
+     ],
+     "iqr_kb": [
+      11.0,
+      15.5
+     ]
+    },
+    "median_ghost_coverage_within_true_span": 0.959,
+    "caller_median_over_longread_all34": 1.43,
+    "caller_median_over_longread_ultra12": 1.27,
+    "true_span_median_over_longread_all34": 1.04,
+    "true_span_median_over_longread_ultra12": 0.92
+   },
+   "afr_pulse_pct": 1.5,
+   "recombination": "constant 0.411 cM/Mb",
+   "gene_conversion": "2e-8, 300 bp",
+   "source_file": "results/gc_const_gc2e8t300_1.5pct.json"
+  },
+  "constR0.411_GC2e-8_300bp_3.0pct": {
+   "n_reps": 120,
+   "gc": [
+    2e-08,
+    300.0
+   ],
+   "params": {
+    "model_name": "path1_tuned_ghost_2.75Ma_afr1.5pct250ka_den5pct350ka",
+    "split_ma": 2.75,
+    "f_afr": 0.03,
+    "afr_pulse_ka": 250.0,
+    "f_den": 0.05,
+    "den_pulse_ka": 350.0,
+    "ghost_ne": 5000,
+    "gen_time_yr": 29.0,
+    "mutation_rate": 1.25e-08,
+    "recomb_map": "constant 4.11e-09 per bp",
+    "gc": [
+     2e-08,
+     300.0
+    ],
+    "segments": "design"
+   },
+   "elapsed_sec": 601.0,
+   "den_looking_ge34.15": 23.49,
+   "den_looking_ge34.15_se": 10.41,
+   "den_looking_f1015": 9.26,
+   "den_looking_f1015_se": 6.59,
+   "all_types_ge34.15": 458.3,
+   "all_types_ge34.15_se": 57.8,
+   "ge_by_type": {
+    "ge_den": 23.5,
+    "ge_nea": 5.0,
+    "ge_neither": 425.7,
+    "ge_both": 4.1
+   },
+   "den_looking": {
+    "caller_measured": {
+     "n": 5,
+     "median_kb": 94.4,
+     "median_boot95": [
+      59.2,
+      241.0
+     ],
+     "iqr_kb": [
+      60.9,
+      195.8
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 5,
+     "median_kb": 69.9,
+     "median_boot95": [
+      49.8,
+      207.6
+     ],
+     "iqr_kb": [
+      57.2,
+      140.6
+     ]
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 5,
+     "median_kb": 15.7,
+     "median_boot95": [
+      8.8,
+      21.3
+     ],
+     "iqr_kb": [
+      11.1,
+      16.1
+     ]
+    },
+    "caller_median_over_longread_all34": 1.34,
+    "caller_median_over_longread_ultra12": 1.19,
+    "true_span_median_over_longread_all34": 0.99,
+    "true_span_median_over_longread_ultra12": 0.88
+   },
+   "all_types": {
+    "caller_measured": {
+     "n": 98,
+     "median_kb": 91.8,
+     "median_boot95": [
+      82.8,
+      103.7
+     ],
+     "iqr_kb": [
+      66.5,
+      133.5
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 97,
+     "median_kb": 66.4,
+     "median_boot95": [
+      58.1,
+      75.0
+     ],
+     "iqr_kb": [
+      48.8,
+      99.7
+     ]
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 97,
+     "median_kb": 14.3,
+     "median_boot95": [
+      13.3,
+      15.5
+     ],
+     "iqr_kb": [
+      11.5,
+      17.7
+     ]
+    },
+    "median_ghost_coverage_within_true_span": 0.958,
+    "caller_median_over_longread_all34": 1.31,
+    "caller_median_over_longread_ultra12": 1.16,
+    "true_span_median_over_longread_all34": 0.94,
+    "true_span_median_over_longread_ultra12": 0.84
+   },
+   "afr_pulse_pct": 3.0,
+   "recombination": "constant 0.411 cM/Mb",
+   "gene_conversion": "2e-8, 300 bp",
+   "source_file": "results/gc_const_gc2e8t300_3pct.json"
+  },
+  "empirical_locus_map_noGC_1.5pct": {
+   "n_reps": 204,
+   "gc": null,
+   "params": {
+    "model_name": "path1_tuned_ghost_2.75Ma_afr1.5pct250ka_den5pct350ka",
+    "split_ma": 2.75,
+    "f_afr": 0.015,
+    "afr_pulse_ka": 250.0,
+    "f_den": 0.05,
+    "den_pulse_ka": 350.0,
+    "ghost_ne": 5000,
+    "gen_time_yr": 29.0,
+    "mutation_rate": 1.25e-08,
+    "recomb_map": "pyrho_yri locus-centred segments",
+    "gc": null,
+    "segments": "locus"
+   },
+   "elapsed_sec": 297.6,
+   "den_looking_ge34.15": 37.41,
+   "den_looking_ge34.15_se": 12.01,
+   "den_looking_f1015": 6.16,
+   "den_looking_f1015_se": 4.33,
+   "all_types_ge34.15": 404.2,
+   "all_types_ge34.15_se": 36.8,
+   "ge_by_type": {
+    "ge_den": 37.4,
+    "ge_nea": 8.4,
+    "ge_neither": 326.8,
+    "ge_both": 38.1
+   },
+   "den_looking": {
+    "caller_measured": {
+     "n": 12,
+     "median_kb": 130.0,
+     "median_boot95": [
+      99.4,
+      166.6
+     ],
+     "iqr_kb": [
+      100.3,
+      164.9
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 8,
+     "median_kb": 105.7,
+     "median_boot95": [
+      84.5,
+      152.0
+     ],
+     "iqr_kb": [
+      90.7,
+      126.6
+     ]
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 8,
+     "median_kb": 102.8,
+     "median_boot95": [
+      84.5,
+      152.0
+     ],
+     "iqr_kb": [
+      90.7,
+      126.6
+     ]
+    },
+    "caller_median_over_longread_all34": 1.85,
+    "caller_median_over_longread_ultra12": 1.64,
+    "true_span_median_over_longread_all34": 1.5,
+    "true_span_median_over_longread_ultra12": 1.33
+   },
+   "all_types": {
+    "caller_measured": {
+     "n": 137,
+     "median_kb": 110.8,
+     "median_boot95": [
+      94.6,
+      124.8
+     ],
+     "iqr_kb": [
+      58.2,
+      172.6
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 105,
+     "median_kb": 84.4,
+     "median_boot95": [
+      68.6,
+      108.8
+     ],
+     "iqr_kb": [
+      51.3,
+      152.0
+     ]
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 105,
+     "median_kb": 83.8,
+     "median_boot95": [
+      65.7,
+      107.3
+     ],
+     "iqr_kb": [
+      48.7,
+      152.0
+     ]
+    },
+    "median_ghost_coverage_within_true_span": 1.0,
+    "caller_median_over_longread_all34": 1.58,
+    "caller_median_over_longread_ultra12": 1.4,
+    "true_span_median_over_longread_all34": 1.2,
+    "true_span_median_over_longread_ultra12": 1.06
+   },
+   "afr_pulse_pct": 1.5,
+   "recombination": "pyrho YRI map, 5-Mb segments centred on the 34 stretches",
+   "gene_conversion": "none",
+   "source_file": "results/gc_locus_nogc_1.5pct.json"
+  },
+  "empirical_locus_map_noGC_3.0pct": {
+   "n_reps": 204,
+   "gc": null,
+   "params": {
+    "model_name": "path1_tuned_ghost_2.75Ma_afr1.5pct250ka_den5pct350ka",
+    "split_ma": 2.75,
+    "f_afr": 0.03,
+    "afr_pulse_ka": 250.0,
+    "f_den": 0.05,
+    "den_pulse_ka": 350.0,
+    "ghost_ne": 5000,
+    "gen_time_yr": 29.0,
+    "mutation_rate": 1.25e-08,
+    "recomb_map": "pyrho_yri locus-centred segments",
+    "gc": null,
+    "segments": "locus"
+   },
+   "elapsed_sec": 327.8,
+   "den_looking_ge34.15": 51.55,
+   "den_looking_ge34.15_se": 14.93,
+   "den_looking_f1015": 16.75,
+   "den_looking_f1015_se": 6.93,
+   "all_types_ge34.15": 813.4,
+   "all_types_ge34.15_se": 56.8,
+   "ge_by_type": {
+    "ge_den": 51.5,
+    "ge_nea": 16.8,
+    "ge_neither": 707.5,
+    "ge_both": 50.4
+   },
+   "den_looking": {
+    "caller_measured": {
+     "n": 17,
+     "median_kb": 108.6,
+     "median_boot95": [
+      63.5,
+      190.4
+     ],
+     "iqr_kb": [
+      63.5,
+      190.4
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 10,
+     "median_kb": 100.6,
+     "median_boot95": [
+      69.8,
+      256.7
+     ],
+     "iqr_kb": [
+      70.1,
+      245.1
+     ]
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 10,
+     "median_kb": 100.6,
+     "median_boot95": [
+      69.8,
+      256.7
+     ],
+     "iqr_kb": [
+      70.1,
+      245.1
+     ]
+    },
+    "caller_median_over_longread_all34": 1.54,
+    "caller_median_over_longread_ultra12": 1.37,
+    "true_span_median_over_longread_all34": 1.43,
+    "true_span_median_over_longread_ultra12": 1.27
+   },
+   "all_types": {
+    "caller_measured": {
+     "n": 278,
+     "median_kb": 102.1,
+     "median_boot95": [
+      91.3,
+      110.7
+     ],
+     "iqr_kb": [
+      71.6,
+      165.1
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 233,
+     "median_kb": 79.1,
+     "median_boot95": [
+      71.7,
+      92.0
+     ],
+     "iqr_kb": [
+      50.5,
+      147.0
+     ]
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 233,
+     "median_kb": 79.1,
+     "median_boot95": [
+      71.1,
+      90.1
+     ],
+     "iqr_kb": [
+      49.7,
+      147.0
+     ]
+    },
+    "median_ghost_coverage_within_true_span": 1.0,
+    "caller_median_over_longread_all34": 1.45,
+    "caller_median_over_longread_ultra12": 1.29,
+    "true_span_median_over_longread_all34": 1.12,
+    "true_span_median_over_longread_ultra12": 1.0
+   },
+   "afr_pulse_pct": 3.0,
+   "recombination": "pyrho YRI map, 5-Mb segments centred on the 34 stretches",
+   "gene_conversion": "none",
+   "source_file": "results/gc_locus_nogc_3pct.json"
+  },
+  "empirical_locus_map_GC2e-8_300bp_1.5pct": {
+   "n_reps": 204,
+   "gc": [
+    2e-08,
+    300.0
+   ],
+   "params": {
+    "model_name": "path1_tuned_ghost_2.75Ma_afr1.5pct250ka_den5pct350ka",
+    "split_ma": 2.75,
+    "f_afr": 0.015,
+    "afr_pulse_ka": 250.0,
+    "f_den": 0.05,
+    "den_pulse_ka": 350.0,
+    "ghost_ne": 5000,
+    "gen_time_yr": 29.0,
+    "mutation_rate": 1.25e-08,
+    "recomb_map": "pyrho_yri locus-centred segments",
+    "gc": [
+     2e-08,
+     300.0
+    ],
+    "segments": "locus"
+   },
+   "elapsed_sec": 927.4,
+   "den_looking_ge34.15": 12.64,
+   "den_looking_ge34.15_se": 6.26,
+   "den_looking_f1015": 3.08,
+   "den_looking_f1015_se": 3.08,
+   "all_types_ge34.15": 276.1,
+   "all_types_ge34.15_se": 37.0,
+   "ge_by_type": {
+    "ge_den": 12.6,
+    "ge_nea": 0.0,
+    "ge_neither": 263.6,
+    "ge_both": 3.1
+   },
+   "den_looking": {
+    "caller_measured": {
+     "n": 4,
+     "median_kb": 172.5,
+     "median_boot95": [
+      152.0,
+      236.1
+     ],
+     "iqr_kb": [
+      152.1,
+      203.7
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 4,
+     "median_kb": 129.1,
+     "median_boot95": [
+      79.8,
+      180.6
+     ],
+     "iqr_kb": [
+      110.1,
+      148.6
+     ]
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 4,
+     "median_kb": 20.3,
+     "median_boot95": [
+      14.4,
+      39.4
+     ],
+     "iqr_kb": [
+      15.3,
+      28.5
+     ]
+    },
+    "caller_median_over_longread_all34": 2.45,
+    "caller_median_over_longread_ultra12": 2.18,
+    "true_span_median_over_longread_all34": 1.84,
+    "true_span_median_over_longread_ultra12": 1.63
+   },
+   "all_types": {
+    "caller_measured": {
+     "n": 97,
+     "median_kb": 123.8,
+     "median_boot95": [
+      104.4,
+      143.4
+     ],
+     "iqr_kb": [
+      86.7,
+      167.1
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 95,
+     "median_kb": 101.6,
+     "median_boot95": [
+      81.2,
+      127.5
+     ],
+     "iqr_kb": [
+      59.2,
+      144.8
+     ]
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 95,
+     "median_kb": 12.9,
+     "median_boot95": [
+      12.3,
+      14.0
+     ],
+     "iqr_kb": [
+      9.4,
+      16.7
+     ]
+    },
+    "median_ghost_coverage_within_true_span": 0.954,
+    "caller_median_over_longread_all34": 1.76,
+    "caller_median_over_longread_ultra12": 1.56,
+    "true_span_median_over_longread_all34": 1.44,
+    "true_span_median_over_longread_ultra12": 1.28
+   },
+   "afr_pulse_pct": 1.5,
+   "recombination": "pyrho YRI map, 5-Mb segments centred on the 34 stretches",
+   "gene_conversion": "2e-8, 300 bp",
+   "source_file": "results/gc_locus_gc2e8t300_1.5pct.json"
+  },
+  "empirical_locus_map_GC2e-8_300bp_3.0pct": {
+   "n_reps": 204,
+   "gc": [
+    2e-08,
+    300.0
+   ],
+   "params": {
+    "model_name": "path1_tuned_ghost_2.75Ma_afr1.5pct250ka_den5pct350ka",
+    "split_ma": 2.75,
+    "f_afr": 0.03,
+    "afr_pulse_ka": 250.0,
+    "f_den": 0.05,
+    "den_pulse_ka": 350.0,
+    "ghost_ne": 5000,
+    "gen_time_yr": 29.0,
+    "mutation_rate": 1.25e-08,
+    "recomb_map": "pyrho_yri locus-centred segments",
+    "gc": [
+     2e-08,
+     300.0
+    ],
+    "segments": "locus"
+   },
+   "elapsed_sec": 1373.4,
+   "den_looking_ge34.15": 29.13,
+   "den_looking_ge34.15_se": 10.08,
+   "den_looking_f1015": 3.08,
+   "den_looking_f1015_se": 3.08,
+   "all_types_ge34.15": 482.6,
+   "all_types_ge34.15_se": 40.0,
+   "ge_by_type": {
+    "ge_den": 29.1,
+    "ge_nea": 3.2,
+    "ge_neither": 437.5,
+    "ge_both": 14.7
+   },
+   "den_looking": {
+    "caller_measured": {
+     "n": 10,
+     "median_kb": 90.9,
+     "median_boot95": [
+      43.9,
+      155.4
+     ],
+     "iqr_kb": [
+      48.1,
+      120.3
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 10,
+     "median_kb": 60.1,
+     "median_boot95": [
+      41.8,
+      155.8
+     ],
+     "iqr_kb": [
+      42.0,
+      90.5
+     ]
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 10,
+     "median_kb": 13.3,
+     "median_boot95": [
+      9.0,
+      19.0
+     ],
+     "iqr_kb": [
+      9.2,
+      18.3
+     ]
+    },
+    "caller_median_over_longread_all34": 1.29,
+    "caller_median_over_longread_ultra12": 1.15,
+    "true_span_median_over_longread_all34": 0.85,
+    "true_span_median_over_longread_ultra12": 0.76
+   },
+   "all_types": {
+    "caller_measured": {
+     "n": 172,
+     "median_kb": 106.9,
+     "median_boot95": [
+      98.9,
+      120.0
+     ],
+     "iqr_kb": [
+      75.0,
+      163.4
+     ]
+    },
+    "true_ghost_span_gap5kb": {
+     "n": 168,
+     "median_kb": 90.5,
+     "median_boot95": [
+      77.9,
+      99.4
+     ],
+     "iqr_kb": [
+      49.9,
+      138.4
+     ]
+    },
+    "true_ghost_strict_pieces_gap0": {
+     "n": 168,
+     "median_kb": 14.3,
+     "median_boot95": [
+      13.0,
+      15.7
+     ],
+     "iqr_kb": [
+      10.6,
+      18.9
+     ]
+    },
+    "median_ghost_coverage_within_true_span": 0.954,
+    "caller_median_over_longread_all34": 1.52,
+    "caller_median_over_longread_ultra12": 1.35,
+    "true_span_median_over_longread_all34": 1.29,
+    "true_span_median_over_longread_ultra12": 1.14
+   },
+   "afr_pulse_pct": 3.0,
+   "recombination": "pyrho YRI map, 5-Mb segments centred on the 34 stretches",
+   "gene_conversion": "2e-8, 300 bp",
+   "source_file": "results/gc_locus_gc2e8t300_3pct.json"
+  }
+ },
+ "not_run": [
+  "constant 0.411 + gene conversion 4e-8/300 bp",
+  "empirical locus map + gene conversion 4e-8/300 bp",
+  "empirical locus map + locked full gene conversion 5.9e-8/100 bp",
+  "true-tract measurement on the locked baseline files (they were simulated without recorded migrations)"
+ ]
+}

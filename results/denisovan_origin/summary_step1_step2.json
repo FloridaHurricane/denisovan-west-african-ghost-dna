@@ -1,0 +1,263 @@
+{
+ "status": "UNTESTED HYPOTHESIS. GD-62 steps 1 and 2 on the 34 Denisovan-looking African stretches.",
+ "n_stretches": 34,
+ "step1": {
+  "totals_across_34": {
+   "s1_new_shared": 721,
+   "s1_new_shared_noncpg": 620,
+   "s1_new_shared_tv": 222,
+   "s1_anc_shared": 759,
+   "s1_anc_shared_noncpg": 565,
+   "s1_new_notshared": 210,
+   "s1_anc_notshared": 25
+  },
+  "share_of_shared_letters_that_are_new": 0.487,
+  "share_of_shared_letters_that_are_new_noncpg": 0.523,
+  "per_stretch_new_share_frac_median": 0.488,
+  "stretches_with_more_shared_new_than_shared_old": 13,
+  "stretches_with_more_shared_old_than_shared_new": 18,
+  "stretches_equal": 3,
+  "split_apecal_Ma_median": 1.245,
+  "split_apecal_Ma_range": [
+   0.196,
+   3.561
+  ],
+  "split_uncal_Ma_median": 1.333,
+  "buckets_apecal": {
+   ">1.2 Ma": 18,
+   "500 ka-1.2 Ma": 14,
+   "<300 ka": 2
+  },
+  "buckets_uncal": {
+   ">1.2 Ma": 19,
+   "500 ka-1.2 Ma": 13,
+   "<300 ka": 1,
+   "300-500 ka": 1
+  },
+  "buckets_damage_excluded_CT_GA": {
+   "500 ka-1.2 Ma": 14,
+   "<300 ka": 5,
+   "300-500 ka": 14,
+   ">1.2 Ma": 1
+  },
+  "buckets_gq30": {
+   ">1.2 Ma": 18,
+   "500 ka-1.2 Ma": 14,
+   "<300 ka": 2
+  },
+  "buckets_noncpg": {
+   ">1.2 Ma": 12,
+   "500 ka-1.2 Ma": 19,
+   "300-500 ka": 1,
+   "<300 ka": 2
+  },
+  "split_tv_scaled_Ma_median": 1.363,
+  "split_noncpg_Ma_median": 1.061,
+  "den_status_counts": {
+   "heterozygous": 28,
+   "homozygous": 6
+  },
+  "step1_clues": {
+   "Path 2-leaning: split older than 1.2 Ma": 13,
+   "Path 2-leaning: shared letters mostly old ape-like": 9,
+   "Path 1 clue: mostly shared new letters, split 300 ka-1.2 Ma": 6,
+   "mixed": 3,
+   "Path 1 clue: tight match (<300 ka)": 2,
+   "unclear (weak Denisovan match)": 1
+  },
+  "buckets_tv_scaled": {
+   ">1.2 Ma": 20,
+   "500 ka-1.2 Ma": 12,
+   "300-500 ka": 1
+  }
+ },
+ "step2": {
+  "afr_tract_kb_median": 41.5,
+  "afr_tract_kb_range": [
+   30.0,
+   154.0
+  ],
+  "den_tract_kb_median": 39.0,
+  "den_tract_kb_range": [
+   20.0,
+   334.0
+  ],
+  "afr_tract_ge_100kb": 1,
+  "den_tract_ge_100kb": 0,
+  "afr_tract_le_50kb": 24,
+  "breakpoints": {
+   "one end similar": 7,
+   "both ends similar": 26,
+   "both ends different": 1
+  },
+  "den_edge_censored_or_unreadable": 1,
+  "shared_end_on_hotspot_among_both_similar": 13,
+  "both_similar_count": 26,
+  "step2_clues": {
+   "short piece, one end similar": 5,
+   "short piece, same ends, but a cut-here hotspot sits at a shared end (cannot tell)": 13,
+   "Path 2-leaning: short piece, same ends, no hotspot": 13,
+   "unclear (Denisovan edge not readable)": 3
+  },
+  "method_note": "5-kb bins, 3-bin smoothing; African edge = where deep-vs-ordinary copy differences per 10 kb fall below halfway between core and outer-flank background for 2 bins; Denisovan edge = same rule on (Denisovan-to-ordinary minus Denisovan-to-deep) differences. Ends 'similar' if within 15 kb. Hotspot = deCODE 2019 rate max >= 5 cM/Mb within +/-5 kb of the end. The Denisovan edge can only be seen where deep and ordinary African copies differ, so shared ends are partly built in."
+ },
+ "chr10_blockD": {
+  "id": "34kb_afr10_ge50_chr10_66426000",
+  "ch": 10,
+  "hg19_start": 66426000,
+  "hg38_start": 64666243,
+  "hg38_end": 64700243,
+  "is_chr10_blockD": true,
+  "match_quality_note": "",
+  "n_blk_haps": 254,
+  "n_ord_haps": 1698,
+  "f_blk_found": 0.13,
+  "core_bp": 34001,
+  "den_callable_frac": 0.619,
+  "den_status": "heterozygous",
+  "den_het_sites_core": 10,
+  "den_gq_median_core": 141.0,
+  "s1_diag": 95,
+  "s1_pol": 56,
+  "s1_new_shared": 18,
+  "s1_new_shared_noncpg": 16,
+  "s1_new_shared_tv": 9,
+  "s1_new_notshared": 8,
+  "s1_anc_shared": 30,
+  "s1_anc_shared_noncpg": 25,
+  "s1_anc_notshared": 0,
+  "s1_new_share_frac": 0.375,
+  "s1_new_share_frac_noncpg": 0.39,
+  "d_blk_den_all_all": 18.537,
+  "d_blk_den_gq30_all": 18.544,
+  "d_blk_den_all_tv": 7.13,
+  "d_blk_den_all_nodmg": 7.13,
+  "d_blk_den_all_noncpg": 15.349,
+  "d_blk_ord": 27.093,
+  "d_ord_den": 38.025,
+  "within_blk_div_per10kb": 5.055,
+  "n_sites_all": 21039,
+  "n_sites_gq30": 21031,
+  "ape_rate_ratio": 1.031,
+  "local_tv_fraction_human_chimp": 0.356,
+  "split_den_uncal_Ma_all": 1.886,
+  "split_den_apecal_Ma_all": 1.83,
+  "split_den_apecal_Ma_noncpg": 1.521,
+  "split_den_apecal_Ma_tv_scaled": 1.976,
+  "split_den_apecal_Ma_nodmg": 0.724,
+  "split_blk_ord_apecal_Ma": 2.628,
+  "catalog_t_blk_den_cal_Ma": 2.64,
+  "bucket_apecal": ">1.2 Ma",
+  "bucket_uncal": ">1.2 Ma",
+  "bucket_damage_excluded": "500 ka-1.2 Ma",
+  "bucket_gq30": ">1.2 Ma",
+  "step1_clue": "Path 2-leaning: shared letters mostly old ape-like",
+  "s2_afr_core_signal": 25.46,
+  "s2_afr_background": 0.0,
+  "s2_afr_thr": 12.73,
+  "s2_den_core_signal": 17.36,
+  "s2_den_background": 0.0,
+  "s2_den_thr": 8.68,
+  "s2_afr_ext_L_kb": 0.0,
+  "s2_afr_L_censored": false,
+  "s2_afr_bp_L": 64666243,
+  "s2_afr_bp_L_hot_mean": 0.24,
+  "s2_afr_bp_L_hot_max": 6.72,
+  "s2_afr_bp_L_on_hotspot": true,
+  "s2_afr_ext_R_kb": 0.0,
+  "s2_afr_R_censored": false,
+  "s2_afr_bp_R": 64701243,
+  "s2_afr_bp_R_hot_mean": 0.15,
+  "s2_afr_bp_R_hot_max": 0.35,
+  "s2_afr_bp_R_on_hotspot": false,
+  "s2_den_ext_L_kb": 0.0,
+  "s2_den_L_censored": false,
+  "s2_den_bp_L": 64666243,
+  "s2_den_bp_L_hot_mean": 0.24,
+  "s2_den_bp_L_hot_max": 6.72,
+  "s2_den_bp_L_on_hotspot": true,
+  "s2_den_ext_R_kb": 0.0,
+  "s2_den_R_censored": false,
+  "s2_den_bp_R": 64701243,
+  "s2_den_bp_R_hot_mean": 0.15,
+  "s2_den_bp_R_hot_max": 0.35,
+  "s2_den_bp_R_on_hotspot": false,
+  "s2_afr_tract_kb": 34.0,
+  "s2_den_tract_kb": 34.0,
+  "s2_afr_any_censored": false,
+  "s2_den_any_censored": false,
+  "s2_bp_diff_L_kb": 0.0,
+  "s2_bp_diff_R_kb": 0.0,
+  "s2_breakpoints": "both ends similar",
+  "s2_shared_end_on_hotspot": true,
+  "s2_core_decode_cMMb": 0.037,
+  "step2_clue": "short piece, same ends, but a cut-here hotspot sits at a shared end (cannot tell)"
+ },
+ "group_redefinitions": {
+  "34kb_afr10_ge50_chr11_23046000": "redefined: PCA block was not the Denisovan-matching cluster; used the deep PC-extreme cluster closest to Denisovan",
+  "34kb_afr10_ge50_chr8_122192000": "redefined: PCA block was not the Denisovan-matching cluster; used a tight Denisovan-like haplotype cluster",
+  "34kb_afr08_ge65_chr17_4586000": "redefined: PCA block was not the Denisovan-matching cluster; used the deep PC-extreme cluster closest to Denisovan"
+ },
+ "weak_or_unclear": {
+  "34kb_afr10_ge50_chr17_14566000": "weak/unclear: Altai Denisovan is not closer to the African deep copies than to ordinary Africans; only 4 diagnostic sites",
+  "34kb_afr10_ge50_chr15_54534000": "weak: Denisovan only slightly closer to deep copies than to ordinary Africans",
+  "34kb_afr10_ge50_chr3_143410000": "deep copies only moderately closer to Denisovan than ordinary Africans are",
+  "34kb_afr10_ge50_chr11_452000": "deep copies only moderately closer to Denisovan than ordinary Africans are"
+ },
+ "combined_tally": {
+  "step1=Path2; step2=other": 14,
+  "step1=Path1; step2=other": 5,
+  "step1=other; step2=Path2": 2,
+  "step1=Path2; step2=Path2": 8,
+  "step1=other; step2=other": 2,
+  "step1=Path1; step2=Path2": 3
+ },
+ "combined_lists": {
+  "step1=Path2; step2=other": [
+   "chr5_29626000",
+   "chr10_57462000",
+   "chr7_88156000",
+   "chr8_101694000",
+   "chr3_143410000",
+   "chr8_144574000",
+   "chr10_66426000",
+   "chr12_29738000",
+   "chr2_157684000",
+   "chr15_54534000",
+   "chr11_60460000",
+   "chr9_130888000",
+   "chr6_94378000",
+   "chr2_188818000"
+  ],
+  "step1=Path1; step2=other": [
+   "chr1_197776000",
+   "chr8_40946000",
+   "chr13_111740000",
+   "chr7_50494000",
+   "chr13_105866000"
+  ],
+  "step1=other; step2=Path2": [
+   "chr11_23046000",
+   "chr8_122192000"
+  ],
+  "step1=Path2; step2=Path2": [
+   "chr14_41646000",
+   "chr3_66890000",
+   "chr3_22870000",
+   "chr15_60426000",
+   "chr3_164696000",
+   "chr18_77966000",
+   "chr11_452000",
+   "chr6_127044000"
+  ],
+  "step1=other; step2=other": [
+   "chr8_13684000",
+   "chr17_14566000"
+  ],
+  "step1=Path1; step2=Path2": [
+   "chr18_1252000",
+   "chr8_122280000",
+   "chr17_4586000"
+  ]
+ }
+}

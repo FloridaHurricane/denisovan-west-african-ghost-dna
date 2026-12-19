@@ -1,0 +1,187 @@
+{
+ "pieces_streamed": 475,
+ "P_pieces_used": 79,
+ "P_Mb": 20.25,
+ "sub_units": 557,
+ "S_units": 514,
+ "denisova_called_frac_of_1kg_sites": 0.4287942502146604,
+ "gaps": {
+  "unfiltered_all_derived|vindija_cov": {
+   "gap": -0.067,
+   "ci": [
+    -0.157,
+    0.028
+   ],
+   "S_excess": 0.722,
+   "ctrl_excess": 0.789,
+   "n_sites_S": 266644.3993320354
+  },
+  "denisova_filtered|vindija_cov": {
+   "gap": -0.21,
+   "ci": [
+    -0.492,
+    0.101
+   ],
+   "S_excess": 1.857,
+   "ctrl_excess": 2.067,
+   "n_sites_S": 21446.28012608584
+  },
+  "vindija_filtered_AFR|vindija_cov": {
+   "gap": -0.354,
+   "ci": [
+    -0.65,
+    -0.042
+   ],
+   "S_excess": 1.774,
+   "ctrl_excess": 2.129,
+   "n_sites_S": 22687.15052015024
+  },
+  "denisova_only_not_vindija|vindija_cov": {
+   "gap": 0.089,
+   "ci": [
+    -0.104,
+    0.305
+   ],
+   "S_excess": 0.789,
+   "ctrl_excess": 0.7,
+   "n_sites_S": 5572.92768021229
+  },
+  "denisova_and_vindija|vindija_cov": {
+   "gap": -0.446,
+   "ci": [
+    -0.828,
+    -0.026
+   ],
+   "S_excess": 2.25,
+   "ctrl_excess": 2.696,
+   "n_sites_S": 15873.35244587355
+  },
+  "unfiltered_all_derived|denisova_cov": {
+   "gap": -0.061,
+   "ci": [
+    -0.151,
+    0.034
+   ],
+   "S_excess": 0.722,
+   "ctrl_excess": 0.783,
+   "n_sites_S": 266644.3993320354
+  },
+  "denisova_filtered|denisova_cov": {
+   "gap": -0.19,
+   "ci": [
+    -0.472,
+    0.114
+   ],
+   "S_excess": 1.857,
+   "ctrl_excess": 2.047,
+   "n_sites_S": 21446.28012608584
+  },
+  "vindija_filtered_AFR|denisova_cov": {
+   "gap": -0.33,
+   "ci": [
+    -0.625,
+    -0.02
+   ],
+   "S_excess": 1.774,
+   "ctrl_excess": 2.105,
+   "n_sites_S": 22687.15052015024
+  },
+  "denisova_only_not_vindija|denisova_cov": {
+   "gap": 0.088,
+   "ci": [
+    -0.106,
+    0.305
+   ],
+   "S_excess": 0.789,
+   "ctrl_excess": 0.701,
+   "n_sites_S": 5572.92768021229
+  },
+  "denisova_and_vindija|denisova_cov": {
+   "gap": -0.412,
+   "ci": [
+    -0.791,
+    0.014
+   ],
+   "S_excess": 2.25,
+   "ctrl_excess": 2.661,
+   "n_sites_S": 15873.35244587355
+  }
+ },
+ "denisova_derived_per_called_S_over_ctrl": 1.3378032748512452,
+ "hmmix_denisova": {
+  "NA": {
+   "0_haps": {
+    "n_africa_only": 2042,
+    "den_derived_share_africa_only": 0.004897159647404506,
+    "n_all": 3929,
+    "den_derived_share_all": 0.05395775006362942,
+    "vin_derived_share_africa_only_lowerbound": 0.0
+   },
+   "1-2_haps": {
+    "n_africa_only": 12642,
+    "den_derived_share_africa_only": 0.0028476506881822496,
+    "n_all": 24454,
+    "den_derived_share_all": 0.05340639568168807,
+    "vin_derived_share_africa_only_lowerbound": 0.0015820281601012498
+   },
+   "3-5_haps": {
+    "n_africa_only": 17053,
+    "den_derived_share_africa_only": 0.0021697062100510174,
+    "n_all": 34707,
+    "den_derived_share_all": 0.060592963955398045,
+    "vin_derived_share_africa_only_lowerbound": 0.001993784084911746
+   },
+   ">=6_haps": {
+    "n_africa_only": 23714,
+    "den_derived_share_africa_only": 0.0021506283208231423,
+    "n_all": 47500,
+    "den_derived_share_all": 0.0576421052631579,
+    "vin_derived_share_africa_only_lowerbound": 0.001433752213882095
+   },
+   "any_call": {
+    "n_africa_only": 53409,
+    "den_derived_share_africa_only": 0.00232170607949971,
+    "n_all": 106661,
+    "den_derived_share_all": 0.05763118665679114,
+    "vin_derived_share_africa_only_lowerbound": 0.001647662378999794
+   }
+  },
+  "NA_LWK": {
+   "0_haps": {
+    "n_africa_only": 26046,
+    "den_derived_share_africa_only": 0.0021500422329724335,
+    "n_all": 51677,
+    "den_derived_share_all": 0.058169011359018516,
+    "vin_derived_share_africa_only_lowerbound": 0.0017661061199416416
+   },
+   "1-2_haps": {
+    "n_africa_only": 23246,
+    "den_derived_share_africa_only": 0.002452034758668158,
+    "n_all": 46623,
+    "den_derived_share_all": 0.05520880252236021,
+    "vin_derived_share_africa_only_lowerbound": 0.0016346898391121053
+   },
+   "3-5_haps": {
+    "n_africa_only": 6057,
+    "den_derived_share_africa_only": 0.003467062902426944,
+    "n_all": 12053,
+    "den_derived_share_all": 0.06214220526010122,
+    "vin_derived_share_africa_only_lowerbound": 0.0006603929337956084
+   },
+   ">=6_haps": {
+    "n_africa_only": 102,
+    "den_derived_share_africa_only": 0.0,
+    "n_all": 237,
+    "den_derived_share_all": 0.12658227848101267,
+    "vin_derived_share_africa_only_lowerbound": 0.0
+   },
+   "any_call": {
+    "n_africa_only": 29405,
+    "den_derived_share_africa_only": 0.002652610100323074,
+    "n_all": 58913,
+    "den_derived_share_all": 0.056914433147183134,
+    "vin_derived_share_africa_only_lowerbound": 0.0014283285155585784
+   }
+  }
+ }
+}

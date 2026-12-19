@@ -1,0 +1,683 @@
+{
+ "label": "Denisovan-looking DNA (untested hypothesis)",
+ "partA": {
+  "diagnostic_deep_snps_total": 2595,
+  "diagnostic_definition": "sites in the catalog core where the deep African group and the ordinary African group differ strongly (ape-check diagnostic rule: alt freq >=0.65 vs <=0.15 or <=0.35 vs >=0.85), ancestral allele known",
+  "rsid_source": "Ensembl VEP colocated variants; rsIDs identical on GRCh37 and GRCh38 for all diagnostic SNPs",
+  "protein_changing": [
+   {
+    "stretch": "chr11_452000",
+    "rsid": "rs4963135",
+    "hg19": "476274",
+    "hg38": "476274",
+    "detail_grch37": "",
+    "detail_grch38": "PTDSS2:missense_variant G132R SIFT=deleterious_low_confidence(0) ; PTDSS2:missense_variant+NMD_transcript_variant G132R SIFT=deleterious_low_confidence(0) {nonsense_mediated_decay}",
+    "deep_allele": "A",
+    "ordinary_allele": "G",
+    "ancestral": "A",
+    "denisovan": "AA",
+    "denisovan_state": "deep"
+   },
+   {
+    "stretch": "chr11_60460000",
+    "rsid": "rs35956659",
+    "hg19": "60470914",
+    "hg38": "60703441",
+    "detail_grch37": "MS4A8:3_prime_UTR_variant+NMD_transcript_variant {nonsense_mediated_decay} ; MS4A8:missense_variant V77L SIFT=tolerated(0.65) PolyPhen=benign(0.003) ; MS4A8:missense_variant V95L SIFT=tolerated(0.65) PolyPhen=benign(0.089) ; MS4A8:missense_variant V95L [canonical] SIFT=tolerated(0.65) PolyPhen=benign(0.025)",
+    "detail_grch38": "MS4A8:3_prime_UTR_variant+NMD_transcript_variant {nonsense_mediated_decay} ; MS4A8:missense_variant V77L SIFT=tolerated(0.65) PolyPhen=benign(0.018) ; MS4A8:missense_variant V95L SIFT=tolerated(0.65) ; MS4A8:missense_variant V95L SIFT=tolerated(0.65) PolyPhen=benign(0.014) ; MS4A8:missense_variant V95L SIFT=tolerated(0.65) PolyPhen=benign(0.052) ; MS4A8:missense_variant V95L SIFT=tolerated(0.7) ; MS4A8:missense_variant V95L [canonical] SIFT=tolerated(0.65) PolyPhen=benign(0.014)",
+    "deep_allele": "T",
+    "ordinary_allele": "G",
+    "ancestral": "G",
+    "denisovan": "TT",
+    "denisovan_state": "deep"
+   },
+   {
+    "stretch": "chr11_60460000",
+    "rsid": "rs77568268",
+    "hg19": "60479850",
+    "hg38": "60712377",
+    "detail_grch37": "",
+    "detail_grch38": "MS4A8:missense_variant M194I SIFT=tolerated_low_confidence(0.4)",
+    "deep_allele": "A",
+    "ordinary_allele": "G",
+    "ancestral": "G",
+    "denisovan": "AA",
+    "denisovan_state": "deep"
+   },
+   {
+    "stretch": "chr11_60460000",
+    "rsid": "rs77688028",
+    "hg19": "60479915",
+    "hg38": "60712442",
+    "detail_grch37": "",
+    "detail_grch38": "MS4A8:missense_variant R216K SIFT=tolerated_low_confidence(0.18)",
+    "deep_allele": "A",
+    "ordinary_allele": "G",
+    "ancestral": "A",
+    "denisovan": "AA",
+    "denisovan_state": "deep"
+   },
+   {
+    "stretch": "chr11_60460000",
+    "rsid": "rs75921526",
+    "hg19": "60479986",
+    "hg38": "60712513",
+    "detail_grch37": "",
+    "detail_grch38": "MS4A8:missense_variant A240T",
+    "deep_allele": "A",
+    "ordinary_allele": "G",
+    "ancestral": "G",
+    "denisovan": ".",
+    "denisovan_state": "uncalled"
+   },
+   {
+    "stretch": "chr3_164696000",
+    "rsid": "rs9917722",
+    "hg19": "164700041",
+    "hg38": "164982253",
+    "detail_grch37": "SI:missense_variant T1802S [canonical] SIFT=tolerated(0.8) PolyPhen=benign(0)",
+    "detail_grch38": "SI:missense_variant T1802S [canonical] SIFT=tolerated_low_confidence(0.98) PolyPhen=benign(0)",
+    "deep_allele": "C",
+    "ordinary_allele": "G",
+    "ancestral": "C",
+    "denisovan": "CC",
+    "denisovan_state": "deep"
+   }
+  ],
+  "gwas": {
+   "source": "GWAS Catalog associations bulk file, release 2026-12-08 (v1 API retired; positions are GRCh38, verified by matching diagnostic rsIDs)",
+   "window": "stretch +/- 100 kb",
+   "threshold": "p < 5e-8",
+   "snps_tested": 760,
+   "tagged_r2_ge_0p5": [
+    {
+     "stretch": "chr2_157684000",
+     "hits": "rs13387240 Adolescent idiopathic scoliosis (r2 allAFR 0.966, deep-vs-ord 0.966, p=3e-23, diagnostic SNP)"
+    },
+    {
+     "stretch": "chr3_143410000",
+     "hits": "rs1447740 Height (r2 allAFR 0.299, deep-vs-ord 1.0, p=6e-14, diagnostic SNP) | rs1868175 Pre-treatment viral load in HIV-1 infection (r2 allAFR 0.156, deep-vs-ord 0.538, p=7e-17, proxy)"
+    },
+    {
+     "stretch": "chr8_144574000",
+     "hits": "rs921667 Protein quantitative trait loci (liver) (r2 allAFR 0.59, deep-vs-ord 0.605, p=1e-08, proxy)"
+    }
+   ],
+   "ld_definition": "r^2 in African haplotypes (gnomAD HGDP+1kGP local data; 1kGP-only AFR gives nearly identical values) between the GWAS SNP dosage and deep-cluster membership (1=deep, 0=other African); also deep-vs-ordinary only"
+  },
+  "gtex": {
+   "source": "GTEx Portal API v2, GTEx v8 significant single-tissue eQTLs and sQTLs",
+   "method": "diagnostic deep-copy SNPs queried by GTEx variant ID (all 34 stretches); NES oriented to the deep-copy allele",
+   "stretches_with_eqtl_at_diagnostic_snp": 19,
+   "stretches_with_sqtl_at_diagnostic_snp": 10,
+   "best_per_stretch": [
+    {
+     "stretch": "chr3_66890000",
+     "eqtl": "rs57671741 SLC25A26 in Heart_Left_Ventricle: NES for deep allele -0.438 (lower), p=2.0e-05",
+     "sqtl": ""
+    },
+    {
+     "stretch": "chr3_143410000",
+     "eqtl": "rs6776384 SLC9A9 in Nerve_Tibial: NES for deep allele 0.142 (higher), p=1.1e-06",
+     "sqtl": ""
+    },
+    {
+     "stretch": "chr6_127044000",
+     "eqtl": "",
+     "sqtl": "rs60000201 CENPW in Prostate: NES for deep allele -1.502 (lower), p=5.0e-06"
+    },
+    {
+     "stretch": "chr7_50494000",
+     "eqtl": "rs11976368 DDC-AS1 in Testis: NES for deep allele 0.496 (higher), p=4.1e-09",
+     "sqtl": "rs79683955 FIGNL1 in Esophagus_Mucosa: NES for deep allele 0.749 (higher), p=1.5e-10"
+    },
+    {
+     "stretch": "chr7_88156000",
+     "eqtl": "rs75234489 ADAM22 in Artery_Tibial: NES for deep allele -0.374 (lower), p=9.4e-05",
+     "sqtl": ""
+    },
+    {
+     "stretch": "chr8_13684000",
+     "eqtl": "rs10101844 RP11-436P7.1 in Testis: NES for deep allele 0.313 (higher), p=9.4e-09",
+     "sqtl": "rs10101844 RP11-436P7.1 in Testis: NES for deep allele -0.718 (lower), p=1.1e-16"
+    },
+    {
+     "stretch": "chr8_40946000",
+     "eqtl": "rs16890285 GPAT4 in Pituitary: NES for deep allele 0.625 (higher), p=1.2e-06",
+     "sqtl": ""
+    },
+    {
+     "stretch": "chr8_101694000",
+     "eqtl": "rs11785473 SNX31 in Artery_Tibial: NES for deep allele -0.362 (lower), p=3.0e-13",
+     "sqtl": ""
+    },
+    {
+     "stretch": "chr8_144574000",
+     "eqtl": "rs1869440 RHPN1 in Skin_Not_Sun_Exposed_Suprapubic: NES for deep allele 0.737 (higher), p=1.2e-07",
+     "sqtl": "rs1869440 GPAA1 in Brain_Nucleus_accumbens_basal_ganglia: NES for deep allele 2.407 (higher), p=1.1e-14"
+    },
+    {
+     "stretch": "chr9_130888000",
+     "eqtl": "rs13340727 PTGES2 in Spleen: NES for deep allele -0.561 (lower), p=1.1e-07",
+     "sqtl": "rs112196173 SLC25A25 in Adipose_Visceral_Omentum: NES for deep allele 1.58 (higher), p=1.4e-08"
+    },
+    {
+     "stretch": "chr11_452000",
+     "eqtl": "rs59229796 LRRC56 in Nerve_Tibial: NES for deep allele -0.637 (lower), p=1.7e-32",
+     "sqtl": "rs59229796 RNH1 in Muscle_Skeletal: NES for deep allele 1.246 (higher), p=9.6e-127"
+    },
+    {
+     "stretch": "chr11_23046000",
+     "eqtl": "rs10766999 RP11-266A24.1 in Artery_Tibial: NES for deep allele -0.474 (lower), p=1.3e-22",
+     "sqtl": ""
+    },
+    {
+     "stretch": "chr11_60460000",
+     "eqtl": "rs7948533 MS4A18 in Testis: NES for deep allele 1.251 (higher), p=1.2e-11",
+     "sqtl": "rs74799034 LINC00301 in Testis: NES for deep allele 0.89 (higher), p=1.1e-17"
+    },
+    {
+     "stretch": "chr12_29738000",
+     "eqtl": "rs159707 TMTC1 in Lung: NES for deep allele -0.168 (lower), p=1.1e-06",
+     "sqtl": "rs159707 TMTC1 in Nerve_Tibial: NES for deep allele 0.482 (higher), p=1.5e-15"
+    },
+    {
+     "stretch": "chr14_41646000",
+     "eqtl": "rs1782171 RP11-129M6.1 in Artery_Coronary: NES for deep allele -0.475 (lower), p=3.8e-06",
+     "sqtl": ""
+    },
+    {
+     "stretch": "chr15_54534000",
+     "eqtl": "rs12908409 UNC13C in Artery_Tibial: NES for deep allele -0.268 (lower), p=4.6e-20",
+     "sqtl": ""
+    },
+    {
+     "stretch": "chr15_60426000",
+     "eqtl": "rs73433277 LDHAL6B in Testis: NES for deep allele 0.771 (higher), p=2.0e-05",
+     "sqtl": "rs57618177 ANXA2 in Adipose_Subcutaneous: NES for deep allele -0.64 (lower), p=1.2e-06"
+    },
+    {
+     "stretch": "chr17_4586000",
+     "eqtl": "rs4790217 RNF167 in Brain_Caudate_basal_ganglia: NES for deep allele -0.755 (lower), p=6.7e-06",
+     "sqtl": "rs7225982 P2RX5 in Heart_Left_Ventricle: NES for deep allele 1.594 (higher), p=9.8e-10"
+    },
+    {
+     "stretch": "chr17_14566000",
+     "eqtl": "rs78727432 CDRT4 in Skin_Sun_Exposed_Lower_leg: NES for deep allele -0.638 (lower), p=9.5e-05",
+     "sqtl": ""
+    },
+    {
+     "stretch": "chr18_77966000",
+     "eqtl": "rs143711036 RBFA in Artery_Tibial: NES for deep allele -0.551 (lower), p=1.8e-05",
+     "sqtl": ""
+    }
+   ],
+   "caveat": "GTEx donors are mostly European-ancestry; an eQTL at a diagnostic SNP shows the SNP is linked to gene activity in GTEx, not that the deep haplotype itself was tested in Africans. Location-based (+/-100 kb) eQTL scan completed for 20 of 34 stretches before wrap-up; LD proxies there are in gtex_qtl_ld_check_34.tsv."
+  }
+ },
+ "partB": {
+  "method": "per-SNP marker runs as in task2_tract_lengths.py: marker = deep-group majority allele != ordinary-group majority allele at a modern SNP with Denisovan reference called; tract = longest run (gaps <= 5 kb) overlapping the catalog core",
+  "check_against_previous": "chr13 marker span 16.694 kb reproduces the previous chr13 length (16.694 kb); Block D marker span 64.656 kb equals the previous unrefined task2 marker span (64.656 kb); the previously quoted 44.7 kb Block D length was the Ballito-shared refined span",
+  "stats": {
+   "n": 34,
+   "decode_map_missing": [
+    "chr11_452000",
+    "chr18_77966000"
+   ],
+   "correlations": {
+    "split_age_vs_length_kb": {
+     "n": 34,
+     "spearman_rho": -0.096,
+     "spearman_p": 0.5887,
+     "pearson_loglog_r": 0.041,
+     "pearson_loglog_p": 0.817
+    },
+    "split_age_vs_decode_cM": {
+     "n": 32,
+     "spearman_rho": 0.209,
+     "spearman_p": 0.2511,
+     "pearson_loglog_r": 0.056,
+     "pearson_loglog_p": 0.7588
+    },
+    "split_age_vs_pyrho_cM": {
+     "n": 34,
+     "spearman_rho": 0.155,
+     "spearman_p": 0.3802,
+     "pearson_loglog_r": 0.131,
+     "pearson_loglog_p": 0.4616
+    },
+    "split_age_vs_length_age_decode": {
+     "n": 32,
+     "spearman_rho": -0.209,
+     "spearman_p": 0.2511,
+     "pearson_loglog_r": -0.056,
+     "pearson_loglog_p": 0.759
+    },
+    "split_age_vs_length_age_pyrho": {
+     "n": 34,
+     "spearman_rho": -0.155,
+     "spearman_p": 0.3802,
+     "pearson_loglog_r": -0.131,
+     "pearson_loglog_p": 0.4614
+    },
+    "split_age_vs_sliding_window_kb": {
+     "n": 34,
+     "spearman_rho": 0.244,
+     "spearman_p": 0.1641,
+     "pearson_loglog_r": 0.362,
+     "pearson_loglog_p": 0.0353
+    },
+    "ape_checked_age_vs_length_kb": {
+     "n": 34,
+     "spearman_rho": 0.091,
+     "spearman_p": 0.6103,
+     "pearson_loglog_r": 0.152,
+     "pearson_loglog_p": 0.391
+    },
+    "ape_checked_age_vs_decode_cM": {
+     "n": 32,
+     "spearman_rho": -0.049,
+     "spearman_p": 0.7918,
+     "pearson_loglog_r": -0.007,
+     "pearson_loglog_p": 0.9704
+    },
+    "ape_checked_age_vs_pyrho_cM": {
+     "n": 34,
+     "spearman_rho": -0.048,
+     "spearman_p": 0.7889,
+     "pearson_loglog_r": -0.03,
+     "pearson_loglog_p": 0.8664
+    },
+    "ape_checked_age_vs_length_age_decode": {
+     "n": 32,
+     "spearman_rho": 0.049,
+     "spearman_p": 0.7918,
+     "pearson_loglog_r": 0.007,
+     "pearson_loglog_p": 0.97
+    },
+    "ape_checked_age_vs_length_age_pyrho": {
+     "n": 34,
+     "spearman_rho": 0.048,
+     "spearman_p": 0.7889,
+     "pearson_loglog_r": 0.03,
+     "pearson_loglog_p": 0.8662
+    },
+    "ape_checked_age_vs_sliding_window_kb": {
+     "n": 34,
+     "spearman_rho": -0.143,
+     "spearman_p": 0.4183,
+     "pearson_loglog_r": -0.08,
+     "pearson_loglog_p": 0.6524
+    }
+   },
+   "group_tests": {
+    "split_lt_0.8Ma_vs_gt_1.2Ma__length_kb": {
+     "n_a": 8,
+     "n_b": 18,
+     "median_a": 71.4935,
+     "median_b": 55.092,
+     "mannwhitney_p": 0.7236
+    },
+    "papuan_shared_vs_africa_only__length_kb": {
+     "n_a": 7,
+     "n_b": 27,
+     "median_a": 58.706,
+     "median_b": 60.801,
+     "mannwhitney_p": 0.9337
+    },
+    "split_lt_0.8Ma_vs_gt_1.2Ma__decode_cM": {
+     "n_a": 8,
+     "n_b": 16,
+     "median_a": 0.0187,
+     "median_b": 0.0461,
+     "mannwhitney_p": 0.3503
+    },
+    "papuan_shared_vs_africa_only__decode_cM": {
+     "n_a": 7,
+     "n_b": 25,
+     "median_a": 0.0277,
+     "median_b": 0.0244,
+     "mannwhitney_p": 1.0
+    },
+    "split_lt_0.8Ma_vs_gt_1.2Ma__pyrho_cM": {
+     "n_a": 8,
+     "n_b": 18,
+     "median_a": 0.0207,
+     "median_b": 0.0263,
+     "mannwhitney_p": 0.6832
+    },
+    "papuan_shared_vs_africa_only__pyrho_cM": {
+     "n_a": 7,
+     "n_b": 27,
+     "median_a": 0.0192,
+     "median_b": 0.0236,
+     "mannwhitney_p": 0.6466
+    },
+    "split_lt_0.8Ma_vs_gt_1.2Ma__length_age_pyrho": {
+     "n_a": 8,
+     "n_b": 18,
+     "median_a": 140920.0,
+     "median_b": 111571.0,
+     "mannwhitney_p": 0.6832
+    },
+    "papuan_shared_vs_africa_only__length_age_pyrho": {
+     "n_a": 7,
+     "n_b": 27,
+     "median_a": 150832.0,
+     "median_b": 123128.0,
+     "mannwhitney_p": 0.6466
+    },
+    "split_lt_0.8Ma_vs_gt_1.2Ma__length_age_decode": {
+     "n_a": 8,
+     "n_b": 16,
+     "median_a": 155424.5,
+     "median_b": 63420.5,
+     "mannwhitney_p": 0.3503
+    },
+    "papuan_shared_vs_africa_only__length_age_decode": {
+     "n_a": 7,
+     "n_b": 25,
+     "median_a": 104581.0,
+     "median_b": 118987.0,
+     "mannwhitney_p": 1.0
+    },
+    "split_lt_0.8Ma_vs_gt_1.2Ma__sliding_window_kb": {
+     "n_a": 8,
+     "n_b": 18,
+     "median_a": 57.5,
+     "median_b": 52.5,
+     "mannwhitney_p": 0.7759
+    },
+    "papuan_shared_vs_africa_only__sliding_window_kb": {
+     "n_a": 7,
+     "n_b": 27,
+     "median_a": 55.0,
+     "median_b": 50.0,
+     "mannwhitney_p": 0.5572
+    }
+   },
+   "split_lt_0.8Ma_list": [
+    "chr1_197776000",
+    "chr6_94378000",
+    "chr7_50494000",
+    "chr8_122192000",
+    "chr8_122280000",
+    "chr11_23046000",
+    "chr13_105866000",
+    "chr17_4586000"
+   ],
+   "split_gt_1.2Ma_list_n": 18,
+   "young_split_stretches": [
+    {
+     "name": "chr13_105866000",
+     "split_Ma": 0.196,
+     "length_kb": 16.694,
+     "decode_cM": 0.01391,
+     "pyrho_cM": 0.01923,
+     "length_age_pyrho_years": 150832.0,
+     "length_age_decode_years": 208411.0,
+     "rank_pyrho_cM_from_smallest": 14,
+     "rank_kb_from_smallest": 1
+    },
+    {
+     "name": "chr17_4586000",
+     "split_Ma": 0.27,
+     "length_kb": 70.918,
+     "decode_cM": 0.17228,
+     "pyrho_cM": 0.05413,
+     "length_age_pyrho_years": 53579.0,
+     "length_age_decode_years": 16833.0,
+     "rank_pyrho_cM_from_smallest": 25,
+     "rank_kb_from_smallest": 21
+    }
+   ],
+   "papuan_shared_list": [
+    "chr3_22870000",
+    "chr3_143410000",
+    "chr6_94378000",
+    "chr6_127044000",
+    "chr8_101694000",
+    "chr13_105866000",
+    "chr14_41646000"
+   ],
+   "modality": {
+    "length_kb": {
+     "n": 34,
+     "gmm1": {
+      "loglik": -25.898315933090586,
+      "bic": 58.8493529154135,
+      "aic": 55.79663186618117,
+      "weights": [
+       1.0
+      ],
+      "means": [
+       4.018
+      ],
+      "sds": [
+       0.518
+      ]
+     },
+     "gmm2": {
+      "loglik": -24.064725071385975,
+      "bic": 65.76125276585276,
+      "aic": 58.12945014277195,
+      "weights": [
+       0.225,
+       0.775
+      ],
+      "means": [
+       3.294,
+       4.228
+      ],
+      "sds": [
+       0.333,
+       0.343
+      ]
+     },
+     "delta_bic_1_minus_2": -6.91,
+     "shapiro_log_p": 0.2946,
+     "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+    },
+    "pyrho_cM": {
+     "n": 34,
+     "gmm1": {
+      "loglik": -48.13625415114606,
+      "bic": 103.32522935152444,
+      "aic": 100.27250830229212,
+      "weights": [
+       1.0
+      ],
+      "means": [
+       -3.674
+      ],
+      "sds": [
+       0.997
+      ]
+     },
+     "gmm2": {
+      "loglik": -43.216389078996954,
+      "bic": 104.06458078107471,
+      "aic": 96.43277815799391,
+      "weights": [
+       0.769,
+       0.231
+      ],
+      "means": [
+       -4.058,
+       -2.399
+      ],
+      "sds": [
+       0.806,
+       0.162
+      ]
+     },
+     "delta_bic_1_minus_2": -0.74,
+     "shapiro_log_p": 0.3399,
+     "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+    },
+    "decode_cM": {
+     "n": 32,
+     "gmm1": {
+      "loglik": -64.14532887938918,
+      "bic": 135.2221295643778,
+      "aic": 132.29065775877837,
+      "weights": [
+       1.0
+      ],
+      "means": [
+       -3.765
+      ],
+      "sds": [
+       1.796
+      ]
+     },
+     "gmm2": {
+      "loglik": -60.05128001044378,
+      "bic": 137.4312395348862,
+      "aic": 130.10256002088755,
+      "weights": [
+       0.062,
+       0.938
+      ],
+      "means": [
+       -8.636,
+       -3.445
+      ],
+      "sds": [
+       0.582,
+       1.324
+      ]
+     },
+     "delta_bic_1_minus_2": -2.21,
+     "shapiro_log_p": 0.0169,
+     "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+    },
+    "length_age_pyrho": {
+     "n": 34,
+     "gmm1": {
+      "loglik": -48.133691710493125,
+      "bic": 103.32010447021857,
+      "aic": 100.26738342098625,
+      "weights": [
+       1.0
+      ],
+      "means": [
+       11.647
+      ],
+      "sds": [
+       0.997
+      ]
+     },
+     "gmm2": {
+      "loglik": -43.21271048098855,
+      "bic": 104.0572235850579,
+      "aic": 96.4254209619771,
+      "weights": [
+       0.231,
+       0.769
+      ],
+      "means": [
+       10.372,
+       12.03
+      ],
+      "sds": [
+       0.162,
+       0.805
+      ]
+     },
+     "delta_bic_1_minus_2": -0.74,
+     "shapiro_log_p": 0.3398,
+     "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+    },
+    "sliding_window_kb": {
+     "n": 34,
+     "gmm1": {
+      "loglik": 0.10758867967045305,
+      "bic": 6.837543689891417,
+      "aic": 3.784822640659094,
+      "weights": [
+       1.0
+      ],
+      "means": [
+       4.04
+      ],
+      "sds": [
+       0.241
+      ]
+     },
+     "gmm2": {
+      "loglik": 5.582566075793529,
+      "bic": 6.466670471493751,
+      "aic": -1.1651321515870574,
+      "weights": [
+       0.658,
+       0.342
+      ],
+      "means": [
+       3.913,
+       4.284
+      ],
+      "sds": [
+       0.108,
+       0.239
+      ]
+     },
+     "delta_bic_1_minus_2": 0.37,
+     "shapiro_log_p": 0.0022,
+     "note": "delta BIC > 0 favours 2 components; > 6 is strong evidence"
+    }
+   },
+   "distributions": {
+    "length_kb": {
+     "n": 34,
+     "min": 16.694,
+     "q25": 39.365,
+     "median": 59.7535,
+     "q75": 79.773,
+     "max": 139.311
+    },
+    "pyrho_cM": {
+     "n": 34,
+     "min": 0.0026,
+     "q25": 0.0135,
+     "median": 0.0228,
+     "q75": 0.0687,
+     "max": 0.1262
+    },
+    "decode_cM": {
+     "n": 32,
+     "min": 0.0001,
+     "q25": 0.0097,
+     "median": 0.0253,
+     "q75": 0.0825,
+     "max": 0.2824
+    },
+    "length_age_pyrho_years": {
+     "n": 34,
+     "min": 22986.0,
+     "q25": 42966.5,
+     "median": 127068.0,
+     "q75": 215100.0,
+     "max": 1101528.0
+    },
+    "length_age_decode_years": {
+     "n": 32,
+     "min": 10271.0,
+     "q25": 36100.0,
+     "median": 114817.0,
+     "q75": 311698.5,
+     "max": 28447970.0
+    },
+    "sliding_window_kb": {
+     "n": 34,
+     "min": 40.0,
+     "q25": 50.0,
+     "median": 52.5,
+     "q75": 63.75,
+     "max": 110.0
+    }
+   }
+  }
+ },
+ "downloads_log": "partA_vep.py ensembl VEP GRCh37+GRCh38 POST responses: 13816755 bytes\npartA_gtex_byvariant.py GTEx API responses: 1024472 bytes\n"
+}

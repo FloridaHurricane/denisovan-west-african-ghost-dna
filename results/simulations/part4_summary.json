@@ -1,0 +1,6774 @@
+{
+ "note": "UNTESTED HYPOTHESIS WORK. Part 4: same metrics as followup2/3. Clusters = overlapping 34-kb windows merged; per-genome = clusters scaled to 2.8 Gb. 600 runs x 5 Mb = 3 Gb per model per low rate.",
+ "models": {
+  "ragsdale_merger_with_stem_migration|r0.68": {
+   "reps_5Mb": 150,
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 32489,
+   "max_dbo10_africa_only": 27.7,
+   "max_dbo10_africa_only_den_type_deep": 23.83,
+   "africa_only_ge34.15_windows": 0,
+   "africa_only_ge34.15_clusters": 0,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 0,
+    "DenLean": 0,
+    "Nea": 0,
+    "NeaLean": 0,
+    "Both": 0,
+    "Neither": 0
+   },
+   "africa_only_den_type_ge34.15_windows": 0,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "den_type_hits_details": [],
+   "deep_africa_only_types_windows": {
+    "Den": 3,
+    "DenLean": 37,
+    "Nea": 1,
+    "NeaLean": 18,
+    "Both": 371,
+    "Neither": 4
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 1373.9,
+    "deep_den_type": 123.2,
+    "deep_nea_type": 63.5,
+    "deep_neither": 14.9,
+    "deep_both": 1198.4,
+    "ge34.15_all_types": 0.0,
+    "ge34.15_den_type": 0.0,
+    "ge34.15_nea_type": 0.0,
+    "ge34.15_neither": 0.0,
+    "ge34.15_both": 0.0,
+    "ge34.15_den_type_freq10to15": 0.0
+   },
+   "label": "Ragsdale 2023 merger with stem migration",
+   "recomb_cM_per_Mb": 0.68
+  },
+  "ragsdale_merger_with_stem_migration|r0.05": {
+   "reps_5Mb": 600,
+   "Mb_simulated": 3000.0,
+   "windows_evaluated": 117822,
+   "max_dbo10_africa_only": 51.59,
+   "max_dbo10_africa_only_den_type_deep": 48.11,
+   "africa_only_ge34.15_windows": 368,
+   "africa_only_ge34.15_clusters": 237,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 10,
+    "DenLean": 46,
+    "Nea": 4,
+    "NeaLean": 20,
+    "Both": 260,
+    "Neither": 28
+   },
+   "africa_only_den_type_ge34.15_windows": 56,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 15,
+   "den_type_hits_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.1006,
+     "dbo10": 34.583
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2723,
+     "dbo10": 34.4564
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2171,
+     "dbo10": 39.7948
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1074,
+     "dbo10": 35.6105
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0499,
+     "dbo10": 36.339
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2542,
+     "dbo10": 39.839
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2526,
+     "dbo10": 45.7073
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1331,
+     "dbo10": 48.1055
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1331,
+     "dbo10": 42.6964
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1732,
+     "dbo10": 34.737
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1732,
+     "dbo10": 39.8591
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1725,
+     "dbo10": 37.2811
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1702,
+     "dbo10": 38.6105
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1415,
+     "dbo10": 37.0087
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1445,
+     "dbo10": 42.0917
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0756,
+     "dbo10": 47.2334
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0756,
+     "dbo10": 38.6327
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0802,
+     "dbo10": 34.5735
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0499,
+     "dbo10": 39.8194
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.8767
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.4494
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0885,
+     "dbo10": 37.453
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2095,
+     "dbo10": 36.0573
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2746,
+     "dbo10": 37.9504
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0734,
+     "dbo10": 38.5326
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1793,
+     "dbo10": 35.157
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1036,
+     "dbo10": 42.5183
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1036,
+     "dbo10": 41.1922
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2943,
+     "dbo10": 41.5171
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2549,
+     "dbo10": 35.4582
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 36.0289
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0514,
+     "dbo10": 43.5873
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2231,
+     "dbo10": 37.8492
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2284,
+     "dbo10": 34.1802
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0832,
+     "dbo10": 36.1961
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0688,
+     "dbo10": 37.5214
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1846,
+     "dbo10": 37.655
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0832,
+     "dbo10": 36.7505
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1982,
+     "dbo10": 39.0353
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1097,
+     "dbo10": 38.8419
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1097,
+     "dbo10": 39.861
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0877,
+     "dbo10": 38.3428
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0877,
+     "dbo10": 39.8617
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0749,
+     "dbo10": 37.8739
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0772,
+     "dbo10": 38.7107
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1997,
+     "dbo10": 42.8853
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.202,
+     "dbo10": 37.2523
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0711,
+     "dbo10": 36.0907
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0749,
+     "dbo10": 37.4827
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1044,
+     "dbo10": 37.8281
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1044,
+     "dbo10": 36.8203
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1059,
+     "dbo10": 36.6105
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1059,
+     "dbo10": 38.473
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.261,
+     "dbo10": 35.9287
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0968,
+     "dbo10": 38.329
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0968,
+     "dbo10": 37.3161
+    }
+   ],
+   "deep_africa_only_types_windows": {
+    "Den": 92,
+    "DenLean": 1540,
+    "Nea": 96,
+    "NeaLean": 1553,
+    "Both": 12441,
+    "Neither": 327
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 5840.8,
+    "deep_den_type": 814.8,
+    "deep_nea_type": 851.2,
+    "deep_neither": 177.3,
+    "deep_both": 5008.3,
+    "ge34.15_all_types": 221.2,
+    "ge34.15_den_type": 31.7,
+    "ge34.15_nea_type": 18.7,
+    "ge34.15_neither": 17.7,
+    "ge34.15_both": 162.4,
+    "ge34.15_den_type_freq10to15": 7.5
+   },
+   "label": "Ragsdale 2023 merger with stem migration",
+   "recomb_cM_per_Mb": 0.05
+  },
+  "ragsdale_merger_with_stem_migration|r0": {
+   "reps_5Mb": 600,
+   "Mb_simulated": 3000.0,
+   "windows_evaluated": 116252,
+   "max_dbo10_africa_only": 51.2,
+   "max_dbo10_africa_only_den_type_deep": 43.88,
+   "africa_only_ge34.15_windows": 673,
+   "africa_only_ge34.15_clusters": 291,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 26,
+    "DenLean": 216,
+    "Nea": 0,
+    "NeaLean": 8,
+    "Both": 363,
+    "Neither": 60
+   },
+   "africa_only_den_type_ge34.15_windows": 242,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "den_type_hits_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.7108
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.3918
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 39.3087
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 41.4977
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.2316
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.3324
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 43.7523
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 40.7883
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.3983
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.1958
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 38.0464
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 39.6972
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.9938
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.6507
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.5334
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.2072
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.3081
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.0583
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.9238
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.8477
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.0429
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.8416
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.163
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.2576
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.376
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.8772
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 37.863
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 38.7517
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.3042
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.6491
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.1259
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.4942
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 40.8077
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.7657
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.7918
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.0607
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 38.3589
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 40.1958
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.1533
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.6697
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.2646
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.2323
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 41.23
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 40.4292
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.8481
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.6461
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.9077
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.5871
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.0187
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.4926
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.637
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.6905
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.358
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.7251
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 38.1713
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.8397
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.0117
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 39.6073
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.4837
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.6309
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.5297
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.244
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.1901
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.0397
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.888
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 38.8836
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.5037
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.5243
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.6485
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.3242
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.9556
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.4081
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 39.38
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.2624
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 39.0349
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 36.4536
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 39.0514
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 43.8786
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 38.5956
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.1709
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 43.3551
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 41.6034
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 36.2557
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.5459
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.0211
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.0454
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.8975
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 38.7545
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 38.2138
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 38.3272
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 36.2448
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 38.6272
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.225
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.431
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 39.8347
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 36.9702
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.2313
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 34.4647
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.24
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.6779
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 40.4243
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 38.8464
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.778
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.1654
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 38.1634
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.5664
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.1725
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 38.1569
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.0385
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.5955
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.1654
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 40.033
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 39.0243
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.0261
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.5624
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 35.0143
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.8917
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.288
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.3768
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.5384
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.7596
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.4926
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 38.4915
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 37.3212
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.9985
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.6235
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.4278
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.526
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.2496
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.7856
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.407
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.3642
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.047
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.8847
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.6513
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.4159
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.5213
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.1746
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.9183
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.5761
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.4944
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.7584
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 38.0361
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 39.9986
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 40.5728
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.6326
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.0385
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 38.1329
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 38.3577
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 38.6273
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.7931
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.4901
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.2855
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.3538
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 35.788
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 37.4805
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.174,
+     "dbo10": 38.7958
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 36.8549
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1959,
+     "dbo10": 37.5786
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.292,
+     "dbo10": 36.2681
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.292,
+     "dbo10": 34.4031
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 37.0618
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.0791
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.6862
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.2926
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.8738
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.9581
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 37.2642
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.7957
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 40.7476
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.789
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.7104
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 37.708
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 36.6108
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.6834
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 38.3
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 39.5311
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.2336
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.2965
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 36.2787
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.8502
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.4046
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.4045
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 37.7535
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.1232
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.513
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.3129
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.7792
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 36.4873
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.9505
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.5725
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 38.7485
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 38.7021
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.9024
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 40.234
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 39.9588
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.3814
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.6496
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 36.8302
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.1063
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 38.1692
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 37.7792
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.2973
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.2009
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 39.3956
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 39.356
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.4834
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.0209
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.245
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.4922
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.0792
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 39.5407
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 38.3206
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.0729
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 39.1674
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.6869
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.7256
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.372
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 38.3563
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 39.3683
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.2646
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.2061
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.463
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.1741
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.6819
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.1738
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.6782
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 36.2652
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.3041
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.055
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.7903
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 36.1989
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 37.9968
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.6372
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 34.5057
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 37.5746
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 36.038
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.7609
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 39.7196
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.3205
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 37.5199
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 37.926
+    }
+   ],
+   "deep_africa_only_types_windows": {
+    "Den": 33,
+    "DenLean": 1390,
+    "Nea": 21,
+    "NeaLean": 1198,
+    "Both": 16698,
+    "Neither": 1065
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 3206.0,
+    "deep_den_type": 364.0,
+    "deep_nea_type": 488.1,
+    "deep_neither": 118.5,
+    "deep_both": 2828.0,
+    "ge34.15_all_types": 271.6,
+    "ge34.15_den_type": 69.1,
+    "ge34.15_nea_type": 6.5,
+    "ge34.15_neither": 34.5,
+    "ge34.15_both": 167.1,
+    "ge34.15_den_type_freq10to15": 0.0
+   },
+   "label": "Ragsdale 2023 merger with stem migration",
+   "recomb_cM_per_Mb": 0.0
+  },
+  "ragsdale_continuous_migration|r0.68": {
+   "reps_5Mb": 150,
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 27583,
+   "max_dbo10_africa_only": 22.4,
+   "max_dbo10_africa_only_den_type_deep": 22.4,
+   "africa_only_ge34.15_windows": 0,
+   "africa_only_ge34.15_clusters": 0,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 0,
+    "DenLean": 0,
+    "Nea": 0,
+    "NeaLean": 0,
+    "Both": 0,
+    "Neither": 0
+   },
+   "africa_only_den_type_ge34.15_windows": 0,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "den_type_hits_details": [],
+   "deep_africa_only_types_windows": {
+    "Den": 0,
+    "DenLean": 1,
+    "Nea": 0,
+    "NeaLean": 0,
+    "Both": 1,
+    "Neither": 0
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 7.5,
+    "deep_den_type": 3.7,
+    "deep_nea_type": 0.0,
+    "deep_neither": 0.0,
+    "deep_both": 3.7,
+    "ge34.15_all_types": 0.0,
+    "ge34.15_den_type": 0.0,
+    "ge34.15_nea_type": 0.0,
+    "ge34.15_neither": 0.0,
+    "ge34.15_both": 0.0,
+    "ge34.15_den_type_freq10to15": 0.0
+   },
+   "label": "Ragsdale 2023 continuous migration",
+   "recomb_cM_per_Mb": 0.68
+  },
+  "ragsdale_continuous_migration|r0.05": {
+   "reps_5Mb": 600,
+   "Mb_simulated": 3000.0,
+   "windows_evaluated": 102197,
+   "max_dbo10_africa_only": 39.92,
+   "max_dbo10_africa_only_den_type_deep": 31.67,
+   "africa_only_ge34.15_windows": 9,
+   "africa_only_ge34.15_clusters": 4,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 0,
+    "DenLean": 0,
+    "Nea": 0,
+    "NeaLean": 1,
+    "Both": 7,
+    "Neither": 1
+   },
+   "africa_only_den_type_ge34.15_windows": 0,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "den_type_hits_details": [],
+   "deep_africa_only_types_windows": {
+    "Den": 18,
+    "DenLean": 166,
+    "Nea": 18,
+    "NeaLean": 204,
+    "Both": 1233,
+    "Neither": 62
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 831.6,
+    "deep_den_type": 100.8,
+    "deep_nea_type": 124.1,
+    "deep_neither": 38.3,
+    "deep_both": 644.9,
+    "ge34.15_all_types": 3.7,
+    "ge34.15_den_type": 0.0,
+    "ge34.15_nea_type": 0.9,
+    "ge34.15_neither": 0.9,
+    "ge34.15_both": 2.8,
+    "ge34.15_den_type_freq10to15": 0.0
+   },
+   "label": "Ragsdale 2023 continuous migration",
+   "recomb_cM_per_Mb": 0.05
+  },
+  "ragsdale_continuous_migration|r0": {
+   "reps_5Mb": 600,
+   "Mb_simulated": 3000.0,
+   "windows_evaluated": 100689,
+   "max_dbo10_africa_only": 37.73,
+   "max_dbo10_africa_only_den_type_deep": 36.46,
+   "africa_only_ge34.15_windows": 8,
+   "africa_only_ge34.15_clusters": 6,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 0,
+    "DenLean": 2,
+    "Nea": 0,
+    "NeaLean": 0,
+    "Both": 6,
+    "Neither": 0
+   },
+   "africa_only_den_type_ge34.15_windows": 2,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "den_type_hits_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.1778,
+     "dbo10": 36.46
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1778,
+     "dbo10": 34.2474
+    }
+   ],
+   "deep_africa_only_types_windows": {
+    "Den": 0,
+    "DenLean": 155,
+    "Nea": 0,
+    "NeaLean": 19,
+    "Both": 1239,
+    "Neither": 12
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 462.0,
+    "deep_den_type": 65.3,
+    "deep_nea_type": 14.0,
+    "deep_neither": 10.3,
+    "deep_both": 438.7,
+    "ge34.15_all_types": 5.6,
+    "ge34.15_den_type": 1.9,
+    "ge34.15_nea_type": 0.0,
+    "ge34.15_neither": 0.0,
+    "ge34.15_both": 5.6,
+    "ge34.15_den_type_freq10to15": 0.0
+   },
+   "label": "Ragsdale 2023 continuous migration",
+   "recomb_cM_per_Mb": 0.0
+  },
+  "cousins2025_structured_split1.5Ma_merge290ka_80_20|r0.68": {
+   "reps_5Mb": 450,
+   "Mb_simulated": 2250.0,
+   "windows_evaluated": 86917,
+   "max_dbo10_africa_only": 36.08,
+   "max_dbo10_africa_only_den_type_deep": 33.0,
+   "africa_only_ge34.15_windows": 5,
+   "africa_only_ge34.15_clusters": 5,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 0,
+    "DenLean": 0,
+    "Nea": 0,
+    "NeaLean": 0,
+    "Both": 4,
+    "Neither": 1
+   },
+   "africa_only_den_type_ge34.15_windows": 0,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+   "den_type_hits_details": [],
+   "deep_africa_only_types_windows": {
+    "Den": 4,
+    "DenLean": 267,
+    "Nea": 5,
+    "NeaLean": 343,
+    "Both": 6378,
+    "Neither": 296
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 5939.7,
+    "deep_den_type": 309.9,
+    "deep_nea_type": 388.3,
+    "deep_neither": 318.6,
+    "deep_both": 5424.5,
+    "ge34.15_all_types": 6.2,
+    "ge34.15_den_type": 0.0,
+    "ge34.15_nea_type": 0.0,
+    "ge34.15_neither": 1.2,
+    "ge34.15_both": 5.0,
+    "ge34.15_den_type_freq10to15": 0.0
+   },
+   "label": "Cousins, Scally & Durbin 2025",
+   "recomb_cM_per_Mb": 0.68
+  },
+  "cousins2025_structured_split1.5Ma_merge290ka_80_20|r0.05": {
+   "reps_5Mb": 600,
+   "Mb_simulated": 3000.0,
+   "windows_evaluated": 106924,
+   "max_dbo10_africa_only": 82.02,
+   "max_dbo10_africa_only_den_type_deep": 63.36,
+   "africa_only_ge34.15_windows": 1937,
+   "africa_only_ge34.15_clusters": 946,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 7,
+    "DenLean": 100,
+    "Nea": 7,
+    "NeaLean": 95,
+    "Both": 1331,
+    "Neither": 397
+   },
+   "africa_only_den_type_ge34.15_windows": 107,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 22,
+   "den_type_hits_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.1823,
+     "dbo10": 40.393
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1725,
+     "dbo10": 39.6764
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2905,
+     "dbo10": 34.4524
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1528,
+     "dbo10": 36.6588
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1649,
+     "dbo10": 36.2228
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1785,
+     "dbo10": 46.196
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2231,
+     "dbo10": 55.3373
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1604,
+     "dbo10": 35.658
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1278,
+     "dbo10": 45.2232
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2042,
+     "dbo10": 38.7812
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.18,
+     "dbo10": 35.4523
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0567,
+     "dbo10": 34.7104
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.056,
+     "dbo10": 36.7988
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.056,
+     "dbo10": 39.3552
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1362,
+     "dbo10": 35.2642
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2368,
+     "dbo10": 34.3131
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2368,
+     "dbo10": 43.4806
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1891,
+     "dbo10": 34.1602
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1891,
+     "dbo10": 37.2725
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1021,
+     "dbo10": 50.2044
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1021,
+     "dbo10": 57.1894
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1952,
+     "dbo10": 37.096
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1952,
+     "dbo10": 37.7234
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.093,
+     "dbo10": 36.5113
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.093,
+     "dbo10": 40.1571
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1051,
+     "dbo10": 35.6315
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0961,
+     "dbo10": 37.968
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.264,
+     "dbo10": 43.5331
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.208,
+     "dbo10": 38.4459
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1974,
+     "dbo10": 34.3932
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1959,
+     "dbo10": 36.1798
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1959,
+     "dbo10": 34.7874
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1868,
+     "dbo10": 50.0771
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1853,
+     "dbo10": 38.5087
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1808,
+     "dbo10": 46.3636
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1634,
+     "dbo10": 35.0942
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1293,
+     "dbo10": 35.3139
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1876,
+     "dbo10": 34.8499
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2534,
+     "dbo10": 39.6658
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1853,
+     "dbo10": 37.2444
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0719,
+     "dbo10": 35.9318
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0719,
+     "dbo10": 37.3655
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1846,
+     "dbo10": 35.0272
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1944,
+     "dbo10": 36.7309
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2269,
+     "dbo10": 40.2581
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0719,
+     "dbo10": 38.4475
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0673,
+     "dbo10": 53.6543
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0673,
+     "dbo10": 47.7462
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1309,
+     "dbo10": 46.7536
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2284,
+     "dbo10": 35.5739
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.118,
+     "dbo10": 50.4092
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2088,
+     "dbo10": 35.9746
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.146,
+     "dbo10": 39.6966
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1301,
+     "dbo10": 43.9814
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1906,
+     "dbo10": 44.6801
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1566,
+     "dbo10": 36.5843
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1967,
+     "dbo10": 36.2902
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1891,
+     "dbo10": 38.067
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2224,
+     "dbo10": 34.3352
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2133,
+     "dbo10": 34.5898
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0688,
+     "dbo10": 40.8323
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0688,
+     "dbo10": 48.8903
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.062,
+     "dbo10": 35.0571
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1097,
+     "dbo10": 38.3013
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2436,
+     "dbo10": 39.6961
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2398,
+     "dbo10": 40.6968
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1392,
+     "dbo10": 45.4153
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2595,
+     "dbo10": 34.3411
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2504,
+     "dbo10": 41.3007
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1467,
+     "dbo10": 35.0688
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1241,
+     "dbo10": 44.213
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1218,
+     "dbo10": 38.109
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1717,
+     "dbo10": 36.086
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2254,
+     "dbo10": 37.1508
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2239,
+     "dbo10": 34.7257
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1188,
+     "dbo10": 40.9139
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0575,
+     "dbo10": 35.9849
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0575,
+     "dbo10": 35.9085
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.239,
+     "dbo10": 34.4982
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2466,
+     "dbo10": 37.2755
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2405,
+     "dbo10": 37.5945
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.121,
+     "dbo10": 46.3267
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0998,
+     "dbo10": 45.3763
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0711,
+     "dbo10": 49.7554
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0756,
+     "dbo10": 44.5039
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0734,
+     "dbo10": 47.1679
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0734,
+     "dbo10": 61.3107
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0734,
+     "dbo10": 63.3623
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0719,
+     "dbo10": 56.7208
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1135,
+     "dbo10": 34.624
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2489,
+     "dbo10": 37.713
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1513,
+     "dbo10": 36.8214
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1513,
+     "dbo10": 41.1236
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1513,
+     "dbo10": 36.8453
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1868,
+     "dbo10": 35.5815
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.093,
+     "dbo10": 35.0415
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2035,
+     "dbo10": 37.7447
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1354,
+     "dbo10": 35.9355
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2254,
+     "dbo10": 37.0651
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.152,
+     "dbo10": 34.5045
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1097,
+     "dbo10": 36.7067
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1377,
+     "dbo10": 41.4992
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1339,
+     "dbo10": 47.8386
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1536,
+     "dbo10": 46.5003
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1641,
+     "dbo10": 36.1638
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2012,
+     "dbo10": 39.2638
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2012,
+     "dbo10": 34.156
+    }
+   ],
+   "deep_africa_only_types_windows": {
+    "Den": 33,
+    "DenLean": 1154,
+    "Nea": 59,
+    "NeaLean": 1262,
+    "Both": 19067,
+    "Neither": 1330
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 5979.9,
+    "deep_den_type": 738.3,
+    "deep_nea_type": 848.4,
+    "deep_neither": 579.6,
+    "deep_both": 5692.4,
+    "ge34.15_all_types": 882.9,
+    "ge34.15_den_type": 75.6,
+    "ge34.15_nea_type": 81.2,
+    "ge34.15_neither": 204.4,
+    "ge34.15_both": 660.8,
+    "ge34.15_den_type_freq10to15": 18.7
+   },
+   "label": "Cousins, Scally & Durbin 2025",
+   "recomb_cM_per_Mb": 0.05
+  },
+  "cousins2025_structured_split1.5Ma_merge290ka_80_20|r0": {
+   "reps_5Mb": 600,
+   "Mb_simulated": 3000.0,
+   "windows_evaluated": 104357,
+   "max_dbo10_africa_only": 106.13,
+   "max_dbo10_africa_only_den_type_deep": 50.15,
+   "africa_only_ge34.15_windows": 3752,
+   "africa_only_ge34.15_clusters": 381,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 16,
+    "DenLean": 161,
+    "Nea": 293,
+    "NeaLean": 212,
+    "Both": 2149,
+    "Neither": 921
+   },
+   "africa_only_den_type_ge34.15_windows": 177,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 134,
+   "den_type_hits_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.2398,
+     "dbo10": 35.5862
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2398,
+     "dbo10": 37.0222
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2398,
+     "dbo10": 36.7868
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2398,
+     "dbo10": 36.3287
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2398,
+     "dbo10": 39.9028
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2398,
+     "dbo10": 37.0633
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2398,
+     "dbo10": 37.1595
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2398,
+     "dbo10": 35.7295
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1755,
+     "dbo10": 35.6562
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1755,
+     "dbo10": 36.5118
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1755,
+     "dbo10": 35.5968
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1755,
+     "dbo10": 34.3881
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2519,
+     "dbo10": 34.4718
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 35.5951
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1324,
+     "dbo10": 40.2447
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 42.2089
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 40.5845
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 37.0641
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 43.7899
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 47.4651
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 41.44
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 40.6421
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 44.4294
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 40.6662
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 40.8397
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 41.3365
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 43.8747
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 44.7788
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 43.1817
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1324,
+     "dbo10": 36.4464
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 43.5858
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 43.1889
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 45.986
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 45.432
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 45.221
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 38.8721
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 42.8395
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 46.7768
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1324,
+     "dbo10": 42.8884
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 44.6662
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 40.1025
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 39.6134
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1324,
+     "dbo10": 38.7112
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 36.6783
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 42.0534
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 46.4351
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1324,
+     "dbo10": 38.4126
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1324,
+     "dbo10": 35.5927
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 41.5534
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 38.1667
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 39.611
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 41.4043
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 46.46
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 42.5381
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 42.2331
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 37.3263
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 36.6807
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 41.3601
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 42.417
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 45.6744
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 45.4866
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 42.2275
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1324,
+     "dbo10": 39.3058
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 40.6154
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 46.9983
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 45.1189
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 45.1121
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 43.8895
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 42.672
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 37.5702
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 39.3765
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 45.9781
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 44.2703
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 45.623
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 36.7724
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 44.5636
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 43.2758
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 44.085
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 41.3316
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 45.75
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 45.6924
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 39.5765
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1324,
+     "dbo10": 38.784
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1324,
+     "dbo10": 38.8594
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 46.7329
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 45.6221
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 41.9572
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 45.3887
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 40.904
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 40.621
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 38.4561
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1324,
+     "dbo10": 36.5684
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 38.7633
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1324,
+     "dbo10": 45.9031
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 38.615
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 41.0918
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 41.0436
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1324,
+     "dbo10": 40.1747
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1324,
+     "dbo10": 41.6765
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 47.0019
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 42.9024
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 45.6534
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 41.3647
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 45.0353
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 47.1448
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 43.0568
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 43.2018
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 43.618
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 40.8905
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 43.0835
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 47.1413
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 42.7563
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 40.3946
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 41.5527
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1324,
+     "dbo10": 36.8713
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 37.5212
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 37.6595
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 43.2924
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 47.2632
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 46.3142
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 43.5146
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 44.4208
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 42.4777
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 38.9155
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1324,
+     "dbo10": 38.0377
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 46.3147
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 46.6676
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 46.0255
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 47.3683
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 46.44
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 39.8828
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 40.0355
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 40.3421
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 44.301
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 42.947
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 43.6079
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 39.961
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 38.8852
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 40.3301
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 44.5876
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1399,
+     "dbo10": 39.2924
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1399,
+     "dbo10": 41.8887
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1399,
+     "dbo10": 42.4154
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1399,
+     "dbo10": 39.1283
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1399,
+     "dbo10": 42.8723
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.174,
+     "dbo10": 34.3659
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1445,
+     "dbo10": 44.8624
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1445,
+     "dbo10": 44.7656
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1528,
+     "dbo10": 42.4484
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1528,
+     "dbo10": 38.4064
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1528,
+     "dbo10": 40.4473
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1528,
+     "dbo10": 39.4435
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2088,
+     "dbo10": 40.3523
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2088,
+     "dbo10": 40.8051
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2088,
+     "dbo10": 40.3517
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2088,
+     "dbo10": 42.4263
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2088,
+     "dbo10": 34.5659
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2088,
+     "dbo10": 40.7905
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2088,
+     "dbo10": 36.8564
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2088,
+     "dbo10": 38.2209
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2088,
+     "dbo10": 35.5849
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 42.182
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 44.2358
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 48.6989
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 44.5832
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 50.1476
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 44.4923
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 45.2611
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 42.5959
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 42.9952
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 40.0529
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 45.3135
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 45.1261
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 44.2216
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 45.425
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 44.6154
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 43.865
+    }
+   ],
+   "deep_africa_only_types_windows": {
+    "Den": 33,
+    "DenLean": 1507,
+    "Nea": 293,
+    "NeaLean": 938,
+    "Both": 19395,
+    "Neither": 2063
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 2664.7,
+    "deep_den_type": 460.1,
+    "deep_nea_type": 510.5,
+    "deep_neither": 168.0,
+    "deep_both": 2758.0,
+    "ge34.15_all_types": 355.6,
+    "ge34.15_den_type": 72.8,
+    "ge34.15_nea_type": 91.5,
+    "ge34.15_neither": 108.3,
+    "ge34.15_both": 326.7,
+    "ge34.15_den_type_freq10to15": 39.2
+   },
+   "label": "Cousins, Scally & Durbin 2025",
+   "recomb_cM_per_Mb": 0.0
+  },
+  "ghostboth_split3Ma_den10pct_350ka_afr1pct_150ka|r0.68": {
+   "reps_5Mb": 150,
+   "Mb_simulated": 750.0,
+   "windows_evaluated": 24070,
+   "max_dbo10_africa_only": 50.92,
+   "max_dbo10_africa_only_den_type_deep": 42.88,
+   "africa_only_ge34.15_windows": 243,
+   "africa_only_ge34.15_clusters": 158,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 1,
+    "DenLean": 49,
+    "Nea": 0,
+    "NeaLean": 2,
+    "Both": 181,
+    "Neither": 10
+   },
+   "africa_only_den_type_ge34.15_windows": 50,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 16,
+   "den_type_hits_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.0688,
+     "dbo10": 36.6449
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1672,
+     "dbo10": 35.1656
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1566,
+     "dbo10": 38.6797
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.053,
+     "dbo10": 36.7374
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0514,
+     "dbo10": 40.0243
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1006,
+     "dbo10": 34.6182
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0953,
+     "dbo10": 40.5572
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0817,
+     "dbo10": 36.3377
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0862,
+     "dbo10": 35.1573
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0794,
+     "dbo10": 36.9442
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0772,
+     "dbo10": 38.4853
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0787,
+     "dbo10": 36.097
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1384,
+     "dbo10": 36.7343
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1384,
+     "dbo10": 39.6554
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0514,
+     "dbo10": 39.2209
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0514,
+     "dbo10": 36.2123
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1051,
+     "dbo10": 35.6452
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0681,
+     "dbo10": 36.0323
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1248,
+     "dbo10": 34.7421
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1157,
+     "dbo10": 36.4747
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0855,
+     "dbo10": 36.9793
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1346,
+     "dbo10": 37.9019
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1225,
+     "dbo10": 42.8811
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1036,
+     "dbo10": 37.7682
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1059,
+     "dbo10": 37.7681
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0537,
+     "dbo10": 35.9338
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2405,
+     "dbo10": 35.5462
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0885,
+     "dbo10": 37.2558
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.121,
+     "dbo10": 35.7064
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0938,
+     "dbo10": 35.583
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.056,
+     "dbo10": 35.0986
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.056,
+     "dbo10": 40.4219
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.177,
+     "dbo10": 35.4737
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0703,
+     "dbo10": 34.8999
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0779,
+     "dbo10": 37.1448
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1097,
+     "dbo10": 35.4931
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1142,
+     "dbo10": 39.3113
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1346,
+     "dbo10": 36.2277
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1316,
+     "dbo10": 35.654
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1604,
+     "dbo10": 35.1758
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0598,
+     "dbo10": 34.8057
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0598,
+     "dbo10": 39.1448
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1513,
+     "dbo10": 34.2715
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1127,
+     "dbo10": 35.8056
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0787,
+     "dbo10": 40.656
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1974,
+     "dbo10": 37.866
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0787,
+     "dbo10": 39.9511
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0847,
+     "dbo10": 39.204
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.056,
+     "dbo10": 37.8127
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2133,
+     "dbo10": 35.5651
+    }
+   ],
+   "deep_africa_only_types_windows": {
+    "Den": 13,
+    "DenLean": 262,
+    "Nea": 2,
+    "NeaLean": 108,
+    "Both": 1607,
+    "Neither": 31
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 2549.9,
+    "deep_den_type": 522.7,
+    "deep_nea_type": 347.2,
+    "deep_neither": 85.9,
+    "deep_both": 2288.5,
+    "ge34.15_all_types": 589.9,
+    "ge34.15_den_type": 130.7,
+    "ge34.15_nea_type": 7.5,
+    "ge34.15_neither": 29.9,
+    "ge34.15_both": 462.9,
+    "ge34.15_den_type_freq10to15": 44.8
+   },
+   "label": "Ghost to both: split 3 Ma, 10% to Denisovan 350 ka, 1% to Africa 150 ka",
+   "recomb_cM_per_Mb": 0.68
+  },
+  "ghostboth_split3Ma_den10pct_350ka_afr1pct_150ka|r0.05": {
+   "reps_5Mb": 600,
+   "Mb_simulated": 3000.0,
+   "windows_evaluated": 87462,
+   "max_dbo10_africa_only": 75.5,
+   "max_dbo10_africa_only_den_type_deep": 65.65,
+   "africa_only_ge34.15_windows": 3481,
+   "africa_only_ge34.15_clusters": 1079,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 36,
+    "DenLean": 374,
+    "Nea": 23,
+    "NeaLean": 201,
+    "Both": 2425,
+    "Neither": 422
+   },
+   "africa_only_den_type_ge34.15_windows": 410,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 114,
+   "den_type_hits_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.1762,
+     "dbo10": 36.8594
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1127,
+     "dbo10": 36.9484
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1944,
+     "dbo10": 35.3831
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1884,
+     "dbo10": 39.811
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0976,
+     "dbo10": 43.0593
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1687,
+     "dbo10": 43.5893
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0635,
+     "dbo10": 40.4568
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2352,
+     "dbo10": 35.3043
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2352,
+     "dbo10": 36.1787
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0711,
+     "dbo10": 36.5031
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1846,
+     "dbo10": 41.5323
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.18,
+     "dbo10": 42.9672
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2504,
+     "dbo10": 34.1929
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.264,
+     "dbo10": 34.5778
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2224,
+     "dbo10": 44.8016
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2224,
+     "dbo10": 40.8933
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2216,
+     "dbo10": 43.9599
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2269,
+     "dbo10": 39.1533
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.267,
+     "dbo10": 36.1737
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.267,
+     "dbo10": 34.7353
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.267,
+     "dbo10": 35.1331
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.267,
+     "dbo10": 35.008
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.205,
+     "dbo10": 42.7947
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2943,
+     "dbo10": 35.1377
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2995,
+     "dbo10": 40.581
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.292,
+     "dbo10": 46.348
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2965,
+     "dbo10": 46.0928
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2943,
+     "dbo10": 35.1021
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0726,
+     "dbo10": 41.8805
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1437,
+     "dbo10": 47.3489
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1286,
+     "dbo10": 41.4949
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1339,
+     "dbo10": 36.737
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1747,
+     "dbo10": 39.7474
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2738,
+     "dbo10": 35.2387
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1785,
+     "dbo10": 38.9188
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1755,
+     "dbo10": 34.7096
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1815,
+     "dbo10": 34.8078
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1437,
+     "dbo10": 37.2454
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1437,
+     "dbo10": 36.2546
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1437,
+     "dbo10": 34.5097
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2504,
+     "dbo10": 35.3078
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2504,
+     "dbo10": 38.4648
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2481,
+     "dbo10": 37.0434
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1694,
+     "dbo10": 37.3794
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2602,
+     "dbo10": 42.5977
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.295,
+     "dbo10": 38.2427
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.295,
+     "dbo10": 37.7015
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1082,
+     "dbo10": 37.0672
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1293,
+     "dbo10": 48.1047
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1293,
+     "dbo10": 37.5196
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1755,
+     "dbo10": 35.7657
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0802,
+     "dbo10": 36.3171
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0658,
+     "dbo10": 34.7224
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1225,
+     "dbo10": 36.2741
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1225,
+     "dbo10": 35.4546
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1218,
+     "dbo10": 34.2213
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1135,
+     "dbo10": 37.4811
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1135,
+     "dbo10": 40.0593
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1135,
+     "dbo10": 36.9267
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1195,
+     "dbo10": 34.6771
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1195,
+     "dbo10": 44.9021
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0885,
+     "dbo10": 44.2347
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.053,
+     "dbo10": 44.0826
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.056,
+     "dbo10": 47.7152
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0552,
+     "dbo10": 36.468
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.053,
+     "dbo10": 34.971
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.053,
+     "dbo10": 35.2891
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1331,
+     "dbo10": 36.3608
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1445,
+     "dbo10": 35.7722
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.211,
+     "dbo10": 35.5902
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1437,
+     "dbo10": 51.3821
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1218,
+     "dbo10": 36.8609
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1218,
+     "dbo10": 36.1352
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1059,
+     "dbo10": 36.1476
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1021,
+     "dbo10": 34.4492
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2156,
+     "dbo10": 40.6319
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2156,
+     "dbo10": 39.9701
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0575,
+     "dbo10": 38.8481
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0575,
+     "dbo10": 37.5327
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0575,
+     "dbo10": 36.5729
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0575,
+     "dbo10": 39.514
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0575,
+     "dbo10": 39.7526
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.056,
+     "dbo10": 35.2356
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1868,
+     "dbo10": 38.9145
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0711,
+     "dbo10": 36.146
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1044,
+     "dbo10": 35.6269
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0545,
+     "dbo10": 38.152
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2572,
+     "dbo10": 39.4936
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.239,
+     "dbo10": 35.9283
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1074,
+     "dbo10": 36.3122
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1067,
+     "dbo10": 42.8747
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1067,
+     "dbo10": 43.0316
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.059,
+     "dbo10": 38.1411
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1029,
+     "dbo10": 36.0008
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1868,
+     "dbo10": 37.0478
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1884,
+     "dbo10": 38.9683
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1649,
+     "dbo10": 34.2563
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2171,
+     "dbo10": 34.1783
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2027,
+     "dbo10": 36.3682
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1815,
+     "dbo10": 39.9978
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1868,
+     "dbo10": 53.08
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1778,
+     "dbo10": 40.5141
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2095,
+     "dbo10": 44.6935
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1853,
+     "dbo10": 43.4885
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1831,
+     "dbo10": 35.5169
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1241,
+     "dbo10": 34.8276
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1241,
+     "dbo10": 36.2967
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1278,
+     "dbo10": 37.6373
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1278,
+     "dbo10": 40.2044
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1278,
+     "dbo10": 42.5723
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1278,
+     "dbo10": 38.5229
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1051,
+     "dbo10": 50.3446
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1051,
+     "dbo10": 65.6518
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1104,
+     "dbo10": 60.29
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1074,
+     "dbo10": 64.284
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 37.9
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2678,
+     "dbo10": 35.7388
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1165,
+     "dbo10": 36.3858
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1172,
+     "dbo10": 37.1919
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1195,
+     "dbo10": 41.4608
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1195,
+     "dbo10": 42.0513
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1195,
+     "dbo10": 46.7077
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1195,
+     "dbo10": 44.3048
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1195,
+     "dbo10": 39.8561
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1853,
+     "dbo10": 38.1192
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1823,
+     "dbo10": 36.0706
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1823,
+     "dbo10": 36.7907
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1823,
+     "dbo10": 39.8339
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1831,
+     "dbo10": 38.5835
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1218,
+     "dbo10": 38.5837
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1392,
+     "dbo10": 38.1486
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1657,
+     "dbo10": 35.1853
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1437,
+     "dbo10": 36.6384
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1513,
+     "dbo10": 44.7525
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2148,
+     "dbo10": 38.0717
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1006,
+     "dbo10": 37.2656
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1006,
+     "dbo10": 44.6777
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1006,
+     "dbo10": 43.7074
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1006,
+     "dbo10": 41.5428
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1316,
+     "dbo10": 39.5871
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1293,
+     "dbo10": 44.672
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1611,
+     "dbo10": 46.0075
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1664,
+     "dbo10": 40.0243
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1203,
+     "dbo10": 35.2982
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2095,
+     "dbo10": 37.3909
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2844,
+     "dbo10": 37.3637
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1861,
+     "dbo10": 37.7149
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1861,
+     "dbo10": 34.9775
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1838,
+     "dbo10": 34.5154
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2005,
+     "dbo10": 37.3497
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2005,
+     "dbo10": 37.8459
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1467,
+     "dbo10": 40.6749
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1467,
+     "dbo10": 34.3987
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1369,
+     "dbo10": 35.5441
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1498,
+     "dbo10": 43.0949
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 39.1737
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1967,
+     "dbo10": 39.1757
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1014,
+     "dbo10": 36.9815
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0749,
+     "dbo10": 34.4991
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1687,
+     "dbo10": 34.8993
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0764,
+     "dbo10": 39.846
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.143,
+     "dbo10": 35.0752
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0741,
+     "dbo10": 35.0723
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0741,
+     "dbo10": 35.4456
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0613,
+     "dbo10": 34.7131
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0613,
+     "dbo10": 42.6262
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0613,
+     "dbo10": 43.6277
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0613,
+     "dbo10": 37.35
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0613,
+     "dbo10": 36.9184
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0613,
+     "dbo10": 39.4841
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0613,
+     "dbo10": 36.7011
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0983,
+     "dbo10": 35.0022
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0983,
+     "dbo10": 35.3696
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1384,
+     "dbo10": 40.7327
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1384,
+     "dbo10": 46.0846
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2194,
+     "dbo10": 36.3046
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.292,
+     "dbo10": 39.227
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0998,
+     "dbo10": 38.4475
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0998,
+     "dbo10": 36.4893
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1067,
+     "dbo10": 34.3581
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0983,
+     "dbo10": 35.2219
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1059,
+     "dbo10": 35.577
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1059,
+     "dbo10": 37.8375
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0976,
+     "dbo10": 37.5521
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0976,
+     "dbo10": 41.3685
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0976,
+     "dbo10": 39.4289
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0976,
+     "dbo10": 39.0121
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0998,
+     "dbo10": 39.3516
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0976,
+     "dbo10": 41.0102
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0976,
+     "dbo10": 36.9801
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0582,
+     "dbo10": 51.8572
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0545,
+     "dbo10": 48.8903
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0545,
+     "dbo10": 37.2465
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0688,
+     "dbo10": 34.542
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0688,
+     "dbo10": 42.9601
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0688,
+     "dbo10": 47.4218
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0688,
+     "dbo10": 34.5528
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0666,
+     "dbo10": 35.4331
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0666,
+     "dbo10": 49.8056
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0666,
+     "dbo10": 46.7848
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0666,
+     "dbo10": 39.4066
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0673,
+     "dbo10": 36.8769
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0681,
+     "dbo10": 38.2489
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1823,
+     "dbo10": 36.6877
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1785,
+     "dbo10": 47.6467
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1725,
+     "dbo10": 54.941
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.177,
+     "dbo10": 43.4434
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1475,
+     "dbo10": 38.2652
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1399,
+     "dbo10": 35.5183
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2307,
+     "dbo10": 40.9685
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1982,
+     "dbo10": 39.0576
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0613,
+     "dbo10": 46.5149
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0613,
+     "dbo10": 42.7561
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0613,
+     "dbo10": 35.4548
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.146,
+     "dbo10": 39.7514
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.146,
+     "dbo10": 38.4197
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2103,
+     "dbo10": 35.853
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2095,
+     "dbo10": 35.0283
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2095,
+     "dbo10": 36.8933
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2905,
+     "dbo10": 41.8718
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.267,
+     "dbo10": 36.4506
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 41.6659
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 39.0922
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0953,
+     "dbo10": 37.0579
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0923,
+     "dbo10": 39.9561
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1989,
+     "dbo10": 39.6323
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1997,
+     "dbo10": 36.3293
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.208,
+     "dbo10": 38.5375
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.208,
+     "dbo10": 44.6622
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0643,
+     "dbo10": 43.1459
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0643,
+     "dbo10": 39.1397
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0635,
+     "dbo10": 36.2275
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.053,
+     "dbo10": 36.3602
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0635,
+     "dbo10": 34.9298
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0635,
+     "dbo10": 35.6489
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0635,
+     "dbo10": 41.3432
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0635,
+     "dbo10": 43.0746
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0635,
+     "dbo10": 41.7423
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0643,
+     "dbo10": 38.2727
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.056,
+     "dbo10": 38.4799
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0983,
+     "dbo10": 36.0039
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0983,
+     "dbo10": 34.7682
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0983,
+     "dbo10": 34.8261
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0938,
+     "dbo10": 36.9768
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0938,
+     "dbo10": 41.0936
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0938,
+     "dbo10": 42.7355
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0938,
+     "dbo10": 40.9819
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0938,
+     "dbo10": 42.3257
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0938,
+     "dbo10": 47.0258
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0938,
+     "dbo10": 46.6241
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0938,
+     "dbo10": 43.9402
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0938,
+     "dbo10": 41.4143
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0938,
+     "dbo10": 45.8565
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0938,
+     "dbo10": 49.6466
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0915,
+     "dbo10": 50.1752
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0915,
+     "dbo10": 49.2521
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0915,
+     "dbo10": 38.7275
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0628,
+     "dbo10": 34.4664
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1815,
+     "dbo10": 37.7919
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 54.5622
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1104,
+     "dbo10": 34.861
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1415,
+     "dbo10": 41.1623
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2799,
+     "dbo10": 34.2389
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0499,
+     "dbo10": 34.2532
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2065,
+     "dbo10": 35.509
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2065,
+     "dbo10": 35.6227
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1256,
+     "dbo10": 36.6573
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1256,
+     "dbo10": 37.441
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1362,
+     "dbo10": 44.9766
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.112,
+     "dbo10": 39.8189
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.112,
+     "dbo10": 42.2203
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2042,
+     "dbo10": 35.9955
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2088,
+     "dbo10": 42.454
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.264,
+     "dbo10": 35.6932
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2625,
+     "dbo10": 34.8764
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2549,
+     "dbo10": 41.0634
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1679,
+     "dbo10": 48.8178
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1702,
+     "dbo10": 41.3173
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1702,
+     "dbo10": 37.522
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1702,
+     "dbo10": 41.272
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1732,
+     "dbo10": 42.2363
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1732,
+     "dbo10": 35.4457
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.1441
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 40.1263
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 40.1236
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1316,
+     "dbo10": 35.7098
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0802,
+     "dbo10": 42.586
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1551,
+     "dbo10": 37.7181
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 46.5639
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1725,
+     "dbo10": 39.1515
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1483,
+     "dbo10": 35.7827
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.202,
+     "dbo10": 35.0223
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1664,
+     "dbo10": 41.452
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1899,
+     "dbo10": 35.2182
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1309,
+     "dbo10": 37.4579
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1513,
+     "dbo10": 36.3225
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2194,
+     "dbo10": 34.2794
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0567,
+     "dbo10": 39.1391
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 34.2625
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1543,
+     "dbo10": 38.3052
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0998,
+     "dbo10": 37.197
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.149,
+     "dbo10": 34.2674
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1354,
+     "dbo10": 54.2564
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1271,
+     "dbo10": 35.9521
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1838,
+     "dbo10": 36.4752
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1415,
+     "dbo10": 49.5788
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1823,
+     "dbo10": 37.5147
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1823,
+     "dbo10": 37.4346
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1823,
+     "dbo10": 34.1948
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1823,
+     "dbo10": 36.0644
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1815,
+     "dbo10": 35.4341
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1112,
+     "dbo10": 46.7329
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1483,
+     "dbo10": 44.8074
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1483,
+     "dbo10": 42.5773
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1483,
+     "dbo10": 35.8322
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1483,
+     "dbo10": 34.3507
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1324,
+     "dbo10": 37.9975
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1225,
+     "dbo10": 39.6321
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1059,
+     "dbo10": 44.6128
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0847,
+     "dbo10": 37.4434
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2027,
+     "dbo10": 36.6741
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2027,
+     "dbo10": 44.6161
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0991,
+     "dbo10": 56.6909
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0991,
+     "dbo10": 44.6661
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2126,
+     "dbo10": 36.2936
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2126,
+     "dbo10": 37.8354
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2126,
+     "dbo10": 42.6404
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2126,
+     "dbo10": 39.013
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0991,
+     "dbo10": 34.7237
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2148,
+     "dbo10": 35.7774
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2186,
+     "dbo10": 46.8568
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 36.4303
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 37.8906
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 37.7257
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 41.2102
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 41.5832
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0651,
+     "dbo10": 35.8166
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0643,
+     "dbo10": 35.9035
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0643,
+     "dbo10": 38.2771
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0968,
+     "dbo10": 34.2495
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0968,
+     "dbo10": 38.8419
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2247,
+     "dbo10": 36.9462
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1142,
+     "dbo10": 40.1336
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1536,
+     "dbo10": 35.7173
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2716,
+     "dbo10": 45.4125
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2716,
+     "dbo10": 45.6885
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0628,
+     "dbo10": 36.1275
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1445,
+     "dbo10": 37.4208
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1732,
+     "dbo10": 36.3482
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1006,
+     "dbo10": 44.7903
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1006,
+     "dbo10": 39.0284
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1286,
+     "dbo10": 34.1693
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1263,
+     "dbo10": 35.3077
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2897,
+     "dbo10": 36.4813
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0802,
+     "dbo10": 55.6387
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0802,
+     "dbo10": 48.0667
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1203,
+     "dbo10": 35.6365
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1203,
+     "dbo10": 36.1068
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1203,
+     "dbo10": 36.1842
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0749,
+     "dbo10": 48.1595
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0749,
+     "dbo10": 47.9372
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0915,
+     "dbo10": 45.3094
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0877,
+     "dbo10": 37.0204
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0877,
+     "dbo10": 36.0265
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0802,
+     "dbo10": 37.5673
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0802,
+     "dbo10": 36.5231
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0817,
+     "dbo10": 35.4282
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0817,
+     "dbo10": 36.5453
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1558,
+     "dbo10": 34.4401
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1558,
+     "dbo10": 35.1633
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1581,
+     "dbo10": 35.3888
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1581,
+     "dbo10": 37.0814
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1664,
+     "dbo10": 36.5496
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1422,
+     "dbo10": 35.8006
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1422,
+     "dbo10": 34.2225
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1445,
+     "dbo10": 40.0795
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1452,
+     "dbo10": 46.769
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1483,
+     "dbo10": 35.6409
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1369,
+     "dbo10": 36.8644
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.146,
+     "dbo10": 35.2809
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0703,
+     "dbo10": 35.8114
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0703,
+     "dbo10": 44.8825
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.171,
+     "dbo10": 39.126
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1717,
+     "dbo10": 37.5671
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2557,
+     "dbo10": 43.8269
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2557,
+     "dbo10": 38.0587
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1581,
+     "dbo10": 36.2976
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1581,
+     "dbo10": 38.8449
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1581,
+     "dbo10": 37.0164
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.1596,
+     "dbo10": 38.378
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1505,
+     "dbo10": 40.1861
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1505,
+     "dbo10": 39.8726
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1505,
+     "dbo10": 35.8646
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1505,
+     "dbo10": 34.1597
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1505,
+     "dbo10": 38.2968
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0681,
+     "dbo10": 37.2212
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0681,
+     "dbo10": 42.4741
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0681,
+     "dbo10": 42.6287
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0681,
+     "dbo10": 39.8674
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0749,
+     "dbo10": 37.1803
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0749,
+     "dbo10": 41.5427
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0749,
+     "dbo10": 40.6442
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0764,
+     "dbo10": 34.7603
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2784,
+     "dbo10": 65.4877
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2784,
+     "dbo10": 47.4774
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2103,
+     "dbo10": 36.277
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2103,
+     "dbo10": 39.4159
+    },
+    {
+     "type": "Den",
+     "f_afr": 0.2141,
+     "dbo10": 39.7734
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2141,
+     "dbo10": 36.5961
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2905,
+     "dbo10": 46.5624
+    }
+   ],
+   "deep_africa_only_types_windows": {
+    "Den": 156,
+    "DenLean": 2283,
+    "Nea": 116,
+    "NeaLean": 2025,
+    "Both": 11912,
+    "Neither": 956
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 3704.4,
+    "deep_den_type": 855.9,
+    "deep_nea_type": 1091.1,
+    "deep_neither": 353.7,
+    "deep_both": 2960.5,
+    "ge34.15_all_types": 1007.1,
+    "ge34.15_den_type": 197.9,
+    "ge34.15_nea_type": 148.4,
+    "ge34.15_neither": 158.7,
+    "ge34.15_both": 784.0,
+    "ge34.15_den_type_freq10to15": 60.7
+   },
+   "label": "Ghost to both: split 3 Ma, 10% to Denisovan 350 ka, 1% to Africa 150 ka",
+   "recomb_cM_per_Mb": 0.05
+  },
+  "ghostboth_split3Ma_den10pct_350ka_afr1pct_150ka|r0": {
+   "reps_5Mb": 600,
+   "Mb_simulated": 3000.0,
+   "windows_evaluated": 86453,
+   "max_dbo10_africa_only": 59.71,
+   "max_dbo10_africa_only_den_type_deep": 51.59,
+   "africa_only_ge34.15_windows": 3952,
+   "africa_only_ge34.15_clusters": 653,
+   "types_africa_only_ge34.15_windows": {
+    "Den": 0,
+    "DenLean": 199,
+    "Nea": 1,
+    "NeaLean": 348,
+    "Both": 2993,
+    "Neither": 411
+   },
+   "africa_only_den_type_ge34.15_windows": 199,
+   "africa_only_den_type_ge34.15_freq10to15_windows": 10,
+   "den_type_hits_details": [
+    {
+     "type": "DenLean",
+     "f_afr": 0.1536,
+     "dbo10": 36.1484
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1664,
+     "dbo10": 34.9424
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1664,
+     "dbo10": 36.1279
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0946,
+     "dbo10": 34.9859
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0946,
+     "dbo10": 36.6309
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0946,
+     "dbo10": 36.7262
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0946,
+     "dbo10": 35.0694
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0946,
+     "dbo10": 36.8585
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0946,
+     "dbo10": 36.6915
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0946,
+     "dbo10": 34.7993
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0946,
+     "dbo10": 37.4304
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0946,
+     "dbo10": 35.8088
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0946,
+     "dbo10": 37.0586
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2965,
+     "dbo10": 36.2425
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.2352,
+     "dbo10": 34.6602
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1014,
+     "dbo10": 47.3558
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1014,
+     "dbo10": 43.1313
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1051,
+     "dbo10": 44.8368
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0991,
+     "dbo10": 34.2744
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.9964
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 40.9198
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 40.0823
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.2558
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 41.2296
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.0704
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.8247
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 41.1209
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.8725
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.3447
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.3427
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 40.4648
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.2438
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.8354
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.5363
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.8441
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.352
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.8961
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.9029
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.8674
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.1895
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.0251
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.6458
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 42.9307
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 43.1191
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.099
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.1795
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.3634
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.7699
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.1246
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.3982
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.613
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.073
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.1886
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.155
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.5866
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.0457
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.0924
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.2392
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.7499
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.3782
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.7925
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.6271
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.7239
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.9803
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.3446
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.6933
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.1646
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.4421
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 41.2767
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.4655
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.0396
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.2225
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.9524
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.5177
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.9834
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.126
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 40.3519
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.6882
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.1006
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.5159
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.9132
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 40.6271
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.6446
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.8711
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.2809
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.5786
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.4043
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.6117
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.8521
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.5077
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.0317
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.7052
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.5957
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.8826
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 41.123
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 41.299
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.1596
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.9072
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.3205
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.6385
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 41.1684
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.8675
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.9524
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.9547
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.3978
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.0508
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.9524
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.429
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 40.7811
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 41.0686
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.2734
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.0876
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 40.9839
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.345
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.2043
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.1902
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.2878
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.8574
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 44.7163
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 41.7156
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.6462
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.8284
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.681
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.6994
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.3039
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.5155
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.7408
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.4341
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.1355
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.5519
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.7875
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.4056
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.8886
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.7944
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.9443
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.7455
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.9792
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.9671
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.022
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.3487
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.2617
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.1394
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.8132
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.8492
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.2595
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.1167
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.4013
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.3629
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.8047
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.0259
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.2956
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.9079
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.206
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.9807
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.1797
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.4355
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.6574
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.512
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.4673
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.1009
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.072
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.7004
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.1733
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.0006
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.77
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.3811
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.6422
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.5866
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.5639
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.0609
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.9874
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.3582
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.1911
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.8914
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.122
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.6653
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 35.5457
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 38.379
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 36.2157
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.354
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 40.2093
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 40.3486
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.7777
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.5303
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 34.9577
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 37.0016
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.087,
+     "dbo10": 39.0593
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1316,
+     "dbo10": 37.9988
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1316,
+     "dbo10": 36.0864
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1316,
+     "dbo10": 34.8598
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1316,
+     "dbo10": 34.6495
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1316,
+     "dbo10": 34.9173
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0923,
+     "dbo10": 51.588
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0923,
+     "dbo10": 45.4618
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0923,
+     "dbo10": 44.2432
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.0923,
+     "dbo10": 47.182
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1006,
+     "dbo10": 34.7868
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.1006,
+     "dbo10": 34.8849
+    },
+    {
+     "type": "DenLean",
+     "f_afr": 0.171,
+     "dbo10": 34.2113
+    }
+   ],
+   "deep_africa_only_types_windows": {
+    "Den": 14,
+    "DenLean": 1306,
+    "Nea": 2,
+    "NeaLean": 2773,
+    "Both": 13209,
+    "Neither": 1077
+   },
+   "per_genome_2.8Gb_clusters": {
+    "deep_africa_only_all_types": 1451.3,
+    "deep_den_type": 414.4,
+    "deep_nea_type": 525.5,
+    "deep_neither": 144.7,
+    "deep_both": 1252.5,
+    "ge34.15_all_types": 609.5,
+    "ge34.15_den_type": 58.8,
+    "ge34.15_nea_type": 80.3,
+    "ge34.15_neither": 63.5,
+    "ge34.15_both": 484.4,
+    "ge34.15_den_type_freq10to15": 9.3
+   },
+   "label": "Ghost to both: split 3 Ma, 10% to Denisovan 350 ka, 1% to Africa 150 ka",
+   "recomb_cM_per_Mb": 0.0
+  }
+ },
+ "real_catalog": {
+  "verified_denisovan_only": 34,
+  "verified_neanderthal_only": 20,
+  "verified_neither": 134,
+  "verified_both": 15,
+  "ge34.15": {
+   "denisovan_only": 12,
+   "neanderthal_only": 4,
+   "neither": 70,
+   "both": 7
+  },
+  "ge34.15_freq10to15": {
+   "denisovan_only": 8,
+   "neanderthal_only": 1,
+   "neither": 29,
+   "both": 5
+  }
+ },
+ "blockD_ages": {
+  "what": "Block D age (split of the D version from ordinary African copies) under different local-rate calibrations. Age (Ma) = 34.15 diffs/10kb x 0.10 Ma / local rate ratio. UNTESTED HYPOTHESIS WORK.",
+  "d_blk_ord_per10kb": 34.15,
+  "uncalibrated_Ma": 3.42,
+  "chimp_calibrated_Ma": 4.52,
+  "chimp_calibrated_note": "catalog hc_fac 0.755; block D H-C over 60-window baseline = 0.748",
+  "gorilla_calibrated_Ma": 3.41,
+  "blockD_HG_over_baseline": 1.001,
+  "orangutan_calibrated_Ma": 3.17,
+  "blockD_HO_over_baseline": 1.078,
+  "caveat": "Chimp calibration assumes the lower human-chimp divergence in block D reflects a lower local mutation rate. Gorilla and chimp-gorilla divergence are at the baseline (1.00 and 0.98), which argues the low H-C is not a lower mutation rate, so the chimp-calibrated age is likely too old. Gorilla-calibrated and uncalibrated ages agree at about 3.4 Ma."
+ }
+}

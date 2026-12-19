@@ -1,0 +1,2 @@
+# Neon review (16 Dec 2026, ET)
+Gemini calls made: 2 (gemini-4-neon). Call 1 (maxOutputTokens 16000) returned no text: all 16,000 tokens went to internal thinking (raw1.json, finishReason MAX_TOKENS). Call 2 used maxOutputTokens 20000 with thinkingBudget 3000 and returned the full answer (raw2.json, neon_output.md, 13.7k chars). Prompt: prompt.txt (briefing.md inside it; public science only). Verified shortlist: shortlist.md. No downloads beyond small directory/metadata checks.

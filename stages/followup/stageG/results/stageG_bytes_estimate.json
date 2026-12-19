@@ -1,0 +1,7 @@
+{
+ "regions": 620,
+ "index_chunk_span_bytes": 793062409,
+ "csi_bytes": 1985281,
+ "readahead_allowance_bytes": 620000000,
+ "estimate_upper_bytes": 1415047690
+}

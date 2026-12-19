@@ -1,0 +1,944 @@
+{
+ "exact_blockD": {
+  "hg19": "chr10:66,424,408-66,458,668",
+  "hg38": "chr10:64,664,651-64,698,911",
+  "trace": {
+   "wafr": {
+    "n_haplotypes": 216,
+    "labels": {
+     "DEN": {
+      "segments": 6,
+      "haps_any_overlap": 6,
+      "haps_cov_ge50pct": 6,
+      "hap_fraction_cov_ge50pct": 0.0278,
+      "median_posterior": 0.99,
+      "t1_median_of_segment_medians": 9096.8,
+      "t2_median_of_segment_medians": 67827.7,
+      "nd00_prop_median": 0.4864864864864865,
+      "nd01_prop_median": 0.5135135135135135,
+      "distinct_segment_coords": [
+       [
+        64664000,
+        64723000,
+        1
+       ],
+       [
+        64664000,
+        64724000,
+        5
+       ]
+      ]
+     },
+     "Ghost": {
+      "segments": 14,
+      "haps_any_overlap": 14,
+      "haps_cov_ge50pct": 14,
+      "hap_fraction_cov_ge50pct": 0.0648,
+      "median_posterior": 0.98,
+      "t1_median_of_segment_medians": 3205.65,
+      "t2_median_of_segment_medians": 26034.3,
+      "nd00_prop_median": 1.0,
+      "nd01_prop_median": 0.0,
+      "distinct_segment_coords": [
+       [
+        64644000,
+        64743000,
+        1
+       ],
+       [
+        64657000,
+        64723000,
+        3
+       ],
+       [
+        64657000,
+        64725000,
+        2
+       ],
+       [
+        64657000,
+        64728000,
+        2
+       ],
+       [
+        64657000,
+        64729000,
+        4
+       ],
+       [
+        64657000,
+        64734000,
+        1
+       ],
+       [
+        64680000,
+        64755000,
+        1
+       ]
+      ]
+     }
+    }
+   },
+   "eafr": {
+    "n_haplotypes": 198,
+    "labels": {
+     "Ghost": {
+      "segments": 8,
+      "haps_any_overlap": 8,
+      "haps_cov_ge50pct": 8,
+      "hap_fraction_cov_ge50pct": 0.0404,
+      "median_posterior": 0.99,
+      "t1_median_of_segment_medians": 3474.2,
+      "t2_median_of_segment_medians": 26781.2,
+      "nd00_prop_median": 0.9545454545454546,
+      "nd01_prop_median": 0.0,
+      "distinct_segment_coords": [
+       [
+        64633000,
+        64697000,
+        1
+       ],
+       [
+        64641000,
+        64720000,
+        1
+       ],
+       [
+        64658000,
+        64724000,
+        2
+       ],
+       [
+        64658000,
+        64733000,
+        2
+       ],
+       [
+        64658000,
+        64757000,
+        1
+       ],
+       [
+        64669000,
+        64733000,
+        1
+       ]
+      ]
+     },
+     "NEA": {
+      "segments": 5,
+      "haps_any_overlap": 5,
+      "haps_cov_ge50pct": 0,
+      "hap_fraction_cov_ge50pct": 0.0,
+      "median_posterior": 0.96,
+      "t1_median_of_segment_medians": 7978.7,
+      "t2_median_of_segment_medians": 20785.0,
+      "nd00_prop_median": 0.7777777777777778,
+      "nd01_prop_median": 0.0,
+      "distinct_segment_coords": [
+       [
+        64607000,
+        64677000,
+        4
+       ],
+       [
+        64607000,
+        64678000,
+        1
+       ]
+      ]
+     }
+    }
+   },
+   "eur": {
+    "n_haplotypes": 182,
+    "labels": {
+     "Ghost": {
+      "segments": 9,
+      "haps_any_overlap": 9,
+      "haps_cov_ge50pct": 5,
+      "hap_fraction_cov_ge50pct": 0.0275,
+      "median_posterior": 0.96,
+      "t1_median_of_segment_medians": 5097.5,
+      "t2_median_of_segment_medians": 28690.4,
+      "nd00_prop_median": 1.0,
+      "nd01_prop_median": 0.0,
+      "distinct_segment_coords": [
+       [
+        64656000,
+        64723000,
+        1
+       ],
+       [
+        64657000,
+        64723000,
+        2
+       ],
+       [
+        64658000,
+        64723000,
+        1
+       ],
+       [
+        64658000,
+        64753000,
+        1
+       ],
+       [
+        64695000,
+        64750000,
+        2
+       ],
+       [
+        64695000,
+        64779000,
+        2
+       ]
+      ]
+     },
+     "NEA": {
+      "segments": 1,
+      "haps_any_overlap": 1,
+      "haps_cov_ge50pct": 0,
+      "hap_fraction_cov_ge50pct": 0.0,
+      "median_posterior": 0.97,
+      "t1_median_of_segment_medians": 4769.4,
+      "t2_median_of_segment_medians": 27157.1,
+      "nd00_prop_median": 0.7333333333333333,
+      "nd01_prop_median": 0.0,
+      "distinct_segment_coords": [
+       [
+        64695000,
+        64779000,
+        1
+       ]
+      ]
+     }
+    }
+   },
+   "eas": {
+    "n_haplotypes": 206,
+    "labels": {
+     "Ghost": {
+      "segments": 3,
+      "haps_any_overlap": 3,
+      "haps_cov_ge50pct": 1,
+      "hap_fraction_cov_ge50pct": 0.0049,
+      "median_posterior": 0.98,
+      "t1_median_of_segment_medians": 5823.4,
+      "t2_median_of_segment_medians": 31010.3,
+      "nd00_prop_median": 0.8666666666666667,
+      "nd01_prop_median": 0.0,
+      "distinct_segment_coords": [
+       [
+        64651000,
+        64733000,
+        1
+       ],
+       [
+        64696000,
+        64750000,
+        2
+       ]
+      ]
+     },
+     "NEA": {
+      "segments": 21,
+      "haps_any_overlap": 21,
+      "haps_cov_ge50pct": 9,
+      "hap_fraction_cov_ge50pct": 0.0437,
+      "median_posterior": 0.98,
+      "t1_median_of_segment_medians": 5740.4,
+      "t2_median_of_segment_medians": 26971.3,
+      "nd00_prop_median": 0.2738853503184713,
+      "nd01_prop_median": 0.0,
+      "distinct_segment_coords": [
+       [
+        64621000,
+        64750000,
+        1
+       ],
+       [
+        64629000,
+        64718000,
+        1
+       ],
+       [
+        64629000,
+        64753000,
+        1
+       ],
+       [
+        64630000,
+        64687000,
+        2
+       ],
+       [
+        64630000,
+        64719000,
+        1
+       ],
+       [
+        64630000,
+        64750000,
+        1
+       ],
+       [
+        64630000,
+        65131000,
+        1
+       ],
+       [
+        64650000,
+        64722000,
+        1
+       ],
+       [
+        64693000,
+        64749000,
+        1
+       ],
+       [
+        64693000,
+        64750000,
+        5
+       ],
+       [
+        64695000,
+        64750000,
+        1
+       ],
+       [
+        64695000,
+        65146000,
+        1
+       ],
+       [
+        64695000,
+        65223000,
+        2
+       ],
+       [
+        64696000,
+        64810000,
+        1
+       ],
+       [
+        64696000,
+        65223000,
+        1
+       ]
+      ]
+     }
+    }
+   },
+   "sas": {
+    "n_haplotypes": 204,
+    "labels": {
+     "DEN": {
+      "segments": 1,
+      "haps_any_overlap": 1,
+      "haps_cov_ge50pct": 1,
+      "hap_fraction_cov_ge50pct": 0.0049,
+      "median_posterior": 0.98,
+      "t1_median_of_segment_medians": 4526.4,
+      "t2_median_of_segment_medians": 27391.8,
+      "nd00_prop_median": 0.7297297297297297,
+      "nd01_prop_median": 0.25,
+      "distinct_segment_coords": [
+       [
+        64657000,
+        64771000,
+        1
+       ]
+      ]
+     },
+     "Ghost": {
+      "segments": 51,
+      "haps_any_overlap": 51,
+      "haps_cov_ge50pct": 51,
+      "hap_fraction_cov_ge50pct": 0.25,
+      "median_posterior": 0.99,
+      "t1_median_of_segment_medians": 4513.8,
+      "t2_median_of_segment_medians": 26692.4,
+      "nd00_prop_median": 0.95,
+      "nd01_prop_median": 0.0,
+      "distinct_segment_coords": [
+       [
+        64657000,
+        64722000,
+        3
+       ],
+       [
+        64657000,
+        64723000,
+        19
+       ],
+       [
+        64657000,
+        64724000,
+        5
+       ],
+       [
+        64657000,
+        64727000,
+        3
+       ],
+       [
+        64657000,
+        64728000,
+        7
+       ],
+       [
+        64657000,
+        64729000,
+        2
+       ],
+       [
+        64657000,
+        64730000,
+        6
+       ],
+       [
+        64657000,
+        64752000,
+        3
+       ],
+       [
+        64657000,
+        64768000,
+        1
+       ],
+       [
+        64657000,
+        64769000,
+        1
+       ],
+       [
+        64658000,
+        64727000,
+        1
+       ]
+      ]
+     },
+     "NEA": {
+      "segments": 8,
+      "haps_any_overlap": 8,
+      "haps_cov_ge50pct": 8,
+      "hap_fraction_cov_ge50pct": 0.0392,
+      "median_posterior": 0.99,
+      "t1_median_of_segment_medians": 5528.700000000001,
+      "t2_median_of_segment_medians": 24865.45,
+      "nd00_prop_median": 0.2,
+      "nd01_prop_median": 0.0,
+      "distinct_segment_coords": [
+       [
+        64659000,
+        64730000,
+        1
+       ],
+       [
+        64660000,
+        64722000,
+        1
+       ],
+       [
+        64660000,
+        64723000,
+        3
+       ],
+       [
+        64660000,
+        64752000,
+        2
+       ],
+       [
+        64660000,
+        64772000,
+        1
+       ]
+      ]
+     }
+    }
+   },
+   "ocn": {
+    "n_haplotypes": 184,
+    "labels": {}
+   }
+  }
+ },
+ "catalog_window": {
+  "id": "34kb_afr10_ge50_chr10_66426000",
+  "hg19": "chr10:66426000-66460000",
+  "hg38": "chr10:64666243-64700243",
+  "trace": {
+   "wafr": {
+    "n_haplotypes": 216,
+    "labels": {
+     "DEN": {
+      "segments": 6,
+      "haps_any_overlap": 6,
+      "haps_cov_ge50pct": 6,
+      "hap_fraction_cov_ge50pct": 0.0278,
+      "median_posterior": 0.99,
+      "t1_median_of_segment_medians": 9096.8,
+      "t2_median_of_segment_medians": 67827.7,
+      "nd00_prop_median": 0.4864864864864865,
+      "nd01_prop_median": 0.5135135135135135,
+      "distinct_segment_coords": [
+       [
+        64664000,
+        64723000,
+        1
+       ],
+       [
+        64664000,
+        64724000,
+        5
+       ]
+      ]
+     },
+     "Ghost": {
+      "segments": 14,
+      "haps_any_overlap": 14,
+      "haps_cov_ge50pct": 14,
+      "hap_fraction_cov_ge50pct": 0.0648,
+      "median_posterior": 0.98,
+      "t1_median_of_segment_medians": 3205.65,
+      "t2_median_of_segment_medians": 26034.3,
+      "nd00_prop_median": 1.0,
+      "nd01_prop_median": 0.0,
+      "distinct_segment_coords": [
+       [
+        64644000,
+        64743000,
+        1
+       ],
+       [
+        64657000,
+        64723000,
+        3
+       ],
+       [
+        64657000,
+        64725000,
+        2
+       ],
+       [
+        64657000,
+        64728000,
+        2
+       ],
+       [
+        64657000,
+        64729000,
+        4
+       ],
+       [
+        64657000,
+        64734000,
+        1
+       ],
+       [
+        64680000,
+        64755000,
+        1
+       ]
+      ]
+     }
+    }
+   },
+   "eafr": {
+    "n_haplotypes": 198,
+    "labels": {
+     "Ghost": {
+      "segments": 8,
+      "haps_any_overlap": 8,
+      "haps_cov_ge50pct": 8,
+      "hap_fraction_cov_ge50pct": 0.0404,
+      "median_posterior": 0.99,
+      "t1_median_of_segment_medians": 3474.2,
+      "t2_median_of_segment_medians": 26781.2,
+      "nd00_prop_median": 0.9545454545454546,
+      "nd01_prop_median": 0.0,
+      "distinct_segment_coords": [
+       [
+        64633000,
+        64697000,
+        1
+       ],
+       [
+        64641000,
+        64720000,
+        1
+       ],
+       [
+        64658000,
+        64724000,
+        2
+       ],
+       [
+        64658000,
+        64733000,
+        2
+       ],
+       [
+        64658000,
+        64757000,
+        1
+       ],
+       [
+        64669000,
+        64733000,
+        1
+       ]
+      ]
+     },
+     "NEA": {
+      "segments": 5,
+      "haps_any_overlap": 5,
+      "haps_cov_ge50pct": 0,
+      "hap_fraction_cov_ge50pct": 0.0,
+      "median_posterior": 0.96,
+      "t1_median_of_segment_medians": 7978.7,
+      "t2_median_of_segment_medians": 20785.0,
+      "nd00_prop_median": 0.7777777777777778,
+      "nd01_prop_median": 0.0,
+      "distinct_segment_coords": [
+       [
+        64607000,
+        64677000,
+        4
+       ],
+       [
+        64607000,
+        64678000,
+        1
+       ]
+      ]
+     }
+    }
+   },
+   "eur": {
+    "n_haplotypes": 182,
+    "labels": {
+     "Ghost": {
+      "segments": 10,
+      "haps_any_overlap": 10,
+      "haps_cov_ge50pct": 5,
+      "hap_fraction_cov_ge50pct": 0.0275,
+      "median_posterior": 0.965,
+      "t1_median_of_segment_medians": 5097.5,
+      "t2_median_of_segment_medians": 28690.4,
+      "nd00_prop_median": 1.0,
+      "nd01_prop_median": 0.0,
+      "distinct_segment_coords": [
+       [
+        64656000,
+        64723000,
+        1
+       ],
+       [
+        64657000,
+        64723000,
+        2
+       ],
+       [
+        64658000,
+        64723000,
+        1
+       ],
+       [
+        64658000,
+        64753000,
+        1
+       ],
+       [
+        64695000,
+        64750000,
+        2
+       ],
+       [
+        64695000,
+        64779000,
+        2
+       ],
+       [
+        64699000,
+        64750000,
+        1
+       ]
+      ]
+     },
+     "NEA": {
+      "segments": 1,
+      "haps_any_overlap": 1,
+      "haps_cov_ge50pct": 0,
+      "hap_fraction_cov_ge50pct": 0.0,
+      "median_posterior": 0.97,
+      "t1_median_of_segment_medians": 4769.4,
+      "t2_median_of_segment_medians": 27157.1,
+      "nd00_prop_median": 0.7333333333333333,
+      "nd01_prop_median": 0.0,
+      "distinct_segment_coords": [
+       [
+        64695000,
+        64779000,
+        1
+       ]
+      ]
+     }
+    }
+   },
+   "eas": {
+    "n_haplotypes": 206,
+    "labels": {
+     "Ghost": {
+      "segments": 3,
+      "haps_any_overlap": 3,
+      "haps_cov_ge50pct": 1,
+      "hap_fraction_cov_ge50pct": 0.0049,
+      "median_posterior": 0.98,
+      "t1_median_of_segment_medians": 5823.4,
+      "t2_median_of_segment_medians": 31010.3,
+      "nd00_prop_median": 0.8666666666666667,
+      "nd01_prop_median": 0.0,
+      "distinct_segment_coords": [
+       [
+        64651000,
+        64733000,
+        1
+       ],
+       [
+        64696000,
+        64750000,
+        2
+       ]
+      ]
+     },
+     "NEA": {
+      "segments": 21,
+      "haps_any_overlap": 21,
+      "haps_cov_ge50pct": 9,
+      "hap_fraction_cov_ge50pct": 0.0437,
+      "median_posterior": 0.98,
+      "t1_median_of_segment_medians": 5740.4,
+      "t2_median_of_segment_medians": 26971.3,
+      "nd00_prop_median": 0.2738853503184713,
+      "nd01_prop_median": 0.0,
+      "distinct_segment_coords": [
+       [
+        64621000,
+        64750000,
+        1
+       ],
+       [
+        64629000,
+        64718000,
+        1
+       ],
+       [
+        64629000,
+        64753000,
+        1
+       ],
+       [
+        64630000,
+        64687000,
+        2
+       ],
+       [
+        64630000,
+        64719000,
+        1
+       ],
+       [
+        64630000,
+        64750000,
+        1
+       ],
+       [
+        64630000,
+        65131000,
+        1
+       ],
+       [
+        64650000,
+        64722000,
+        1
+       ],
+       [
+        64693000,
+        64749000,
+        1
+       ],
+       [
+        64693000,
+        64750000,
+        5
+       ],
+       [
+        64695000,
+        64750000,
+        1
+       ],
+       [
+        64695000,
+        65146000,
+        1
+       ],
+       [
+        64695000,
+        65223000,
+        2
+       ],
+       [
+        64696000,
+        64810000,
+        1
+       ],
+       [
+        64696000,
+        65223000,
+        1
+       ]
+      ]
+     }
+    }
+   },
+   "sas": {
+    "n_haplotypes": 204,
+    "labels": {
+     "DEN": {
+      "segments": 1,
+      "haps_any_overlap": 1,
+      "haps_cov_ge50pct": 1,
+      "hap_fraction_cov_ge50pct": 0.0049,
+      "median_posterior": 0.98,
+      "t1_median_of_segment_medians": 4526.4,
+      "t2_median_of_segment_medians": 27391.8,
+      "nd00_prop_median": 0.7297297297297297,
+      "nd01_prop_median": 0.25,
+      "distinct_segment_coords": [
+       [
+        64657000,
+        64771000,
+        1
+       ]
+      ]
+     },
+     "Ghost": {
+      "segments": 51,
+      "haps_any_overlap": 51,
+      "haps_cov_ge50pct": 51,
+      "hap_fraction_cov_ge50pct": 0.25,
+      "median_posterior": 0.99,
+      "t1_median_of_segment_medians": 4513.8,
+      "t2_median_of_segment_medians": 26692.4,
+      "nd00_prop_median": 0.95,
+      "nd01_prop_median": 0.0,
+      "distinct_segment_coords": [
+       [
+        64657000,
+        64722000,
+        3
+       ],
+       [
+        64657000,
+        64723000,
+        19
+       ],
+       [
+        64657000,
+        64724000,
+        5
+       ],
+       [
+        64657000,
+        64727000,
+        3
+       ],
+       [
+        64657000,
+        64728000,
+        7
+       ],
+       [
+        64657000,
+        64729000,
+        2
+       ],
+       [
+        64657000,
+        64730000,
+        6
+       ],
+       [
+        64657000,
+        64752000,
+        3
+       ],
+       [
+        64657000,
+        64768000,
+        1
+       ],
+       [
+        64657000,
+        64769000,
+        1
+       ],
+       [
+        64658000,
+        64727000,
+        1
+       ]
+      ]
+     },
+     "NEA": {
+      "segments": 8,
+      "haps_any_overlap": 8,
+      "haps_cov_ge50pct": 8,
+      "hap_fraction_cov_ge50pct": 0.0392,
+      "median_posterior": 0.99,
+      "t1_median_of_segment_medians": 5528.700000000001,
+      "t2_median_of_segment_medians": 24865.45,
+      "nd00_prop_median": 0.2,
+      "nd01_prop_median": 0.0,
+      "distinct_segment_coords": [
+       [
+        64659000,
+        64730000,
+        1
+       ],
+       [
+        64660000,
+        64722000,
+        1
+       ],
+       [
+        64660000,
+        64723000,
+        3
+       ],
+       [
+        64660000,
+        64752000,
+        2
+       ],
+       [
+        64660000,
+        64772000,
+        1
+       ]
+      ]
+     }
+    }
+   },
+   "ocn": {
+    "n_haplotypes": 184,
+    "labels": {}
+   }
+  }
+ }
+}

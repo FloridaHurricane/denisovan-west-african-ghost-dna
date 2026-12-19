@@ -1,0 +1,111 @@
+{
+  "chag_bam": {
+    "reads": 13788,
+    "mean_depth": 28.17,
+    "median_depth": 28.0,
+    "sites_dp10": 33991,
+    "span": 34261
+  },
+  "d_markers_83": {
+    "total": 83,
+    "covered_dp5": 83,
+    "ord_hom": 83,
+    "D_het": 0,
+    "D_hom": 0,
+    "all_reads_D": 18,
+    "all_reads_Ord": 2313,
+    "all_reads_other": 11,
+    "tv_sites": 30,
+    "tv_reads_D": 0,
+    "tv_reads_Ord": 829,
+    "tv_reads_other": 10
+  },
+  "full_34kb": {
+    "label": "Full 34.3 kb",
+    "L_call": 20626,
+    "hc_fac": 0.7918,
+    "diffs": {
+      "OrdA_Chag": 22.41,
+      "D_Chag": 69.54,
+      "Den_Chag": 88.5,
+      "Vin_Chag": 5.5,
+      "Alt_Chag": 5.0,
+      "OrdA_Vin": 22.44,
+      "OrdA_D": 68.52,
+      "Den_Vin": 88.5
+    },
+    "ages_cal_ka": {
+      "OrdA_Chag": 1412.2,
+      "D_Chag": 4298.5,
+      "Den_Chag": 5491.7,
+      "Vin_Chag": 402.8,
+      "Alt_Chag": 407.2,
+      "OrdA_Vin": 1400.1,
+      "OrdA_D": 4195.8,
+      "Den_Vin": 5477.7
+    },
+    "ages_uncal_ka": {
+      "OrdA_Chag": 1126.4,
+      "D_Chag": 3411.7,
+      "Den_Chag": 4363.2,
+      "Vin_Chag": 332.7,
+      "Alt_Chag": 343.4,
+      "OrdA_Vin": 1114.0,
+      "OrdA_D": 3322.1,
+      "Den_Vin": 4349.2
+    },
+    "derived": {
+      "D_Den_shared_not_Ord": 17,
+      "D_Den_shared_present_in_Chag": 0,
+      "D_priv_not_Ord_Den": 6,
+      "D_priv_present_in_Chag": 0,
+      "Ord_derived_not_D_Den": 28,
+      "Ord_derived_shared_with_Chag": 27,
+      "Ord_derived_shared_with_all3Nea": 27
+    }
+  },
+  "core_19kb": {
+    "label": "Clean 19.3-kb core",
+    "L_call": 12654,
+    "hc_fac": 0.8417,
+    "diffs": {
+      "OrdA_Chag": 11.42,
+      "D_Chag": 50.64,
+      "Den_Chag": 54.0,
+      "Vin_Chag": 2.0,
+      "Alt_Chag": 2.0,
+      "OrdA_Vin": 11.92,
+      "OrdA_D": 51.14,
+      "Den_Vin": 54.5
+    },
+    "ages_cal_ka": {
+      "OrdA_Chag": 1111.8,
+      "D_Chag": 4794.7,
+      "Den_Chag": 5142.2,
+      "Vin_Chag": 253.8,
+      "Alt_Chag": 288.8,
+      "OrdA_Vin": 1144.8,
+      "OrdA_D": 4801.5,
+      "Den_Vin": 5175.2
+    },
+    "ages_uncal_ka": {
+      "OrdA_Chag": 942.2,
+      "D_Chag": 4042.3,
+      "Den_Chag": 4339.9,
+      "Vin_Chag": 224.1,
+      "Alt_Chag": 259.1,
+      "OrdA_Vin": 967.7,
+      "OrdA_D": 4041.6,
+      "Den_Vin": 4365.4
+    },
+    "derived": {
+      "D_Den_shared_not_Ord": 14,
+      "D_Den_shared_present_in_Chag": 0,
+      "D_priv_not_Ord_Den": 3,
+      "D_priv_present_in_Chag": 0,
+      "Ord_derived_not_D_Den": 24,
+      "Ord_derived_shared_with_Chag": 23,
+      "Ord_derived_shared_with_all3Nea": 23
+    }
+  }
+}

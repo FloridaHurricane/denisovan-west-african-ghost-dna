@@ -1,0 +1,3807 @@
+{
+ "note": "UNTESTED HYPOTHESIS WORK",
+ "real_tier1_style_34kb": {
+  "deep_ge20": {
+   "nea": 30,
+   "den": 40,
+   "neither": 227,
+   "both": 15,
+   "total": 312,
+   "den_strict_specific_only": 32
+  },
+  "ge34.15": {
+   "nea": 9,
+   "den": 16,
+   "neither": 62,
+   "both": 5,
+   "total": 92,
+   "den_strict_specific_only": 13,
+   "den_f1015": 11
+  }
+ },
+ "runs": {
+  "decode2019_cousins2025_structured_split1.5Ma_merge290ka_80_20": {
+   "n_reps": 600,
+   "gc": null,
+   "masked_archaic_plus_strict|blockrule_sim|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 86.14,
+    "max_dbo10_africa_only_den_type_deep": 53.1,
+    "africa_only_ge34.15_windows": 1161,
+    "africa_only_den_type_ge34.15_windows": 90,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 23,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 722.92,
+     "deep_nea": 802.85,
+     "deep_neither": 456.2,
+     "deep_both": 5318.75,
+     "deep_all": 5974.65,
+     "ge_all": 539.86,
+     "ge_den": 63.03,
+     "ge_nea": 63.39,
+     "ge_neither": 108.31,
+     "ge_both": 377.25,
+     "ge_den_f1015": 17.58,
+     "ge_den_f1015_cold": 6.79,
+     "n_ge_windows": 1000.32,
+     "n_den_ge_windows": 77.29,
+     "n_den_ge_f_windows": 18.48,
+     "windows": 70739.81
+    },
+    "per_genome_se": {
+     "deep_den": 38.31,
+     "deep_nea": 39.46,
+     "deep_neither": 32.0,
+     "deep_both": 106.46,
+     "deep_all": 112.18,
+     "ge_all": 29.78,
+     "ge_den": 9.92,
+     "ge_nea": 9.66,
+     "ge_neither": 13.76,
+     "ge_both": 25.76,
+     "ge_den_f1015": 5.9,
+     "ge_den_f1015_cold": 3.3,
+     "n_ge_windows": 70.97,
+     "n_den_ge_windows": 13.13,
+     "n_den_ge_f_windows": 5.96,
+     "windows": 875.23
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.11,
+      0.63,
+      7.36
+     ],
+     "deep_neither_over_both": 0.086,
+     "fraction_deep_reaching_ge34.15": 0.0739,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      1.01,
+      1.72,
+      5.99
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 86.14,
+    "max_dbo10_africa_only_den_type_deep": 53.1,
+    "africa_only_ge34.15_windows": 1161,
+    "africa_only_den_type_ge34.15_windows": 20,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 4,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 179.94,
+     "deep_nea": 173.41,
+     "deep_neither": 5176.5,
+     "deep_both": 858.4,
+     "deep_all": 5974.65,
+     "ge_all": 539.86,
+     "ge_den": 12.96,
+     "ge_nea": 12.49,
+     "ge_neither": 456.27,
+     "ge_both": 62.46,
+     "ge_den_f1015": 5.74,
+     "ge_den_f1015_cold": 3.73,
+     "n_ge_windows": 1000.32,
+     "n_den_ge_windows": 17.33,
+     "n_den_ge_f_windows": 5.74,
+     "windows": 70739.81
+    },
+    "per_genome_se": {
+     "deep_den": 17.15,
+     "deep_nea": 17.2,
+     "deep_neither": 103.01,
+     "deep_both": 41.84,
+     "deep_all": 112.18,
+     "ge_all": 29.78,
+     "ge_den": 5.15,
+     "ge_nea": 4.56,
+     "ge_neither": 27.6,
+     "ge_both": 10.05,
+     "ge_den_f1015": 4.08,
+     "ge_den_f1015_cold": 2.64,
+     "n_ge_windows": 70.97,
+     "n_den_ge_windows": 7.38,
+     "n_den_ge_f_windows": 4.08,
+     "windows": 875.23
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.96,
+      28.77,
+      4.77
+     ],
+     "deep_neither_over_both": 6.03,
+     "fraction_deep_reaching_ge34.15": 0.0845,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.96,
+      35.21,
+      4.82
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_cat|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 86.14,
+    "max_dbo10_africa_only_den_type_deep": 53.1,
+    "africa_only_ge34.15_windows": 1566,
+    "africa_only_den_type_ge34.15_windows": 114,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 23,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 973.13,
+     "deep_nea": 1093.1,
+     "deep_neither": 1207.65,
+     "deep_both": 6452.7,
+     "deep_all": 7606.89,
+     "ge_all": 711.25,
+     "ge_den": 78.51,
+     "ge_nea": 74.03,
+     "ge_neither": 153.29,
+     "ge_both": 486.84,
+     "ge_den_f1015": 17.58,
+     "ge_den_f1015_cold": 6.79,
+     "n_ge_windows": 1295.53,
+     "n_den_ge_windows": 102.72,
+     "n_den_ge_f_windows": 18.48,
+     "windows": 99090.09
+    },
+    "per_genome_se": {
+     "deep_den": 44.87,
+     "deep_nea": 46.19,
+     "deep_neither": 50.32,
+     "deep_both": 118.89,
+     "deep_all": 128.28,
+     "ge_all": 33.37,
+     "ge_den": 10.88,
+     "ge_nea": 10.33,
+     "ge_neither": 14.96,
+     "ge_both": 28.63,
+     "ge_den_f1015": 5.9,
+     "ge_den_f1015_cold": 3.3,
+     "n_ge_windows": 78.52,
+     "n_den_ge_windows": 15.74,
+     "n_den_ge_f_windows": 5.96,
+     "windows": 1145.84
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.12,
+      1.24,
+      6.63
+     ],
+     "deep_neither_over_both": 0.187,
+     "fraction_deep_reaching_ge34.15": 0.0731,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.94,
+      1.95,
+      6.2
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_cat|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 86.14,
+    "max_dbo10_africa_only_den_type_deep": 53.1,
+    "africa_only_ge34.15_windows": 1566,
+    "africa_only_den_type_ge34.15_windows": 30,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 4,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 258.12,
+     "deep_nea": 245.46,
+     "deep_neither": 6543.12,
+     "deep_both": 1308.1,
+     "deep_all": 7606.89,
+     "ge_all": 711.25,
+     "ge_den": 19.66,
+     "ge_nea": 16.35,
+     "ge_neither": 582.23,
+     "ge_both": 99.85,
+     "ge_den_f1015": 5.74,
+     "ge_den_f1015_cold": 3.73,
+     "n_ge_windows": 1295.53,
+     "n_den_ge_windows": 27.81,
+     "n_den_ge_f_windows": 5.74,
+     "windows": 99090.09
+    },
+    "per_genome_se": {
+     "deep_den": 21.28,
+     "deep_nea": 20.76,
+     "deep_neither": 117.25,
+     "deep_both": 50.54,
+     "deep_all": 128.28,
+     "ge_all": 33.37,
+     "ge_den": 6.06,
+     "ge_nea": 5.2,
+     "ge_neither": 29.72,
+     "ge_both": 13.56,
+     "ge_den_f1015": 4.08,
+     "ge_den_f1015_cold": 2.64,
+     "n_ge_windows": 78.52,
+     "n_den_ge_windows": 9.26,
+     "n_den_ge_f_windows": 4.08,
+     "windows": 1145.84
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.95,
+      25.35,
+      5.07
+     ],
+     "deep_neither_over_both": 5.002,
+     "fraction_deep_reaching_ge34.15": 0.0851,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.83,
+      29.61,
+      5.08
+     ]
+    }
+   },
+   "unmasked|blockrule_sim|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 88.27,
+    "max_dbo10_africa_only_den_type_deep": 56.99,
+    "africa_only_ge34.15_windows": 1458,
+    "africa_only_den_type_ge34.15_windows": 54,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 10,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 606.47,
+     "deep_nea": 616.22,
+     "deep_neither": 480.13,
+     "deep_both": 5559.57,
+     "deep_all": 6080.04,
+     "ge_all": 539.6,
+     "ge_den": 36.15,
+     "ge_nea": 59.02,
+     "ge_neither": 111.35,
+     "ge_both": 389.59,
+     "ge_den_f1015": 6.98,
+     "ge_den_f1015_cold": 4.46,
+     "n_ge_windows": 1098.97,
+     "n_den_ge_windows": 47.45,
+     "n_den_ge_f_windows": 7.2,
+     "windows": 100954.81
+    },
+    "per_genome_se": {
+     "deep_den": 33.36,
+     "deep_nea": 31.84,
+     "deep_neither": 31.27,
+     "deep_both": 98.1,
+     "deep_all": 102.08,
+     "ge_all": 29.82,
+     "ge_den": 7.38,
+     "ge_nea": 9.59,
+     "ge_neither": 14.45,
+     "ge_both": 26.16,
+     "ge_den_f1015": 3.28,
+     "ge_den_f1015_cold": 2.7,
+     "n_ge_windows": 77.98,
+     "n_den_ge_windows": 11.35,
+     "n_den_ge_f_windows": 3.31,
+     "windows": 569.38
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.02,
+      0.79,
+      9.17
+     ],
+     "deep_neither_over_both": 0.086,
+     "fraction_deep_reaching_ge34.15": 0.0743,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      1.63,
+      3.08,
+      10.78
+     ]
+    }
+   },
+   "unmasked|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 88.27,
+    "max_dbo10_africa_only_den_type_deep": 56.99,
+    "africa_only_ge34.15_windows": 1458,
+    "africa_only_den_type_ge34.15_windows": 15,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 1,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 158.85,
+     "deep_nea": 162.97,
+     "deep_neither": 5308.68,
+     "deep_both": 959.27,
+     "deep_all": 6080.04,
+     "ge_all": 539.6,
+     "ge_den": 8.11,
+     "ge_nea": 17.54,
+     "ge_neither": 453.9,
+     "ge_both": 68.55,
+     "ge_den_f1015": 0.22,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 1098.97,
+     "n_den_ge_windows": 17.62,
+     "n_den_ge_f_windows": 0.22,
+     "windows": 100954.81
+    },
+    "per_genome_se": {
+     "deep_den": 14.93,
+     "deep_nea": 16.43,
+     "deep_neither": 96.34,
+     "deep_both": 43.29,
+     "deep_all": 102.08,
+     "ge_all": 29.82,
+     "ge_den": 3.6,
+     "ge_nea": 5.82,
+     "ge_neither": 27.76,
+     "ge_both": 11.13,
+     "ge_den_f1015": 0.22,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 77.98,
+     "n_den_ge_windows": 9.38,
+     "n_den_ge_f_windows": 0.22,
+     "windows": 569.38
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.03,
+      33.42,
+      6.04
+     ],
+     "deep_neither_over_both": 5.534,
+     "fraction_deep_reaching_ge34.15": 0.0819,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      2.16,
+      55.97,
+      8.45
+     ]
+    }
+   },
+   "unmasked|blockrule_cat|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 88.27,
+    "max_dbo10_africa_only_den_type_deep": 56.99,
+    "africa_only_ge34.15_windows": 1936,
+    "africa_only_den_type_ge34.15_windows": 69,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 10,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 840.69,
+     "deep_nea": 869.53,
+     "deep_neither": 1274.41,
+     "deep_both": 6593.06,
+     "deep_all": 7603.26,
+     "ge_all": 687.46,
+     "ge_den": 48.56,
+     "ge_nea": 72.04,
+     "ge_neither": 159.08,
+     "ge_both": 478.04,
+     "ge_den_f1015": 6.98,
+     "ge_den_f1015_cold": 4.46,
+     "n_ge_windows": 1411.2,
+     "n_den_ge_windows": 65.81,
+     "n_den_ge_f_windows": 7.2,
+     "windows": 133445.81
+    },
+    "per_genome_se": {
+     "deep_den": 39.36,
+     "deep_nea": 40.15,
+     "deep_neither": 50.06,
+     "deep_both": 105.37,
+     "deep_all": 111.32,
+     "ge_all": 33.74,
+     "ge_den": 8.97,
+     "ge_nea": 11.05,
+     "ge_neither": 16.24,
+     "ge_both": 28.5,
+     "ge_den_f1015": 3.28,
+     "ge_den_f1015_cold": 2.7,
+     "n_ge_windows": 86.31,
+     "n_den_ge_windows": 13.64,
+     "n_den_ge_f_windows": 3.31,
+     "windows": 488.33
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.03,
+      1.52,
+      7.84
+     ],
+     "deep_neither_over_both": 0.193,
+     "fraction_deep_reaching_ge34.15": 0.0718,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      1.48,
+      3.28,
+      9.84
+     ]
+    }
+   },
+   "unmasked|blockrule_cat|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 88.27,
+    "max_dbo10_africa_only_den_type_deep": 56.99,
+    "africa_only_ge34.15_windows": 1936,
+    "africa_only_den_type_ge34.15_windows": 26,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 1,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 222.0,
+     "deep_nea": 221.44,
+     "deep_neither": 6603.64,
+     "deep_both": 1400.73,
+     "deep_all": 7603.26,
+     "ge_all": 687.46,
+     "ge_den": 12.79,
+     "ge_nea": 19.78,
+     "ge_neither": 567.72,
+     "ge_both": 100.42,
+     "ge_den_f1015": 0.22,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 1411.2,
+     "n_den_ge_windows": 26.76,
+     "n_den_ge_f_windows": 0.22,
+     "windows": 133445.81
+    },
+    "per_genome_se": {
+     "deep_den": 19.83,
+     "deep_nea": 19.55,
+     "deep_neither": 104.9,
+     "deep_both": 49.52,
+     "deep_all": 111.32,
+     "ge_all": 33.74,
+     "ge_den": 4.5,
+     "ge_nea": 6.09,
+     "ge_neither": 30.38,
+     "ge_both": 13.46,
+     "ge_den_f1015": 0.22,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 86.31,
+     "n_den_ge_windows": 10.81,
+     "n_den_ge_f_windows": 0.22,
+     "windows": 488.33
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.0,
+      29.75,
+      6.31
+     ],
+     "deep_neither_over_both": 4.714,
+     "fraction_deep_reaching_ge34.15": 0.0814,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      1.55,
+      44.39,
+      7.85
+     ]
+    }
+   }
+  },
+  "decode2019_ragsdale_continuous_migration": {
+   "n_reps": 600,
+   "gc": null,
+   "masked_archaic_plus_strict|blockrule_sim|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 38.13,
+    "max_dbo10_africa_only_den_type_deep": 34.86,
+    "africa_only_ge34.15_windows": 3,
+    "africa_only_den_type_ge34.15_windows": 1,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 1,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 76.66,
+     "deep_nea": 58.81,
+     "deep_neither": 20.7,
+     "deep_both": 423.16,
+     "deep_all": 524.71,
+     "ge_all": 2.07,
+     "ge_den": 0.22,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 1.85,
+     "ge_den_f1015": 0.22,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 3.92,
+     "n_den_ge_windows": 0.22,
+     "n_den_ge_f_windows": 0.22,
+     "windows": 56154.79
+    },
+    "per_genome_se": {
+     "deep_den": 11.14,
+     "deep_nea": 9.89,
+     "deep_neither": 6.21,
+     "deep_both": 26.2,
+     "deep_all": 29.84,
+     "ge_all": 1.86,
+     "ge_den": 0.22,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 1.85,
+     "ge_den_f1015": 0.22,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 3.7,
+     "n_den_ge_windows": 0.22,
+     "n_den_ge_f_windows": 0.22,
+     "windows": 748.04
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.77,
+      0.27,
+      5.52
+     ],
+     "deep_neither_over_both": 0.049,
+     "fraction_deep_reaching_ge34.15": 0.0036,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.0,
+      0.0,
+      8.41
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 38.13,
+    "max_dbo10_africa_only_den_type_deep": 27.25,
+    "africa_only_ge34.15_windows": 3,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 42.44,
+     "deep_nea": 33.65,
+     "deep_neither": 355.27,
+     "deep_both": 123.69,
+     "deep_all": 524.71,
+     "ge_all": 2.07,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 2.07,
+     "ge_both": 0.0,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 3.92,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 56154.79
+    },
+    "per_genome_se": {
+     "deep_den": 8.03,
+     "deep_nea": 7.11,
+     "deep_neither": 24.14,
+     "deep_both": 15.2,
+     "deep_all": 29.84,
+     "ge_all": 1.86,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 1.86,
+     "ge_both": 0.0,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 3.7,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 748.04
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.79,
+      8.37,
+      2.91
+     ],
+     "deep_neither_over_both": 2.872,
+     "fraction_deep_reaching_ge34.15": 0.0037,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_cat|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 38.13,
+    "max_dbo10_africa_only_den_type_deep": 34.86,
+    "africa_only_ge34.15_windows": 6,
+    "africa_only_den_type_ge34.15_windows": 1,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 1,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 94.82,
+     "deep_nea": 74.18,
+     "deep_neither": 32.45,
+     "deep_both": 550.95,
+     "deep_all": 681.46,
+     "ge_all": 4.46,
+     "ge_den": 0.22,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 4.23,
+     "ge_den_f1015": 0.22,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 6.3,
+     "n_den_ge_windows": 0.22,
+     "n_den_ge_f_windows": 0.22,
+     "windows": 78002.54
+    },
+    "per_genome_se": {
+     "deep_den": 11.98,
+     "deep_nea": 11.12,
+     "deep_neither": 7.46,
+     "deep_both": 29.24,
+     "deep_all": 33.24,
+     "ge_all": 2.7,
+     "ge_den": 0.22,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 2.69,
+     "ge_den_f1015": 0.22,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 4.19,
+     "n_den_ge_windows": 0.22,
+     "n_den_ge_f_windows": 0.22,
+     "windows": 952.49
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.78,
+      0.34,
+      5.81
+     ],
+     "deep_neither_over_both": 0.059,
+     "fraction_deep_reaching_ge34.15": 0.0059,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.0,
+      0.0,
+      19.23
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_cat|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 38.13,
+    "max_dbo10_africa_only_den_type_deep": 31.6,
+    "africa_only_ge34.15_windows": 6,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 58.29,
+     "deep_nea": 44.62,
+     "deep_neither": 444.7,
+     "deep_both": 170.66,
+     "deep_all": 681.46,
+     "ge_all": 4.46,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 2.52,
+     "ge_both": 1.94,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 6.3,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 78002.54
+    },
+    "per_genome_se": {
+     "deep_den": 9.33,
+     "deep_nea": 8.5,
+     "deep_neither": 26.43,
+     "deep_both": 17.03,
+     "deep_all": 33.24,
+     "ge_all": 2.7,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 1.89,
+     "ge_both": 1.94,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 4.19,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 952.49
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.77,
+      7.63,
+      2.93
+     ],
+     "deep_neither_over_both": 2.606,
+     "fraction_deep_reaching_ge34.15": 0.0062,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   "unmasked|blockrule_sim|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 33.9,
+    "max_dbo10_africa_only_den_type_deep": 30.89,
+    "africa_only_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 76.15,
+     "deep_nea": 58.32,
+     "deep_neither": 21.6,
+     "deep_both": 376.17,
+     "deep_all": 486.14,
+     "ge_all": 0.0,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 0.0,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 0.0,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 93936.14
+    },
+    "per_genome_se": {
+     "deep_den": 11.44,
+     "deep_nea": 10.32,
+     "deep_neither": 5.58,
+     "deep_both": 23.98,
+     "deep_all": 28.81,
+     "ge_all": 0.0,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 0.0,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 0.0,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 610.31
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.77,
+      0.28,
+      4.94
+     ],
+     "deep_neither_over_both": 0.057,
+     "fraction_deep_reaching_ge34.15": 0.0,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   "unmasked|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 33.9,
+    "max_dbo10_africa_only_den_type_deep": 25.9,
+    "africa_only_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 56.0,
+     "deep_nea": 30.95,
+     "deep_neither": 313.53,
+     "deep_both": 134.81,
+     "deep_all": 486.14,
+     "ge_all": 0.0,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 0.0,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 0.0,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 93936.14
+    },
+    "per_genome_se": {
+     "deep_den": 9.55,
+     "deep_nea": 6.79,
+     "deep_neither": 27.03,
+     "deep_both": 22.96,
+     "deep_all": 28.81,
+     "ge_all": 0.0,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 0.0,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 0.0,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 610.31
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.55,
+      5.6,
+      2.41
+     ],
+     "deep_neither_over_both": 2.326,
+     "fraction_deep_reaching_ge34.15": 0.0,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   "unmasked|blockrule_cat|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 34.04,
+    "max_dbo10_africa_only_den_type_deep": 34.04,
+    "africa_only_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 92.24,
+     "deep_nea": 66.05,
+     "deep_neither": 35.09,
+     "deep_both": 480.01,
+     "deep_all": 620.11,
+     "ge_all": 0.0,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 0.0,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 0.0,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 116774.01
+    },
+    "per_genome_se": {
+     "deep_den": 12.41,
+     "deep_nea": 11.05,
+     "deep_neither": 7.18,
+     "deep_both": 26.17,
+     "deep_all": 31.91,
+     "ge_all": 0.0,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 0.0,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 0.0,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 571.43
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.72,
+      0.38,
+      5.2
+     ],
+     "deep_neither_over_both": 0.073,
+     "fraction_deep_reaching_ge34.15": 0.0,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   "unmasked|blockrule_cat|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 34.04,
+    "max_dbo10_africa_only_den_type_deep": 34.04,
+    "africa_only_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 67.61,
+     "deep_nea": 41.14,
+     "deep_neither": 388.03,
+     "deep_both": 177.02,
+     "deep_all": 620.11,
+     "ge_all": 0.0,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 0.0,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 0.0,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 116774.01
+    },
+    "per_genome_se": {
+     "deep_den": 10.31,
+     "deep_nea": 8.19,
+     "deep_neither": 28.76,
+     "deep_both": 24.23,
+     "deep_all": 31.91,
+     "ge_all": 0.0,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 0.0,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 0.0,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 571.43
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.61,
+      5.74,
+      2.62
+     ],
+     "deep_neither_over_both": 2.192,
+     "fraction_deep_reaching_ge34.15": 0.0,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   }
+  },
+  "decode2019_ragsdale_merger_with_stem_migration": {
+   "n_reps": 600,
+   "gc": null,
+   "masked_archaic_plus_strict|blockrule_sim|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 54.75,
+    "max_dbo10_africa_only_den_type_deep": 51.36,
+    "africa_only_ge34.15_windows": 251,
+    "africa_only_den_type_ge34.15_windows": 47,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 14,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 579.97,
+     "deep_nea": 538.96,
+     "deep_neither": 106.28,
+     "deep_both": 3559.89,
+     "deep_all": 4320.4,
+     "ge_all": 137.45,
+     "ge_den": 21.8,
+     "ge_nea": 15.74,
+     "ge_neither": 10.72,
+     "ge_both": 97.54,
+     "ge_den_f1015": 6.92,
+     "ge_den_f1015_cold": 6.25,
+     "n_ge_windows": 213.81,
+     "n_den_ge_windows": 42.38,
+     "n_den_ge_f_windows": 9.76,
+     "windows": 70025.34
+    },
+    "per_genome_se": {
+     "deep_den": 31.47,
+     "deep_nea": 29.4,
+     "deep_neither": 17.08,
+     "deep_both": 82.4,
+     "deep_all": 91.87,
+     "ge_all": 15.68,
+     "ge_den": 6.51,
+     "ge_nea": 4.99,
+     "ge_neither": 4.27,
+     "ge_both": 12.72,
+     "ge_den_f1015": 3.28,
+     "ge_den_f1015_cold": 3.24,
+     "n_ge_windows": 29.4,
+     "n_den_ge_windows": 18.84,
+     "n_den_ge_f_windows": 4.82,
+     "windows": 951.69
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.93,
+      0.18,
+      6.14
+     ],
+     "deep_neither_over_both": 0.03,
+     "fraction_deep_reaching_ge34.15": 0.0287,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.72,
+      0.49,
+      4.47
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 54.75,
+    "max_dbo10_africa_only_den_type_deep": 48.55,
+    "africa_only_ge34.15_windows": 251,
+    "africa_only_den_type_ge34.15_windows": 39,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 11,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 393.42,
+     "deep_nea": 322.91,
+     "deep_neither": 3138.52,
+     "deep_both": 956.38,
+     "deep_all": 4320.4,
+     "ge_all": 137.45,
+     "ge_den": 12.14,
+     "ge_nea": 13.13,
+     "ge_neither": 74.85,
+     "ge_both": 37.78,
+     "ge_den_f1015": 4.76,
+     "ge_den_f1015_cold": 4.31,
+     "n_ge_windows": 213.81,
+     "n_den_ge_windows": 30.79,
+     "n_den_ge_f_windows": 5.66,
+     "windows": 70025.34
+    },
+    "per_genome_se": {
+     "deep_den": 26.66,
+     "deep_nea": 23.27,
+     "deep_neither": 77.79,
+     "deep_both": 41.53,
+     "deep_all": 91.87,
+     "ge_all": 15.68,
+     "ge_den": 5.1,
+     "ge_nea": 4.61,
+     "ge_neither": 12.28,
+     "ge_both": 7.64,
+     "ge_den_f1015": 2.64,
+     "ge_den_f1015_cold": 2.6,
+     "n_ge_windows": 29.4,
+     "n_den_ge_windows": 18.13,
+     "n_den_ge_f_windows": 2.86,
+     "windows": 951.69
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.82,
+      7.98,
+      2.43
+     ],
+     "deep_neither_over_both": 3.282,
+     "fraction_deep_reaching_ge34.15": 0.0286,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      1.08,
+      6.17,
+      3.11
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_cat|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 54.75,
+    "max_dbo10_africa_only_den_type_deep": 51.36,
+    "africa_only_ge34.15_windows": 337,
+    "africa_only_den_type_ge34.15_windows": 53,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 14,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 681.88,
+     "deep_nea": 667.3,
+     "deep_neither": 263.6,
+     "deep_both": 4668.98,
+     "deep_all": 5604.47,
+     "ge_all": 186.22,
+     "ge_den": 28.06,
+     "ge_nea": 24.22,
+     "ge_neither": 17.19,
+     "ge_both": 125.55,
+     "ge_den_f1015": 6.92,
+     "ge_den_f1015_cold": 6.25,
+     "n_ge_windows": 284.23,
+     "n_den_ge_windows": 50.58,
+     "n_den_ge_f_windows": 9.76,
+     "windows": 89809.16
+    },
+    "per_genome_se": {
+     "deep_den": 35.91,
+     "deep_nea": 33.03,
+     "deep_neither": 24.08,
+     "deep_both": 92.55,
+     "deep_all": 103.45,
+     "ge_all": 18.61,
+     "ge_den": 7.76,
+     "ge_nea": 6.17,
+     "ge_neither": 5.33,
+     "ge_both": 14.54,
+     "ge_den_f1015": 3.28,
+     "ge_den_f1015_cold": 3.24,
+     "n_ge_windows": 33.63,
+     "n_den_ge_windows": 19.52,
+     "n_den_ge_f_windows": 4.82,
+     "windows": 1119.37
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.98,
+      0.39,
+      6.85
+     ],
+     "deep_neither_over_both": 0.056,
+     "fraction_deep_reaching_ge34.15": 0.0296,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.86,
+      0.61,
+      4.47
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_cat|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 54.75,
+    "max_dbo10_africa_only_den_type_deep": 48.55,
+    "africa_only_ge34.15_windows": 337,
+    "africa_only_den_type_ge34.15_windows": 45,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 11,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 519.21,
+     "deep_nea": 424.39,
+     "deep_neither": 4149.55,
+     "deep_both": 1211.71,
+     "deep_all": 5604.47,
+     "ge_all": 186.22,
+     "ge_den": 18.4,
+     "ge_nea": 19.32,
+     "ge_neither": 100.84,
+     "ge_both": 48.11,
+     "ge_den_f1015": 4.76,
+     "ge_den_f1015_cold": 4.31,
+     "n_ge_windows": 284.23,
+     "n_den_ge_windows": 38.98,
+     "n_den_ge_f_windows": 5.66,
+     "windows": 89809.16
+    },
+    "per_genome_se": {
+     "deep_den": 31.23,
+     "deep_nea": 27.73,
+     "deep_neither": 87.26,
+     "deep_both": 46.99,
+     "deep_all": 103.45,
+     "ge_all": 18.61,
+     "ge_den": 6.64,
+     "ge_nea": 5.56,
+     "ge_neither": 13.72,
+     "ge_both": 8.94,
+     "ge_den_f1015": 2.64,
+     "ge_den_f1015_cold": 2.6,
+     "n_ge_windows": 33.63,
+     "n_den_ge_windows": 18.85,
+     "n_den_ge_f_windows": 2.86,
+     "windows": 1119.37
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.82,
+      7.99,
+      2.33
+     ],
+     "deep_neither_over_both": 3.425,
+     "fraction_deep_reaching_ge34.15": 0.0295,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      1.05,
+      5.48,
+      2.61
+     ]
+    }
+   },
+   "unmasked|blockrule_sim|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 53.56,
+    "max_dbo10_africa_only_den_type_deep": 46.88,
+    "africa_only_ge34.15_windows": 301,
+    "africa_only_den_type_ge34.15_windows": 41,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 8,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 509.0,
+     "deep_nea": 488.79,
+     "deep_neither": 99.31,
+     "deep_both": 3595.36,
+     "deep_all": 4290.72,
+     "ge_all": 108.4,
+     "ge_den": 17.64,
+     "ge_nea": 17.22,
+     "ge_neither": 10.89,
+     "ge_both": 70.47,
+     "ge_den_f1015": 4.46,
+     "ge_den_f1015_cold": 4.46,
+     "n_ge_windows": 221.24,
+     "n_den_ge_windows": 34.57,
+     "n_den_ge_f_windows": 5.13,
+     "windows": 110704.61
+    },
+    "per_genome_se": {
+     "deep_den": 28.72,
+     "deep_nea": 26.72,
+     "deep_neither": 15.08,
+     "deep_both": 83.0,
+     "deep_all": 87.68,
+     "ge_all": 13.8,
+     "ge_den": 5.34,
+     "ge_nea": 5.31,
+     "ge_neither": 4.25,
+     "ge_both": 10.58,
+     "ge_den_f1015": 2.7,
+     "ge_den_f1015_cold": 2.7,
+     "n_ge_windows": 37.41,
+     "n_den_ge_windows": 16.31,
+     "n_den_ge_f_windows": 2.8,
+     "windows": 571.74
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.96,
+      0.2,
+      7.06
+     ],
+     "deep_neither_over_both": 0.028,
+     "fraction_deep_reaching_ge34.15": 0.0231,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.98,
+      0.62,
+      3.99
+     ]
+    }
+   },
+   "unmasked|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 53.56,
+    "max_dbo10_africa_only_den_type_deep": 46.88,
+    "africa_only_ge34.15_windows": 301,
+    "africa_only_den_type_ge34.15_windows": 35,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 7,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 375.42,
+     "deep_nea": 320.74,
+     "deep_neither": 3065.24,
+     "deep_both": 1003.22,
+     "deep_all": 4290.72,
+     "ge_all": 108.4,
+     "ge_den": 9.9,
+     "ge_nea": 9.4,
+     "ge_neither": 60.72,
+     "ge_both": 28.83,
+     "ge_den_f1015": 2.52,
+     "ge_den_f1015_cold": 2.52,
+     "n_ge_windows": 221.24,
+     "n_den_ge_windows": 26.61,
+     "n_den_ge_f_windows": 3.19,
+     "windows": 110704.61
+    },
+    "per_genome_se": {
+     "deep_den": 25.05,
+     "deep_nea": 21.54,
+     "deep_neither": 75.58,
+     "deep_both": 42.19,
+     "deep_all": 87.68,
+     "ge_all": 13.8,
+     "ge_den": 3.87,
+     "ge_nea": 3.83,
+     "ge_neither": 11.08,
+     "ge_both": 6.53,
+     "ge_den_f1015": 1.89,
+     "ge_den_f1015_cold": 1.89,
+     "n_ge_windows": 37.41,
+     "n_den_ge_windows": 15.92,
+     "n_den_ge_f_windows": 2.03,
+     "windows": 571.74
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.85,
+      8.16,
+      2.67
+     ],
+     "deep_neither_over_both": 3.055,
+     "fraction_deep_reaching_ge34.15": 0.0228,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.95,
+      6.13,
+      2.91
+     ]
+    }
+   },
+   "unmasked|blockrule_cat|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 53.56,
+    "max_dbo10_africa_only_den_type_deep": 46.88,
+    "africa_only_ge34.15_windows": 381,
+    "africa_only_den_type_ge34.15_windows": 47,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 8,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 619.42,
+     "deep_nea": 599.61,
+     "deep_neither": 239.93,
+     "deep_both": 4526.14,
+     "deep_all": 5392.78,
+     "ge_all": 154.48,
+     "ge_den": 21.96,
+     "ge_nea": 21.77,
+     "ge_neither": 17.28,
+     "ge_both": 101.74,
+     "ge_den_f1015": 4.46,
+     "ge_den_f1015_cold": 4.46,
+     "n_ge_windows": 289.05,
+     "n_den_ge_windows": 42.77,
+     "n_den_ge_f_windows": 5.13,
+     "windows": 131984.47
+    },
+    "per_genome_se": {
+     "deep_den": 33.82,
+     "deep_nea": 29.96,
+     "deep_neither": 22.02,
+     "deep_both": 88.99,
+     "deep_all": 96.54,
+     "ge_all": 16.59,
+     "ge_den": 5.94,
+     "ge_nea": 5.93,
+     "ge_neither": 5.34,
+     "ge_both": 13.33,
+     "ge_den_f1015": 2.7,
+     "ge_den_f1015_cold": 2.7,
+     "n_ge_windows": 39.84,
+     "n_den_ge_windows": 17.1,
+     "n_den_ge_f_windows": 2.8,
+     "windows": 499.86
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.97,
+      0.39,
+      7.31
+     ],
+     "deep_neither_over_both": 0.053,
+     "fraction_deep_reaching_ge34.15": 0.0258,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.99,
+      0.79,
+      4.63
+     ]
+    }
+   },
+   "unmasked|blockrule_cat|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 53.56,
+    "max_dbo10_africa_only_den_type_deep": 46.88,
+    "africa_only_ge34.15_windows": 381,
+    "africa_only_den_type_ge34.15_windows": 41,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 7,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 472.97,
+     "deep_nea": 416.18,
+     "deep_neither": 3926.62,
+     "deep_both": 1241.47,
+     "deep_all": 5392.78,
+     "ge_all": 154.48,
+     "ge_den": 15.94,
+     "ge_nea": 13.27,
+     "ge_neither": 82.39,
+     "ge_both": 43.33,
+     "ge_den_f1015": 2.52,
+     "ge_den_f1015_cold": 2.52,
+     "n_ge_windows": 289.05,
+     "n_den_ge_windows": 36.52,
+     "n_den_ge_f_windows": 3.19,
+     "windows": 131984.47
+    },
+    "per_genome_se": {
+     "deep_den": 28.29,
+     "deep_nea": 24.9,
+     "deep_neither": 83.79,
+     "deep_both": 47.96,
+     "deep_all": 96.54,
+     "ge_all": 16.59,
+     "ge_den": 5.74,
+     "ge_nea": 4.65,
+     "ge_neither": 13.31,
+     "ge_both": 8.09,
+     "ge_den_f1015": 1.89,
+     "ge_den_f1015_cold": 1.89,
+     "n_ge_windows": 39.84,
+     "n_den_ge_windows": 17.27,
+     "n_den_ge_f_windows": 2.03,
+     "windows": 499.86
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.88,
+      8.3,
+      2.62
+     ],
+     "deep_neither_over_both": 3.163,
+     "fraction_deep_reaching_ge34.15": 0.0255,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.83,
+      5.17,
+      2.72
+     ]
+    }
+   }
+  },
+  "pyrho_yri_cousins2025_structured_split1.5Ma_merge290ka_80_20": {
+   "n_reps": 600,
+   "gc": null,
+   "masked_archaic_plus_strict|blockrule_sim|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 71.44,
+    "max_dbo10_africa_only_den_type_deep": 67.28,
+    "africa_only_ge34.15_windows": 656,
+    "africa_only_den_type_ge34.15_windows": 36,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 13,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 669.12,
+     "deep_nea": 805.82,
+     "deep_neither": 475.4,
+     "deep_both": 5724.19,
+     "deep_all": 6469.28,
+     "ge_all": 375.63,
+     "ge_den": 24.35,
+     "ge_nea": 30.19,
+     "ge_neither": 69.67,
+     "ge_both": 290.46,
+     "ge_den_f1015": 10.87,
+     "ge_den_f1015_cold": 2.01,
+     "n_ge_windows": 564.99,
+     "n_den_ge_windows": 32.41,
+     "n_den_ge_f_windows": 12.66,
+     "windows": 72082.95
+    },
+    "per_genome_se": {
+     "deep_den": 33.73,
+     "deep_nea": 36.74,
+     "deep_neither": 30.83,
+     "deep_both": 117.02,
+     "deep_all": 125.54,
+     "ge_all": 26.17,
+     "ge_den": 6.16,
+     "ge_nea": 7.23,
+     "ge_neither": 10.91,
+     "ge_both": 22.73,
+     "ge_den_f1015": 4.18,
+     "ge_den_f1015_cold": 1.8,
+     "n_ge_windows": 43.31,
+     "n_den_ge_windows": 10.7,
+     "n_den_ge_f_windows": 5.2,
+     "windows": 902.84
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.2,
+      0.71,
+      8.55
+     ],
+     "deep_neither_over_both": 0.083,
+     "fraction_deep_reaching_ge34.15": 0.0489,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      1.24,
+      2.86,
+      11.93
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 71.44,
+    "max_dbo10_africa_only_den_type_deep": 42.59,
+    "africa_only_ge34.15_windows": 656,
+    "africa_only_den_type_ge34.15_windows": 20,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 5,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 138.86,
+     "deep_nea": 119.02,
+     "deep_neither": 5801.54,
+     "deep_both": 794.2,
+     "deep_all": 6469.28,
+     "ge_all": 375.63,
+     "ge_den": 11.26,
+     "ge_nea": 3.73,
+     "ge_neither": 333.35,
+     "ge_both": 29.97,
+     "ge_den_f1015": 4.25,
+     "ge_den_f1015_cold": 2.01,
+     "n_ge_windows": 564.99,
+     "n_den_ge_windows": 17.31,
+     "n_den_ge_f_windows": 4.25,
+     "windows": 72082.95
+    },
+    "per_genome_se": {
+     "deep_den": 15.27,
+     "deep_nea": 13.84,
+     "deep_neither": 117.41,
+     "deep_both": 39.45,
+     "deep_all": 125.54,
+     "ge_all": 26.17,
+     "ge_den": 4.15,
+     "ge_nea": 2.06,
+     "ge_neither": 24.19,
+     "ge_both": 6.67,
+     "ge_den_f1015": 2.54,
+     "ge_den_f1015_cold": 1.8,
+     "n_ge_windows": 43.31,
+     "n_den_ge_windows": 8.07,
+     "n_den_ge_f_windows": 2.54,
+     "windows": 902.84
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.86,
+      41.78,
+      5.72
+     ],
+     "deep_neither_over_both": 7.305,
+     "fraction_deep_reaching_ge34.15": 0.0548,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.33,
+      29.6,
+      2.66
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_cat|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 71.44,
+    "max_dbo10_africa_only_den_type_deep": 67.28,
+    "africa_only_ge34.15_windows": 889,
+    "africa_only_den_type_ge34.15_windows": 45,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 13,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 909.15,
+     "deep_nea": 1052.4,
+     "deep_neither": 1276.82,
+     "deep_both": 6842.81,
+     "deep_all": 8054.56,
+     "ge_all": 491.06,
+     "ge_den": 29.06,
+     "ge_nea": 40.47,
+     "ge_neither": 120.47,
+     "ge_both": 348.69,
+     "ge_den_f1015": 10.87,
+     "ge_den_f1015_cold": 2.01,
+     "n_ge_windows": 750.19,
+     "n_den_ge_windows": 39.13,
+     "n_den_ge_f_windows": 12.66,
+     "windows": 99627.65
+    },
+    "per_genome_se": {
+     "deep_den": 39.85,
+     "deep_nea": 42.87,
+     "deep_neither": 52.88,
+     "deep_both": 127.77,
+     "deep_all": 138.72,
+     "ge_all": 31.49,
+     "ge_den": 6.62,
+     "ge_nea": 8.2,
+     "ge_neither": 15.07,
+     "ge_both": 24.85,
+     "ge_den_f1015": 4.18,
+     "ge_den_f1015_cold": 1.8,
+     "n_ge_windows": 50.97,
+     "n_den_ge_windows": 11.34,
+     "n_den_ge_f_windows": 5.2,
+     "windows": 1164.12
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.16,
+      1.4,
+      7.53
+     ],
+     "deep_neither_over_both": 0.187,
+     "fraction_deep_reaching_ge34.15": 0.0487,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      1.39,
+      4.15,
+      12.0
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_cat|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 71.44,
+    "max_dbo10_africa_only_den_type_deep": 42.59,
+    "africa_only_ge34.15_windows": 889,
+    "africa_only_den_type_ge34.15_windows": 22,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 5,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 189.09,
+     "deep_nea": 180.9,
+     "deep_neither": 7206.83,
+     "deep_both": 1205.51,
+     "deep_all": 8054.56,
+     "ge_all": 491.06,
+     "ge_den": 11.49,
+     "ge_nea": 9.61,
+     "ge_neither": 428.45,
+     "ge_both": 47.84,
+     "ge_den_f1015": 4.25,
+     "ge_den_f1015_cold": 2.01,
+     "n_ge_windows": 750.19,
+     "n_den_ge_windows": 17.76,
+     "n_den_ge_f_windows": 4.25,
+     "windows": 99627.65
+    },
+    "per_genome_se": {
+     "deep_den": 17.68,
+     "deep_nea": 17.67,
+     "deep_neither": 127.17,
+     "deep_both": 49.57,
+     "deep_all": 138.72,
+     "ge_all": 31.49,
+     "ge_den": 4.16,
+     "ge_nea": 3.75,
+     "ge_neither": 28.86,
+     "ge_both": 9.09,
+     "ge_den_f1015": 2.54,
+     "ge_den_f1015_cold": 1.8,
+     "n_ge_windows": 50.97,
+     "n_den_ge_windows": 8.09,
+     "n_den_ge_f_windows": 2.54,
+     "windows": 1164.12
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.96,
+      38.11,
+      6.38
+     ],
+     "deep_neither_over_both": 5.978,
+     "fraction_deep_reaching_ge34.15": 0.0559,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.84,
+      37.29,
+      4.16
+     ]
+    }
+   },
+   "unmasked|blockrule_sim|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 68.1,
+    "max_dbo10_africa_only_den_type_deep": 46.17,
+    "africa_only_ge34.15_windows": 729,
+    "africa_only_den_type_ge34.15_windows": 27,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 8,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 533.62,
+     "deep_nea": 631.67,
+     "deep_neither": 463.92,
+     "deep_both": 6086.74,
+     "deep_all": 6645.02,
+     "ge_all": 354.74,
+     "ge_den": 19.52,
+     "ge_nea": 25.95,
+     "ge_neither": 62.69,
+     "ge_both": 268.78,
+     "ge_den_f1015": 4.48,
+     "ge_den_f1015_cold": 2.01,
+     "n_ge_windows": 546.85,
+     "n_den_ge_windows": 23.78,
+     "n_den_ge_f_windows": 6.49,
+     "windows": 103619.77
+    },
+    "per_genome_se": {
+     "deep_den": 30.39,
+     "deep_nea": 32.98,
+     "deep_neither": 31.5,
+     "deep_both": 101.32,
+     "deep_all": 102.92,
+     "ge_all": 25.7,
+     "ge_den": 6.57,
+     "ge_nea": 6.61,
+     "ge_neither": 10.52,
+     "ge_both": 22.13,
+     "ge_den_f1015": 2.55,
+     "ge_den_f1015_cold": 1.8,
+     "n_ge_windows": 42.67,
+     "n_den_ge_windows": 9.03,
+     "n_den_ge_f_windows": 4.02,
+     "windows": 440.63
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.18,
+      0.87,
+      11.41
+     ],
+     "deep_neither_over_both": 0.076,
+     "fraction_deep_reaching_ge34.15": 0.046,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      1.33,
+      3.21,
+      13.77
+     ]
+    }
+   },
+   "unmasked|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 68.1,
+    "max_dbo10_africa_only_den_type_deep": 39.99,
+    "africa_only_ge34.15_windows": 729,
+    "africa_only_den_type_ge34.15_windows": 17,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 5,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 135.81,
+     "deep_nea": 143.0,
+     "deep_neither": 5900.62,
+     "deep_both": 904.55,
+     "deep_all": 6645.02,
+     "ge_all": 354.74,
+     "ge_den": 12.6,
+     "ge_nea": 6.34,
+     "ge_neither": 309.02,
+     "ge_both": 31.62,
+     "ge_den_f1015": 4.03,
+     "ge_den_f1015_cold": 2.01,
+     "n_ge_windows": 546.85,
+     "n_den_ge_windows": 15.07,
+     "n_den_ge_f_windows": 4.25,
+     "windows": 103619.77
+    },
+    "per_genome_se": {
+     "deep_den": 14.11,
+     "deep_nea": 13.73,
+     "deep_neither": 100.04,
+     "deep_both": 40.03,
+     "deep_all": 102.92,
+     "ge_all": 25.7,
+     "ge_den": 5.15,
+     "ge_nea": 2.82,
+     "ge_neither": 23.28,
+     "ge_both": 6.68,
+     "ge_den_f1015": 2.53,
+     "ge_den_f1015_cold": 1.8,
+     "n_ge_windows": 42.67,
+     "n_den_ge_windows": 6.55,
+     "n_den_ge_f_windows": 2.56,
+     "windows": 440.63
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.05,
+      43.45,
+      6.66
+     ],
+     "deep_neither_over_both": 6.523,
+     "fraction_deep_reaching_ge34.15": 0.0501,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.5,
+      24.53,
+      2.51
+     ]
+    }
+   },
+   "unmasked|blockrule_cat|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 68.1,
+    "max_dbo10_africa_only_den_type_deep": 46.17,
+    "africa_only_ge34.15_windows": 999,
+    "africa_only_den_type_ge34.15_windows": 42,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 8,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 735.41,
+     "deep_nea": 874.93,
+     "deep_neither": 1327.22,
+     "deep_both": 7098.6,
+     "deep_all": 8195.84,
+     "ge_all": 474.17,
+     "ge_den": 25.12,
+     "ge_nea": 37.04,
+     "ge_neither": 111.33,
+     "ge_both": 335.83,
+     "ge_den_f1015": 4.48,
+     "ge_den_f1015_cold": 2.01,
+     "n_ge_windows": 734.12,
+     "n_den_ge_windows": 31.84,
+     "n_den_ge_f_windows": 6.49,
+     "windows": 135564.38
+    },
+    "per_genome_se": {
+     "deep_den": 37.03,
+     "deep_nea": 39.61,
+     "deep_neither": 48.89,
+     "deep_both": 110.92,
+     "deep_all": 113.86,
+     "ge_all": 29.94,
+     "ge_den": 7.01,
+     "ge_nea": 8.21,
+     "ge_neither": 14.54,
+     "ge_both": 24.43,
+     "ge_den_f1015": 2.55,
+     "ge_den_f1015_cold": 1.8,
+     "n_ge_windows": 49.74,
+     "n_den_ge_windows": 9.82,
+     "n_den_ge_f_windows": 4.02,
+     "windows": 439.19
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.19,
+      1.8,
+      9.65
+     ],
+     "deep_neither_over_both": 0.187,
+     "fraction_deep_reaching_ge34.15": 0.0472,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      1.47,
+      4.43,
+      13.37
+     ]
+    }
+   },
+   "unmasked|blockrule_cat|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 68.1,
+    "max_dbo10_africa_only_den_type_deep": 39.99,
+    "africa_only_ge34.15_windows": 999,
+    "africa_only_den_type_ge34.15_windows": 20,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 5,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 183.61,
+     "deep_nea": 195.68,
+     "deep_neither": 7252.8,
+     "deep_both": 1326.35,
+     "deep_all": 8195.84,
+     "ge_all": 474.17,
+     "ge_den": 13.05,
+     "ge_nea": 14.38,
+     "ge_neither": 404.46,
+     "ge_both": 51.21,
+     "ge_den_f1015": 4.03,
+     "ge_den_f1015_cold": 2.01,
+     "n_ge_windows": 734.12,
+     "n_den_ge_windows": 15.74,
+     "n_den_ge_f_windows": 4.25,
+     "windows": 135564.38
+    },
+    "per_genome_se": {
+     "deep_den": 16.97,
+     "deep_nea": 16.8,
+     "deep_neither": 107.34,
+     "deep_both": 50.44,
+     "deep_all": 113.86,
+     "ge_all": 29.94,
+     "ge_den": 5.16,
+     "ge_nea": 4.64,
+     "ge_neither": 27.63,
+     "ge_both": 8.34,
+     "ge_den_f1015": 2.53,
+     "ge_den_f1015_cold": 1.8,
+     "n_ge_windows": 49.74,
+     "n_den_ge_windows": 6.56,
+     "n_den_ge_f_windows": 2.56,
+     "windows": 439.19
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.07,
+      39.5,
+      7.22
+     ],
+     "deep_neither_over_both": 5.468,
+     "fraction_deep_reaching_ge34.15": 0.0529,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      1.1,
+      30.99,
+      3.92
+     ]
+    }
+   }
+  },
+  "pyrho_yri_gc_ragsdale_merger_with_stem_migration": {
+   "n_reps": 600,
+   "gc": [
+    5.9e-08,
+    100.0
+   ],
+   "masked_archaic_plus_strict|blockrule_sim|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 37.24,
+    "max_dbo10_africa_only_den_type_deep": 34.48,
+    "africa_only_ge34.15_windows": 7,
+    "africa_only_den_type_ge34.15_windows": 1,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 302.41,
+     "deep_nea": 313.78,
+     "deep_neither": 29.14,
+     "deep_both": 2345.18,
+     "deep_all": 2775.66,
+     "ge_all": 4.31,
+     "ge_den": 0.22,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 4.08,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 6.38,
+     "n_den_ge_windows": 0.22,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 73793.27
+    },
+    "per_genome_se": {
+     "deep_den": 24.18,
+     "deep_nea": 24.17,
+     "deep_neither": 6.9,
+     "deep_both": 68.13,
+     "deep_all": 74.42,
+     "ge_all": 2.6,
+     "ge_den": 0.22,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 2.59,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 4.14,
+     "n_den_ge_windows": 0.22,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 945.36
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.04,
+      0.1,
+      7.75
+     ],
+     "deep_neither_over_both": 0.012,
+     "fraction_deep_reaching_ge34.15": 0.0014,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.0,
+      0.0,
+      18.55
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 37.24,
+    "max_dbo10_africa_only_den_type_deep": 34.48,
+    "africa_only_ge34.15_windows": 7,
+    "africa_only_den_type_ge34.15_windows": 1,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 177.26,
+     "deep_nea": 173.5,
+     "deep_neither": 2227.98,
+     "deep_both": 399.3,
+     "deep_all": 2775.66,
+     "ge_all": 4.31,
+     "ge_den": 0.22,
+     "ge_nea": 0.0,
+     "ge_neither": 3.86,
+     "ge_both": 2.07,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 6.38,
+     "n_den_ge_windows": 0.22,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 73793.27
+    },
+    "per_genome_se": {
+     "deep_den": 18.68,
+     "deep_nea": 18.99,
+     "deep_neither": 65.16,
+     "deep_both": 28.58,
+     "deep_all": 74.42,
+     "ge_all": 2.6,
+     "ge_den": 0.22,
+     "ge_nea": 0.0,
+     "ge_neither": 2.58,
+     "ge_both": 1.86,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 4.14,
+     "n_den_ge_windows": 0.22,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 945.36
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.98,
+      12.57,
+      2.25
+     ],
+     "deep_neither_over_both": 5.58,
+     "fraction_deep_reaching_ge34.15": 0.0014,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.0,
+      17.55,
+      9.41
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_cat|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 38.88,
+    "max_dbo10_africa_only_den_type_deep": 34.48,
+    "africa_only_ge34.15_windows": 9,
+    "africa_only_den_type_ge34.15_windows": 1,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 371.23,
+     "deep_nea": 369.11,
+     "deep_neither": 114.27,
+     "deep_both": 2968.61,
+     "deep_all": 3526.4,
+     "ge_all": 4.76,
+     "ge_den": 0.22,
+     "ge_nea": 0.22,
+     "ge_neither": 0.0,
+     "ge_both": 4.31,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 6.83,
+     "n_den_ge_windows": 0.22,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 91361.68
+    },
+    "per_genome_se": {
+     "deep_den": 26.39,
+     "deep_nea": 25.57,
+     "deep_neither": 13.68,
+     "deep_both": 78.83,
+     "deep_all": 86.72,
+     "ge_all": 2.62,
+     "ge_den": 0.22,
+     "ge_nea": 0.22,
+     "ge_neither": 0.0,
+     "ge_both": 2.6,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 4.15,
+     "n_den_ge_windows": 0.22,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 1105.3
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.99,
+      0.31,
+      8.0
+     ],
+     "deep_neither_over_both": 0.038,
+     "fraction_deep_reaching_ge34.15": 0.0012,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      1.0,
+      0.0,
+      19.59
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_cat|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 38.88,
+    "max_dbo10_africa_only_den_type_deep": 34.48,
+    "africa_only_ge34.15_windows": 9,
+    "africa_only_den_type_ge34.15_windows": 1,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 221.18,
+     "deep_nea": 219.52,
+     "deep_neither": 2881.22,
+     "deep_both": 480.42,
+     "deep_all": 3526.4,
+     "ge_all": 4.76,
+     "ge_den": 0.22,
+     "ge_nea": 0.22,
+     "ge_neither": 3.86,
+     "ge_both": 2.3,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 6.83,
+     "n_den_ge_windows": 0.22,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 91361.68
+    },
+    "per_genome_se": {
+     "deep_den": 20.19,
+     "deep_nea": 20.64,
+     "deep_neither": 75.81,
+     "deep_both": 32.39,
+     "deep_all": 86.72,
+     "ge_all": 2.62,
+     "ge_den": 0.22,
+     "ge_nea": 0.22,
+     "ge_neither": 2.58,
+     "ge_both": 1.87,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 4.15,
+     "n_den_ge_windows": 0.22,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 1105.3
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.99,
+      13.03,
+      2.17
+     ],
+     "deep_neither_over_both": 5.997,
+     "fraction_deep_reaching_ge34.15": 0.0013,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      1.0,
+      17.55,
+      10.45
+     ]
+    }
+   },
+   "unmasked|blockrule_sim|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 34.37,
+    "max_dbo10_africa_only_den_type_deep": 32.8,
+    "africa_only_ge34.15_windows": 1,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 197.62,
+     "deep_nea": 213.51,
+     "deep_neither": 22.06,
+     "deep_both": 2041.88,
+     "deep_all": 2315.88,
+     "ge_all": 1.85,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 1.85,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 1.85,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 117831.03
+    },
+    "per_genome_se": {
+     "deep_den": 17.44,
+     "deep_nea": 19.12,
+     "deep_neither": 5.35,
+     "deep_both": 61.59,
+     "deep_all": 65.56,
+     "ge_all": 1.85,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 1.85,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 1.85,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 431.63
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.08,
+      0.11,
+      10.33
+     ],
+     "deep_neither_over_both": 0.011,
+     "fraction_deep_reaching_ge34.15": 0.0007,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   "unmasked|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 34.37,
+    "max_dbo10_africa_only_den_type_deep": 32.32,
+    "africa_only_ge34.15_windows": 1,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 150.87,
+     "deep_nea": 146.21,
+     "deep_neither": 1842.8,
+     "deep_both": 388.22,
+     "deep_all": 2315.88,
+     "ge_all": 1.85,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 1.85,
+     "ge_both": 0.0,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 1.85,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 117831.03
+    },
+    "per_genome_se": {
+     "deep_den": 15.77,
+     "deep_nea": 16.23,
+     "deep_neither": 57.67,
+     "deep_both": 27.65,
+     "deep_all": 65.56,
+     "ge_all": 1.85,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 1.85,
+     "ge_both": 0.0,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 1.85,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 431.63
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.97,
+      12.21,
+      2.57
+     ],
+     "deep_neither_over_both": 4.747,
+     "fraction_deep_reaching_ge34.15": 0.0007,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   "unmasked|blockrule_cat|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 35.59,
+    "max_dbo10_africa_only_den_type_deep": 32.8,
+    "africa_only_ge34.15_windows": 2,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 249.42,
+     "deep_nea": 254.24,
+     "deep_neither": 94.69,
+     "deep_both": 2452.69,
+     "deep_all": 2830.7,
+     "ge_all": 2.07,
+     "ge_den": 0.0,
+     "ge_nea": 0.22,
+     "ge_neither": 0.0,
+     "ge_both": 1.85,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 2.07,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 136189.27
+    },
+    "per_genome_se": {
+     "deep_den": 20.55,
+     "deep_nea": 20.92,
+     "deep_neither": 12.16,
+     "deep_both": 70.72,
+     "deep_all": 75.96,
+     "ge_all": 1.86,
+     "ge_den": 0.0,
+     "ge_nea": 0.22,
+     "ge_neither": 0.0,
+     "ge_both": 1.85,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 1.86,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 407.14
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.02,
+      0.38,
+      9.83
+     ],
+     "deep_neither_over_both": 0.039,
+     "fraction_deep_reaching_ge34.15": 0.0007,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   "unmasked|blockrule_cat|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 35.59,
+    "max_dbo10_africa_only_den_type_deep": 32.32,
+    "africa_only_ge34.15_windows": 2,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 184.77,
+     "deep_nea": 180.29,
+     "deep_neither": 2275.2,
+     "deep_both": 456.89,
+     "deep_all": 2830.7,
+     "ge_all": 2.07,
+     "ge_den": 0.0,
+     "ge_nea": 0.22,
+     "ge_neither": 1.85,
+     "ge_both": 0.0,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 2.07,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 136189.27
+    },
+    "per_genome_se": {
+     "deep_den": 17.28,
+     "deep_nea": 18.61,
+     "deep_neither": 68.54,
+     "deep_both": 30.65,
+     "deep_all": 75.96,
+     "ge_all": 1.86,
+     "ge_den": 0.0,
+     "ge_nea": 0.22,
+     "ge_neither": 1.85,
+     "ge_both": 0.0,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 1.86,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 407.14
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.98,
+      12.31,
+      2.47
+     ],
+     "deep_neither_over_both": 4.98,
+     "fraction_deep_reaching_ge34.15": 0.0007,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   }
+  },
+  "pyrho_yri_ragsdale_continuous_migration": {
+   "n_reps": 600,
+   "gc": null,
+   "masked_archaic_plus_strict|blockrule_sim|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 36.74,
+    "max_dbo10_africa_only_den_type_deep": 31.5,
+    "africa_only_ge34.15_windows": 5,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 45.75,
+     "deep_nea": 42.51,
+     "deep_neither": 12.13,
+     "deep_both": 328.25,
+     "deep_all": 399.54,
+     "ge_all": 4.03,
+     "ge_den": 0.0,
+     "ge_nea": 0.22,
+     "ge_neither": 0.0,
+     "ge_both": 3.8,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 5.82,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 57765.72
+    },
+    "per_genome_se": {
+     "deep_den": 8.76,
+     "deep_nea": 8.94,
+     "deep_neither": 4.19,
+     "deep_both": 23.78,
+     "deep_all": 26.42,
+     "ge_all": 2.53,
+     "ge_den": 0.0,
+     "ge_nea": 0.22,
+     "ge_neither": 0.0,
+     "ge_both": 2.52,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 3.99,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 766.67
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.93,
+      0.27,
+      7.17
+     ],
+     "deep_neither_over_both": 0.037,
+     "fraction_deep_reaching_ge34.15": 0.0094,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 36.74,
+    "max_dbo10_africa_only_den_type_deep": 31.5,
+    "africa_only_ge34.15_windows": 5,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 29.46,
+     "deep_nea": 26.39,
+     "deep_neither": 276.06,
+     "deep_both": 85.15,
+     "deep_all": 399.54,
+     "ge_all": 4.03,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 3.58,
+     "ge_both": 0.45,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 5.82,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 57765.72
+    },
+    "per_genome_se": {
+     "deep_den": 7.18,
+     "deep_nea": 7.3,
+     "deep_neither": 21.1,
+     "deep_both": 12.1,
+     "deep_all": 26.42,
+     "ge_all": 2.53,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 2.51,
+     "ge_both": 0.32,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 3.99,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 766.67
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.9,
+      9.37,
+      2.89
+     ],
+     "deep_neither_over_both": 3.242,
+     "fraction_deep_reaching_ge34.15": 0.0097,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_cat|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 36.74,
+    "max_dbo10_africa_only_den_type_deep": 33.33,
+    "africa_only_ge34.15_windows": 5,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 60.41,
+     "deep_nea": 50.1,
+     "deep_neither": 27.22,
+     "deep_both": 477.25,
+     "deep_all": 572.67,
+     "ge_all": 4.03,
+     "ge_den": 0.0,
+     "ge_nea": 0.22,
+     "ge_neither": 0.0,
+     "ge_both": 3.8,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 5.82,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 79259.48
+    },
+    "per_genome_se": {
+     "deep_den": 9.85,
+     "deep_nea": 9.47,
+     "deep_neither": 6.85,
+     "deep_both": 28.23,
+     "deep_all": 30.84,
+     "ge_all": 2.53,
+     "ge_den": 0.0,
+     "ge_nea": 0.22,
+     "ge_neither": 0.0,
+     "ge_both": 2.52,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 3.99,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 970.24
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.83,
+      0.45,
+      7.9
+     ],
+     "deep_neither_over_both": 0.057,
+     "fraction_deep_reaching_ge34.15": 0.0066,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_cat|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 36.74,
+    "max_dbo10_africa_only_den_type_deep": 33.33,
+    "africa_only_ge34.15_windows": 5,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 45.16,
+     "deep_nea": 33.46,
+     "deep_neither": 397.67,
+     "deep_both": 126.22,
+     "deep_all": 572.67,
+     "ge_all": 4.03,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 3.58,
+     "ge_both": 0.45,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 5.82,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 79259.48
+    },
+    "per_genome_se": {
+     "deep_den": 8.99,
+     "deep_nea": 8.42,
+     "deep_neither": 25.53,
+     "deep_both": 14.56,
+     "deep_all": 30.84,
+     "ge_all": 2.53,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 2.51,
+     "ge_both": 0.32,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 3.99,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 970.24
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.74,
+      8.81,
+      2.79
+     ],
+     "deep_neither_over_both": 3.151,
+     "fraction_deep_reaching_ge34.15": 0.0067,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   "unmasked|blockrule_sim|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 38.25,
+    "max_dbo10_africa_only_den_type_deep": 29.27,
+    "africa_only_ge34.15_windows": 3,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 41.95,
+     "deep_nea": 35.25,
+     "deep_neither": 10.79,
+     "deep_both": 258.21,
+     "deep_all": 324.69,
+     "ge_all": 3.58,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 3.58,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 5.37,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 97183.95
+    },
+    "per_genome_se": {
+     "deep_den": 8.5,
+     "deep_nea": 8.0,
+     "deep_neither": 3.8,
+     "deep_both": 21.27,
+     "deep_all": 23.58,
+     "ge_all": 3.58,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 3.58,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 5.37,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 521.61
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.84,
+      0.26,
+      6.16
+     ],
+     "deep_neither_over_both": 0.042,
+     "fraction_deep_reaching_ge34.15": 0.0103,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   "unmasked|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 38.25,
+    "max_dbo10_africa_only_den_type_deep": 28.46,
+    "africa_only_ge34.15_windows": 3,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 30.85,
+     "deep_nea": 22.36,
+     "deep_neither": 223.49,
+     "deep_both": 67.06,
+     "deep_all": 324.69,
+     "ge_all": 3.58,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 3.58,
+     "ge_both": 0.0,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 5.37,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 97183.95
+    },
+    "per_genome_se": {
+     "deep_den": 7.55,
+     "deep_nea": 5.76,
+     "deep_neither": 19.4,
+     "deep_both": 10.38,
+     "deep_all": 23.58,
+     "ge_all": 3.58,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 3.58,
+     "ge_both": 0.0,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 5.37,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 521.61
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.72,
+      7.24,
+      2.17
+     ],
+     "deep_neither_over_both": 3.333,
+     "fraction_deep_reaching_ge34.15": 0.0104,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   "unmasked|blockrule_cat|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 38.25,
+    "max_dbo10_africa_only_den_type_deep": 33.79,
+    "africa_only_ge34.15_windows": 3,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 52.8,
+     "deep_nea": 42.18,
+     "deep_neither": 18.61,
+     "deep_both": 340.92,
+     "deep_all": 427.64,
+     "ge_all": 3.58,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 3.58,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 5.37,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 119534.67
+    },
+    "per_genome_se": {
+     "deep_den": 9.38,
+     "deep_nea": 8.57,
+     "deep_neither": 5.0,
+     "deep_both": 24.14,
+     "deep_all": 26.87,
+     "ge_all": 3.58,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 0.0,
+     "ge_both": 3.58,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 5.37,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 465.32
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.8,
+      0.35,
+      6.46
+     ],
+     "deep_neither_over_both": 0.055,
+     "fraction_deep_reaching_ge34.15": 0.0079,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   },
+   "unmasked|blockrule_cat|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 38.25,
+    "max_dbo10_africa_only_den_type_deep": 33.79,
+    "africa_only_ge34.15_windows": 3,
+    "africa_only_den_type_ge34.15_windows": 0,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 45.21,
+     "deep_nea": 29.28,
+     "deep_neither": 288.16,
+     "deep_both": 91.04,
+     "deep_all": 427.64,
+     "ge_all": 3.58,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 3.58,
+     "ge_both": 0.0,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 5.37,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 119534.67
+    },
+    "per_genome_se": {
+     "deep_den": 9.27,
+     "deep_nea": 6.57,
+     "deep_neither": 22.0,
+     "deep_both": 12.29,
+     "deep_all": 26.87,
+     "ge_all": 3.58,
+     "ge_den": 0.0,
+     "ge_nea": 0.0,
+     "ge_neither": 3.58,
+     "ge_both": 0.0,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 5.37,
+     "n_den_ge_windows": 0.0,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 465.32
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.65,
+      6.37,
+      2.01
+     ],
+     "deep_neither_over_both": 3.165,
+     "fraction_deep_reaching_ge34.15": 0.0079,
+     "ge_Den:Nea:neither:both": [
+      null,
+      null,
+      null,
+      null
+     ]
+    }
+   }
+  },
+  "pyrho_yri_ragsdale_merger_with_stem_migration": {
+   "n_reps": 600,
+   "gc": null,
+   "masked_archaic_plus_strict|blockrule_sim|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 49.31,
+    "max_dbo10_africa_only_den_type_deep": 46.1,
+    "africa_only_ge34.15_windows": 113,
+    "africa_only_den_type_ge34.15_windows": 16,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 2,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 511.18,
+     "deep_nea": 550.88,
+     "deep_neither": 87.56,
+     "deep_both": 3423.26,
+     "deep_all": 4127.41,
+     "ge_all": 61.2,
+     "ge_den": 14.66,
+     "ge_nea": 6.7,
+     "ge_neither": 5.75,
+     "ge_both": 38.19,
+     "ge_den_f1015": 2.01,
+     "ge_den_f1015_cold": 0.22,
+     "n_ge_windows": 74.77,
+     "n_den_ge_windows": 15.1,
+     "n_den_ge_f_windows": 2.01,
+     "windows": 73350.91
+    },
+    "per_genome_se": {
+     "deep_den": 32.1,
+     "deep_nea": 30.57,
+     "deep_neither": 11.66,
+     "deep_both": 82.66,
+     "deep_all": 94.21,
+     "ge_all": 9.47,
+     "ge_den": 4.94,
+     "ge_nea": 3.26,
+     "ge_neither": 2.72,
+     "ge_both": 7.19,
+     "ge_den_f1015": 1.8,
+     "ge_den_f1015_cold": 0.22,
+     "n_ge_windows": 12.46,
+     "n_den_ge_windows": 4.97,
+     "n_den_ge_f_windows": 1.8,
+     "windows": 941.69
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.08,
+      0.17,
+      6.7
+     ],
+     "deep_neither_over_both": 0.026,
+     "fraction_deep_reaching_ge34.15": 0.0134,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.46,
+      0.39,
+      2.61
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 49.31,
+    "max_dbo10_africa_only_den_type_deep": 46.1,
+    "africa_only_ge34.15_windows": 113,
+    "africa_only_den_type_ge34.15_windows": 12,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 2,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 341.03,
+     "deep_nea": 300.19,
+     "deep_neither": 3220.41,
+     "deep_both": 730.02,
+     "deep_all": 4127.41,
+     "ge_all": 61.2,
+     "ge_den": 10.74,
+     "ge_nea": 2.69,
+     "ge_neither": 36.75,
+     "ge_both": 12.82,
+     "ge_den_f1015": 2.01,
+     "ge_den_f1015_cold": 0.22,
+     "n_ge_windows": 74.77,
+     "n_den_ge_windows": 10.96,
+     "n_den_ge_f_windows": 2.01,
+     "windows": 73350.91
+    },
+    "per_genome_se": {
+     "deep_den": 24.44,
+     "deep_nea": 24.03,
+     "deep_neither": 81.73,
+     "deep_both": 37.28,
+     "deep_all": 94.21,
+     "ge_all": 9.47,
+     "ge_den": 4.2,
+     "ge_nea": 1.84,
+     "ge_neither": 7.18,
+     "ge_both": 4.29,
+     "ge_den_f1015": 1.8,
+     "ge_den_f1015_cold": 0.22,
+     "n_ge_windows": 12.46,
+     "n_den_ge_windows": 4.22,
+     "n_den_ge_f_windows": 1.8,
+     "windows": 941.69
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.88,
+      9.44,
+      2.14
+     ],
+     "deep_neither_over_both": 4.411,
+     "fraction_deep_reaching_ge34.15": 0.0133,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.25,
+      3.42,
+      1.19
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_cat|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 49.31,
+    "max_dbo10_africa_only_den_type_deep": 46.1,
+    "africa_only_ge34.15_windows": 145,
+    "africa_only_den_type_ge34.15_windows": 20,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 2,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 592.82,
+     "deep_nea": 662.84,
+     "deep_neither": 197.51,
+     "deep_both": 4412.0,
+     "deep_all": 5232.41,
+     "ge_all": 79.67,
+     "ge_den": 16.89,
+     "ge_nea": 9.22,
+     "ge_neither": 7.91,
+     "ge_both": 49.73,
+     "ge_den_f1015": 2.01,
+     "ge_den_f1015_cold": 0.22,
+     "n_ge_windows": 98.27,
+     "n_den_ge_windows": 17.57,
+     "n_den_ge_f_windows": 2.01,
+     "windows": 92102.95
+    },
+    "per_genome_se": {
+     "deep_den": 34.11,
+     "deep_nea": 33.74,
+     "deep_neither": 19.28,
+     "deep_both": 96.13,
+     "deep_all": 106.47,
+     "ge_all": 10.59,
+     "ge_den": 5.25,
+     "ge_nea": 3.75,
+     "ge_neither": 3.34,
+     "ge_both": 8.2,
+     "ge_den_f1015": 1.8,
+     "ge_den_f1015_cold": 0.22,
+     "n_ge_windows": 14.03,
+     "n_den_ge_windows": 5.29,
+     "n_den_ge_f_windows": 1.8,
+     "windows": 1113.4
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.12,
+      0.33,
+      7.44
+     ],
+     "deep_neither_over_both": 0.045,
+     "fraction_deep_reaching_ge34.15": 0.0136,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.55,
+      0.47,
+      2.94
+     ]
+    }
+   },
+   "masked_archaic_plus_strict|blockrule_cat|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 49.31,
+    "max_dbo10_africa_only_den_type_deep": 46.1,
+    "africa_only_ge34.15_windows": 145,
+    "africa_only_den_type_ge34.15_windows": 16,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 2,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 428.59,
+     "deep_nea": 393.87,
+     "deep_neither": 4129.75,
+     "deep_both": 925.74,
+     "deep_all": 5232.41,
+     "ge_all": 79.67,
+     "ge_den": 12.98,
+     "ge_nea": 4.76,
+     "ge_neither": 50.14,
+     "ge_both": 15.65,
+     "ge_den_f1015": 2.01,
+     "ge_den_f1015_cold": 0.22,
+     "n_ge_windows": 98.27,
+     "n_den_ge_windows": 13.43,
+     "n_den_ge_f_windows": 2.01,
+     "windows": 92102.95
+    },
+    "per_genome_se": {
+     "deep_den": 26.75,
+     "deep_nea": 28.91,
+     "deep_neither": 95.09,
+     "deep_both": 39.71,
+     "deep_all": 106.47,
+     "ge_all": 10.59,
+     "ge_den": 4.56,
+     "ge_nea": 2.62,
+     "ge_neither": 8.37,
+     "ge_both": 4.71,
+     "ge_den_f1015": 1.8,
+     "ge_den_f1015_cold": 0.22,
+     "n_ge_windows": 14.03,
+     "n_den_ge_windows": 4.59,
+     "n_den_ge_f_windows": 1.8,
+     "windows": 1113.4
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      0.92,
+      9.64,
+      2.16
+     ],
+     "deep_neither_over_both": 4.461,
+     "fraction_deep_reaching_ge34.15": 0.0136,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.37,
+      3.86,
+      1.21
+     ]
+    }
+   },
+   "unmasked|blockrule_sim|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 44.58,
+    "max_dbo10_africa_only_den_type_deep": 44.58,
+    "africa_only_ge34.15_windows": 104,
+    "africa_only_den_type_ge34.15_windows": 13,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 438.93,
+     "deep_nea": 504.63,
+     "deep_neither": 79.39,
+     "deep_both": 3408.08,
+     "deep_all": 4005.13,
+     "ge_all": 53.89,
+     "ge_den": 9.17,
+     "ge_nea": 6.47,
+     "ge_neither": 3.59,
+     "ge_both": 38.74,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 70.94,
+     "n_den_ge_windows": 9.62,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 114693.28
+    },
+    "per_genome_se": {
+     "deep_den": 27.01,
+     "deep_nea": 30.85,
+     "deep_neither": 11.47,
+     "deep_both": 75.35,
+     "deep_all": 83.37,
+     "ge_all": 8.95,
+     "ge_den": 3.82,
+     "ge_nea": 3.25,
+     "ge_neither": 1.9,
+     "ge_both": 7.84,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 12.48,
+     "n_den_ge_windows": 3.86,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 447.5
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.15,
+      0.18,
+      7.76
+     ],
+     "deep_neither_over_both": 0.023,
+     "fraction_deep_reaching_ge34.15": 0.0122,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.71,
+      0.39,
+      4.22
+     ]
+    }
+   },
+   "unmasked|blockrule_sim|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 44.58,
+    "max_dbo10_africa_only_den_type_deep": 44.58,
+    "africa_only_ge34.15_windows": 104,
+    "africa_only_den_type_ge34.15_windows": 10,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 302.86,
+     "deep_nea": 304.97,
+     "deep_neither": 3087.58,
+     "deep_both": 790.73,
+     "deep_all": 4005.13,
+     "ge_all": 53.89,
+     "ge_den": 8.5,
+     "ge_nea": 2.46,
+     "ge_neither": 31.46,
+     "ge_both": 13.48,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 70.94,
+     "n_den_ge_windows": 8.95,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 114693.28
+    },
+    "per_genome_se": {
+     "deep_den": 22.04,
+     "deep_nea": 25.43,
+     "deep_neither": 71.61,
+     "deep_both": 37.22,
+     "deep_all": 83.37,
+     "ge_all": 8.95,
+     "ge_den": 3.8,
+     "ge_nea": 1.83,
+     "ge_neither": 6.52,
+     "ge_both": 4.61,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 12.48,
+     "n_den_ge_windows": 3.84,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 447.5
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.01,
+      10.19,
+      2.61
+     ],
+     "deep_neither_over_both": 3.905,
+     "fraction_deep_reaching_ge34.15": 0.012,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.29,
+      3.7,
+      1.59
+     ]
+    }
+   },
+   "unmasked|blockrule_cat|old_sim_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 47.01,
+    "max_dbo10_africa_only_den_type_deep": 44.58,
+    "africa_only_ge34.15_windows": 129,
+    "africa_only_den_type_ge34.15_windows": 16,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 515.41,
+     "deep_nea": 600.76,
+     "deep_neither": 187.88,
+     "deep_both": 4151.08,
+     "deep_all": 4867.74,
+     "ge_all": 62.38,
+     "ge_den": 11.19,
+     "ge_nea": 8.77,
+     "ge_neither": 3.81,
+     "ge_both": 42.7,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 84.73,
+     "n_den_ge_windows": 11.86,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 134584.14
+    },
+    "per_genome_se": {
+     "deep_den": 28.8,
+     "deep_nea": 36.02,
+     "deep_neither": 17.8,
+     "deep_both": 85.42,
+     "deep_all": 94.0,
+     "ge_all": 9.85,
+     "ge_den": 4.21,
+     "ge_nea": 3.74,
+     "ge_neither": 1.91,
+     "ge_both": 8.52,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 14.61,
+     "n_den_ge_windows": 4.27,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 391.15
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.17,
+      0.36,
+      8.05
+     ],
+     "deep_neither_over_both": 0.045,
+     "fraction_deep_reaching_ge34.15": 0.0114,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.78,
+      0.34,
+      3.82
+     ]
+    }
+   },
+   "unmasked|blockrule_cat|catalog_metric": {
+    "n_reps": 600,
+    "Mb_simulated": 3000,
+    "reps_by_stratum": {
+     "0": 78,
+     "3": 341,
+     "1": 105,
+     "2": 76
+    },
+    "max_dbo10_africa_only": 47.01,
+    "max_dbo10_africa_only_den_type_deep": 44.58,
+    "africa_only_ge34.15_windows": 129,
+    "africa_only_den_type_ge34.15_windows": 13,
+    "africa_only_den_type_ge34.15_freq10to15_windows": 0,
+    "per_genome_2.8Gb_reweighted": {
+     "deep_den": 387.37,
+     "deep_nea": 387.17,
+     "deep_neither": 3785.67,
+     "deep_both": 960.94,
+     "deep_all": 4867.74,
+     "ge_all": 62.38,
+     "ge_den": 10.51,
+     "ge_nea": 2.91,
+     "ge_neither": 37.49,
+     "ge_both": 14.16,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 84.73,
+     "n_den_ge_windows": 11.19,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 134584.14
+    },
+    "per_genome_se": {
+     "deep_den": 25.1,
+     "deep_nea": 29.69,
+     "deep_neither": 82.11,
+     "deep_both": 40.47,
+     "deep_all": 94.0,
+     "ge_all": 9.85,
+     "ge_den": 4.2,
+     "ge_nea": 1.86,
+     "ge_neither": 7.55,
+     "ge_both": 4.63,
+     "ge_den_f1015": 0.0,
+     "ge_den_f1015_cold": 0.0,
+     "n_ge_windows": 14.61,
+     "n_den_ge_windows": 4.25,
+     "n_den_ge_f_windows": 0.0,
+     "windows": 391.15
+    },
+    "ratios": {
+     "deep_Den:Nea:neither:both": [
+      1.0,
+      1.0,
+      9.77,
+      2.48
+     ],
+     "deep_neither_over_both": 3.94,
+     "fraction_deep_reaching_ge34.15": 0.0113,
+     "ge_Den:Nea:neither:both": [
+      1.0,
+      0.28,
+      3.57,
+      1.35
+     ]
+    }
+   }
+  }
+ }
+}

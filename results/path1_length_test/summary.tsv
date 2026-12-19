@@ -1,0 +1,9 @@
+condition	afr_pulse_ka	afr_pulse_pct	recombination	n_reps	den_looking_ge34.15	den_looking_ge34.15_se	den_looking_f1015	all_types_ge34.15	all_types_ge34.15_se	den_tract_n	den_tract_median_kb	den_tract_iqr_kb	all_tract_n	all_tract_median_kb	all_tract_iqr_kb	all_tract_median_length_age_yr	all_tract_pyrho_cM_per_Mb_median
+baseline_250ka_1.5pct_first36reps	250	1.5	pyrho_yri local map	36	13.6	13.6	0.0	239.9	68.8	1	128.9	[128.9, 128.9]	16	125.2	[93.0, 144.6]	74468.0	0.323
+baseline_250ka_1.5pct_all120reps	250	1.5	pyrho_yri local map	120	12.36	6.91	0.0	294.8	43.1	3	152.5	[140.7, 155.9]	64	139.0	[96.0, 180.2]	79989.0	0.271
+350ka_1.5pct	350	1.5	pyrho_yri local map	36	0.0	0.0	0.0	127.4	35.4	0			9	109.8	[91.6, 213.8]	83223.0	0.35
+350ka_3pct	350	3.0	pyrho_yri local map	36	13.56	13.56	0.0	190.3	64.5	1	154.9	[154.9, 154.9]	13	106.8	[75.3, 190.7]	104318.0	0.247
+450ka_1.5pct	450	1.5	pyrho_yri local map	36	0.0	0.0	0.0	64.8	37.7	0			4	177.2	[79.7, 273.4]	98162.0	0.149
+450ka_3pct	450	3.0	pyrho_yri local map	36	0.0	0.0	0.0	68.0	33.0	0			5	76.4	[50.2, 147.5]	121638.0	0.221
+450ka_5pct	450	5.0	pyrho_yri local map	36	0.0	0.0	0.0	287.8	60.0	0			18	98.6	[77.8, 124.4]	69957.0	0.42
+550ka_1.5pct	550	1.5	pyrho_yri local map	36	0.0	0.0	0.0	44.2	23.1	0			3	117.9	[101.7, 170.2]	98427.0	0.252

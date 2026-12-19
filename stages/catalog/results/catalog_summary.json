@@ -1,0 +1,106 @@
+{
+  "status": "DONE",
+  "framing": "untested hypothesis",
+  "total_download_bytes": 1461809465,
+  "total_download_MB": 1461.81,
+  "tier1_total_gw_loci": 458,
+  "tier1_callable_gw_loci": 405,
+  "tier1_deep_archaic_candidates": 94,
+  "tier1_deep_ghost_ge28": 145,
+  "tier2_verified_total": 101,
+  "counts_clean_archaic_ge1_8Ma": {
+    "Verified-Denisovan-derived": 34,
+    "Denisovan-closer-ancestral/mixed": 8,
+    "Verified-Neanderthal-derived": 20,
+    "Neanderthal-closer-ancestral/mixed": 10,
+    "Verified-Both-archaic": 15,
+    "Total_clean_archaic_closer": 87,
+    "SegDup_filtered_out": 5,
+    "Shallow_after_dHC_filtered_out": 2
+  },
+  "chr10_block_D": {
+    "id": "34kb_afr10_ge50_chr10_66426000",
+    "t_blk_ord_cal_Ma": 4.52,
+    "t_blk_den_cal_Ma": 2.64,
+    "t_blk_vin_cal_Ma": 4.47,
+    "der_den_only": 17,
+    "der_nea_only": 0,
+    "recomb_cM_Mb": 0.678,
+    "rank_in_verified_denisovan_by_age": 4,
+    "rank_in_verified_denisovan_by_den_adv": 10,
+    "rank_in_all_clean_archaic_by_age": 12
+  },
+  "medians_verified_denisovan": {
+    "t_blk_ord_cal_Ma": 2.95,
+    "t_blk_den_cal_Ma": 1.26,
+    "f_blk_afr": 0.128,
+    "recomb_cM_Mb": 1.07
+  },
+  "medians_recomb_cM_Mb": {
+    "all_clean_archaic": 1.08,
+    "deepest_ge4Ma": 0.68,
+    "n_deepest_ge4Ma": 17
+  },
+  "stageZ11_predictions_empirical_map": {
+    "ancient_leftover_range": [
+      7.0,
+      56.9
+    ],
+    "mixing_1pct_50_250ka_range": [
+      257.6,
+      791.7
+    ]
+  },
+  "top5_verified_denisovan": [
+    {
+      "chr": "7",
+      "pos0": 88156000,
+      "pos1": 88190000,
+      "t_ord_Ma": 5.48,
+      "t_den_Ma": 1.74,
+      "der_den_only": 18,
+      "recomb": 0.562,
+      "genes": "intergenic"
+    },
+    {
+      "chr": "1",
+      "pos0": 197776000,
+      "pos1": 197810000,
+      "t_ord_Ma": 5.25,
+      "t_den_Ma": 0.93,
+      "der_den_only": 28,
+      "recomb": 0.541,
+      "genes": "intergenic"
+    },
+    {
+      "chr": "10",
+      "pos0": 57462000,
+      "pos1": 57496000,
+      "t_ord_Ma": 4.71,
+      "t_den_Ma": 1.86,
+      "der_den_only": 30,
+      "recomb": 0.886,
+      "genes": "intergenic"
+    },
+    {
+      "chr": "10",
+      "pos0": 66426000,
+      "pos1": 66460000,
+      "t_ord_Ma": 4.52,
+      "t_den_Ma": 2.64,
+      "der_den_only": 17,
+      "recomb": 0.678,
+      "genes": "intergenic"
+    },
+    {
+      "chr": "7",
+      "pos0": 50494000,
+      "pos1": 50528000,
+      "t_ord_Ma": 4.32,
+      "t_den_Ma": 0.79,
+      "der_den_only": 39,
+      "recomb": 1.227,
+      "genes": "DDC,FIGNL1,IKZF1"
+    }
+  ]
+}

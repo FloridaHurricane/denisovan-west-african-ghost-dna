@@ -1,0 +1,2308 @@
+{
+ "rnd_chr2_43739702": {
+  "window_kb": 39.944,
+  "n_sites": 1047,
+  "arch_called": {
+   "den": 679,
+   "vin": 679
+  },
+  "blocks": [
+   {
+    "cluster": 2,
+    "kind": "African-only",
+    "n": 46,
+    "ratio": 3.0673857082430445,
+    "PanAfrican": [
+     42,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 36.891,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.03777965386238919,
+      "ordinary_african": 0.06101941747572816,
+      "ordinary_nonafrican": 0.05282362459546926,
+      "called_sites": 618,
+      "called_per_kb": 16.75205334634464,
+      "block_per10kb": 6.328867769091789,
+      "ordinary_african_per10kb": 10.222005367162723,
+      "ordinary_nonafrican_per10kb": 8.849041771705837
+     },
+     "vin": {
+      "block": 0.03704094554664415,
+      "ordinary_african": 0.0590210355987055,
+      "ordinary_nonafrican": 0.05046116504854369,
+      "called_sites": 618,
+      "called_per_kb": 16.75205334634464,
+      "block_per10kb": 6.205118957964297,
+      "ordinary_african_per10kb": 9.887235369060205,
+      "ordinary_nonafrican_per10kb": 8.453281288119054
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.5675675675675675,
+       37
+      ],
+      "vin": [
+       0.5675675675675675,
+       37
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   },
+   {
+    "cluster": 25,
+    "kind": "African-only",
+    "n": 42,
+    "ratio": 2.2940780560400897,
+    "PanAfrican": [
+     35,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     1,
+     312
+    ],
+    "tract_kb": 16.716,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.046597516894546595,
+      "ordinary_african": 0.0885973597359736,
+      "ordinary_nonafrican": 0.07783828382838284,
+      "called_sites": 303,
+      "called_per_kb": 18.12634601579325,
+      "block_per10kb": 8.446427147073233,
+      "ordinary_african_per10kb": 16.059463986599663,
+      "ordinary_nonafrican_per10kb": 14.109236659487914
+     },
+     "vin": {
+      "block": 0.046597516894546595,
+      "ordinary_african": 0.0885973597359736,
+      "ordinary_nonafrican": 0.07783828382838284,
+      "called_sites": 303,
+      "called_per_kb": 18.12634601579325,
+      "block_per10kb": 8.446427147073233,
+      "ordinary_african_per10kb": 16.059463986599663,
+      "ordinary_nonafrican_per10kb": 14.109236659487914
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.65,
+       20
+      ],
+      "vin": [
+       0.65,
+       20
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   },
+   {
+    "cluster": 26,
+    "kind": "African-only",
+    "n": 86,
+    "ratio": 2.0206407926760566,
+    "PanAfrican": [
+     69,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 15.509,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.028533729176975095,
+      "ordinary_african": 0.08191489361702127,
+      "ordinary_nonafrican": 0.0676063829787234,
+      "called_sites": 282,
+      "called_per_kb": 18.1829905216326,
+      "block_per10kb": 5.188285271717698,
+      "ordinary_african_per10kb": 14.894577342188406,
+      "ordinary_nonafrican_per10kb": 12.292862209039912
+     },
+     "vin": {
+      "block": 0.028533729176975095,
+      "ordinary_african": 0.08191489361702127,
+      "ordinary_nonafrican": 0.0676063829787234,
+      "called_sites": 282,
+      "called_per_kb": 18.1829905216326,
+      "block_per10kb": 5.188285271717698,
+      "ordinary_african_per10kb": 14.894577342188406,
+      "ordinary_nonafrican_per10kb": 12.292862209039912
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.7368421052631579,
+       19
+      ],
+      "vin": [
+       0.7368421052631579,
+       19
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   }
+  ]
+ },
+ "rnd_chr6_7020942": {
+  "window_kb": 39.699,
+  "n_sites": 966,
+  "arch_called": {
+   "den": 443,
+   "vin": 443
+  },
+  "blocks": [
+   {
+    "cluster": 3,
+    "kind": "African-only",
+    "n": 134,
+    "ratio": 2.9242485834460217,
+    "PanAfrican": [
+     77,
+     1340
+    ],
+    "OutOfAfrica": [
+     5,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 35.667,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.0695801567701063,
+      "ordinary_african": 0.040035971223021584,
+      "ordinary_nonafrican": 0.03743405275779377,
+      "called_sites": 417,
+      "called_per_kb": 11.691479518883,
+      "block_per10kb": 8.13494977798366,
+      "ordinary_african_per10kb": 4.68079737572546,
+      "ordinary_nonafrican_per10kb": 4.376594611265316
+     },
+     "vin": {
+      "block": 0.07204982282830452,
+      "ordinary_african": 0.04300959232613909,
+      "ordinary_nonafrican": 0.04062350119904077,
+      "called_sites": 417,
+      "called_per_kb": 11.691479518883,
+      "block_per10kb": 8.423690279362711,
+      "ordinary_african_per10kb": 5.028457677965625,
+      "ordinary_nonafrican_per10kb": 4.749488322539042
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.0,
+       15
+      ],
+      "vin": [
+       0.0,
+       15
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   },
+   {
+    "cluster": 2,
+    "kind": "shared",
+    "n": 8,
+    "ratio": 2.835453995050451,
+    "PanAfrican": [
+     7,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 21.965,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.09583333333333334,
+      "ordinary_african": 0.05345833333333333,
+      "ordinary_nonafrican": 0.04754166666666667,
+      "called_sites": 240,
+      "called_per_kb": 10.926473935806966,
+      "block_per10kb": 10.471204188481675,
+      "ordinary_african_per10kb": 5.841110858183473,
+      "ordinary_nonafrican_per10kb": 5.194627816981562
+     },
+     "vin": {
+      "block": 0.09583333333333334,
+      "ordinary_african": 0.05425,
+      "ordinary_nonafrican": 0.0486875,
+      "called_sites": 240,
+      "called_per_kb": 10.926473935806966,
+      "block_per10kb": 10.471204188481675,
+      "ordinary_african_per10kb": 5.927612110175279,
+      "ordinary_nonafrican_per10kb": 5.319826997496016
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.0,
+       12
+      ],
+      "vin": [
+       0.0,
+       12
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   },
+   {
+    "cluster": 1,
+    "kind": "African-only",
+    "n": 26,
+    "ratio": 2.513132511600303,
+    "PanAfrican": [
+     17,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     6,
+     312
+    ],
+    "tract_kb": 16.788,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.11488511488511488,
+      "ordinary_african": 0.07123376623376623,
+      "ordinary_nonafrican": 0.06441558441558441,
+      "called_sites": 154,
+      "called_per_kb": 9.173218965928044,
+      "block_per10kb": 10.538663147669581,
+      "ordinary_african_per10kb": 6.53442935430069,
+      "ordinary_nonafrican_per10kb": 5.908982606623779
+     },
+     "vin": {
+      "block": 0.10839160839160839,
+      "ordinary_african": 0.0637012987012987,
+      "ordinary_nonafrican": 0.0587012987012987,
+      "called_sites": 154,
+      "called_per_kb": 9.173218965928044,
+      "block_per10kb": 9.942999578453474,
+      "ordinary_african_per10kb": 5.843459614010007,
+      "ordinary_nonafrican_per10kb": 5.384798665713605
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.0,
+       8
+      ],
+      "vin": [
+       0.0,
+       8
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   },
+   {
+    "cluster": 5,
+    "kind": "non-African",
+    "n": 178,
+    "ratio": 2.456946999356902,
+    "PanAfrican": [
+     1,
+     1340
+    ],
+    "OutOfAfrica": [
+     110,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     6,
+     312
+    ],
+    "tract_kb": 6.778,
+    "edge": false,
+    "metrics": {
+     "den": {
+      "block": 0.00855464759959142,
+      "ordinary_african": 0.12954545454545455,
+      "ordinary_nonafrican": 0.11761363636363636,
+      "called_sites": 44,
+      "called_per_kb": 6.491590439657717,
+      "block_per10kb": 0.555332685721485,
+      "ordinary_african_per10kb": 8.40956034228386,
+      "ordinary_nonafrican_per10kb": 7.63499557391561
+     },
+     "vin": {
+      "block": 0.00855464759959142,
+      "ordinary_african": 0.12954545454545455,
+      "ordinary_nonafrican": 0.11761363636363636,
+      "called_sites": 44,
+      "called_per_kb": 6.491590439657717,
+      "block_per10kb": 0.555332685721485,
+      "ordinary_african_per10kb": 8.40956034228386,
+      "ordinary_nonafrican_per10kb": 7.63499557391561
+     },
+     "diag_allele_shared": {
+      "den": [
+       1.0,
+       5
+      ],
+      "vin": [
+       1.0,
+       5
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   }
+  ]
+ },
+ "rnd_chr19_9479234": {
+  "window_kb": 39.934,
+  "n_sites": 1080,
+  "arch_called": {
+   "den": 347,
+   "vin": 347
+  },
+  "blocks": [
+   {
+    "cluster": 6,
+    "kind": "African-only",
+    "n": 291,
+    "ratio": 3.4553786874606915,
+    "PanAfrican": [
+     242,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     2,
+     312
+    ],
+    "tract_kb": 32.704,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.025196277623096796,
+      "ordinary_african": 0.07171532846715328,
+      "ordinary_nonafrican": 0.07947080291970803,
+      "called_sites": 274,
+      "called_per_kb": 8.378180039138943,
+      "block_per10kb": 2.110989502424328,
+      "ordinary_african_per10kb": 6.0084393346379645,
+      "ordinary_nonafrican_per10kb": 6.658206947162427
+     },
+     "vin": {
+      "block": 0.021546642586600447,
+      "ordinary_african": 0.0681021897810219,
+      "ordinary_nonafrican": 0.07585766423357664,
+      "called_sites": 274,
+      "called_per_kb": 8.378180039138943,
+      "block_per10kb": 1.8052165082951697,
+      "ordinary_african_per10kb": 5.705724070450097,
+      "ordinary_nonafrican_per10kb": 6.355491682974559
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.6363636363636364,
+       11
+      ],
+      "vin": [
+       0.6363636363636364,
+       11
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   },
+   {
+    "cluster": 5,
+    "kind": "shared",
+    "n": 13,
+    "ratio": 3.435781828213945,
+    "PanAfrican": [
+     12,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 33.508,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.03571428571428571,
+      "ordinary_african": 0.06753571428571428,
+      "ordinary_nonafrican": 0.08205357142857143,
+      "called_sites": 280,
+      "called_per_kb": 8.356213441566192,
+      "block_per10kb": 2.9843619434164967,
+      "ordinary_african_per10kb": 5.643428435000596,
+      "ordinary_nonafrican_per10kb": 6.856571564999403
+     },
+     "vin": {
+      "block": 0.039285714285714285,
+      "ordinary_african": 0.06417857142857143,
+      "ordinary_nonafrican": 0.07848214285714286,
+      "called_sites": 280,
+      "called_per_kb": 8.356213441566192,
+      "block_per10kb": 3.2827981377581468,
+      "ordinary_african_per10kb": 5.362898412319446,
+      "ordinary_nonafrican_per10kb": 6.5581353706577525
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.5,
+       16
+      ],
+      "vin": [
+       0.4375,
+       16
+      ]
+     }
+    },
+    "verdict": "Denisova-leaning (weak)"
+   },
+   {
+    "cluster": 4,
+    "kind": "shared",
+    "n": 10,
+    "ratio": 3.127672263163212,
+    "PanAfrican": [
+     0,
+     1340
+    ],
+    "OutOfAfrica": [
+     10,
+     3018
+    ],
+    "Papuan": [
+     9,
+     34
+    ],
+    "Bougainville": [
+     1,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 36.857,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.01650485436893204,
+      "ordinary_african": 0.06174757281553398,
+      "ordinary_nonafrican": 0.07419093851132687,
+      "called_sites": 309,
+      "called_per_kb": 8.383753425400874,
+      "block_per10kb": 1.3837262935127659,
+      "ordinary_african_per10kb": 5.176764251024229,
+      "ordinary_nonafrican_per10kb": 6.219985348780423
+     },
+     "vin": {
+      "block": 0.019741100323624597,
+      "ordinary_african": 0.0588673139158576,
+      "ordinary_nonafrican": 0.07095469255663431,
+      "called_sites": 309,
+      "called_per_kb": 8.383753425400874,
+      "block_per10kb": 1.6550451745937003,
+      "ordinary_african_per10kb": 4.935290446862197,
+      "ordinary_nonafrican_per10kb": 5.948666467699488
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.6666666666666666,
+       15
+      ],
+      "vin": [
+       0.6,
+       15
+      ]
+     }
+    },
+    "verdict": "Denisova-leaning (weak)"
+   },
+   {
+    "cluster": 7,
+    "kind": "African-only",
+    "n": 19,
+    "ratio": 2.737347978534502,
+    "PanAfrican": [
+     16,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 17.102,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.037925696594427245,
+      "ordinary_african": 0.03602941176470588,
+      "ordinary_nonafrican": 0.04084558823529412,
+      "called_sites": 136,
+      "called_per_kb": 7.952286282306163,
+      "block_per10kb": 3.015959967747693,
+      "ordinary_african_per10kb": 2.8651619693603085,
+      "ordinary_nonafrican_per10kb": 3.2481581101625547
+     },
+     "vin": {
+      "block": 0.05263157894736842,
+      "ordinary_african": 0.036323529411764706,
+      "ordinary_nonafrican": 0.04084558823529412,
+      "called_sites": 136,
+      "called_per_kb": 7.952286282306163,
+      "block_per10kb": 4.185413832792717,
+      "ordinary_african_per10kb": 2.888551046661209,
+      "ordinary_nonafrican_per10kb": 3.2481581101625547
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.3333333333333333,
+       3
+      ],
+      "vin": [
+       0.0,
+       3
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   }
+  ]
+ },
+ "rnd_chr14_49362536": {
+  "window_kb": 39.912,
+  "n_sites": 1077,
+  "arch_called": {
+   "den": 519,
+   "vin": 520
+  },
+  "blocks": [
+   {
+    "cluster": 2,
+    "kind": "African-only",
+    "n": 172,
+    "ratio": 5.150610656626166,
+    "PanAfrican": [
+     149,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     3,
+     312
+    ],
+    "tract_kb": 17.07,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.12692156089869924,
+      "ordinary_african": 0.01364406779661017,
+      "ordinary_nonafrican": 0.003347457627118644,
+      "called_sites": 118,
+      "called_per_kb": 6.912712360867018,
+      "block_per10kb": 8.773722428849743,
+      "ordinary_african_per10kb": 0.9431751611013474,
+      "ordinary_nonafrican_per10kb": 0.23140011716461628
+     },
+     "vin": {
+      "block": 0.10997240835632636,
+      "ordinary_african": 0.029745762711864406,
+      "ordinary_nonafrican": 0.020296610169491525,
+      "called_sites": 118,
+      "called_per_kb": 6.912712360867018,
+      "block_per10kb": 7.602076265990926,
+      "ordinary_african_per10kb": 2.0562390158172232,
+      "ordinary_nonafrican_per10kb": 1.4030462800234327
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.0,
+       15
+      ],
+      "vin": [
+       0.13333333333333333,
+       15
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   },
+   {
+    "cluster": 5,
+    "kind": "shared",
+    "n": 9,
+    "ratio": 4.829150956062235,
+    "PanAfrican": [
+     4,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 39.065,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.086715457972943,
+      "ordinary_african": 0.06407185628742515,
+      "ordinary_nonafrican": 0.05140718562874252,
+      "called_sites": 501,
+      "called_per_kb": 12.824779214130297,
+      "block_per10kb": 11.121066029551887,
+      "ordinary_african_per10kb": 8.217074107257137,
+      "ordinary_nonafrican_per10kb": 6.592858057084348
+     },
+     "vin": {
+      "block": 0.07060646303674192,
+      "ordinary_african": 0.0498207171314741,
+      "ordinary_nonafrican": 0.03548804780876494,
+      "called_sites": 502,
+      "called_per_kb": 12.850377575835147,
+      "block_per10kb": 9.073197093163815,
+      "ordinary_african_per10kb": 6.402150262383207,
+      "ordinary_nonafrican_per10kb": 4.560348137719186
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.125,
+       24
+      ],
+      "vin": [
+       0.125,
+       24
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   },
+   {
+    "cluster": 3,
+    "kind": "African-only",
+    "n": 21,
+    "ratio": 3.8013876771098247,
+    "PanAfrican": [
+     15,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 21.685,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.1382488479262673,
+      "ordinary_african": 0.07442396313364055,
+      "ordinary_nonafrican": 0.049654377880184335,
+      "called_sites": 217,
+      "called_per_kb": 10.00691722388748,
+      "block_per10kb": 13.834447774959653,
+      "ordinary_african_per10kb": 7.4475443855199455,
+      "ordinary_nonafrican_per10kb": 4.968872492506342
+     },
+     "vin": {
+      "block": 0.10928242264647794,
+      "ordinary_african": 0.051244239631336404,
+      "ordinary_nonafrican": 0.028640552995391706,
+      "called_sites": 217,
+      "called_per_kb": 10.00691722388748,
+      "block_per10kb": 10.935801574491915,
+      "ordinary_african_per10kb": 5.127968641918377,
+      "ordinary_nonafrican_per10kb": 2.866036430712474
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.11764705882352941,
+       17
+      ],
+      "vin": [
+       0.11764705882352941,
+       17
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   },
+   {
+    "cluster": 7,
+    "kind": "shared",
+    "n": 11,
+    "ratio": 2.452104401621084,
+    "PanAfrican": [
+     6,
+     1340
+    ],
+    "OutOfAfrica": [
+     2,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 21.826,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.08144796380090498,
+      "ordinary_african": 0.07042986425339366,
+      "ordinary_nonafrican": 0.052737556561085974,
+      "called_sites": 221,
+      "called_per_kb": 10.125538348758361,
+      "block_per10kb": 8.247044808943462,
+      "ordinary_african_per10kb": 7.131402913955832,
+      "ordinary_nonafrican_per10kb": 5.339961513790891
+     },
+     "vin": {
+      "block": 0.04072398190045249,
+      "ordinary_african": 0.046855203619909504,
+      "ordinary_nonafrican": 0.027760180995475114,
+      "called_sites": 221,
+      "called_per_kb": 10.125538348758361,
+      "block_per10kb": 4.123522404471731,
+      "ordinary_african_per10kb": 4.744341610922753,
+      "ordinary_nonafrican_per10kb": 2.810867772381563
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.16666666666666666,
+       12
+      ],
+      "vin": [
+       0.25,
+       12
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   },
+   {
+    "cluster": 11,
+    "kind": "African-only",
+    "n": 28,
+    "ratio": 2.3214924599085847,
+    "PanAfrican": [
+     26,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     1,
+     312
+    ],
+    "tract_kb": 11.806,
+    "edge": false,
+    "metrics": {
+     "den": {
+      "block": 0.05028827674567585,
+      "ordinary_african": 0.08683856502242153,
+      "ordinary_nonafrican": 0.07217488789237668,
+      "called_sites": 223,
+      "called_per_kb": 18.88870066068101,
+      "block_per10kb": 9.498802061905568,
+      "ordinary_african_per10kb": 16.402676605116046,
+      "ordinary_nonafrican_per10kb": 13.632898526173133
+     },
+     "vin": {
+      "block": 0.09438775510204081,
+      "ordinary_african": 0.06002232142857143,
+      "ordinary_nonafrican": 0.04511160714285714,
+      "called_sites": 224,
+      "called_per_kb": 18.973403354226665,
+      "block_per10kb": 17.908569492509862,
+      "ordinary_african_per10kb": 11.388277147213282,
+      "ordinary_nonafrican_per10kb": 8.559207182788413
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.5294117647058824,
+       17
+      ],
+      "vin": [
+       0.11764705882352941,
+       17
+      ]
+     }
+    },
+    "verdict": "Denisova-leaning (weak)"
+   }
+  ]
+ },
+ "rnd_chr17_4075049": {
+  "window_kb": 39.882,
+  "n_sites": 955,
+  "arch_called": {
+   "den": 631,
+   "vin": 633
+  },
+  "blocks": [
+   {
+    "cluster": 4,
+    "kind": "African-only",
+    "n": 52,
+    "ratio": 2.0954090396922296,
+    "PanAfrican": [
+     48,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 34.964,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.07330474403645135,
+      "ordinary_african": 0.05162020905923345,
+      "ordinary_nonafrican": 0.04051393728222997,
+      "called_sites": 574,
+      "called_per_kb": 16.41688593982382,
+      "block_per10kb": 12.034356216944023,
+      "ordinary_african_per10kb": 8.474430843152959,
+      "ordinary_nonafrican_per10kb": 6.651126873355453
+     },
+     "vin": {
+      "block": 0.08693910256410256,
+      "ordinary_african": 0.06535590277777778,
+      "ordinary_nonafrican": 0.05424479166666667,
+      "called_sites": 576,
+      "called_per_kb": 16.47408763299394,
+      "block_per10kb": 14.322423943748737,
+      "ordinary_african_per10kb": 10.766788696945431,
+      "ordinary_nonafrican_per10kb": 8.93633451550166
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.0,
+       26
+      ],
+      "vin": [
+       0.0,
+       26
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   }
+  ]
+ },
+ "rnd_chr4_165484144": {
+  "window_kb": 39.955,
+  "n_sites": 1017,
+  "arch_called": {
+   "den": 713,
+   "vin": 713
+  },
+  "blocks": [
+   {
+    "cluster": 3,
+    "kind": "African-only",
+    "n": 163,
+    "ratio": 2.1854263090502437,
+    "PanAfrican": [
+     133,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     10,
+     312
+    ],
+    "tract_kb": 16.418,
+    "edge": false,
+    "metrics": {
+     "den": {
+      "block": 0.08966126375593803,
+      "ordinary_african": 0.034085603112840465,
+      "ordinary_nonafrican": 0.023891050583657588,
+      "called_sites": 257,
+      "called_per_kb": 15.653550980631016,
+      "block_per10kb": 14.035171631913798,
+      "ordinary_african_per10kb": 5.335607260324035,
+      "ordinary_nonafrican_per10kb": 3.739797782921184
+     },
+     "vin": {
+      "block": 0.07798811200496526,
+      "ordinary_african": 0.023618677042801555,
+      "ordinary_nonafrican": 0.01178988326848249,
+      "called_sites": 257,
+      "called_per_kb": 15.653550980631016,
+      "block_per10kb": 12.207908871528854,
+      "ordinary_african_per10kb": 3.6971616518455352,
+      "ordinary_nonafrican_per10kb": 1.8455353879887928
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.0,
+       17
+      ],
+      "vin": [
+       0.0,
+       17
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   }
+  ]
+ },
+ "rnd_chr6_72006397": {
+  "window_kb": 39.976,
+  "n_sites": 942,
+  "arch_called": {
+   "den": 562,
+   "vin": 562
+  },
+  "blocks": [
+   {
+    "cluster": 11,
+    "kind": "shared",
+    "n": 590,
+    "ratio": 2.52797039975084,
+    "PanAfrican": [
+     37,
+     1340
+    ],
+    "OutOfAfrica": [
+     346,
+     3018
+    ],
+    "Papuan": [
+     7,
+     34
+    ],
+    "Bougainville": [
+     3,
+     22
+    ],
+    "MiddleEast": [
+     25,
+     312
+    ],
+    "tract_kb": 8.921,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.08170183327568316,
+      "ordinary_african": 0.027142857142857142,
+      "ordinary_nonafrican": 0.016224489795918368,
+      "called_sites": 49,
+      "called_per_kb": 5.4926577737921765,
+      "block_per10kb": 4.487602096747534,
+      "ordinary_african_per10kb": 1.490864252886448,
+      "ordinary_nonafrican_per10kb": 0.8911557000336288
+     },
+     "vin": {
+      "block": 0.12251815980629539,
+      "ordinary_african": 0.03510204081632653,
+      "ordinary_nonafrican": 0.02826530612244898,
+      "called_sites": 49,
+      "called_per_kb": 5.4926577737921765,
+      "block_per10kb": 6.729503228907606,
+      "ordinary_african_per10kb": 1.9280349736576619,
+      "ordinary_nonafrican_per10kb": 1.55251653402085
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.0,
+       4
+      ],
+      "vin": [
+       0.0,
+       4
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   },
+   {
+    "cluster": 7,
+    "kind": "African-only",
+    "n": 75,
+    "ratio": 2.15745823248295,
+    "PanAfrican": [
+     61,
+     1340
+    ],
+    "OutOfAfrica": [
+     1,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     1,
+     312
+    ],
+    "tract_kb": 9.098,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.14405228758169936,
+      "ordinary_african": 0.025980392156862746,
+      "ordinary_nonafrican": 0.02245098039215686,
+      "called_sites": 51,
+      "called_per_kb": 5.605627610463838,
+      "block_per10kb": 8.075034806184508,
+      "ordinary_african_per10kb": 1.4563640360518795,
+      "ordinary_nonafrican_per10kb": 1.2585183556825674
+     },
+     "vin": {
+      "block": 0.18326797385620916,
+      "ordinary_african": 0.033823529411764704,
+      "ordinary_nonafrican": 0.03754901960784314,
+      "called_sites": 51,
+      "called_per_kb": 5.605627610463838,
+      "block_per10kb": 10.273320143621309,
+      "ordinary_african_per10kb": 1.8960211035392391,
+      "ordinary_nonafrican_per10kb": 2.104858210595735
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.0,
+       7
+      ],
+      "vin": [
+       0.0,
+       7
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   }
+  ]
+ },
+ "rnd_chr2_194425488": {
+  "window_kb": 39.91,
+  "n_sites": 1059,
+  "arch_called": {
+   "den": 540,
+   "vin": 553
+  },
+  "blocks": [
+   {
+    "cluster": 10,
+    "kind": "shared",
+    "n": 25,
+    "ratio": 5.221624619398977,
+    "PanAfrican": [
+     8,
+     1340
+    ],
+    "OutOfAfrica": [
+     9,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     1,
+     312
+    ],
+    "tract_kb": 38.391,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.016929133858267716,
+      "ordinary_african": 0.10837598425196851,
+      "ordinary_nonafrican": 0.10760826771653544,
+      "called_sites": 508,
+      "called_per_kb": 13.232267979474356,
+      "block_per10kb": 2.2401083587299104,
+      "ordinary_african_per10kb": 14.3406006616134,
+      "ordinary_nonafrican_per10kb": 14.239014352322158
+     },
+     "vin": {
+      "block": 0.11174664107485605,
+      "ordinary_african": 0.02944337811900192,
+      "ordinary_nonafrican": 0.023618042226487525,
+      "called_sites": 521,
+      "called_per_kb": 13.570889010445157,
+      "block_per10kb": 15.165012633169233,
+      "ordinary_african_per10kb": 3.9957281654554455,
+      "ordinary_nonafrican_per10kb": 3.205178296996692
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.9574468085106383,
+       47
+      ],
+      "vin": [
+       0.0,
+       47
+      ]
+     }
+    },
+    "verdict": "Denisovan-like (near letter-for-letter)"
+   },
+   {
+    "cluster": 8,
+    "kind": "African-only",
+    "n": 32,
+    "ratio": 5.016052178074814,
+    "PanAfrican": [
+     30,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 27.113,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.023089762611275964,
+      "ordinary_african": 0.08844213649851632,
+      "ordinary_nonafrican": 0.08636498516320475,
+      "called_sites": 337,
+      "called_per_kb": 12.42946188175414,
+      "block_per10kb": 2.8699332423560655,
+      "ordinary_african_per10kb": 10.992881643492051,
+      "ordinary_nonafrican_per10kb": 10.734702910043152
+     },
+     "vin": {
+      "block": 0.10320845697329377,
+      "ordinary_african": 0.026216617210682493,
+      "ordinary_nonafrican": 0.02562314540059347,
+      "called_sites": 337,
+      "called_per_kb": 12.42946188175414,
+      "block_per10kb": 12.828255818242171,
+      "ordinary_african_per10kb": 3.2585844428871757,
+      "ordinary_nonafrican_per10kb": 3.184819090473205
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.78125,
+       32
+      ],
+      "vin": [
+       0.0,
+       32
+      ]
+     }
+    },
+    "verdict": "Denisovan-like (near letter-for-letter)"
+   },
+   {
+    "cluster": 9,
+    "kind": "shared",
+    "n": 231,
+    "ratio": 4.8786797913067526,
+    "PanAfrican": [
+     43,
+     1340
+    ],
+    "OutOfAfrica": [
+     140,
+     3018
+    ],
+    "Papuan": [
+     4,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     1,
+     312
+    ],
+    "tract_kb": 30.049,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.013092313092313092,
+      "ordinary_african": 0.09508108108108108,
+      "ordinary_nonafrican": 0.09508108108108108,
+      "called_sites": 370,
+      "called_per_kb": 12.313221737828215,
+      "block_per10kb": 1.612085541667225,
+      "ordinary_african_per10kb": 11.707544344237746,
+      "ordinary_nonafrican_per10kb": 11.707544344237746
+     },
+     "vin": {
+      "block": 0.09845559845559845,
+      "ordinary_african": 0.023567567567567567,
+      "ordinary_nonafrican": 0.02045945945945946,
+      "called_sites": 370,
+      "called_per_kb": 12.313221737828215,
+      "block_per10kb": 12.12305615114361,
+      "ordinary_african_per10kb": 2.901926852807082,
+      "ordinary_nonafrican_per10kb": 2.5192186096043128
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.8823529411764706,
+       34
+      ],
+      "vin": [
+       0.0,
+       34
+      ]
+     }
+    },
+    "verdict": "Denisovan-like (near letter-for-letter)"
+   },
+   {
+    "cluster": 6,
+    "kind": "African-only",
+    "n": 21,
+    "ratio": 4.443608108881451,
+    "PanAfrican": [
+     19,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 30.887,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.029489968576262994,
+      "ordinary_african": 0.08786802030456853,
+      "ordinary_nonafrican": 0.0874746192893401,
+      "called_sites": 394,
+      "called_per_kb": 12.756175737365234,
+      "block_per10kb": 3.7617922164818918,
+      "ordinary_african_per10kb": 11.208599086994528,
+      "ordinary_nonafrican_per10kb": 11.15841616213941
+     },
+     "vin": {
+      "block": 0.10339618080734832,
+      "ordinary_african": 0.028781725888324873,
+      "ordinary_nonafrican": 0.02483502538071066,
+      "called_sites": 394,
+      "called_per_kb": 12.756175737365234,
+      "block_per10kb": 13.189398529509255,
+      "ordinary_african_per10kb": 3.671447534561466,
+      "ordinary_nonafrican_per10kb": 3.167999481982711
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.7631578947368421,
+       38
+      ],
+      "vin": [
+       0.0,
+       38
+      ]
+     }
+    },
+    "verdict": "Denisovan-like (near letter-for-letter)"
+   },
+   {
+    "cluster": 2,
+    "kind": "shared",
+    "n": 122,
+    "ratio": 3.4925211042891338,
+    "PanAfrican": [
+     43,
+     1340
+    ],
+    "OutOfAfrica": [
+     52,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 29.945,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.06668443733617664,
+      "ordinary_african": 0.08963414634146341,
+      "ordinary_nonafrican": 0.09071815718157182,
+      "called_sites": 369,
+      "called_per_kb": 12.32259141759893,
+      "block_per10kb": 8.21725075206184,
+      "ordinary_african_per10kb": 11.045249624311236,
+      "ordinary_nonafrican_per10kb": 11.178827851060278
+     },
+     "vin": {
+      "block": 0.04771424763427962,
+      "ordinary_african": 0.028116531165311653,
+      "ordinary_nonafrican": 0.022723577235772358,
+      "called_sites": 369,
+      "called_per_kb": 12.32259141759893,
+      "block_per10kb": 5.879631783953641,
+      "ordinary_african_per10kb": 3.4646852563032224,
+      "ordinary_nonafrican_per10kb": 2.800133578226749
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.631578947368421,
+       19
+      ],
+      "vin": [
+       0.10526315789473684,
+       19
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   },
+   {
+    "cluster": 15,
+    "kind": "African-only",
+    "n": 22,
+    "ratio": 3.4460018442150475,
+    "PanAfrican": [
+     20,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 29.651,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.09190535491905355,
+      "ordinary_african": 0.08754794520547945,
+      "ordinary_nonafrican": 0.08761643835616438,
+      "called_sites": 365,
+      "called_per_kb": 12.309871505176892,
+      "block_per10kb": 11.313431096912261,
+      "ordinary_african_per10kb": 10.777039560217194,
+      "ordinary_nonafrican_per10kb": 10.785470979056356
+     },
+     "vin": {
+      "block": 0.08642590286425902,
+      "ordinary_african": 0.027904109589041097,
+      "ordinary_nonafrican": 0.024575342465753425,
+      "called_sites": 365,
+      "called_per_kb": 12.309871505176892,
+      "block_per10kb": 10.638917589779279,
+      "ordinary_african_per10kb": 3.434960035074703,
+      "ordinary_nonafrican_per10kb": 3.0251930794914172
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.42857142857142855,
+       28
+      ],
+      "vin": [
+       0.0,
+       28
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   },
+   {
+    "cluster": 18,
+    "kind": "African-only",
+    "n": 58,
+    "ratio": 2.6338095690606105,
+    "PanAfrican": [
+     50,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 4.944,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.02479659046881054,
+      "ordinary_african": 0.1657865168539326,
+      "ordinary_nonafrican": 0.16735955056179774,
+      "called_sites": 89,
+      "called_per_kb": 18.001618122977348,
+      "block_per10kb": 4.463787523713872,
+      "ordinary_african_per10kb": 29.844255663430424,
+      "ordinary_nonafrican_per10kb": 30.127427184466022
+     },
+     "vin": {
+      "block": 0.16931421929484697,
+      "ordinary_african": 0.036235955056179776,
+      "ordinary_nonafrican": 0.028258426966292136,
+      "called_sites": 89,
+      "called_per_kb": 18.001618122977348,
+      "block_per10kb": 30.479299185358784,
+      "ordinary_african_per10kb": 6.523058252427186,
+      "ordinary_nonafrican_per10kb": 5.086974110032363
+     },
+     "diag_allele_shared": {
+      "den": [
+       1.0,
+       13
+      ],
+      "vin": [
+       0.0,
+       13
+      ]
+     }
+    },
+    "verdict": "Denisovan-like (near letter-for-letter)"
+   },
+   {
+    "cluster": 1,
+    "kind": "shared",
+    "n": 13,
+    "ratio": 2.049878463285873,
+    "PanAfrican": [
+     0,
+     1340
+    ],
+    "OutOfAfrica": [
+     4,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 4.74,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.025,
+      "ordinary_african": 0.156875,
+      "ordinary_nonafrican": 0.162375,
+      "called_sites": 40,
+      "called_per_kb": 8.438818565400844,
+      "block_per10kb": 2.109704641350211,
+      "ordinary_african_per10kb": 13.238396624472573,
+      "ordinary_nonafrican_per10kb": 13.70253164556962
+     },
+     "vin": {
+      "block": 0.175,
+      "ordinary_african": 0.046375,
+      "ordinary_nonafrican": 0.040875,
+      "called_sites": 40,
+      "called_per_kb": 8.438818565400844,
+      "block_per10kb": 14.767932489451477,
+      "ordinary_african_per10kb": 3.913502109704641,
+      "ordinary_nonafrican_per10kb": 3.449367088607595
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.8571428571428571,
+       7
+      ],
+      "vin": [
+       0.0,
+       7
+      ]
+     }
+    },
+    "verdict": "Denisovan-like (near letter-for-letter)"
+   }
+  ]
+ },
+ "rnd_chr10_93906023": {
+  "window_kb": 39.942,
+  "n_sites": 827,
+  "arch_called": {
+   "den": 469,
+   "vin": 468
+  },
+  "blocks": [
+   {
+    "cluster": 1,
+    "kind": "African-only",
+    "n": 39,
+    "ratio": 2.100207836161033,
+    "PanAfrican": [
+     36,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 9.837,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.1004420866489832,
+      "ordinary_african": 0.023172413793103447,
+      "ordinary_nonafrican": 0.01610344827586207,
+      "called_sites": 145,
+      "called_per_kb": 14.740266341364238,
+      "block_per10kb": 14.805431090883975,
+      "ordinary_african_per10kb": 3.415675510826471,
+      "ordinary_nonafrican_per10kb": 2.373691166005896
+     },
+     "vin": {
+      "block": 0.10113960113960115,
+      "ordinary_african": 0.023333333333333334,
+      "ordinary_nonafrican": 0.016215277777777776,
+      "called_sites": 144,
+      "called_per_kb": 14.63860933211345,
+      "block_per10kb": 14.805431090883976,
+      "ordinary_african_per10kb": 3.415675510826472,
+      "ordinary_nonafrican_per10kb": 2.373691166005896
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.0,
+       12
+      ],
+      "vin": [
+       0.0,
+       12
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   },
+   {
+    "cluster": 8,
+    "kind": "African-only",
+    "n": 25,
+    "ratio": 2.0958248237566175,
+    "PanAfrican": [
+     20,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 12.196,
+    "edge": false,
+    "metrics": {
+     "den": {
+      "block": 0.06976744186046512,
+      "ordinary_african": 0.03168604651162791,
+      "ordinary_nonafrican": 0.03906976744186046,
+      "called_sites": 86,
+      "called_per_kb": 7.051492292554936,
+      "block_per10kb": 4.919645785503444,
+      "ordinary_african_per10kb": 2.2343391275828144,
+      "ordinary_nonafrican_per10kb": 2.7550016398819284
+     },
+     "vin": {
+      "block": 0.06976744186046512,
+      "ordinary_african": 0.03168604651162791,
+      "ordinary_nonafrican": 0.03906976744186046,
+      "called_sites": 86,
+      "called_per_kb": 7.051492292554936,
+      "block_per10kb": 4.919645785503444,
+      "ordinary_african_per10kb": 2.2343391275828144,
+      "ordinary_nonafrican_per10kb": 2.7550016398819284
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.0,
+       4
+      ],
+      "vin": [
+       0.0,
+       4
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   },
+   {
+    "cluster": 3,
+    "kind": "African-only",
+    "n": 161,
+    "ratio": 2.0040257761353444,
+    "PanAfrican": [
+     137,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     4,
+     312
+    ],
+    "tract_kb": 22.193,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.041189931350114416,
+      "ordinary_african": 0.026710526315789473,
+      "ordinary_nonafrican": 0.02519736842105263,
+      "called_sites": 228,
+      "called_per_kb": 10.273509665209751,
+      "block_per10kb": 4.2316515783472655,
+      "ordinary_african_per10kb": 2.7441085026810255,
+      "ordinary_nonafrican_per10kb": 2.5886540801153517
+     },
+     "vin": {
+      "block": 0.041371384792185405,
+      "ordinary_african": 0.02682819383259912,
+      "ordinary_nonafrican": 0.025308370044052862,
+      "called_sites": 227,
+      "called_per_kb": 10.228450412292164,
+      "block_per10kb": 4.2316515783472655,
+      "ordinary_african_per10kb": 2.7441085026810255,
+      "ordinary_nonafrican_per10kb": 2.5886540801153513
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.0,
+       6
+      ],
+      "vin": [
+       0.0,
+       6
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   }
+  ]
+ },
+ "rnd_chr7_4066895": {
+  "window_kb": 39.986,
+  "n_sites": 1500,
+  "arch_called": {
+   "den": 1086,
+   "vin": 1087
+  },
+  "blocks": [
+   {
+    "cluster": 1,
+    "kind": "non-African",
+    "n": 48,
+    "ratio": 2.3089135009768413,
+    "PanAfrican": [
+     0,
+     1340
+    ],
+    "OutOfAfrica": [
+     40,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 24.882,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.054750251004016065,
+      "ordinary_african": 0.04210843373493976,
+      "ordinary_nonafrican": 0.026061746987951807,
+      "called_sites": 664,
+      "called_per_kb": 26.685957720440477,
+      "block_per10kb": 14.610628834766766,
+      "ordinary_african_per10kb": 11.237038823245719,
+      "ordinary_nonafrican_per10kb": 6.954826782412988
+     },
+     "vin": {
+      "block": 0.005051455823293173,
+      "ordinary_african": 0.06938253012048193,
+      "ordinary_nonafrican": 0.05773343373493976,
+      "called_sites": 664,
+      "called_per_kb": 26.685957720440477,
+      "block_per10kb": 1.3480293652707445,
+      "ordinary_african_per10kb": 18.515392653323687,
+      "ordinary_nonafrican_per10kb": 15.406719717064545
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.125,
+       32
+      ],
+      "vin": [
+       0.90625,
+       32
+      ]
+     }
+    },
+    "verdict": "Neanderthal-like"
+   },
+   {
+    "cluster": 18,
+    "kind": "non-African",
+    "n": 111,
+    "ratio": 2.1727669897277493,
+    "PanAfrican": [
+     2,
+     1340
+    ],
+    "OutOfAfrica": [
+     23,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     4,
+     312
+    ],
+    "tract_kb": 29.488,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.07435862258197283,
+      "ordinary_african": 0.04154187817258883,
+      "ordinary_nonafrican": 0.02779187817258883,
+      "called_sites": 788,
+      "called_per_kb": 26.722734671730873,
+      "block_per10kb": 19.870657418134357,
+      "ordinary_african_per10kb": 11.101125881714594,
+      "ordinary_nonafrican_per10kb": 7.426749864351601
+     },
+     "vin": {
+      "block": 0.06690446791969634,
+      "ordinary_african": 0.06548223350253807,
+      "ordinary_nonafrican": 0.05635152284263959,
+      "called_sites": 788,
+      "called_per_kb": 26.722734671730873,
+      "block_per10kb": 17.878703445713754,
+      "ordinary_african_per10kb": 17.49864351600651,
+      "ordinary_nonafrican_per10kb": 15.058667932718393
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.0,
+       36
+      ],
+      "vin": [
+       0.3055555555555556,
+       36
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   },
+   {
+    "cluster": 22,
+    "kind": "African-only",
+    "n": 18,
+    "ratio": 2.065881942272761,
+    "PanAfrican": [
+     17,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 39.531,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.051242074628417005,
+      "ordinary_african": 0.043671655753040224,
+      "ordinary_nonafrican": 0.03408793264733396,
+      "called_sites": 1069,
+      "called_per_kb": 27.042068250233996,
+      "block_per10kb": 13.856916793852365,
+      "ordinary_african_per10kb": 11.80971895474438,
+      "ordinary_nonafrican_per10kb": 9.218082011585846
+     },
+     "vin": {
+      "block": 0.057892004153686394,
+      "ordinary_african": 0.06387383177570094,
+      "ordinary_nonafrican": 0.05575700934579439,
+      "called_sites": 1070,
+      "called_per_kb": 27.067364852900255,
+      "block_per10kb": 15.669839984934466,
+      "ordinary_african_per10kb": 17.28896309225671,
+      "ordinary_nonafrican_per10kb": 15.091953150691861
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.11627906976744186,
+       43
+      ],
+      "vin": [
+       0.32558139534883723,
+       43
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   }
+  ]
+ },
+ "rnd_chr2_175323802": {
+  "window_kb": 39.818,
+  "n_sites": 909,
+  "arch_called": {
+   "den": 592,
+   "vin": 592
+  },
+  "blocks": [
+   {
+    "cluster": 2,
+    "kind": "shared",
+    "n": 316,
+    "ratio": 2.5953450627444963,
+    "PanAfrican": [
+     11,
+     1340
+    ],
+    "OutOfAfrica": [
+     163,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     33,
+     312
+    ],
+    "tract_kb": 11.23,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.061869931024027894,
+      "ordinary_african": 0.025119760479041915,
+      "ordinary_nonafrican": 0.024820359281437127,
+      "called_sites": 167,
+      "called_per_kb": 14.870881567230631,
+      "block_per10kb": 9.20060416831047,
+      "ordinary_african_per10kb": 3.735529830810329,
+      "ordinary_nonafrican_per10kb": 3.691006233303651
+     },
+     "vin": {
+      "block": 0.0648639430000758,
+      "ordinary_african": 0.02811377245508982,
+      "ordinary_nonafrican": 0.02775449101796407,
+      "called_sites": 167,
+      "called_per_kb": 14.870881567230631,
+      "block_per10kb": 9.645840143377255,
+      "ordinary_african_per10kb": 4.180765805877114,
+      "ordinary_nonafrican_per10kb": 4.1273374888691
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.0,
+       7
+      ],
+      "vin": [
+       0.0,
+       7
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   },
+   {
+    "cluster": 10,
+    "kind": "African-only",
+    "n": 24,
+    "ratio": 2.3100028125619243,
+    "PanAfrican": [
+     22,
+     1340
+    ],
+    "OutOfAfrica": [
+     0,
+     3018
+    ],
+    "Papuan": [
+     0,
+     34
+    ],
+    "Bougainville": [
+     0,
+     22
+    ],
+    "MiddleEast": [
+     0,
+     312
+    ],
+    "tract_kb": 36.361,
+    "edge": true,
+    "metrics": {
+     "den": {
+      "block": 0.06257891414141414,
+      "ordinary_african": 0.030142045454545456,
+      "ordinary_nonafrican": 0.03459280303030303,
+      "called_sites": 528,
+      "called_per_kb": 14.521052776326284,
+      "block_per10kb": 9.08711714932666,
+      "ordinary_african_per10kb": 4.376942328318804,
+      "ordinary_nonafrican_per10kb": 5.023239184840901
+     },
+     "vin": {
+      "block": 0.06447285353535354,
+      "ordinary_african": 0.03203598484848485,
+      "ordinary_nonafrican": 0.03646780303030303,
+      "called_sites": 528,
+      "called_per_kb": 14.521052776326284,
+      "block_per10kb": 9.362137088272233,
+      "ordinary_african_per10kb": 4.651962267264377,
+      "ordinary_nonafrican_per10kb": 5.295508924397019
+     },
+     "diag_allele_shared": {
+      "den": [
+       0.0,
+       19
+      ],
+      "vin": [
+       0.0,
+       19
+      ]
+     }
+    },
+    "verdict": "deep branch (neither archaic)"
+   }
+  ]
+ }
+}

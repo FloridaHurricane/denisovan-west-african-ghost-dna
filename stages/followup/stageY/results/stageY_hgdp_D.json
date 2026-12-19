@@ -1,0 +1,1549 @@
+{
+ "note": "Haplotype D = >=80% D-specific alleles at the 83 Stage-X sites (hg38 chr10:64,664,651-64,698,911). Untested-hypothesis work.",
+ "n_samples": {
+  "HGDP": 899,
+  "unknown": 29,
+  "1KG_related": 685,
+  "1KG": 2478
+ },
+ "n_D_sites": 83,
+ "score_hist": [
+  7892,
+  4,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  1,
+  0,
+  0,
+  0,
+  2,
+  0,
+  5,
+  278
+ ],
+ "calibration_1000G": {
+  "AFR": [
+   172,
+   1304,
+   1
+  ],
+  "AMR": [
+   12,
+   690,
+   0
+  ],
+  "EUR": [
+   0,
+   984,
+   0
+  ],
+  "EAS": [
+   0,
+   1004,
+   0
+  ],
+  "SAS": [
+   0,
+   974,
+   0
+  ]
+ },
+ "HGDP_by_region": {
+  "EAST_ASIA": {
+   "n_hap": 438,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 219,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.008694518578603734
+   ]
+  },
+  "AMERICA": {
+   "n_hap": 120,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 60,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.031020271055929513
+   ]
+  },
+  "CENTRAL_SOUTH_ASIA": {
+   "n_hap": 374,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 187,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.010167223513768732
+   ]
+  },
+  "OCEANIA": {
+   "n_hap": 56,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 28,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.12785862785862787,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.06419614448811528
+   ]
+  },
+  "EUROPE": {
+   "n_hap": 302,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 151,
+   "den_mismatch_min": 0.12474012474012475,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.012560750401515034
+   ]
+  },
+  "AFRICA": {
+   "n_hap": 196,
+   "D": 28,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 98,
+   "den_mismatch_min": 0.018711018711018712,
+   "den_mismatch_median": 0.12993762993762994,
+   "den_mismatch_p5": 0.02702702702702703,
+   "D_freq": 0.14285714285714285,
+   "D_95ci": [
+    0.10072259567592684,
+    0.19872256489124235
+   ]
+  },
+  "MIDDLE_EAST": {
+   "n_hap": 312,
+   "D": 11,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 156,
+   "den_mismatch_min": 0.018711018711018712,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.1258835758835759,
+   "D_freq": 0.035256410256410256,
+   "D_95ci": [
+    0.019798453191984543,
+    0.062019774679201514
+   ]
+  }
+ },
+ "HGDP_by_population": {
+  "Mongolian": {
+   "n_hap": 18,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 9,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.1758845505823749
+   ],
+   "region": "EAST_ASIA"
+  },
+  "Surui": {
+   "n_hap": 16,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 8,
+   "den_mismatch_min": 0.13097713097713098,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.13097713097713098,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.19361341827271994
+   ],
+   "region": "AMERICA"
+  },
+  "Burusho": {
+   "n_hap": 48,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 24,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.0741026511527422
+   ],
+   "region": "CENTRAL_SOUTH_ASIA"
+  },
+  "Cambodian": {
+   "n_hap": 18,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 9,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.1758845505823749
+   ],
+   "region": "EAST_ASIA"
+  },
+  "PapuanSepik": {
+   "n_hap": 16,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 8,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.12681912681912683,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.19361341827271994
+   ],
+   "region": "OCEANIA"
+  },
+  "Pima": {
+   "n_hap": 26,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 13,
+   "den_mismatch_min": 0.1288981288981289,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.1288981288981289,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.12873304380462175
+   ],
+   "region": "AMERICA"
+  },
+  "Sindhi": {
+   "n_hap": 46,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 23,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.07707617732978073
+   ],
+   "region": "CENTRAL_SOUTH_ASIA"
+  },
+  "Adygei": {
+   "n_hap": 32,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 16,
+   "den_mismatch_min": 0.12474012474012475,
+   "den_mismatch_median": 0.12785862785862787,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.1071827150573635
+   ],
+   "region": "EUROPE"
+  },
+  "Han": {
+   "n_hap": 64,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 32,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.12993762993762994,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.056626022971156334
+   ],
+   "region": "EAST_ASIA"
+  },
+  "Yakut": {
+   "n_hap": 50,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 25,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.07135003417431873
+   ],
+   "region": "EAST_ASIA"
+  },
+  "She": {
+   "n_hap": 20,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 10,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.12681912681912683,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.16113012549493322
+   ],
+   "region": "EAST_ASIA"
+  },
+  "Russian": {
+   "n_hap": 50,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 25,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.07135003417431873
+   ],
+   "region": "EUROPE"
+  },
+  "Orcadian": {
+   "n_hap": 30,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 15,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.113517091390478
+   ],
+   "region": "EUROPE"
+  },
+  "Yoruba": {
+   "n_hap": 42,
+   "D": 6,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 21,
+   "den_mismatch_min": 0.018711018711018712,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.01912681912681913,
+   "D_freq": 0.14285714285714285,
+   "D_95ci": [
+    0.06715875684189933,
+    0.2784138235217878
+   ],
+   "region": "AFRICA"
+  },
+  "BergamoItalian": {
+   "n_hap": 22,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 11,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.12681912681912683,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    1.3877787807814457e-17,
+    0.14865952572596125
+   ],
+   "region": "EUROPE"
+  },
+  "Pathan": {
+   "n_hap": 48,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 24,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.0741026511527422
+   ],
+   "region": "CENTRAL_SOUTH_ASIA"
+  },
+  "Mbuti": {
+   "n_hap": 24,
+   "D": 5,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 12,
+   "den_mismatch_min": 0.04573804573804574,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.04573804573804574,
+   "D_freq": 0.20833333333333334,
+   "D_95ci": [
+    0.0924468910478809,
+    0.40470844485235474
+   ],
+   "region": "AFRICA"
+  },
+  "Mozabite": {
+   "n_hap": 48,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 24,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.0741026511527422
+   ],
+   "region": "MIDDLE_EAST"
+  },
+  "Druze": {
+   "n_hap": 84,
+   "D": 6,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 42,
+   "den_mismatch_min": 0.018711018711018712,
+   "den_mismatch_median": 0.12681912681912683,
+   "den_mismatch_p5": 0.018711018711018712,
+   "D_freq": 0.07142857142857142,
+   "D_95ci": [
+    0.033145358330644366,
+    0.14719744052547845
+   ],
+   "region": "MIDDLE_EAST"
+  },
+  "BantuSouthAfrica": {
+   "n_hap": 16,
+   "D": 1,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 8,
+   "den_mismatch_min": 0.029106029106029108,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.1023908523908524,
+   "D_freq": 0.0625,
+   "D_95ci": [
+    0.01111905730833121,
+    0.2832926836802987
+   ],
+   "region": "AFRICA"
+  },
+  "Naxi": {
+   "n_hap": 16,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 8,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.19361341827271994
+   ],
+   "region": "EAST_ASIA"
+  },
+  "Basque": {
+   "n_hap": 44,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 22,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.12681912681912683,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    6.938893903907228e-18,
+    0.08029831778201396
+   ],
+   "region": "EUROPE"
+  },
+  "Bedouin": {
+   "n_hap": 90,
+   "D": 3,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 45,
+   "den_mismatch_min": 0.02702702702702703,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.03333333333333333,
+   "D_95ci": [
+    0.011400183632439498,
+    0.09347441356112923
+   ],
+   "region": "MIDDLE_EAST"
+  },
+  "Balochi": {
+   "n_hap": 46,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 23,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.07707617732978073
+   ],
+   "region": "CENTRAL_SOUTH_ASIA"
+  },
+  "Maya": {
+   "n_hap": 42,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 21,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.08380161250916197
+   ],
+   "region": "AMERICA"
+  },
+  "Tuscan": {
+   "n_hap": 16,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 8,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.19361341827271994
+   ],
+   "region": "EUROPE"
+  },
+  "Biaka": {
+   "n_hap": 38,
+   "D": 3,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 19,
+   "den_mismatch_min": 0.018711018711018712,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.029106029106029108,
+   "D_freq": 0.07894736842105263,
+   "D_95ci": [
+    0.02721410139426493,
+    0.2079967892026529
+   ],
+   "region": "AFRICA"
+  },
+  "Brahui": {
+   "n_hap": 46,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 23,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.12993762993762994,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.07707617732978073
+   ],
+   "region": "CENTRAL_SOUTH_ASIA"
+  },
+  "Bougainville": {
+   "n_hap": 22,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 11,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    1.3877787807814457e-17,
+    0.14865952572596125
+   ],
+   "region": "OCEANIA"
+  },
+  "Hazara": {
+   "n_hap": 38,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 19,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.09181293258383999
+   ],
+   "region": "CENTRAL_SOUTH_ASIA"
+  },
+  "Dai": {
+   "n_hap": 16,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 8,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.19361341827271994
+   ],
+   "region": "EAST_ASIA"
+  },
+  "PapuanHighlands": {
+   "n_hap": 18,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 9,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.12681912681912683,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.1758845505823749
+   ],
+   "region": "OCEANIA"
+  },
+  "Japanese": {
+   "n_hap": 52,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 26,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.06879459041288215
+   ],
+   "region": "EAST_ASIA"
+  },
+  "Palestinian": {
+   "n_hap": 90,
+   "D": 2,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 45,
+   "den_mismatch_min": 0.018711018711018712,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.022222222222222223,
+   "D_95ci": [
+    0.006115313794863603,
+    0.07744677380807581
+   ],
+   "region": "MIDDLE_EAST"
+  },
+  "San": {
+   "n_hap": 12,
+   "D": 3,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 6,
+   "den_mismatch_min": 0.018711018711018712,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.018711018711018712,
+   "D_freq": 0.25,
+   "D_95ci": [
+    0.08894003962896138,
+    0.53231033912066
+   ],
+   "region": "AFRICA"
+  },
+  "French": {
+   "n_hap": 54,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 27,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    6.938893903907228e-18,
+    0.06641586678100189
+   ],
+   "region": "EUROPE"
+  },
+  "Yi": {
+   "n_hap": 20,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 10,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.12993762993762994,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.16113012549493322
+   ],
+   "region": "EAST_ASIA"
+  },
+  "Sardinian": {
+   "n_hap": 54,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 27,
+   "den_mismatch_min": 0.12474012474012475,
+   "den_mismatch_median": 0.12681912681912683,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    6.938893903907228e-18,
+    0.06641586678100189
+   ],
+   "region": "EUROPE"
+  },
+  "Karitiana": {
+   "n_hap": 22,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 11,
+   "den_mismatch_min": 0.13097713097713098,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.13097713097713098,
+   "D_freq": 0.0,
+   "D_95ci": [
+    1.3877787807814457e-17,
+    0.14865952572596125
+   ],
+   "region": "AMERICA"
+  },
+  "Kalash": {
+   "n_hap": 44,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 22,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    6.938893903907228e-18,
+    0.08029831778201396
+   ],
+   "region": "CENTRAL_SOUTH_ASIA"
+  },
+  "Makrani": {
+   "n_hap": 46,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 23,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.07707617732978073
+   ],
+   "region": "CENTRAL_SOUTH_ASIA"
+  },
+  "Uygur": {
+   "n_hap": 12,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 6,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.12785862785862787,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.2425007574992425
+   ],
+   "region": "CENTRAL_SOUTH_ASIA"
+  },
+  "NorthernHan": {
+   "n_hap": 20,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 10,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.16113012549493322
+   ],
+   "region": "EAST_ASIA"
+  },
+  "Miao": {
+   "n_hap": 20,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 10,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.16113012549493322
+   ],
+   "region": "EAST_ASIA"
+  },
+  "Hezhen": {
+   "n_hap": 18,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 9,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.1758845505823749
+   ],
+   "region": "EAST_ASIA"
+  },
+  "Tu": {
+   "n_hap": 20,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 10,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.16113012549493322
+   ],
+   "region": "EAST_ASIA"
+  },
+  "Xibo": {
+   "n_hap": 18,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 9,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.1758845505823749
+   ],
+   "region": "EAST_ASIA"
+  },
+  "Lahu": {
+   "n_hap": 16,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 8,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.12681912681912683,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.19361341827271994
+   ],
+   "region": "EAST_ASIA"
+  },
+  "Mandenka": {
+   "n_hap": 42,
+   "D": 3,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 21,
+   "den_mismatch_min": 0.02702702702702703,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.032016632016632046,
+   "D_freq": 0.07142857142857142,
+   "D_95ci": [
+    0.024589963551172864,
+    0.19009713288525165
+   ],
+   "region": "AFRICA"
+  },
+  "BantuKenya": {
+   "n_hap": 22,
+   "D": 7,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 11,
+   "den_mismatch_min": 0.018711018711018712,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.019126819126819128,
+   "D_freq": 0.3181818181818182,
+   "D_95ci": [
+    0.1636038735469248,
+    0.5268177721716065
+   ],
+   "region": "AFRICA"
+  },
+  "Oroqen": {
+   "n_hap": 16,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 8,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.19361341827271994
+   ],
+   "region": "EAST_ASIA"
+  },
+  "Tujia": {
+   "n_hap": 18,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 9,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.12785862785862787,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.1758845505823749
+   ],
+   "region": "EAST_ASIA"
+  },
+  "Daur": {
+   "n_hap": 18,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 9,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.1758845505823749
+   ],
+   "region": "EAST_ASIA"
+  },
+  "Colombian": {
+   "n_hap": 14,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 7,
+   "den_mismatch_min": 0.13097713097713098,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.13097713097713098,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.21531701192718142
+   ],
+   "region": "AMERICA"
+  }
+ },
+ "HGDP_homozygous_D": {
+  "AFRICA": 2
+ },
+ "KG_by_superpop": {
+  "1KG_EUR": {
+   "n_hap": 984,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 492,
+   "den_mismatch_min": 0.12058212058212059,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.0038888825900832685
+   ]
+  },
+  "1KG_AFR": {
+   "n_hap": 1304,
+   "D": 172,
+   "partial": 1,
+   "D_hom_ind": 0,
+   "n_ind": 652,
+   "den_mismatch_min": 0.018711018711018712,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.02702702702702703,
+   "D_freq": 0.13190184049079753,
+   "D_95ci": [
+    0.11461169551609701,
+    0.15135445818325
+   ]
+  },
+  "1KG_EAS": {
+   "n_hap": 1004,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 502,
+   "den_mismatch_min": 0.12474012474012475,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.0038117100941259027
+   ]
+  },
+  "1KG_AMR": {
+   "n_hap": 690,
+   "D": 12,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 345,
+   "den_mismatch_min": 0.018711018711018712,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.017391304347826087,
+   "D_95ci": [
+    0.009975954726630551,
+    0.030150783133999312
+   ]
+  },
+  "1KG_SAS": {
+   "n_hap": 974,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 487,
+   "den_mismatch_min": 0.12058212058212059,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.003928652657035658
+   ]
+  }
+ },
+ "KG_by_pop": {
+  "CEU": {
+   "n_hap": 194,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 97,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.019417554245416534
+   ]
+  },
+  "YRI": {
+   "n_hap": 212,
+   "D": 22,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 106,
+   "den_mismatch_min": 0.018711018711018712,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.02702702702702703,
+   "D_freq": 0.10377358490566038,
+   "D_95ci": [
+    0.06953345351309353,
+    0.15211797976019578
+   ]
+  },
+  "CHB": {
+   "n_hap": 206,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 103,
+   "den_mismatch_min": 0.12474012474012475,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.018307142149125814
+   ]
+  },
+  "JPT": {
+   "n_hap": 204,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 102,
+   "den_mismatch_min": 0.12474012474012475,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.01848330651804066
+   ]
+  },
+  "LWK": {
+   "n_hap": 194,
+   "D": 49,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 97,
+   "den_mismatch_min": 0.018711018711018712,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.018711018711018712,
+   "D_freq": 0.25257731958762886,
+   "D_95ci": [
+    0.19664644433725983,
+    0.318116881474905
+   ]
+  },
+  "TSI": {
+   "n_hap": 206,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 103,
+   "den_mismatch_min": 0.12058212058212059,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.018307142149125814
+   ]
+  },
+  "ASW": {
+   "n_hap": 116,
+   "D": 8,
+   "partial": 1,
+   "D_hom_ind": 0,
+   "n_ind": 58,
+   "den_mismatch_min": 0.018711018711018712,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.029106029106029108,
+   "D_freq": 0.06896551724137931,
+   "D_95ci": [
+    0.03535706703611625,
+    0.1302081457113771
+   ]
+  },
+  "MXL": {
+   "n_hap": 128,
+   "D": 3,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 64,
+   "den_mismatch_min": 0.02494802494802495,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0234375,
+   "D_95ci": [
+    0.008002271440112167,
+    0.06664488090027204
+   ]
+  },
+  "GIH": {
+   "n_hap": 206,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 103,
+   "den_mismatch_min": 0.12474012474012475,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.018307142149125814
+   ]
+  },
+  "GBR": {
+   "n_hap": 180,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 90,
+   "den_mismatch_min": 0.12474012474012475,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.02089624981505818
+   ]
+  },
+  "FIN": {
+   "n_hap": 196,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 98,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.019223224794036875
+   ]
+  },
+  "CHS": {
+   "n_hap": 210,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 105,
+   "den_mismatch_min": 0.12474012474012475,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.017964699104383804
+   ]
+  },
+  "PUR": {
+   "n_hap": 208,
+   "D": 5,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 104,
+   "den_mismatch_min": 0.018711018711018712,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.02403846153846154,
+   "D_95ci": [
+    0.010310353369145105,
+    0.05502903228504181
+   ]
+  },
+  "CLM": {
+   "n_hap": 184,
+   "D": 4,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 92,
+   "den_mismatch_min": 0.02286902286902287,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.021739130434782608,
+   "D_95ci": [
+    0.008485490417836226,
+    0.054554858471866585
+   ]
+  },
+  "IBS": {
+   "n_hap": 208,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 104,
+   "den_mismatch_min": 0.12474012474012475,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.01813430412157008
+   ]
+  },
+  "PEL": {
+   "n_hap": 170,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 85,
+   "den_mismatch_min": 0.12474012474012475,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.022098277972591136
+   ]
+  },
+  "KHV": {
+   "n_hap": 198,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 99,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.01903274647049964
+   ]
+  },
+  "CDX": {
+   "n_hap": 186,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 93,
+   "den_mismatch_min": 0.12681912681912683,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.02023581765008302
+   ]
+  },
+  "ACB": {
+   "n_hap": 190,
+   "D": 16,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 95,
+   "den_mismatch_min": 0.018711018711018712,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.02702702702702703,
+   "D_freq": 0.08421052631578947,
+   "D_95ci": [
+    0.05249743885061464,
+    0.1324040477239906
+   ]
+  },
+  "GWD": {
+   "n_hap": 226,
+   "D": 27,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 113,
+   "den_mismatch_min": 0.018711018711018712,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.02702702702702703,
+   "D_freq": 0.11946902654867257,
+   "D_95ci": [
+    0.08341801632144394,
+    0.1682405172077344
+   ]
+  },
+  "PJL": {
+   "n_hap": 190,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 95,
+   "den_mismatch_min": 0.12474012474012475,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.019818243349208835
+   ]
+  },
+  "MSL": {
+   "n_hap": 170,
+   "D": 22,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 85,
+   "den_mismatch_min": 0.018711018711018712,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.018711018711018712,
+   "D_freq": 0.12941176470588237,
+   "D_95ci": [
+    0.08703677161640119,
+    0.18816548146916637
+   ]
+  },
+  "ESN": {
+   "n_hap": 196,
+   "D": 28,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 98,
+   "den_mismatch_min": 0.018711018711018712,
+   "den_mismatch_median": 0.13097713097713098,
+   "den_mismatch_p5": 0.02546777546777547,
+   "D_freq": 0.14285714285714285,
+   "D_95ci": [
+    0.10072259567592684,
+    0.19872256489124235
+   ]
+  },
+  "BEB": {
+   "n_hap": 172,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 86,
+   "den_mismatch_min": 0.12474012474012475,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.021846934968744597
+   ]
+  },
+  "STU": {
+   "n_hap": 204,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 102,
+   "den_mismatch_min": 0.12058212058212059,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.01848330651804066
+   ]
+  },
+  "ITU": {
+   "n_hap": 202,
+   "D": 0,
+   "partial": 0,
+   "D_hom_ind": 0,
+   "n_ind": 101,
+   "den_mismatch_min": 0.12474012474012475,
+   "den_mismatch_median": 0.1288981288981289,
+   "den_mismatch_p5": 0.12681912681912683,
+   "D_freq": 0.0,
+   "D_95ci": [
+    0,
+    0.018662894186597848
+   ]
+  }
+ },
+ "archaic": {
+  "tract_sites": 848,
+  "den_called": 481,
+  "vin_called": 483,
+  "mean_mismatch_den_D": 0.02575044680307838,
+  "mean_mismatch_den_nonD": 0.1300435940172549,
+  "mean_mismatch_vin_D": 0.14288983327884927,
+  "mean_mismatch_vin_nonD": 0.04043349533106237,
+  "generic_DL_n": 285,
+  "generic_DL_and_D": 285,
+  "generic_DL_not_D_by_dataset": {}
+ },
+ "oceania_detail": {
+  "n_hap": 56,
+  "max_D_score": 0.0,
+  "n_score_gt_0p5": 0,
+  "n_score_gt_0p2": 0,
+  "den_mismatch_min": 0.12681912681912683,
+  "den_mismatch_p1": 0.12681912681912683,
+  "den_mismatch_median": 0.12785862785862787,
+  "den_mismatch_D_haps_mean": 0.02575044680307838,
+  "n_hap_den_below_0p10": 0,
+  "n_hap_den_below_D_max": 0,
+  "by_population": {
+   "PapuanSepik": {
+    "n": 16,
+    "D": 0,
+    "den_min": 0.12681912681912683
+   },
+   "Bougainville": {
+    "n": 22,
+    "D": 0,
+    "den_min": 0.12681912681912683
+   },
+   "PapuanHighlands": {
+    "n": 18,
+    "D": 0,
+    "den_min": 0.12681912681912683
+   }
+  }
+ },
+ "D_den_mismatch_range": [
+  0.018711018711018712,
+  0.06444906444906445
+ ]
+}

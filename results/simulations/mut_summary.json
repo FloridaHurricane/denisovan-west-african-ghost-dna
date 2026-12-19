@@ -1,0 +1,47 @@
+{
+ "d_HC": {
+  "baseline_mean": 0.01302,
+  "baseline_sd": 0.00288,
+  "blockD": 0.00974,
+  "blockD_over_baseline": 0.748,
+  "blockD_baseline_percentile": 0.15,
+  "flanks_100kb": 0.01277,
+  "flanks_100kb_over_baseline": 0.981,
+  "flanks_1Mb": 0.01264,
+  "flanks_1Mb_over_baseline": 0.971
+ },
+ "d_HG": {
+  "baseline_mean": 0.01682,
+  "baseline_sd": 0.00306,
+  "blockD": 0.01684,
+  "blockD_over_baseline": 1.001,
+  "blockD_baseline_percentile": 0.517,
+  "flanks_100kb": 0.01602,
+  "flanks_100kb_over_baseline": 0.952,
+  "flanks_1Mb": 0.01637,
+  "flanks_1Mb_over_baseline": 0.973
+ },
+ "d_CG": {
+  "baseline_mean": 0.01693,
+  "baseline_sd": 0.00315,
+  "blockD": 0.01658,
+  "blockD_over_baseline": 0.98,
+  "blockD_baseline_percentile": 0.5,
+  "flanks_100kb": 0.01598,
+  "flanks_100kb_over_baseline": 0.944,
+  "flanks_1Mb": 0.01699,
+  "flanks_1Mb_over_baseline": 1.004
+ },
+ "d_HO": {
+  "baseline_mean": 0.03341,
+  "baseline_sd": 0.005,
+  "blockD": 0.03602,
+  "blockD_over_baseline": 1.078,
+  "blockD_baseline_percentile": 0.75,
+  "flanks_100kb": 0.03331,
+  "flanks_100kb_over_baseline": 0.997,
+  "flanks_1Mb": 0.03301,
+  "flanks_1Mb_over_baseline": 0.988
+ },
+ "needed_ratio_to_close_gap_29.4_to_34.15": 1.162
+}

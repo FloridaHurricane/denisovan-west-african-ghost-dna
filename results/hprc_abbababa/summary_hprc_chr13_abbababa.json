@@ -1,0 +1,1808 @@
+{
+ "status": "Untested hypothesis work. Open data only. Not a published result.",
+ "liftover": {
+  "chain": "/workspace/ghost-dna/catalog/followup5/maps/hg19ToHg38.over.chain.gz",
+  "stretches_matched": "34/34, all + strand",
+  "chr13_hg19_105866000_to_hg38": 105213649,
+  "blockD_hg19": "chr10:66,424,408-66,458,668",
+  "blockD_hg38": "chr10:64,664,651-64,698,911"
+ },
+ "task1_longread_sv_inversions": {
+  "sources": [
+   "HGSVC3 release 1.0 GRCh38 inversions (300) and SV >=1 kb (22,761), 65 long-read assemblies, EBI 1000G FTP",
+   "HPRC Release 2 Minigraph-Cactus v2.1 raw graph VCF, 232 samples (70 African), streamed by region from AWS Open Data"
+  ],
+  "hgsvc3_inversion_overlaps_any_stretch": 0,
+  "hprc_reverse_orientation_site_inside_any_stretch": 0,
+  "hprc_inversion_like_complex_sv_overlaps_any_stretch": 0,
+  "stretches_with_hgsvc3_sv_ge1kb_inside": [
+   "34kb_afr10_ge50_chr5_29626000",
+   "34kb_afr08_ge65_chr1_197776000",
+   "34kb_afr10_ge50_chr14_41646000",
+   "34kb_afr10_ge50_chr10_66426000",
+   "34kb_afr10_ge50_chr15_54534000",
+   "34kb_afr08_ge65_chr9_130888000",
+   "34kb_afr10_ge50_chr11_452000"
+  ],
+  "stretches_with_hprc_sv_ge1kb_inside": [
+   "34kb_afr10_ge50_chr5_29626000",
+   "34kb_afr08_ge65_chr1_197776000",
+   "34kb_afr10_ge50_chr14_41646000",
+   "34kb_afr10_ge50_chr8_13684000",
+   "34kb_afr10_ge50_chr15_54534000",
+   "34kb_afr08_ge65_chr9_130888000",
+   "34kb_afr10_ge50_chr18_77966000",
+   "34kb_afr10_ge50_chr11_452000",
+   "34kb_afr10_ge50_chr6_94378000"
+  ],
+  "chr13": {
+   "id": "20kb_afr10_ge42_chr13_105866000",
+   "chrom": "chr13",
+   "hg19_start": "105866000",
+   "hg19_end": "105886000",
+   "hg38_start": "105213649",
+   "hg38_end": "105233649",
+   "hgsvc3_inversion_overlap": "0",
+   "hgsvc3_nearest_inversion_bp": "7756935",
+   "hgsvc3_nearest_inversion_id": "chr13-97456278-INV-437",
+   "hgsvc3_sv_ge1kb_overlap": "0",
+   "hgsvc3_sv_ge1kb_overlap_desc": "",
+   "hgsvc3_nearest_sv_ge1kb_bp": "511141",
+   "hgsvc3_nearest_sv_ge1kb_desc": "chr13:105744790-105747065:DEL:2276bp:1haps(0AFR)",
+   "hprc_reverse_orientation_sites_in_stretch": "0",
+   "hprc_reverse_orientation_sites_within_20kb": "0",
+   "hprc_nearest_reverse_orientation_site_bp": ">300kb",
+   "hprc_sv_ge1kb_loci_overlap": "0",
+   "hprc_sv_ge1kb_loci_overlap_desc": "",
+   "hprc_sv_ge1kb_loci_within_20kb": "0",
+   "hprc_nearest_sv_ge1kb_bp": "44581",
+   "hprc_nearest_sv_ge1kb_desc": "105278230-105279478:DEL/SUB/COMPLEX:1249bp:310haps(104AFR)",
+   "hprc_inversion_like_complex_sv_overlap": "0"
+  },
+  "blockD_catalog_window": {
+   "id": "34kb_afr10_ge50_chr10_66426000",
+   "chrom": "chr10",
+   "hg19_start": "66426000",
+   "hg19_end": "66460000",
+   "hg38_start": "64666243",
+   "hg38_end": "64700243",
+   "hgsvc3_inversion_overlap": "0",
+   "hgsvc3_nearest_inversion_bp": "6365746",
+   "hgsvc3_nearest_inversion_id": "chr10-71065990-INV-2615",
+   "hgsvc3_sv_ge1kb_overlap": "1",
+   "hgsvc3_sv_ge1kb_overlap_desc": "chr10:64675384-64679238:DEL:3855bp:1haps(1AFR)",
+   "hgsvc3_nearest_sv_ge1kb_bp": "0",
+   "hgsvc3_nearest_sv_ge1kb_desc": "chr10:64675384-64679238:DEL:3855bp:1haps(1AFR)",
+   "hprc_reverse_orientation_sites_in_stretch": "0",
+   "hprc_reverse_orientation_sites_within_20kb": "0",
+   "hprc_nearest_reverse_orientation_site_bp": ">300kb",
+   "hprc_sv_ge1kb_loci_overlap": "0",
+   "hprc_sv_ge1kb_loci_overlap_desc": "",
+   "hprc_sv_ge1kb_loci_within_20kb": "0",
+   "hprc_nearest_sv_ge1kb_bp": "25256",
+   "hprc_nearest_sv_ge1kb_desc": "64639012-64640987:DEL/SUB/COMPLEX:1976bp:313haps(116AFR)",
+   "hprc_inversion_like_complex_sv_overlap": "0"
+  },
+  "blockD_exact": {
+   "id": "chr10_BlockD_exact",
+   "chrom": "chr10",
+   "hg19_start": "66424408",
+   "hg19_end": "66458668",
+   "hg38_start": "64664651",
+   "hg38_end": "64698911",
+   "hgsvc3_inversion_overlap": "0",
+   "hgsvc3_nearest_inversion_bp": "6367078",
+   "hgsvc3_nearest_inversion_id": "chr10-71065990-INV-2615",
+   "hgsvc3_sv_ge1kb_overlap": "1",
+   "hgsvc3_sv_ge1kb_overlap_desc": "chr10:64675384-64679238:DEL:3855bp:1haps(1AFR)",
+   "hgsvc3_nearest_sv_ge1kb_bp": "0",
+   "hgsvc3_nearest_sv_ge1kb_desc": "chr10:64675384-64679238:DEL:3855bp:1haps(1AFR)",
+   "hprc_reverse_orientation_sites_in_stretch": "0",
+   "hprc_reverse_orientation_sites_within_20kb": "0",
+   "hprc_nearest_reverse_orientation_site_bp": ">300kb",
+   "hprc_sv_ge1kb_loci_overlap": "0",
+   "hprc_sv_ge1kb_loci_overlap_desc": "",
+   "hprc_sv_ge1kb_loci_within_20kb": "0",
+   "hprc_nearest_sv_ge1kb_bp": "23664",
+   "hprc_nearest_sv_ge1kb_desc": "64639012-64640987:DEL/SUB/COMPLEX:1976bp:313haps(116AFR)",
+   "hprc_inversion_like_complex_sv_overlap": "0"
+  },
+  "note": "Large SVs inside some stretches are insertions/deletions, not inversions. The 3,855 bp HGSVC3 deletion inside Block D is in 1 African haplotype; earlier stage Z12 found it only in non-deep haplotypes."
+ },
+ "task2_tract_lengths": {
+  "chr13_105866000_inclusive": {
+   "catalog_core_hg38": [
+    105213649,
+    105233649
+   ],
+   "n_marker_sites_total": 75,
+   "n_shared_markers_in_tract": 49,
+   "tract_marker_support": {
+    "denisovan": {
+     "deep": 39,
+     "uncalled": 10
+    },
+    "ballito": {
+     "deep": 38,
+     "low depth": 2,
+     "mixed": 9
+    },
+    "papuan": {
+     "deep": 49
+    }
+   },
+   "left_breakpoint_bracket_hg38": [
+    105214884,
+    105215270
+   ],
+   "right_breakpoint_bracket_hg38": [
+    105231963,
+    105232691
+   ],
+   "left_breakpoint_bracket_hg19": [
+    105867235,
+    105867621
+   ],
+   "right_breakpoint_bracket_hg19": [
+    105884314,
+    105885042
+   ],
+   "lengths": {
+    "marker_span_first_to_last_shared_marker": {
+     "start_hg38": 105215270,
+     "end_hg38": 105231963,
+     "start_hg19": 105867621,
+     "end_hg19": 105884314,
+     "length_bp": 16694,
+     "length_kb": 16.694,
+     "decode2019_cM": 0.01391,
+     "pyrhoYRI_cM": 0.01923,
+     "decode_mean_cMMb": 0.834,
+     "pyrho_mean_cMMb": 1.152,
+     "expected_age_generations_decode": 7187,
+     "expected_age_years_decode": 208411,
+     "expected_length_cM_if_500ka": 0.0058,
+     "prob_tract_at_least_observed_if_500ka_decode": 0.309,
+     "expected_length_cM_if_1Ma": 0.0029,
+     "prob_tract_at_least_observed_if_1Ma_decode": 0.0478,
+     "expected_age_generations_pyrho": 5201,
+     "expected_age_years_pyrho": 150832,
+     "prob_tract_at_least_observed_if_500ka_pyrho": 0.157,
+     "prob_tract_at_least_observed_if_1Ma_pyrho": 0.0101
+    },
+    "outer_bracket_nonshared_to_nonshared": {
+     "start_hg38": 105214884,
+     "end_hg38": 105232691,
+     "start_hg19": 105867235,
+     "end_hg19": 105885042,
+     "length_bp": 17808,
+     "length_kb": 17.808,
+     "decode2019_cM": 0.0191,
+     "pyrhoYRI_cM": 0.05312,
+     "decode_mean_cMMb": 1.072,
+     "pyrho_mean_cMMb": 2.983,
+     "expected_age_generations_decode": 5236,
+     "expected_age_years_decode": 151853,
+     "expected_length_cM_if_500ka": 0.0058,
+     "prob_tract_at_least_observed_if_500ka_decode": 0.159,
+     "expected_length_cM_if_1Ma": 0.0029,
+     "prob_tract_at_least_observed_if_1Ma_decode": 0.0105,
+     "expected_age_generations_pyrho": 1883,
+     "expected_age_years_pyrho": 54595,
+     "prob_tract_at_least_observed_if_500ka_pyrho": 0.00107,
+     "prob_tract_at_least_observed_if_1Ma_pyrho": 2.14e-07
+    },
+    "midpoint_estimate": {
+     "start_hg38": 105215077,
+     "end_hg38": 105232327,
+     "start_hg19": 105867428,
+     "end_hg19": 105884678,
+     "length_bp": 17251,
+     "length_kb": 17.251,
+     "decode2019_cM": 0.01579,
+     "pyrhoYRI_cM": 0.03617,
+     "decode_mean_cMMb": 0.915,
+     "pyrho_mean_cMMb": 2.097,
+     "expected_age_generations_decode": 6333,
+     "expected_age_years_decode": 183659,
+     "expected_length_cM_if_500ka": 0.0058,
+     "prob_tract_at_least_observed_if_500ka_decode": 0.245,
+     "expected_length_cM_if_1Ma": 0.0029,
+     "prob_tract_at_least_observed_if_1Ma_decode": 0.0278,
+     "expected_age_generations_pyrho": 2765,
+     "expected_age_years_pyrho": 80173,
+     "prob_tract_at_least_observed_if_500ka_pyrho": 0.0142,
+     "prob_tract_at_least_observed_if_1Ma_pyrho": 5.16e-05
+    }
+   },
+   "divergence_per_kb": {
+    "deep_vs_Altai_Denisovan": {
+     "inside": [
+      0.216,
+      13917,
+      3
+     ],
+     "left_flank_20kb": [
+      0.888,
+      15773,
+      14
+     ],
+     "right_flank_20kb": [
+      1.117,
+      15218,
+      17
+     ]
+    },
+    "deep_vs_ordinary_African": {
+     "inside": [
+      3.644,
+      13994,
+      51
+     ],
+     "left_flank_20kb": [
+      0.0,
+      15882,
+      0
+     ],
+     "right_flank_20kb": [
+      0.455,
+      15377,
+      7
+     ]
+    },
+    "ordinary_African_vs_Altai_Denisovan": {
+     "inside": [
+      3.018,
+      13917,
+      42
+     ],
+     "left_flank_20kb": [
+      0.888,
+      15773,
+      14
+     ],
+     "right_flank_20kb": [
+      1.511,
+      15218,
+      23
+     ]
+    },
+    "deep_vs_Papuan_deep": {
+     "inside": [
+      0.286,
+      13994,
+      4
+     ],
+     "left_flank_20kb": [
+      0.922,
+      16268,
+      15
+     ],
+     "right_flank_20kb": [
+      0.748,
+      16040,
+      12
+     ]
+    }
+   },
+   "other_shared_marker_runs": [
+    {
+     "start": 105239984,
+     "end": 105245462,
+     "n": 6
+    }
+   ]
+  },
+  "chr10_BlockD_inclusive": {
+   "catalog_core_hg38": [
+    64666243,
+    64700243
+   ],
+   "n_marker_sites_total": 164,
+   "n_shared_markers_in_tract": 104,
+   "tract_marker_support": {
+    "denisovan": {
+     "deep": 51,
+     "ordinary": 9,
+     "uncalled": 44
+    },
+    "ballito": {
+     "deep": 102,
+     "low depth": 2
+    },
+    "papuan": {
+     "no Papuan carriers": 104
+    }
+   },
+   "left_breakpoint_bracket_hg38": [
+    64653162,
+    64654170
+   ],
+   "right_breakpoint_bracket_hg38": [
+    64698911,
+    64699430
+   ],
+   "left_breakpoint_bracket_hg19": [
+    66412919,
+    66413927
+   ],
+   "right_breakpoint_bracket_hg19": [
+    66458668,
+    66459187
+   ],
+   "lengths": {
+    "marker_span_first_to_last_shared_marker": {
+     "start_hg38": 64654170,
+     "end_hg38": 64698911,
+     "start_hg19": 66413927,
+     "end_hg19": 66458668,
+     "length_bp": 44742,
+     "length_kb": 44.742,
+     "decode2019_cM": 0.00335,
+     "pyrhoYRI_cM": 0.00779,
+     "decode_mean_cMMb": 0.075,
+     "pyrho_mean_cMMb": 0.174,
+     "expected_age_generations_decode": 29817,
+     "expected_age_years_decode": 864702,
+     "expected_length_cM_if_500ka": 0.0058,
+     "prob_tract_at_least_observed_if_500ka_decode": 0.885,
+     "expected_length_cM_if_1Ma": 0.0029,
+     "prob_tract_at_least_observed_if_1Ma_decode": 0.678,
+     "expected_age_generations_pyrho": 12841,
+     "expected_age_years_pyrho": 372397,
+     "prob_tract_at_least_observed_if_500ka_pyrho": 0.612,
+     "prob_tract_at_least_observed_if_1Ma_pyrho": 0.251
+    },
+    "outer_bracket_nonshared_to_nonshared": {
+     "start_hg38": 64653162,
+     "end_hg38": 64699430,
+     "start_hg19": 66412919,
+     "end_hg19": 66459187,
+     "length_bp": 46269,
+     "length_kb": 46.269,
+     "decode2019_cM": 0.00339,
+     "pyrhoYRI_cM": 0.01084,
+     "decode_mean_cMMb": 0.073,
+     "pyrho_mean_cMMb": 0.234,
+     "expected_age_generations_decode": 29492,
+     "expected_age_years_decode": 855282,
+     "expected_length_cM_if_500ka": 0.0058,
+     "prob_tract_at_least_observed_if_500ka_decode": 0.883,
+     "expected_length_cM_if_1Ma": 0.0029,
+     "prob_tract_at_least_observed_if_1Ma_decode": 0.674,
+     "expected_age_generations_pyrho": 9222,
+     "expected_age_years_pyrho": 267451,
+     "prob_tract_at_least_observed_if_500ka_pyrho": 0.442,
+     "prob_tract_at_least_observed_if_1Ma_pyrho": 0.113
+    },
+    "midpoint_estimate": {
+     "start_hg38": 64653666,
+     "end_hg38": 64699170,
+     "start_hg19": 66413423,
+     "end_hg19": 66458927,
+     "length_bp": 45505,
+     "length_kb": 45.505,
+     "decode2019_cM": 0.00337,
+     "pyrhoYRI_cM": 0.00932,
+     "decode_mean_cMMb": 0.074,
+     "pyrho_mean_cMMb": 0.205,
+     "expected_age_generations_decode": 29654,
+     "expected_age_years_decode": 859970,
+     "expected_length_cM_if_500ka": 0.0058,
+     "prob_tract_at_least_observed_if_500ka_decode": 0.884,
+     "expected_length_cM_if_1Ma": 0.0029,
+     "prob_tract_at_least_observed_if_1Ma_decode": 0.676,
+     "expected_age_generations_pyrho": 10734,
+     "expected_age_years_pyrho": 311291,
+     "prob_tract_at_least_observed_if_500ka_pyrho": 0.523,
+     "prob_tract_at_least_observed_if_1Ma_pyrho": 0.17
+    }
+   },
+   "divergence_per_kb": {
+    "deep_vs_Altai_Denisovan": {
+     "inside": [
+      1.519,
+      27653,
+      42
+     ],
+     "left_flank_20kb": [
+      0.898,
+      14469,
+      13
+     ],
+     "right_flank_20kb": [
+      1.036,
+      15441,
+      16
+     ]
+    },
+    "deep_vs_ordinary_African": {
+     "inside": [
+      3.776,
+      28069,
+      106
+     ],
+     "left_flank_20kb": [
+      0.343,
+      14557,
+      5
+     ],
+     "right_flank_20kb": [
+      0.257,
+      15549,
+      4
+     ]
+    },
+    "ordinary_African_vs_Altai_Denisovan": {
+     "inside": [
+      2.965,
+      27653,
+      82
+     ],
+     "left_flank_20kb": [
+      0.829,
+      14469,
+      12
+     ],
+     "right_flank_20kb": [
+      0.907,
+      15441,
+      14
+     ]
+    }
+   },
+   "other_shared_marker_runs": [
+    {
+     "start": 64577039,
+     "end": 64577039,
+     "n": 1
+    },
+    {
+     "start": 64583465,
+     "end": 64584850,
+     "n": 2
+    },
+    {
+     "start": 64593037,
+     "end": 64599814,
+     "n": 5
+    },
+    {
+     "start": 64620360,
+     "end": 64621962,
+     "n": 4
+    },
+    {
+     "start": 64629681,
+     "end": 64629681,
+     "n": 1
+    },
+    {
+     "start": 64643269,
+     "end": 64647993,
+     "n": 4
+    },
+    {
+     "start": 64727212,
+     "end": 64748245,
+     "n": 22
+    },
+    {
+     "start": 64830461,
+     "end": 64837997,
+     "n": 6
+    },
+    {
+     "start": 64844744,
+     "end": 64845345,
+     "n": 2
+    }
+   ]
+  },
+  "chr13_105866000_strict_ballito": {
+   "catalog_core_hg38": [
+    105213649,
+    105233649
+   ],
+   "n_marker_sites_total": 75,
+   "n_shared_markers_in_tract": 37,
+   "tract_marker_support": {
+    "denisovan": {
+     "deep": 31,
+     "uncalled": 6
+    },
+    "ballito": {
+     "deep": 35,
+     "low depth": 2
+    },
+    "papuan": {
+     "deep": 37
+    }
+   },
+   "left_breakpoint_bracket_hg38": [
+    105221614,
+    105222819
+   ],
+   "right_breakpoint_bracket_hg38": [
+    105231963,
+    105232691
+   ],
+   "left_breakpoint_bracket_hg19": [
+    105873965,
+    105875170
+   ],
+   "right_breakpoint_bracket_hg19": [
+    105884314,
+    105885042
+   ],
+   "lengths": {
+    "marker_span_first_to_last_shared_marker": {
+     "start_hg38": 105222819,
+     "end_hg38": 105231963,
+     "start_hg19": 105875170,
+     "end_hg19": 105884314,
+     "length_bp": 9145,
+     "length_kb": 9.145,
+     "decode2019_cM": 0.00374,
+     "pyrhoYRI_cM": 0.01408,
+     "decode_mean_cMMb": 0.409,
+     "pyrho_mean_cMMb": 1.54,
+     "expected_age_generations_decode": 26764,
+     "expected_age_years_decode": 776157,
+     "expected_length_cM_if_500ka": 0.0058,
+     "prob_tract_at_least_observed_if_500ka_decode": 0.863,
+     "expected_length_cM_if_1Ma": 0.0029,
+     "prob_tract_at_least_observed_if_1Ma_decode": 0.631,
+     "expected_age_generations_pyrho": 7102,
+     "expected_age_years_pyrho": 205962,
+     "prob_tract_at_least_observed_if_500ka_pyrho": 0.302,
+     "prob_tract_at_least_observed_if_1Ma_pyrho": 0.0456
+    },
+    "outer_bracket_nonshared_to_nonshared": {
+     "start_hg38": 105221614,
+     "end_hg38": 105232691,
+     "start_hg19": 105873965,
+     "end_hg19": 105885042,
+     "length_bp": 11078,
+     "length_kb": 11.078,
+     "decode2019_cM": 0.01182,
+     "pyrhoYRI_cM": 0.04853,
+     "decode_mean_cMMb": 1.067,
+     "pyrho_mean_cMMb": 4.381,
+     "expected_age_generations_decode": 8458,
+     "expected_age_years_decode": 245293,
+     "expected_length_cM_if_500ka": 0.0058,
+     "prob_tract_at_least_observed_if_500ka_decode": 0.396,
+     "expected_length_cM_if_1Ma": 0.0029,
+     "prob_tract_at_least_observed_if_1Ma_decode": 0.0861,
+     "expected_age_generations_pyrho": 2061,
+     "expected_age_years_pyrho": 59756,
+     "prob_tract_at_least_observed_if_500ka_pyrho": 0.00218,
+     "prob_tract_at_least_observed_if_1Ma_pyrho": 9.57e-07
+    },
+    "midpoint_estimate": {
+     "start_hg38": 105222216,
+     "end_hg38": 105232327,
+     "start_hg19": 105874567,
+     "end_hg19": 105884678,
+     "length_bp": 10112,
+     "length_kb": 10.112,
+     "decode2019_cM": 0.00706,
+     "pyrhoYRI_cM": 0.0313,
+     "decode_mean_cMMb": 0.699,
+     "pyrho_mean_cMMb": 3.096,
+     "expected_age_generations_decode": 14155,
+     "expected_age_years_decode": 410492,
+     "expected_length_cM_if_500ka": 0.0058,
+     "prob_tract_at_least_observed_if_500ka_decode": 0.656,
+     "expected_length_cM_if_1Ma": 0.0029,
+     "prob_tract_at_least_observed_if_1Ma_decode": 0.301,
+     "expected_age_generations_pyrho": 3194,
+     "expected_age_years_pyrho": 92637,
+     "prob_tract_at_least_observed_if_500ka_pyrho": 0.029,
+     "prob_tract_at_least_observed_if_1Ma_pyrho": 0.000242
+    }
+   },
+   "divergence_per_kb": {
+    "deep_vs_Altai_Denisovan": {
+     "inside": [
+      0.267,
+      7495,
+      2
+     ],
+     "left_flank_20kb": [
+      0.529,
+      15115,
+      8
+     ],
+     "right_flank_20kb": [
+      1.117,
+      15218,
+      17
+     ]
+    },
+    "deep_vs_ordinary_African": {
+     "inside": [
+      5.692,
+      7554,
+      43
+     ],
+     "left_flank_20kb": [
+      0.46,
+      15209,
+      7
+     ],
+     "right_flank_20kb": [
+      0.455,
+      15377,
+      7
+     ]
+    },
+    "ordinary_African_vs_Altai_Denisovan": {
+     "inside": [
+      4.67,
+      7495,
+      35
+     ],
+     "left_flank_20kb": [
+      0.86,
+      15115,
+      13
+     ],
+     "right_flank_20kb": [
+      1.511,
+      15218,
+      23
+     ]
+    },
+    "deep_vs_Papuan_deep": {
+     "inside": [
+      0.397,
+      7554,
+      3
+     ],
+     "left_flank_20kb": [
+      0.614,
+      16274,
+      10
+     ],
+     "right_flank_20kb": [
+      0.748,
+      16040,
+      12
+     ]
+    }
+   },
+   "other_shared_marker_runs": [
+    {
+     "start": 105215270,
+     "end": 105216703,
+     "n": 3
+    }
+   ]
+  },
+  "chr10_BlockD_strict_ballito": {
+   "catalog_core_hg38": [
+    64666243,
+    64700243
+   ],
+   "n_marker_sites_total": 164,
+   "n_shared_markers_in_tract": 104,
+   "tract_marker_support": {
+    "denisovan": {
+     "deep": 51,
+     "ordinary": 9,
+     "uncalled": 44
+    },
+    "ballito": {
+     "deep": 102,
+     "low depth": 2
+    },
+    "papuan": {
+     "no Papuan carriers": 104
+    }
+   },
+   "left_breakpoint_bracket_hg38": [
+    64653162,
+    64654170
+   ],
+   "right_breakpoint_bracket_hg38": [
+    64698911,
+    64699430
+   ],
+   "left_breakpoint_bracket_hg19": [
+    66412919,
+    66413927
+   ],
+   "right_breakpoint_bracket_hg19": [
+    66458668,
+    66459187
+   ],
+   "lengths": {
+    "marker_span_first_to_last_shared_marker": {
+     "start_hg38": 64654170,
+     "end_hg38": 64698911,
+     "start_hg19": 66413927,
+     "end_hg19": 66458668,
+     "length_bp": 44742,
+     "length_kb": 44.742,
+     "decode2019_cM": 0.00335,
+     "pyrhoYRI_cM": 0.00779,
+     "decode_mean_cMMb": 0.075,
+     "pyrho_mean_cMMb": 0.174,
+     "expected_age_generations_decode": 29817,
+     "expected_age_years_decode": 864702,
+     "expected_length_cM_if_500ka": 0.0058,
+     "prob_tract_at_least_observed_if_500ka_decode": 0.885,
+     "expected_length_cM_if_1Ma": 0.0029,
+     "prob_tract_at_least_observed_if_1Ma_decode": 0.678,
+     "expected_age_generations_pyrho": 12841,
+     "expected_age_years_pyrho": 372397,
+     "prob_tract_at_least_observed_if_500ka_pyrho": 0.612,
+     "prob_tract_at_least_observed_if_1Ma_pyrho": 0.251
+    },
+    "outer_bracket_nonshared_to_nonshared": {
+     "start_hg38": 64653162,
+     "end_hg38": 64699430,
+     "start_hg19": 66412919,
+     "end_hg19": 66459187,
+     "length_bp": 46269,
+     "length_kb": 46.269,
+     "decode2019_cM": 0.00339,
+     "pyrhoYRI_cM": 0.01084,
+     "decode_mean_cMMb": 0.073,
+     "pyrho_mean_cMMb": 0.234,
+     "expected_age_generations_decode": 29492,
+     "expected_age_years_decode": 855282,
+     "expected_length_cM_if_500ka": 0.0058,
+     "prob_tract_at_least_observed_if_500ka_decode": 0.883,
+     "expected_length_cM_if_1Ma": 0.0029,
+     "prob_tract_at_least_observed_if_1Ma_decode": 0.674,
+     "expected_age_generations_pyrho": 9222,
+     "expected_age_years_pyrho": 267451,
+     "prob_tract_at_least_observed_if_500ka_pyrho": 0.442,
+     "prob_tract_at_least_observed_if_1Ma_pyrho": 0.113
+    },
+    "midpoint_estimate": {
+     "start_hg38": 64653666,
+     "end_hg38": 64699170,
+     "start_hg19": 66413423,
+     "end_hg19": 66458927,
+     "length_bp": 45505,
+     "length_kb": 45.505,
+     "decode2019_cM": 0.00337,
+     "pyrhoYRI_cM": 0.00932,
+     "decode_mean_cMMb": 0.074,
+     "pyrho_mean_cMMb": 0.205,
+     "expected_age_generations_decode": 29654,
+     "expected_age_years_decode": 859970,
+     "expected_length_cM_if_500ka": 0.0058,
+     "prob_tract_at_least_observed_if_500ka_decode": 0.884,
+     "expected_length_cM_if_1Ma": 0.0029,
+     "prob_tract_at_least_observed_if_1Ma_decode": 0.676,
+     "expected_age_generations_pyrho": 10734,
+     "expected_age_years_pyrho": 311291,
+     "prob_tract_at_least_observed_if_500ka_pyrho": 0.523,
+     "prob_tract_at_least_observed_if_1Ma_pyrho": 0.17
+    }
+   },
+   "divergence_per_kb": {
+    "deep_vs_Altai_Denisovan": {
+     "inside": [
+      1.519,
+      27653,
+      42
+     ],
+     "left_flank_20kb": [
+      0.898,
+      14469,
+      13
+     ],
+     "right_flank_20kb": [
+      1.036,
+      15441,
+      16
+     ]
+    },
+    "deep_vs_ordinary_African": {
+     "inside": [
+      3.776,
+      28069,
+      106
+     ],
+     "left_flank_20kb": [
+      0.343,
+      14557,
+      5
+     ],
+     "right_flank_20kb": [
+      0.257,
+      15549,
+      4
+     ]
+    },
+    "ordinary_African_vs_Altai_Denisovan": {
+     "inside": [
+      2.965,
+      27653,
+      82
+     ],
+     "left_flank_20kb": [
+      0.829,
+      14469,
+      12
+     ],
+     "right_flank_20kb": [
+      0.907,
+      15441,
+      14
+     ]
+    }
+   },
+   "other_shared_marker_runs": [
+    {
+     "start": 64583465,
+     "end": 64584850,
+     "n": 2
+    },
+    {
+     "start": 64593037,
+     "end": 64599814,
+     "n": 5
+    },
+    {
+     "start": 64620360,
+     "end": 64621962,
+     "n": 4
+    },
+    {
+     "start": 64629681,
+     "end": 64629681,
+     "n": 1
+    },
+    {
+     "start": 64643269,
+     "end": 64647993,
+     "n": 4
+    },
+    {
+     "start": 64727212,
+     "end": 64748245,
+     "n": 21
+    },
+    {
+     "start": 64830461,
+     "end": 64836495,
+     "n": 4
+    }
+   ]
+  }
+ },
+ "task3_abbababa": {
+  "D1_ordAFR_deepAFR_Denisovan_Chimp": {
+   "all_sites": {
+    "chr13_105866000": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "17.0",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "1.52587890625e-05",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "chr10_BlockD": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "19.0",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "3.814697265625e-06",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "top8": {
+     "n_loci": "8",
+     "ABBA": "2.0",
+     "BABA": "114.0",
+     "D": "-0.9655",
+     "binomial_p_sites_independent": "1.6339108165695212e-31",
+     "jackknife": "locus",
+     "jackknife_se": "0.0214",
+     "jackknife_z": "-45.028",
+     "jackknife_p": "0.0"
+    },
+    "ballito_present_6": {
+     "n_loci": "6",
+     "ABBA": "18.0",
+     "BABA": "155.0",
+     "D": "-0.7919",
+     "binomial_p_sites_independent": "2.271925417522255e-28",
+     "jackknife": "locus",
+     "jackknife_se": "0.129",
+     "jackknife_z": "-6.14",
+     "jackknife_p": "8.258212836172801e-10"
+    },
+    "all_34": {
+     "n_loci": "34",
+     "ABBA": "52.0",
+     "BABA": "713.0",
+     "D": "-0.8641",
+     "binomial_p_sites_independent": "2.0861844031407175e-149",
+     "jackknife": "locus",
+     "jackknife_se": "0.0391",
+     "jackknife_z": "-22.103",
+     "jackknife_p": "2.982752268289466e-108"
+    }
+   },
+   "transversions_only": {
+    "chr13_105866000": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "5.0",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "0.0625",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "chr10_BlockD": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "8.0",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "0.0078125",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "top8": {
+     "n_loci": "8",
+     "ABBA": "0.0",
+     "BABA": "38.0",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "7.275957614183426e-12",
+     "jackknife": "locus",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "ballito_present_6": {
+     "n_loci": "6",
+     "ABBA": "4.0",
+     "BABA": "58.0",
+     "D": "-0.871",
+     "binomial_p_sites_independent": "2.5917592724744587e-13",
+     "jackknife": "locus",
+     "jackknife_se": "0.1257",
+     "jackknife_z": "-6.928",
+     "jackknife_p": "4.274235021490234e-12"
+    },
+    "all_34": {
+     "n_loci": "34",
+     "ABBA": "13.0",
+     "BABA": "215.0",
+     "D": "-0.886",
+     "binomial_p_sites_independent": "2.5148497063778205e-48",
+     "jackknife": "locus",
+     "jackknife_se": "0.0441",
+     "jackknife_z": "-20.086",
+     "jackknife_p": "9.818561505188886e-90"
+    }
+   },
+   "no_CpG": {
+    "chr13_105866000": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "13.0",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "0.000244140625",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "chr10_BlockD": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "14.0",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "0.0001220703125",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "top8": {
+     "n_loci": "8",
+     "ABBA": "0.0",
+     "BABA": "83.0",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "2.0679515313825692e-25",
+     "jackknife": "locus",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "ballito_present_6": {
+     "n_loci": "6",
+     "ABBA": "13.0",
+     "BABA": "123.0",
+     "D": "-0.8088",
+     "binomial_p_sites_independent": "1.239372500768143e-23",
+     "jackknife": "locus",
+     "jackknife_se": "0.1577",
+     "jackknife_z": "-5.128",
+     "jackknife_p": "2.929123124918073e-07"
+    },
+    "all_34": {
+     "n_loci": "34",
+     "ABBA": "37.0",
+     "BABA": "529.0",
+     "D": "-0.8693",
+     "binomial_p_sites_independent": "1.3883657924685831e-112",
+     "jackknife": "locus",
+     "jackknife_se": "0.0449",
+     "jackknife_z": "-19.341",
+     "jackknife_p": "2.4186835455582265e-83"
+    }
+   },
+   "transversions_no_CpG": {
+    "chr13_105866000": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "5.0",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "0.0625",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "chr10_BlockD": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "7.0",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "0.015625",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "top8": {
+     "n_loci": "8",
+     "ABBA": "0.0",
+     "BABA": "32.0",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "4.656612873077393e-10",
+     "jackknife": "locus",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "ballito_present_6": {
+     "n_loci": "6",
+     "ABBA": "4.0",
+     "BABA": "52.0",
+     "D": "-0.8571",
+     "binomial_p_sites_independent": "1.1008055578187737e-11",
+     "jackknife": "locus",
+     "jackknife_se": "0.1403",
+     "jackknife_z": "-6.108",
+     "jackknife_p": "1.0090667718560336e-09"
+    },
+    "all_34": {
+     "n_loci": "34",
+     "ABBA": "12.0",
+     "BABA": "185.0",
+     "D": "-0.8782",
+     "binomial_p_sites_independent": "5.39195361471716e-41",
+     "jackknife": "locus",
+     "jackknife_se": "0.0497",
+     "jackknife_z": "-17.664",
+     "jackknife_p": "7.941108452960825e-70"
+    }
+   }
+  },
+  "D2_ordAFR_Ballito_Denisovan_Chimp": {
+   "all_sites": {
+    "chr13_105866000": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "15.57",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "chr10_BlockD": {
+     "n_loci": "1",
+     "ABBA": "0.09",
+     "BABA": "18.96",
+     "D": "-0.9905",
+     "binomial_p_sites_independent": "",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0098",
+     "jackknife_z": "-101.245",
+     "jackknife_p": "0.0"
+    },
+    "top8": {
+     "n_loci": "4",
+     "ABBA": "5.49",
+     "BABA": "55.47",
+     "D": "-0.8198",
+     "binomial_p_sites_independent": "",
+     "jackknife": "locus",
+     "jackknife_se": "0.1385",
+     "jackknife_z": "-5.92",
+     "jackknife_p": "3.224759607388529e-09"
+    },
+    "ballito_present_6": {
+     "n_loci": "6",
+     "ABBA": "17.72",
+     "BABA": "91.82",
+     "D": "-0.6765",
+     "binomial_p_sites_independent": "",
+     "jackknife": "locus",
+     "jackknife_se": "0.1034",
+     "jackknife_z": "-6.54",
+     "jackknife_p": "6.148942791060726e-11"
+    },
+    "all_34": {
+     "n_loci": "6",
+     "ABBA": "17.72",
+     "BABA": "91.82",
+     "D": "-0.6765",
+     "binomial_p_sites_independent": "",
+     "jackknife": "locus",
+     "jackknife_se": "0.1034",
+     "jackknife_z": "-6.54",
+     "jackknife_p": "6.148942791060726e-11"
+    }
+   },
+   "transversions_only": {
+    "chr13_105866000": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "4.33",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "chr10_BlockD": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "7.96",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "top8": {
+     "n_loci": "4",
+     "ABBA": "0.0",
+     "BABA": "18.42",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "",
+     "jackknife": "locus",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "ballito_present_6": {
+     "n_loci": "6",
+     "ABBA": "3.92",
+     "BABA": "32.42",
+     "D": "-0.7845",
+     "binomial_p_sites_independent": "",
+     "jackknife": "locus",
+     "jackknife_se": "0.1297",
+     "jackknife_z": "-6.048",
+     "jackknife_p": "1.46238359503528e-09"
+    },
+    "all_34": {
+     "n_loci": "6",
+     "ABBA": "3.92",
+     "BABA": "32.42",
+     "D": "-0.7845",
+     "binomial_p_sites_independent": "",
+     "jackknife": "locus",
+     "jackknife_se": "0.1297",
+     "jackknife_z": "-6.048",
+     "jackknife_p": "1.46238359503528e-09"
+    }
+   },
+   "no_CpG": {
+    "chr13_105866000": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "12.22",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "chr10_BlockD": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "15.0",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "6.103515625e-05",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "top8": {
+     "n_loci": "4",
+     "ABBA": "2.0",
+     "BABA": "43.65",
+     "D": "-0.9124",
+     "binomial_p_sites_independent": "",
+     "jackknife": "locus",
+     "jackknife_se": "0.089",
+     "jackknife_z": "-10.251",
+     "jackknife_p": "1.1770420492705493e-24"
+    },
+    "ballito_present_6": {
+     "n_loci": "6",
+     "ABBA": "11.11",
+     "BABA": "74.27",
+     "D": "-0.7397",
+     "binomial_p_sites_independent": "",
+     "jackknife": "locus",
+     "jackknife_se": "0.1018",
+     "jackknife_z": "-7.265",
+     "jackknife_p": "3.730152242474506e-13"
+    },
+    "all_34": {
+     "n_loci": "6",
+     "ABBA": "11.11",
+     "BABA": "74.27",
+     "D": "-0.7397",
+     "binomial_p_sites_independent": "",
+     "jackknife": "locus",
+     "jackknife_se": "0.1018",
+     "jackknife_z": "-7.265",
+     "jackknife_p": "3.730152242474506e-13"
+    }
+   },
+   "transversions_no_CpG": {
+    "chr13_105866000": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "4.33",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "chr10_BlockD": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "7.0",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "0.015625",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "top8": {
+     "n_loci": "4",
+     "ABBA": "0.0",
+     "BABA": "16.24",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "",
+     "jackknife": "locus",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "ballito_present_6": {
+     "n_loci": "6",
+     "ABBA": "2.92",
+     "BABA": "29.1",
+     "D": "-0.8179",
+     "binomial_p_sites_independent": "",
+     "jackknife": "locus",
+     "jackknife_se": "0.099",
+     "jackknife_z": "-8.259",
+     "jackknife_p": "1.474539630450777e-16"
+    },
+    "all_34": {
+     "n_loci": "6",
+     "ABBA": "2.92",
+     "BABA": "29.1",
+     "D": "-0.8179",
+     "binomial_p_sites_independent": "",
+     "jackknife": "locus",
+     "jackknife_se": "0.099",
+     "jackknife_z": "-8.259",
+     "jackknife_p": "1.474539630450777e-16"
+    }
+   }
+  },
+  "D3_ordAFR_deepAFR_Vindija_Chimp": {
+   "all_sites": {
+    "chr13_105866000": {
+     "n_loci": "1",
+     "ABBA": "18.0",
+     "BABA": "0.0",
+     "D": "1.0",
+     "binomial_p_sites_independent": "7.62939453125e-06",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "chr10_BlockD": {
+     "n_loci": "1",
+     "ABBA": "29.0",
+     "BABA": "0.0",
+     "D": "1.0",
+     "binomial_p_sites_independent": "3.725290298461914e-09",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "top8": {
+     "n_loci": "8",
+     "ABBA": "143.0",
+     "BABA": "14.0",
+     "D": "0.8217",
+     "binomial_p_sites_independent": "4.229370538708011e-28",
+     "jackknife": "locus",
+     "jackknife_se": "0.1416",
+     "jackknife_z": "5.805",
+     "jackknife_p": "6.4515029403402866e-09"
+    },
+    "ballito_present_6": {
+     "n_loci": "6",
+     "ABBA": "153.0",
+     "BABA": "35.0",
+     "D": "0.6277",
+     "binomial_p_sites_independent": "8.553255591102294e-19",
+     "jackknife": "locus",
+     "jackknife_se": "0.1216",
+     "jackknife_z": "5.162",
+     "jackknife_p": "2.439540422513909e-07"
+    },
+    "all_34": {
+     "n_loci": "34",
+     "ABBA": "667.0",
+     "BABA": "74.0",
+     "D": "0.8003",
+     "binomial_p_sites_independent": "3.144504420338949e-120",
+     "jackknife": "locus",
+     "jackknife_se": "0.0596",
+     "jackknife_z": "13.417",
+     "jackknife_p": "4.813072102202299e-41"
+    }
+   },
+   "transversions_only": {
+    "chr13_105866000": {
+     "n_loci": "1",
+     "ABBA": "2.0",
+     "BABA": "0.0",
+     "D": "1.0",
+     "binomial_p_sites_independent": "0.5",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "chr10_BlockD": {
+     "n_loci": "1",
+     "ABBA": "9.0",
+     "BABA": "0.0",
+     "D": "1.0",
+     "binomial_p_sites_independent": "0.00390625",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "top8": {
+     "n_loci": "8",
+     "ABBA": "39.0",
+     "BABA": "6.0",
+     "D": "0.7333",
+     "binomial_p_sites_independent": "5.417768988991156e-07",
+     "jackknife": "locus",
+     "jackknife_se": "0.2354",
+     "jackknife_z": "3.116",
+     "jackknife_p": "0.0018347903689149043"
+    },
+    "ballito_present_6": {
+     "n_loci": "6",
+     "ABBA": "44.0",
+     "BABA": "15.0",
+     "D": "0.4915",
+     "binomial_p_sites_independent": "0.00020372185740785698",
+     "jackknife": "locus",
+     "jackknife_se": "0.1366",
+     "jackknife_z": "3.598",
+     "jackknife_p": "0.00032123700894262674"
+    },
+    "all_34": {
+     "n_loci": "34",
+     "ABBA": "184.0",
+     "BABA": "25.0",
+     "D": "0.7608",
+     "binomial_p_sites_independent": "4.093263724331304e-31",
+     "jackknife": "locus",
+     "jackknife_se": "0.0732",
+     "jackknife_z": "10.398",
+     "jackknife_p": "2.544825069078756e-25"
+    }
+   },
+   "no_CpG": {
+    "chr13_105866000": {
+     "n_loci": "1",
+     "ABBA": "12.0",
+     "BABA": "0.0",
+     "D": "1.0",
+     "binomial_p_sites_independent": "0.00048828125",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "chr10_BlockD": {
+     "n_loci": "1",
+     "ABBA": "25.0",
+     "BABA": "0.0",
+     "D": "1.0",
+     "binomial_p_sites_independent": "5.960464477539063e-08",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "top8": {
+     "n_loci": "8",
+     "ABBA": "109.0",
+     "BABA": "9.0",
+     "D": "0.8475",
+     "binomial_p_sites_independent": "5.85515720264212e-23",
+     "jackknife": "locus",
+     "jackknife_se": "0.1215",
+     "jackknife_z": "6.975",
+     "jackknife_p": "3.0526567916301667e-12"
+    },
+    "ballito_present_6": {
+     "n_loci": "6",
+     "ABBA": "113.0",
+     "BABA": "30.0",
+     "D": "0.5804",
+     "binomial_p_sites_independent": "1.5773024918785618e-12",
+     "jackknife": "locus",
+     "jackknife_se": "0.1378",
+     "jackknife_z": "4.211",
+     "jackknife_p": "2.539876595250265e-05"
+    },
+    "all_34": {
+     "n_loci": "34",
+     "ABBA": "473.0",
+     "BABA": "57.0",
+     "D": "0.7849",
+     "binomial_p_sites_independent": "1.347962797938007e-82",
+     "jackknife": "locus",
+     "jackknife_se": "0.0639",
+     "jackknife_z": "12.28",
+     "jackknife_p": "1.154525340890922e-34"
+    }
+   },
+   "transversions_no_CpG": {
+    "chr13_105866000": {
+     "n_loci": "1",
+     "ABBA": "1.0",
+     "BABA": "0.0",
+     "D": "1.0",
+     "binomial_p_sites_independent": "1.0",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "chr10_BlockD": {
+     "n_loci": "1",
+     "ABBA": "9.0",
+     "BABA": "0.0",
+     "D": "1.0",
+     "binomial_p_sites_independent": "0.00390625",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "top8": {
+     "n_loci": "8",
+     "ABBA": "37.0",
+     "BABA": "5.0",
+     "D": "0.7619",
+     "binomial_p_sites_independent": "4.4337048166198656e-07",
+     "jackknife": "locus",
+     "jackknife_se": "0.2066",
+     "jackknife_z": "3.688",
+     "jackknife_p": "0.00022645855458637893"
+    },
+    "ballito_present_6": {
+     "n_loci": "6",
+     "ABBA": "40.0",
+     "BABA": "14.0",
+     "D": "0.4815",
+     "binomial_p_sites_independent": "0.0005354355028570622",
+     "jackknife": "locus",
+     "jackknife_se": "0.1317",
+     "jackknife_z": "3.656",
+     "jackknife_p": "0.0002562543005460023"
+    },
+    "all_34": {
+     "n_loci": "34",
+     "ABBA": "156.0",
+     "BABA": "20.0",
+     "D": "0.7727",
+     "binomial_p_sites_independent": "2.6023612310285452e-27",
+     "jackknife": "locus",
+     "jackknife_se": "0.0825",
+     "jackknife_z": "9.362",
+     "jackknife_p": "7.82323796926269e-21"
+    }
+   }
+  },
+  "D4_Vindija_Denisovan_deepAFR_Chimp": {
+   "all_sites": {
+    "chr13_105866000": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "17.0",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "1.52587890625e-05",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "chr10_BlockD": {
+     "n_loci": "1",
+     "ABBA": "11.0",
+     "BABA": "19.0",
+     "D": "-0.2667",
+     "binomial_p_sites_independent": "0.20048842206597334",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.264",
+     "jackknife_z": "-1.01",
+     "jackknife_p": "0.31245602079228085"
+    },
+    "top8": {
+     "n_loci": "8",
+     "ABBA": "42.0",
+     "BABA": "103.0",
+     "D": "-0.4207",
+     "binomial_p_sites_independent": "4.2905018827335674e-07",
+     "jackknife": "locus",
+     "jackknife_se": "0.2374",
+     "jackknife_z": "-1.772",
+     "jackknife_p": "0.07632258647886318"
+    },
+    "ballito_present_6": {
+     "n_loci": "6",
+     "ABBA": "46.0",
+     "BABA": "128.0",
+     "D": "-0.4713",
+     "binomial_p_sites_independent": "3.8977413934630447e-10",
+     "jackknife": "locus",
+     "jackknife_se": "0.217",
+     "jackknife_z": "-2.172",
+     "jackknife_p": "0.029880297039800913"
+    },
+    "all_34": {
+     "n_loci": "34",
+     "ABBA": "134.0",
+     "BABA": "682.0",
+     "D": "-0.6716",
+     "binomial_p_sites_independent": "3.957195716795666e-89",
+     "jackknife": "locus",
+     "jackknife_se": "0.0728",
+     "jackknife_z": "-9.225",
+     "jackknife_p": "2.838762349128739e-20"
+    }
+   },
+   "transversions_only": {
+    "chr13_105866000": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "5.0",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "0.0625",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "chr10_BlockD": {
+     "n_loci": "1",
+     "ABBA": "5.0",
+     "BABA": "8.0",
+     "D": "-0.2308",
+     "binomial_p_sites_independent": "0.5810546875",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.2345",
+     "jackknife_z": "-0.984",
+     "jackknife_p": "0.3250022328994596"
+    },
+    "top8": {
+     "n_loci": "8",
+     "ABBA": "17.0",
+     "BABA": "35.0",
+     "D": "-0.3462",
+     "binomial_p_sites_independent": "0.017533235299084904",
+     "jackknife": "locus",
+     "jackknife_se": "0.2212",
+     "jackknife_z": "-1.565",
+     "jackknife_p": "0.1176905853176972"
+    },
+    "ballito_present_6": {
+     "n_loci": "6",
+     "ABBA": "20.0",
+     "BABA": "48.0",
+     "D": "-0.4118",
+     "binomial_p_sites_independent": "0.0009143907212875585",
+     "jackknife": "locus",
+     "jackknife_se": "0.1806",
+     "jackknife_z": "-2.28",
+     "jackknife_p": "0.022633432294000246"
+    },
+    "all_34": {
+     "n_loci": "34",
+     "ABBA": "49.0",
+     "BABA": "203.0",
+     "D": "-0.6111",
+     "binomial_p_sites_independent": "1.8764046223933967e-23",
+     "jackknife": "locus",
+     "jackknife_se": "0.0768",
+     "jackknife_z": "-7.96",
+     "jackknife_p": "1.7241219683166313e-15"
+    }
+   },
+   "no_CpG": {
+    "chr13_105866000": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "13.0",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "0.000244140625",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "chr10_BlockD": {
+     "n_loci": "1",
+     "ABBA": "8.0",
+     "BABA": "14.0",
+     "D": "-0.2727",
+     "binomial_p_sites_independent": "0.28627872467041016",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.3208",
+     "jackknife_z": "-0.85",
+     "jackknife_p": "0.39519555982399046"
+    },
+    "top8": {
+     "n_loci": "8",
+     "ABBA": "26.0",
+     "BABA": "77.0",
+     "D": "-0.4951",
+     "binomial_p_sites_independent": "4.945479817326376e-07",
+     "jackknife": "locus",
+     "jackknife_se": "0.2794",
+     "jackknife_z": "-1.772",
+     "jackknife_p": "0.07632292996443744"
+    },
+    "ballito_present_6": {
+     "n_loci": "6",
+     "ABBA": "34.0",
+     "BABA": "99.0",
+     "D": "-0.4887",
+     "binomial_p_sites_independent": "1.4877260430430536e-08",
+     "jackknife": "locus",
+     "jackknife_se": "0.2058",
+     "jackknife_z": "-2.374",
+     "jackknife_p": "0.01758146067098757"
+    },
+    "all_34": {
+     "n_loci": "34",
+     "ABBA": "94.0",
+     "BABA": "501.0",
+     "D": "-0.684",
+     "binomial_p_sites_independent": "4.721750056219398e-68",
+     "jackknife": "locus",
+     "jackknife_se": "0.0762",
+     "jackknife_z": "-8.977",
+     "jackknife_p": "2.778787469934165e-19"
+    }
+   },
+   "transversions_no_CpG": {
+    "chr13_105866000": {
+     "n_loci": "1",
+     "ABBA": "0.0",
+     "BABA": "5.0",
+     "D": "-1.0",
+     "binomial_p_sites_independent": "0.0625",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.0",
+     "jackknife_z": "",
+     "jackknife_p": ""
+    },
+    "chr10_BlockD": {
+     "n_loci": "1",
+     "ABBA": "4.0",
+     "BABA": "7.0",
+     "D": "-0.2727",
+     "binomial_p_sites_independent": "0.548828125",
+     "jackknife": "block_2kb",
+     "jackknife_se": "0.2778",
+     "jackknife_z": "-0.982",
+     "jackknife_p": "0.32627877432456465"
+    },
+    "top8": {
+     "n_loci": "8",
+     "ABBA": "11.0",
+     "BABA": "30.0",
+     "D": "-0.4634",
+     "binomial_p_sites_independent": "0.00432400493446039",
+     "jackknife": "locus",
+     "jackknife_se": "0.2754",
+     "jackknife_z": "-1.682",
+     "jackknife_p": "0.09249155432464799"
+    },
+    "ballito_present_6": {
+     "n_loci": "6",
+     "ABBA": "16.0",
+     "BABA": "42.0",
+     "D": "-0.4483",
+     "binomial_p_sites_independent": "0.0008617822405421265",
+     "jackknife": "locus",
+     "jackknife_se": "0.169",
+     "jackknife_z": "-2.653",
+     "jackknife_p": "0.007977449026710734"
+    },
+    "all_34": {
+     "n_loci": "34",
+     "ABBA": "35.0",
+     "BABA": "175.0",
+     "D": "-0.6667",
+     "binomial_p_sites_independent": "1.3789381170542174e-23",
+     "jackknife": "locus",
+     "jackknife_se": "0.0789",
+     "jackknife_z": "-8.449",
+     "jackknife_p": "2.945211433794429e-17"
+    }
+   }
+  }
+ },
+ "downloads": {
+  "logged_bytes": 156837259,
+  "logged_MB": 156.837,
+  "note": "Log covers reference files, index files pysam fetched, HPRC region streams and Ballito read streams. A few small early remote header probes were not logged."
+ }
+}

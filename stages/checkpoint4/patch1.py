@@ -1,0 +1,5 @@
+s=open("stage2_real.py").read()
+s=s.replace('COVd=ivdict(cov+[["chr"+c[3:] if False else c,s,e] for c,s,e in band]); ','')
+s=s.replace('files=sorted(glob.glob(SC+"reg/*.npz")); rows=[]','files=sorted(glob.glob(SC+"reg/*.npz")); rows=[]\nCOVACT=L.merge([["chr"+os.path.basename(f).split("_")[0],int(os.path.basename(f).split("_")[1]),int(os.path.basename(f)[:-4].split("_")[2])] for f in files])')
+s=s.replace('covbp=L.bp(L.intersect(DEF[k],cov+[list(b) for b in band]))','covbp=L.bp(L.intersect(DEF[k],COVACT))')
+open("stage2_real.py","w").write(s)

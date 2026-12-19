@@ -1,0 +1,134 @@
+{
+ "pieces_streamed": 534,
+ "P_pieces_used": 79,
+ "P_Mb": 20.25,
+ "sub_units": 557,
+ "S_units": 514,
+ "denisova_called_frac_of_1kg_sites": 0.5236069471764664,
+ "gaps": {
+  "unfiltered_all_derived|vindija_cov": {
+   "gap": -0.067,
+   "ci": [
+    -0.157,
+    0.028
+   ],
+   "S_excess": 0.722,
+   "ctrl_excess": 0.789,
+   "n_sites_S": 266644.3993320354
+  },
+  "denisova_filtered|vindija_cov": {
+   "gap": -0.21,
+   "ci": [
+    -0.492,
+    0.101
+   ],
+   "S_excess": 1.857,
+   "ctrl_excess": 2.067,
+   "n_sites_S": 21446.28012608584
+  },
+  "vindija_filtered_AFR|vindija_cov": {
+   "gap": -0.354,
+   "ci": [
+    -0.65,
+    -0.042
+   ],
+   "S_excess": 1.774,
+   "ctrl_excess": 2.129,
+   "n_sites_S": 22687.15052015024
+  },
+  "denisova_only_not_vindija|vindija_cov": {
+   "gap": 0.089,
+   "ci": [
+    -0.104,
+    0.305
+   ],
+   "S_excess": 0.789,
+   "ctrl_excess": 0.7,
+   "n_sites_S": 5572.92768021229
+  },
+  "denisova_and_vindija|vindija_cov": {
+   "gap": -0.446,
+   "ci": [
+    -0.828,
+    -0.026
+   ],
+   "S_excess": 2.25,
+   "ctrl_excess": 2.696,
+   "n_sites_S": 15873.35244587355
+  },
+  "vindija_only_not_denisova|vindija_cov": {
+   "gap": -0.411,
+   "ci": [
+    -0.634,
+    -0.167
+   ],
+   "S_excess": 0.659,
+   "ctrl_excess": 1.07,
+   "n_sites_S": 6613.137252225966
+  },
+  "unfiltered_all_derived|denisova_cov": {
+   "gap": -0.061,
+   "ci": [
+    -0.151,
+    0.034
+   ],
+   "S_excess": 0.722,
+   "ctrl_excess": 0.783,
+   "n_sites_S": 266644.3993320354
+  },
+  "denisova_filtered|denisova_cov": {
+   "gap": -0.19,
+   "ci": [
+    -0.472,
+    0.114
+   ],
+   "S_excess": 1.857,
+   "ctrl_excess": 2.047,
+   "n_sites_S": 21446.28012608584
+  },
+  "vindija_filtered_AFR|denisova_cov": {
+   "gap": -0.33,
+   "ci": [
+    -0.625,
+    -0.02
+   ],
+   "S_excess": 1.774,
+   "ctrl_excess": 2.105,
+   "n_sites_S": 22687.15052015024
+  },
+  "denisova_only_not_vindija|denisova_cov": {
+   "gap": 0.088,
+   "ci": [
+    -0.106,
+    0.305
+   ],
+   "S_excess": 0.789,
+   "ctrl_excess": 0.701,
+   "n_sites_S": 5572.92768021229
+  },
+  "denisova_and_vindija|denisova_cov": {
+   "gap": -0.412,
+   "ci": [
+    -0.791,
+    0.014
+   ],
+   "S_excess": 2.25,
+   "ctrl_excess": 2.661,
+   "n_sites_S": 15873.35244587355
+  },
+  "vindija_only_not_denisova|denisova_cov": {
+   "gap": -0.397,
+   "ci": [
+    -0.614,
+    -0.154
+   ],
+   "S_excess": 0.659,
+   "ctrl_excess": 1.056,
+   "n_sites_S": 6613.137252225966
+  }
+ },
+ "denisova_derived_per_called_S_over_ctrl": 1.3378032748512452,
+ "control_pieces_total": 233,
+ "control_pieces_streamed": 138,
+ "ksub": 79
+}

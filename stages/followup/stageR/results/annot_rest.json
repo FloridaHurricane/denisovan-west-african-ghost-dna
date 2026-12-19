@@ -1,0 +1,518 @@
+{
+ "sources": {
+  "genes": "UCSC Genome Browser REST API, hg19 ncbiRefSeqCurated (NCBI RefSeq curated), +/-500 kb",
+  "recomb": "UCSC hg19 recombRate track (deCODE sex-averaged, 1-Mb bins; Kong et al. 2002)",
+  "liftover": "Ensembl REST /map GRCh37->GRCh38"
+ },
+ "bytes": 172467,
+ "windows": [
+  {
+   "ch": "1",
+   "s0": 153465000,
+   "e0": 153475000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [
+    "S100A7",
+    "S100A6",
+    "S100A5",
+    "S100A4",
+    "LOC101928034",
+    "S100A3"
+   ],
+   "nearest": [
+    [
+     "S100A7",
+     31873
+    ],
+    [
+     "S100A6",
+     32074
+    ],
+    [
+     "S100A5",
+     34622
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.610109,
+   "hg38": [
+    [
+     "1",
+     153492525,
+     153502524
+    ]
+   ]
+  },
+  {
+   "ch": "2",
+   "s0": 140710000,
+   "e0": 140720000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "LINC01853",
+     117146
+    ],
+    [
+     "LRP1B",
+     268991
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.379476,
+   "hg38": [
+    [
+     "2",
+     139952432,
+     139962431
+    ]
+   ]
+  },
+  {
+   "ch": "2",
+   "s0": 214385000,
+   "e0": 214395000,
+   "trunc": false,
+   "genes_overlap": [
+    "SPAG16"
+   ],
+   "genes_50kb": [
+    "SPAG16"
+   ],
+   "nearest": [
+    [
+     "SPAG16",
+     0
+    ],
+    [
+     "MIR4438",
+     227790
+    ],
+    [
+     "SPAG16-DT",
+     236067
+    ]
+   ],
+   "recomb_decode_cM_Mb": 1.01787,
+   "hg38": [
+    [
+     "2",
+     213520277,
+     213530276
+    ]
+   ]
+  },
+  {
+   "ch": "5",
+   "s0": 35535000,
+   "e0": 35545000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "SPEF2",
+     72964
+    ],
+    [
+     "PRLR",
+     304411
+    ],
+    [
+     "IL7R",
+     311992
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.752122,
+   "hg38": [
+    [
+     "5",
+     35534899,
+     35544898
+    ]
+   ]
+  },
+  {
+   "ch": "5",
+   "s0": 104420000,
+   "e0": 104430000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [
+    "RAB9BP1"
+   ],
+   "nearest": [
+    [
+     "RAB9BP1",
+     5174
+    ],
+    [
+     "LOC105379109",
+     310496
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.434415,
+   "hg38": [
+    [
+     "5",
+     105084300,
+     105094299
+    ]
+   ]
+  },
+  {
+   "ch": "9",
+   "s0": 120650000,
+   "e0": 120660000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "TLR4",
+     162987
+    ],
+    [
+     "LOC101928797",
+     230695
+    ],
+    [
+     "ASTN2",
+     472665
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.544346,
+   "hg38": [
+    [
+     "9",
+     117887723,
+     117897722
+    ]
+   ]
+  },
+  {
+   "ch": "9",
+   "s0": 120830000,
+   "e0": 120840000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "TLR4",
+     342987
+    ],
+    [
+     "LOC101928797",
+     410695
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.544346,
+   "hg38": [
+    [
+     "9",
+     118067723,
+     118077722
+    ]
+   ]
+  },
+  {
+   "ch": "10",
+   "s0": 66440000,
+   "e0": 66450000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "ANXA2P3",
+     135284
+    ],
+    [
+     "LINC02671",
+     210893
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.515895,
+   "hg38": [
+    [
+     "10",
+     64680244,
+     64690243
+    ]
+   ]
+  },
+  {
+   "ch": "10",
+   "s0": 66500000,
+   "e0": 66510000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "ANXA2P3",
+     75284
+    ],
+    [
+     "LINC02671",
+     150893
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.515895,
+   "hg38": [
+    [
+     "10",
+     64740244,
+     64750243
+    ]
+   ]
+  },
+  {
+   "ch": "10",
+   "s0": 122415000,
+   "e0": 122425000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "LINC01561",
+     55365
+    ],
+    [
+     "PLPP4",
+     63423
+    ],
+    [
+     "WDR11-DT",
+     96323
+    ]
+   ],
+   "recomb_decode_cM_Mb": 1.55046,
+   "hg38": [
+    [
+     "10",
+     120655489,
+     120665488
+    ]
+   ]
+  },
+  {
+   "ch": "11",
+   "s0": 127535000,
+   "e0": 127545000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "LINC02712",
+     328072
+    ],
+    [
+     "LINC02725",
+     420653
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.187962,
+   "hg38": [
+    [
+     "11",
+     127665106,
+     127675105
+    ]
+   ]
+  },
+  {
+   "ch": "15",
+   "s0": 60020000,
+   "e0": 60030000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [
+    "BNIP2"
+   ],
+   "nearest": [
+    [
+     "BNIP2",
+     38481
+    ],
+    [
+     "GTF2A2",
+     70286
+    ],
+    [
+     "GCNT3",
+     105078
+    ]
+   ],
+   "recomb_decode_cM_Mb": 1.68568,
+   "hg38": [
+    [
+     "15",
+     59727802,
+     59737801
+    ]
+   ]
+  },
+  {
+   "ch": "15",
+   "s0": 60435000,
+   "e0": 60445000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "FOXB1",
+     135357
+    ],
+    [
+     "ANXA2",
+     194349
+    ],
+    [
+     "ICE2",
+     266807
+    ]
+   ],
+   "recomb_decode_cM_Mb": 1.68568,
+   "hg38": [
+    [
+     "15",
+     60142802,
+     60152801
+    ]
+   ]
+  },
+  {
+   "ch": "17",
+   "s0": 37160000,
+   "e0": 37170000,
+   "trunc": false,
+   "genes_overlap": [
+    "LOC105371767"
+   ],
+   "genes_50kb": [
+    "LOC105371767",
+    "LINC02079",
+    "LRRC37A11P",
+    "FBXO47",
+    "RDM1P5",
+    "PLXDC1"
+   ],
+   "nearest": [
+    [
+     "LOC105371767",
+     0
+    ],
+    [
+     "LINC02079",
+     12967
+    ],
+    [
+     "LRRC37A11P",
+     16158
+    ]
+   ],
+   "recomb_decode_cM_Mb": 1.44809,
+   "hg38": [
+    [
+     "17",
+     39003748,
+     39013747
+    ]
+   ]
+  },
+  {
+   "ch": "20",
+   "s0": 6340000,
+   "e0": 6350000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [],
+   "nearest": [
+    [
+     "CASC20",
+     57378
+    ],
+    [
+     "FERMT1",
+     236323
+    ],
+    [
+     "LRRN4",
+     305294
+    ]
+   ],
+   "recomb_decode_cM_Mb": 2.45486,
+   "err": "HttpFetchError: HTTP request timed out."
+  },
+  {
+   "ch": "20",
+   "s0": 6355000,
+   "e0": 6365000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [
+    "CASC20"
+   ],
+   "nearest": [
+    [
+     "CASC20",
+     42378
+    ],
+    [
+     "FERMT1",
+     251323
+    ],
+    [
+     "LRRN4",
+     320294
+    ]
+   ],
+   "recomb_decode_cM_Mb": 2.45486,
+   "hg38": [
+    [
+     "20",
+     6374354,
+     6384353
+    ]
+   ]
+  },
+  {
+   "ch": "21",
+   "s0": 26185000,
+   "e0": 26195000,
+   "trunc": false,
+   "genes_overlap": [],
+   "genes_50kb": [
+    "LINC01692"
+   ],
+   "nearest": [
+    [
+     "LINC01692",
+     17863
+    ],
+    [
+     "LINC01684",
+     264744
+    ],
+    [
+     "LINC01689",
+     491310
+    ]
+   ],
+   "recomb_decode_cM_Mb": 0.727566,
+   "hg38": [
+    [
+     "21",
+     24812687,
+     24822686
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,3306 @@
+{
+"target": "yri",
+"note": "UNTESTED HYPOTHESIS work. Per-window counts [N_out, N_in, N_H] for Vindija 33.19 and Altai Denisovan (snpAD, Pruefer 2017) at the stage I/L2 clade-split diagnostic sites; CpG dropped; missing calls excluded. Yoruba Vindija counts are the stored stage I counts (as in stages K and N). Flags: segdup/hwe_n from the stage I 50-kb scan row containing the window (null = no such row), MHC by hg19 coordinates.",
+"windows": [
+{
+"ch": "10",
+"s0": 122315000,
+"dxy": 0.0017704761904761906,
+"nmin": 6,
+"ndiag": 11,
+"split_match": true,
+"n_diag_sites": 11,
+"vin": [
+4,
+2,
+0
+],
+"den": [
+4,
+2,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "10",
+"s0": 122415000,
+"dxy": 0.0033895141700404858,
+"nmin": 26,
+"ndiag": 12,
+"split_match": true,
+"n_diag_sites": 12,
+"vin": [
+8,
+0,
+0
+],
+"den": [
+0,
+2,
+8
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "10",
+"s0": 122950000,
+"dxy": 0.00343382611105978,
+"nmin": 79,
+"ndiag": 16,
+"split_match": true,
+"n_diag_sites": 16,
+"vin": [
+5,
+0,
+0
+],
+"den": [
+5,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "10",
+"s0": 26030000,
+"dxy": 0.002500757020757021,
+"nmin": 21,
+"ndiag": 15,
+"split_match": true,
+"n_diag_sites": 15,
+"vin": [
+5,
+0,
+0
+],
+"den": [
+5,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "10",
+"s0": 26525000,
+"dxy": 0.0024897098214285715,
+"nmin": 56,
+"ndiag": 9,
+"split_match": true,
+"n_diag_sites": 9,
+"vin": [
+3,
+0,
+0
+],
+"den": [
+2,
+0,
+1
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "10",
+"s0": 66240000,
+"dxy": 0.0027284347231715652,
+"nmin": 7,
+"ndiag": 19,
+"split_match": true,
+"n_diag_sites": 19,
+"vin": [
+6,
+0,
+0
+],
+"den": [
+6,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "10",
+"s0": 66440000,
+"dxy": 0.00409090909090909,
+"nmin": 22,
+"ndiag": 34,
+"split_match": true,
+"n_diag_sites": 34,
+"vin": [
+13,
+0,
+0
+],
+"den": [
+0,
+6,
+13
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "10",
+"s0": 66500000,
+"dxy": 0.0040447428073234525,
+"nmin": 31,
+"ndiag": 33,
+"split_match": true,
+"n_diag_sites": 33,
+"vin": [
+10,
+0,
+0
+],
+"den": [
+0,
+10,
+10
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "10",
+"s0": 66560000,
+"dxy": 0.0029955555555555556,
+"nmin": 36,
+"ndiag": 24,
+"split_match": true,
+"n_diag_sites": 24,
+"vin": [
+5,
+0,
+0
+],
+"den": [
+0,
+5,
+5
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "11",
+"s0": 102335000,
+"dxy": 0.002549504950495049,
+"nmin": 14,
+"ndiag": 8,
+"split_match": true,
+"n_diag_sites": 8,
+"vin": [
+1,
+0,
+0
+],
+"den": [
+1,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "11",
+"s0": 102870000,
+"dxy": 0.002518779342723005,
+"nmin": 3,
+"ndiag": 12,
+"split_match": true,
+"n_diag_sites": 12,
+"vin": [
+1,
+0,
+2
+],
+"den": [
+3,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "11",
+"s0": 124600000,
+"dxy": 0.0018938095238095237,
+"nmin": 6,
+"ndiag": 15,
+"split_match": true,
+"n_diag_sites": 15,
+"vin": [
+6,
+0,
+0
+],
+"den": [
+6,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "11",
+"s0": 124930000,
+"dxy": 0.002310835597826087,
+"nmin": 32,
+"ndiag": 13,
+"split_match": true,
+"n_diag_sites": 13,
+"vin": [
+3,
+0,
+0
+],
+"den": [
+3,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "11",
+"s0": 127535000,
+"dxy": 0.0030382513661202184,
+"nmin": 33,
+"ndiag": 29,
+"split_match": true,
+"n_diag_sites": 29,
+"vin": [
+8,
+0,
+1
+],
+"den": [
+1,
+8,
+8
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "11",
+"s0": 129385000,
+"dxy": 0.003962038834951456,
+"nmin": 10,
+"ndiag": 36,
+"split_match": true,
+"n_diag_sites": 36,
+"vin": [
+11,
+0,
+0
+],
+"den": [
+11,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "11",
+"s0": 129530000,
+"dxy": 0.0038533018867924524,
+"nmin": 4,
+"ndiag": 22,
+"split_match": true,
+"n_diag_sites": 22,
+"vin": [
+0,
+0,
+0
+],
+"den": [
+0,
+0,
+0
+],
+"segdup": true,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "12",
+"s0": 13080000,
+"dxy": 0.0017524509803921568,
+"nmin": 12,
+"ndiag": 10,
+"split_match": true,
+"n_diag_sites": 10,
+"vin": [
+0,
+0,
+0
+],
+"den": [
+0,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "12",
+"s0": 13500000,
+"dxy": 0.0023816901408450705,
+"nmin": 3,
+"ndiag": 18,
+"split_match": true,
+"n_diag_sites": 18,
+"vin": [
+4,
+0,
+0
+],
+"den": [
+4,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "12",
+"s0": 13585000,
+"dxy": 0.002164183673469388,
+"nmin": 20,
+"ndiag": 13,
+"split_match": true,
+"n_diag_sites": 13,
+"vin": [
+3,
+0,
+0
+],
+"den": [
+3,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "12",
+"s0": 41200000,
+"dxy": 0.004722206506364923,
+"nmin": 14,
+"ndiag": 39,
+"split_match": true,
+"n_diag_sites": 39,
+"vin": [
+5,
+0,
+0
+],
+"den": [
+5,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "12",
+"s0": 49625000,
+"dxy": 0.0021456852791878174,
+"nmin": 19,
+"ndiag": 20,
+"split_match": true,
+"n_diag_sites": 20,
+"vin": [
+5,
+0,
+0
+],
+"den": [
+5,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "12",
+"s0": 67150000,
+"dxy": 0.002114851485148515,
+"nmin": 14,
+"ndiag": 13,
+"split_match": true,
+"n_diag_sites": 13,
+"vin": [
+5,
+0,
+0
+],
+"den": [
+5,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "13",
+"s0": 61520000,
+"dxy": 0.001995734597156398,
+"nmin": 5,
+"ndiag": 13,
+"split_match": true,
+"n_diag_sites": 13,
+"vin": [
+5,
+0,
+0
+],
+"den": [
+5,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "13",
+"s0": 61835000,
+"dxy": 0.0058320634920634926,
+"nmin": 6,
+"ndiag": 48,
+"split_match": true,
+"n_diag_sites": 48,
+"vin": [
+12,
+0,
+0
+],
+"den": [
+12,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "13",
+"s0": 61920000,
+"dxy": 0.002051269841269841,
+"nmin": 6,
+"ndiag": 14,
+"split_match": true,
+"n_diag_sites": 14,
+"vin": [
+5,
+3,
+0
+],
+"den": [
+0,
+3,
+5
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "13",
+"s0": 96210000,
+"dxy": 0.0019091787439613527,
+"nmin": 9,
+"ndiag": 15,
+"split_match": true,
+"n_diag_sites": 15,
+"vin": [
+8,
+0,
+0
+],
+"den": [
+8,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "13",
+"s0": 96785000,
+"dxy": 0.0026452614379084967,
+"nmin": 12,
+"ndiag": 24,
+"split_match": true,
+"n_diag_sites": 24,
+"vin": [
+8,
+0,
+0
+],
+"den": [
+8,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "14",
+"s0": 29585000,
+"dxy": 0.002141016537419415,
+"nmin": 77,
+"ndiag": 13,
+"split_match": true,
+"n_diag_sites": 13,
+"vin": [
+2,
+0,
+0
+],
+"den": [
+2,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "14",
+"s0": 69665000,
+"dxy": 0.002052038834951456,
+"nmin": 10,
+"ndiag": 19,
+"split_match": true,
+"n_diag_sites": 19,
+"vin": [
+2,
+0,
+0
+],
+"den": [
+2,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "14",
+"s0": 69835000,
+"dxy": 0.003230046948356807,
+"nmin": 3,
+"ndiag": 28,
+"split_match": true,
+"n_diag_sites": 28,
+"vin": [
+11,
+0,
+0
+],
+"den": [
+11,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "14",
+"s0": 69850000,
+"dxy": 0.005000938967136151,
+"nmin": 3,
+"ndiag": 45,
+"split_match": true,
+"n_diag_sites": 45,
+"vin": [
+14,
+0,
+0
+],
+"den": [
+14,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "15",
+"s0": 60020000,
+"dxy": 0.003124186871673566,
+"nmin": 38,
+"ndiag": 16,
+"split_match": true,
+"n_diag_sites": 16,
+"vin": [
+2,
+0,
+0
+],
+"den": [
+0,
+8,
+2
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "15",
+"s0": 60315000,
+"dxy": 0.0019384615384615384,
+"nmin": 60,
+"ndiag": 11,
+"split_match": true,
+"n_diag_sites": 11,
+"vin": [
+1,
+1,
+2
+],
+"den": [
+1,
+1,
+2
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "15",
+"s0": 60435000,
+"dxy": 0.003502382834556747,
+"nmin": 55,
+"ndiag": 15,
+"split_match": true,
+"n_diag_sites": 15,
+"vin": [
+8,
+1,
+2
+],
+"den": [
+0,
+4,
+10
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "15",
+"s0": 60450000,
+"dxy": 0.0019883116883116884,
+"nmin": 7,
+"ndiag": 11,
+"split_match": true,
+"n_diag_sites": 11,
+"vin": [
+0,
+0,
+0
+],
+"den": [
+0,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "15",
+"s0": 60530000,
+"dxy": 0.002598293838862559,
+"nmin": 5,
+"ndiag": 20,
+"split_match": true,
+"n_diag_sites": 20,
+"vin": [
+0,
+2,
+1
+],
+"den": [
+1,
+1,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "15",
+"s0": 60820000,
+"dxy": 0.0018439447635341562,
+"nmin": 49,
+"ndiag": 12,
+"split_match": true,
+"n_diag_sites": 12,
+"vin": [
+3,
+1,
+2
+],
+"den": [
+3,
+1,
+2
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "15",
+"s0": 96005000,
+"dxy": 0.0023398125,
+"nmin": 16,
+"ndiag": 17,
+"split_match": true,
+"n_diag_sites": 17,
+"vin": [
+6,
+0,
+0
+],
+"den": [
+5,
+0,
+1
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "15",
+"s0": 96110000,
+"dxy": 0.0018487270155586987,
+"nmin": 14,
+"ndiag": 13,
+"split_match": true,
+"n_diag_sites": 13,
+"vin": [
+3,
+0,
+0
+],
+"den": [
+3,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "15",
+"s0": 96360000,
+"dxy": 0.0018910052910052911,
+"nmin": 27,
+"ndiag": 14,
+"split_match": true,
+"n_diag_sites": 14,
+"vin": [
+0,
+2,
+4
+],
+"den": [
+0,
+2,
+4
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "15",
+"s0": 96400000,
+"dxy": 0.002805892255892256,
+"nmin": 18,
+"ndiag": 21,
+"split_match": true,
+"n_diag_sites": 21,
+"vin": [
+9,
+0,
+0
+],
+"den": [
+9,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "15",
+"s0": 96460000,
+"dxy": 0.0018439507860560493,
+"nmin": 7,
+"ndiag": 11,
+"split_match": true,
+"n_diag_sites": 11,
+"vin": [
+2,
+0,
+0
+],
+"den": [
+2,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "15",
+"s0": 96520000,
+"dxy": 0.0020752012882447666,
+"nmin": 9,
+"ndiag": 16,
+"split_match": true,
+"n_diag_sites": 16,
+"vin": [
+8,
+0,
+0
+],
+"den": [
+8,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "15",
+"s0": 96980000,
+"dxy": 0.002019047619047619,
+"nmin": 6,
+"ndiag": 18,
+"split_match": true,
+"n_diag_sites": 18,
+"vin": [
+1,
+0,
+0
+],
+"den": [
+1,
+0,
+0
+],
+"segdup": true,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "17",
+"s0": 37160000,
+"dxy": 0.0027411740890688255,
+"nmin": 26,
+"ndiag": 24,
+"split_match": true,
+"n_diag_sites": 24,
+"vin": [
+3,
+0,
+1
+],
+"den": [
+0,
+9,
+4
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "17",
+"s0": 37300000,
+"dxy": 0.002333333333333333,
+"nmin": 6,
+"ndiag": 18,
+"split_match": true,
+"n_diag_sites": 18,
+"vin": [
+3,
+0,
+0
+],
+"den": [
+3,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "19",
+"s0": 45615000,
+"dxy": 0.0017475268817204303,
+"nmin": 30,
+"ndiag": 13,
+"split_match": true,
+"n_diag_sites": 13,
+"vin": [
+2,
+6,
+0
+],
+"den": [
+0,
+7,
+2
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 153365000,
+"dxy": 0.0018244107744107745,
+"nmin": 18,
+"ndiag": 9,
+"split_match": true,
+"n_diag_sites": 9,
+"vin": [
+3,
+0,
+0
+],
+"den": [
+3,
+0,
+0
+],
+"segdup": true,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 153465000,
+"dxy": 0.0038621637599763523,
+"nmin": 17,
+"ndiag": 32,
+"split_match": true,
+"n_diag_sites": 32,
+"vin": [
+11,
+0,
+0
+],
+"den": [
+0,
+11,
+11
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 179540000,
+"dxy": 0.0018658653846153847,
+"nmin": 8,
+"ndiag": 16,
+"split_match": true,
+"n_diag_sites": 16,
+"vin": [
+6,
+0,
+0
+],
+"den": [
+6,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 19085000,
+"dxy": 0.0036545268542199486,
+"nmin": 46,
+"ndiag": 35,
+"split_match": true,
+"n_diag_sites": 35,
+"vin": [
+10,
+0,
+0
+],
+"den": [
+10,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 19165000,
+"dxy": 0.0026191091240271567,
+"nmin": 33,
+"ndiag": 14,
+"split_match": true,
+"n_diag_sites": 14,
+"vin": [
+4,
+0,
+0
+],
+"den": [
+4,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 19935000,
+"dxy": 0.0018533121402182317,
+"nmin": 103,
+"ndiag": 15,
+"split_match": true,
+"n_diag_sites": 15,
+"vin": [
+2,
+0,
+0
+],
+"den": [
+2,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 224320000,
+"dxy": 0.0017683232323232325,
+"nmin": 66,
+"ndiag": 6,
+"split_match": true,
+"n_diag_sites": 6,
+"vin": [
+0,
+2,
+1
+],
+"den": [
+0,
+2,
+1
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 224780000,
+"dxy": 0.0033290842490842493,
+"nmin": 21,
+"ndiag": 18,
+"split_match": true,
+"n_diag_sites": 18,
+"vin": [
+6,
+1,
+0
+],
+"den": [
+6,
+1,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 224870000,
+"dxy": 0.002495305164319249,
+"nmin": 3,
+"ndiag": 15,
+"split_match": true,
+"n_diag_sites": 15,
+"vin": [
+2,
+0,
+0
+],
+"den": [
+2,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 64115000,
+"dxy": 0.0022260298895386615,
+"nmin": 45,
+"ndiag": 5,
+"split_match": true,
+"n_diag_sites": 5,
+"vin": [
+3,
+0,
+0
+],
+"den": [
+2,
+0,
+1
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 64470000,
+"dxy": 0.004029293313069909,
+"nmin": 28,
+"ndiag": 35,
+"split_match": true,
+"n_diag_sites": 35,
+"vin": [
+3,
+7,
+16
+],
+"den": [
+4,
+7,
+15
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 64635000,
+"dxy": 0.001929047619047619,
+"nmin": 6,
+"ndiag": 15,
+"split_match": true,
+"n_diag_sites": 15,
+"vin": [
+0,
+4,
+4
+],
+"den": [
+0,
+4,
+4
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 64660000,
+"dxy": 0.003296240963855422,
+"nmin": 50,
+"ndiag": 17,
+"split_match": true,
+"n_diag_sites": 17,
+"vin": [
+6,
+0,
+0
+],
+"den": [
+6,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 64765000,
+"dxy": 0.003629846547314578,
+"nmin": 46,
+"ndiag": 24,
+"split_match": true,
+"n_diag_sites": 24,
+"vin": [
+0,
+7,
+6
+],
+"den": [
+6,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 64855000,
+"dxy": 0.0025366250000000003,
+"nmin": 16,
+"ndiag": 14,
+"split_match": true,
+"n_diag_sites": 14,
+"vin": [
+3,
+0,
+0
+],
+"den": [
+3,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 72410000,
+"dxy": 0.002896307335651598,
+"nmin": 33,
+"ndiag": 23,
+"split_match": true,
+"n_diag_sites": 23,
+"vin": [
+6,
+0,
+0
+],
+"den": [
+6,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 72530000,
+"dxy": 0.0024675531914893616,
+"nmin": 28,
+"ndiag": 20,
+"split_match": true,
+"n_diag_sites": 20,
+"vin": [
+5,
+0,
+1
+],
+"den": [
+6,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 72550000,
+"dxy": 0.0021363636363636363,
+"nmin": 7,
+"ndiag": 13,
+"split_match": true,
+"n_diag_sites": 13,
+"vin": [
+0,
+2,
+2
+],
+"den": [
+2,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 72805000,
+"dxy": 0.0023585625,
+"nmin": 16,
+"ndiag": 14,
+"split_match": true,
+"n_diag_sites": 14,
+"vin": [
+7,
+0,
+0
+],
+"den": [
+7,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 72940000,
+"dxy": 0.0018890995260663508,
+"nmin": 5,
+"ndiag": 15,
+"split_match": true,
+"n_diag_sites": 15,
+"vin": [
+1,
+1,
+0
+],
+"den": [
+1,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "1",
+"s0": 72975000,
+"dxy": 0.002486164874551971,
+"nmin": 30,
+"ndiag": 15,
+"split_match": true,
+"n_diag_sites": 15,
+"vin": [
+3,
+0,
+1
+],
+"den": [
+4,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 4,
+"mhc": false
+},
+{
+"ch": "20",
+"s0": 31285000,
+"dxy": 0.0020712385456695243,
+"nmin": 17,
+"ndiag": 8,
+"split_match": true,
+"n_diag_sites": 8,
+"vin": [
+0,
+1,
+1
+],
+"den": [
+0,
+0,
+1
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "20",
+"s0": 31470000,
+"dxy": 0.001956872037914692,
+"nmin": 5,
+"ndiag": 12,
+"split_match": true,
+"n_diag_sites": 12,
+"vin": [
+1,
+0,
+0
+],
+"den": [
+1,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "20",
+"s0": 31625000,
+"dxy": 0.001822283950617284,
+"nmin": 36,
+"ndiag": 6,
+"split_match": true,
+"n_diag_sites": 6,
+"vin": [
+0,
+0,
+0
+],
+"den": [
+0,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "20",
+"s0": 31750000,
+"dxy": 0.0024838383838383838,
+"nmin": 18,
+"ndiag": 15,
+"split_match": true,
+"n_diag_sites": 15,
+"vin": [
+3,
+0,
+0
+],
+"den": [
+3,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "20",
+"s0": 6130000,
+"dxy": 0.0026396825396825395,
+"nmin": 27,
+"ndiag": 23,
+"split_match": true,
+"n_diag_sites": 23,
+"vin": [
+2,
+2,
+3
+],
+"den": [
+5,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "20",
+"s0": 6185000,
+"dxy": 0.0029417203486169006,
+"nmin": 13,
+"ndiag": 20,
+"split_match": true,
+"n_diag_sites": 20,
+"vin": [
+0,
+6,
+4
+],
+"den": [
+0,
+6,
+4
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "20",
+"s0": 6355000,
+"dxy": 0.0034695959595959593,
+"nmin": 66,
+"ndiag": 29,
+"split_match": true,
+"n_diag_sites": 29,
+"vin": [
+10,
+0,
+0
+],
+"den": [
+0,
+11,
+10
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "20",
+"s0": 6610000,
+"dxy": 0.002207511737089202,
+"nmin": 3,
+"ndiag": 19,
+"split_match": true,
+"n_diag_sites": 19,
+"vin": [
+9,
+0,
+0
+],
+"den": [
+9,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "20",
+"s0": 6775000,
+"dxy": 0.0022674920730786654,
+"nmin": 37,
+"ndiag": 14,
+"split_match": true,
+"n_diag_sites": 14,
+"vin": [
+5,
+0,
+0
+],
+"den": [
+2,
+0,
+3
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "20",
+"s0": 6885000,
+"dxy": 0.002084037558685446,
+"nmin": 3,
+"ndiag": 17,
+"split_match": true,
+"n_diag_sites": 17,
+"vin": [
+6,
+0,
+0
+],
+"den": [
+6,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "21",
+"s0": 26035000,
+"dxy": 0.0033465402843601893,
+"nmin": 5,
+"ndiag": 27,
+"split_match": true,
+"n_diag_sites": 27,
+"vin": [
+10,
+0,
+0
+],
+"den": [
+10,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "21",
+"s0": 26075000,
+"dxy": 0.00429811320754717,
+"nmin": 4,
+"ndiag": 34,
+"split_match": true,
+"n_diag_sites": 34,
+"vin": [
+8,
+0,
+0
+],
+"den": [
+8,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "21",
+"s0": 26160000,
+"dxy": 0.002076923076923077,
+"nmin": 8,
+"ndiag": 11,
+"split_match": true,
+"n_diag_sites": 11,
+"vin": [
+1,
+0,
+0
+],
+"den": [
+0,
+6,
+1
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "21",
+"s0": 26340000,
+"dxy": 0.0022754920337394566,
+"nmin": 22,
+"ndiag": 11,
+"split_match": true,
+"n_diag_sites": 11,
+"vin": [
+0,
+2,
+1
+],
+"den": [
+0,
+1,
+1
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "21",
+"s0": 26350000,
+"dxy": 0.0019227688389859938,
+"nmin": 53,
+"ndiag": 9,
+"split_match": true,
+"n_diag_sites": 9,
+"vin": [
+0,
+3,
+4
+],
+"den": [
+0,
+3,
+4
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "21",
+"s0": 26500000,
+"dxy": 0.0017383456659619452,
+"nmin": 44,
+"ndiag": 11,
+"split_match": true,
+"n_diag_sites": 11,
+"vin": [
+0,
+5,
+6
+],
+"den": [
+6,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "21",
+"s0": 26590000,
+"dxy": 0.0032199029126213597,
+"nmin": 10,
+"ndiag": 21,
+"split_match": true,
+"n_diag_sites": 21,
+"vin": [
+5,
+0,
+0
+],
+"den": [
+5,
+1,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "21",
+"s0": 30565000,
+"dxy": 0.004226836734693877,
+"nmin": 20,
+"ndiag": 32,
+"split_match": true,
+"n_diag_sites": 32,
+"vin": [
+7,
+0,
+0
+],
+"den": [
+7,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "21",
+"s0": 30880000,
+"dxy": 0.0039494342291372,
+"nmin": 14,
+"ndiag": 23,
+"split_match": true,
+"n_diag_sites": 23,
+"vin": [
+0,
+7,
+11
+],
+"den": [
+11,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "21",
+"s0": 30900000,
+"dxy": 0.0032346919431279625,
+"nmin": 5,
+"ndiag": 28,
+"split_match": true,
+"n_diag_sites": 28,
+"vin": [
+0,
+16,
+6
+],
+"den": [
+6,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 115115000,
+"dxy": 0.0017291079812206572,
+"nmin": 3,
+"ndiag": 14,
+"split_match": true,
+"n_diag_sites": 14,
+"vin": [
+3,
+0,
+0
+],
+"den": [
+3,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 115185000,
+"dxy": 0.001823076923076923,
+"nmin": 8,
+"ndiag": 15,
+"split_match": true,
+"n_diag_sites": 15,
+"vin": [
+9,
+0,
+0
+],
+"den": [
+4,
+3,
+5
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 115260000,
+"dxy": 0.0018241010510787387,
+"nmin": 29,
+"ndiag": 6,
+"split_match": true,
+"n_diag_sites": 6,
+"vin": [
+2,
+0,
+0
+],
+"den": [
+2,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 115685000,
+"dxy": 0.0019483568075117372,
+"nmin": 3,
+"ndiag": 15,
+"split_match": true,
+"n_diag_sites": 15,
+"vin": [
+3,
+0,
+0
+],
+"den": [
+3,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 115800000,
+"dxy": 0.0026034594914251924,
+"nmin": 38,
+"ndiag": 21,
+"split_match": true,
+"n_diag_sites": 21,
+"vin": [
+7,
+0,
+0
+],
+"den": [
+7,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 140350000,
+"dxy": 0.004619223300970874,
+"nmin": 10,
+"ndiag": 38,
+"split_match": true,
+"n_diag_sites": 38,
+"vin": [
+0,
+10,
+11
+],
+"den": [
+0,
+10,
+11
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 140710000,
+"dxy": 0.002833786316776008,
+"nmin": 22,
+"ndiag": 21,
+"split_match": true,
+"n_diag_sites": 21,
+"vin": [
+5,
+2,
+2
+],
+"den": [
+0,
+8,
+7
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 140770000,
+"dxy": 0.003490261462675256,
+"nmin": 13,
+"ndiag": 33,
+"split_match": true,
+"n_diag_sites": 33,
+"vin": [
+17,
+0,
+0
+],
+"den": [
+17,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 155190000,
+"dxy": 0.0019148115299334812,
+"nmin": 11,
+"ndiag": 17,
+"split_match": true,
+"n_diag_sites": 17,
+"vin": [
+5,
+0,
+0
+],
+"den": [
+4,
+0,
+1
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 155200000,
+"dxy": 0.002337864077669903,
+"nmin": 10,
+"ndiag": 22,
+"split_match": true,
+"n_diag_sites": 22,
+"vin": [
+6,
+0,
+0
+],
+"den": [
+6,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 155655000,
+"dxy": 0.0020787735849056603,
+"nmin": 4,
+"ndiag": 16,
+"split_match": true,
+"n_diag_sites": 16,
+"vin": [
+4,
+1,
+1
+],
+"den": [
+4,
+1,
+1
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 214300000,
+"dxy": 0.00225375,
+"nmin": 16,
+"ndiag": 14,
+"split_match": true,
+"n_diag_sites": 14,
+"vin": [
+5,
+0,
+0
+],
+"den": [
+0,
+6,
+5
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 214590000,
+"dxy": 0.0029945874001774623,
+"nmin": 69,
+"ndiag": 25,
+"split_match": true,
+"n_diag_sites": 25,
+"vin": [
+11,
+4,
+0
+],
+"den": [
+11,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 214850000,
+"dxy": 0.00204247311827957,
+"nmin": 30,
+"ndiag": 8,
+"split_match": true,
+"n_diag_sites": 8,
+"vin": [
+0,
+2,
+5
+],
+"den": [
+0,
+2,
+5
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 22055000,
+"dxy": 0.0025415032679738563,
+"nmin": 12,
+"ndiag": 20,
+"split_match": true,
+"n_diag_sites": 20,
+"vin": [
+0,
+2,
+9
+],
+"den": [
+0,
+3,
+9
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 22100000,
+"dxy": 0.001998095238095238,
+"nmin": 6,
+"ndiag": 18,
+"split_match": true,
+"n_diag_sites": 18,
+"vin": [
+3,
+0,
+0
+],
+"den": [
+1,
+0,
+2
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 22155000,
+"dxy": 0.0020264423076923077,
+"nmin": 8,
+"ndiag": 10,
+"split_match": true,
+"n_diag_sites": 10,
+"vin": [
+0,
+2,
+7
+],
+"den": [
+0,
+2,
+7
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 22300000,
+"dxy": 0.0017552425665101723,
+"nmin": 3,
+"ndiag": 11,
+"split_match": true,
+"n_diag_sites": 11,
+"vin": [
+1,
+0,
+0
+],
+"den": [
+1,
+1,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 22460000,
+"dxy": 0.002696,
+"nmin": 16,
+"ndiag": 22,
+"split_match": true,
+"n_diag_sites": 22,
+"vin": [
+10,
+0,
+0
+],
+"den": [
+10,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 22520000,
+"dxy": 0.002065049342105263,
+"nmin": 64,
+"ndiag": 12,
+"split_match": true,
+"n_diag_sites": 12,
+"vin": [
+0,
+2,
+5
+],
+"den": [
+0,
+2,
+5
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 22935000,
+"dxy": 0.002299290465631929,
+"nmin": 11,
+"ndiag": 11,
+"split_match": true,
+"n_diag_sites": 11,
+"vin": [
+4,
+0,
+5
+],
+"den": [
+4,
+0,
+5
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 37010000,
+"dxy": 0.0018819628647214856,
+"nmin": 13,
+"ndiag": 5,
+"split_match": true,
+"n_diag_sites": 5,
+"vin": [
+0,
+2,
+2
+],
+"den": [
+0,
+2,
+2
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 52175000,
+"dxy": 0.0019098765432098766,
+"nmin": 9,
+"ndiag": 5,
+"split_match": true,
+"n_diag_sites": 5,
+"vin": [
+3,
+0,
+0
+],
+"den": [
+3,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 52210000,
+"dxy": 0.0019572112098427885,
+"nmin": 7,
+"ndiag": 11,
+"split_match": true,
+"n_diag_sites": 11,
+"vin": [
+2,
+0,
+0
+],
+"den": [
+2,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 52470000,
+"dxy": 0.00252747572815534,
+"nmin": 10,
+"ndiag": 9,
+"split_match": true,
+"n_diag_sites": 9,
+"vin": [
+5,
+0,
+0
+],
+"den": [
+5,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 52570000,
+"dxy": 0.0020822222222222223,
+"nmin": 21,
+"ndiag": 5,
+"split_match": true,
+"n_diag_sites": 5,
+"vin": [
+1,
+0,
+0
+],
+"den": [
+0,
+0,
+1
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "2",
+"s0": 52875000,
+"dxy": 0.004040852272727272,
+"nmin": 40,
+"ndiag": 17,
+"split_match": true,
+"n_diag_sites": 17,
+"vin": [
+0,
+1,
+0
+],
+"den": [
+0,
+1,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "3",
+"s0": 116175000,
+"dxy": 0.001909375,
+"nmin": 24,
+"ndiag": 11,
+"split_match": true,
+"n_diag_sites": 11,
+"vin": [
+0,
+0,
+0
+],
+"den": [
+0,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "3",
+"s0": 183200000,
+"dxy": 0.0025660377358490568,
+"nmin": 4,
+"ndiag": 10,
+"split_match": true,
+"n_diag_sites": 10,
+"vin": [
+1,
+0,
+0
+],
+"den": [
+0,
+5,
+1
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "3",
+"s0": 183265000,
+"dxy": 0.0023616504854368932,
+"nmin": 10,
+"ndiag": 17,
+"split_match": true,
+"n_diag_sites": 17,
+"vin": [
+1,
+5,
+3
+],
+"den": [
+1,
+5,
+3
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "4",
+"s0": 148420000,
+"dxy": 0.002203785103785104,
+"nmin": 21,
+"ndiag": 12,
+"split_match": true,
+"n_diag_sites": 12,
+"vin": [
+0,
+2,
+3
+],
+"den": [
+3,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "4",
+"s0": 148465000,
+"dxy": 0.002132211538461538,
+"nmin": 8,
+"ndiag": 18,
+"split_match": true,
+"n_diag_sites": 18,
+"vin": [
+5,
+0,
+0
+],
+"den": [
+0,
+0,
+5
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "4",
+"s0": 148805000,
+"dxy": 0.0019576940133037694,
+"nmin": 11,
+"ndiag": 9,
+"split_match": true,
+"n_diag_sites": 9,
+"vin": [
+0,
+2,
+4
+],
+"den": [
+4,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "5",
+"s0": 104420000,
+"dxy": 0.002090924015009381,
+"nmin": 52,
+"ndiag": 14,
+"split_match": true,
+"n_diag_sites": 14,
+"vin": [
+6,
+0,
+0
+],
+"den": [
+0,
+5,
+6
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "5",
+"s0": 104840000,
+"dxy": 0.003303669555596533,
+"nmin": 29,
+"ndiag": 29,
+"split_match": true,
+"n_diag_sites": 29,
+"vin": [
+0,
+16,
+8
+],
+"den": [
+0,
+16,
+8
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "5",
+"s0": 157380000,
+"dxy": 0.0028948356807511734,
+"nmin": 3,
+"ndiag": 20,
+"split_match": true,
+"n_diag_sites": 20,
+"vin": [
+5,
+0,
+0
+],
+"den": [
+5,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "5",
+"s0": 157815000,
+"dxy": 0.002197566275532377,
+"nmin": 39,
+"ndiag": 13,
+"split_match": true,
+"n_diag_sites": 13,
+"vin": [
+0,
+2,
+6
+],
+"den": [
+0,
+2,
+6
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "5",
+"s0": 157965000,
+"dxy": 0.0025255555555555556,
+"nmin": 6,
+"ndiag": 19,
+"split_match": true,
+"n_diag_sites": 19,
+"vin": [
+4,
+0,
+0
+],
+"den": [
+4,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "5",
+"s0": 35425000,
+"dxy": 0.0018767218831734962,
+"nmin": 31,
+"ndiag": 11,
+"split_match": true,
+"n_diag_sites": 11,
+"vin": [
+2,
+0,
+0
+],
+"den": [
+1,
+5,
+1
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "5",
+"s0": 35535000,
+"dxy": 0.0029311650485436894,
+"nmin": 10,
+"ndiag": 26,
+"split_match": true,
+"n_diag_sites": 26,
+"vin": [
+4,
+0,
+0
+],
+"den": [
+1,
+8,
+3
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "5",
+"s0": 35690000,
+"dxy": 0.0036070853462157808,
+"nmin": 9,
+"ndiag": 30,
+"split_match": true,
+"n_diag_sites": 30,
+"vin": [
+7,
+0,
+1
+],
+"den": [
+8,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "6",
+"s0": 132130000,
+"dxy": 0.0022926368159203983,
+"nmin": 15,
+"ndiag": 17,
+"split_match": true,
+"n_diag_sites": 17,
+"vin": [
+9,
+0,
+0
+],
+"den": [
+9,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "6",
+"s0": 132190000,
+"dxy": 0.0022125036949453146,
+"nmin": 17,
+"ndiag": 18,
+"split_match": true,
+"n_diag_sites": 18,
+"vin": [
+0,
+3,
+4
+],
+"den": [
+2,
+1,
+2
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "6",
+"s0": 132590000,
+"dxy": 0.0019509311262193318,
+"nmin": 17,
+"ndiag": 11,
+"split_match": true,
+"n_diag_sites": 11,
+"vin": [
+0,
+2,
+6
+],
+"den": [
+0,
+2,
+6
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "6",
+"s0": 132755000,
+"dxy": 0.0024017214397496086,
+"nmin": 3,
+"ndiag": 10,
+"split_match": true,
+"n_diag_sites": 10,
+"vin": [
+2,
+0,
+0
+],
+"den": [
+2,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "6",
+"s0": 132835000,
+"dxy": 0.0035245524979962595,
+"nmin": 19,
+"ndiag": 26,
+"split_match": true,
+"n_diag_sites": 26,
+"vin": [
+8,
+0,
+0
+],
+"den": [
+8,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "6",
+"s0": 132850000,
+"dxy": 0.0029665798611111112,
+"nmin": 24,
+"ndiag": 22,
+"split_match": true,
+"n_diag_sites": 22,
+"vin": [
+3,
+0,
+0
+],
+"den": [
+3,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "6",
+"s0": 28435000,
+"dxy": 0.0025425120772946857,
+"nmin": 9,
+"ndiag": 23,
+"split_match": true,
+"n_diag_sites": 23,
+"vin": [
+6,
+0,
+0
+],
+"den": [
+6,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "6",
+"s0": 28480000,
+"dxy": 0.001832091346153846,
+"nmin": 8,
+"ndiag": 13,
+"split_match": true,
+"n_diag_sites": 13,
+"vin": [
+4,
+0,
+0
+],
+"den": [
+4,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": true
+},
+{
+"ch": "7",
+"s0": 120250000,
+"dxy": 0.0017719047619047619,
+"nmin": 6,
+"ndiag": 11,
+"split_match": true,
+"n_diag_sites": 11,
+"vin": [
+0,
+1,
+3
+],
+"den": [
+0,
+1,
+3
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "7",
+"s0": 15015000,
+"dxy": 0.0035083512544802865,
+"nmin": 30,
+"ndiag": 19,
+"split_match": true,
+"n_diag_sites": 19,
+"vin": [
+2,
+0,
+0
+],
+"den": [
+2,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "7",
+"s0": 15305000,
+"dxy": 0.0019197069597069597,
+"nmin": 21,
+"ndiag": 15,
+"split_match": true,
+"n_diag_sites": 15,
+"vin": [
+5,
+0,
+1
+],
+"den": [
+6,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "7",
+"s0": 15580000,
+"dxy": 0.002593602693602694,
+"nmin": 18,
+"ndiag": 19,
+"split_match": true,
+"n_diag_sites": 19,
+"vin": [
+5,
+0,
+3
+],
+"den": [
+7,
+0,
+1
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "7",
+"s0": 15905000,
+"dxy": 0.0027742351046698872,
+"nmin": 9,
+"ndiag": 21,
+"split_match": true,
+"n_diag_sites": 21,
+"vin": [
+1,
+0,
+0
+],
+"den": [
+1,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "7",
+"s0": 29405000,
+"dxy": 0.003183330260003688,
+"nmin": 29,
+"ndiag": 21,
+"split_match": true,
+"n_diag_sites": 21,
+"vin": [
+10,
+0,
+0
+],
+"den": [
+10,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "7",
+"s0": 7230000,
+"dxy": 0.004782201086956522,
+"nmin": 32,
+"ndiag": 33,
+"split_match": true,
+"n_diag_sites": 33,
+"vin": [
+3,
+0,
+0
+],
+"den": [
+0,
+5,
+3
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "7",
+"s0": 7250000,
+"dxy": 0.0034710897994768963,
+"nmin": 31,
+"ndiag": 13,
+"split_match": true,
+"n_diag_sites": 13,
+"vin": [
+3,
+0,
+0
+],
+"den": [
+0,
+0,
+3
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "7",
+"s0": 7455000,
+"dxy": 0.0025056338028169017,
+"nmin": 3,
+"ndiag": 15,
+"split_match": true,
+"n_diag_sites": 15,
+"vin": [
+0,
+3,
+0
+],
+"den": [
+0,
+4,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "7",
+"s0": 7590000,
+"dxy": 0.0018202898550724637,
+"nmin": 9,
+"ndiag": 9,
+"split_match": true,
+"n_diag_sites": 9,
+"vin": [
+1,
+0,
+0
+],
+"den": [
+1,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "9",
+"s0": 120650000,
+"dxy": 0.0044995192307692305,
+"nmin": 8,
+"ndiag": 35,
+"split_match": true,
+"n_diag_sites": 35,
+"vin": [
+12,
+0,
+0
+],
+"den": [
+0,
+11,
+12
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "9",
+"s0": 120830000,
+"dxy": 0.004527619047619048,
+"nmin": 6,
+"ndiag": 29,
+"split_match": true,
+"n_diag_sites": 29,
+"vin": [
+4,
+0,
+0
+],
+"den": [
+0,
+14,
+4
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+},
+{
+"ch": "9",
+"s0": 73070000,
+"dxy": 0.001976923076923077,
+"nmin": 8,
+"ndiag": 11,
+"split_match": true,
+"n_diag_sites": 11,
+"vin": [
+0,
+0,
+0
+],
+"den": [
+0,
+0,
+0
+],
+"segdup": false,
+"hwe_n": 0,
+"mhc": false
+}
+]
+}

@@ -1,0 +1,661 @@
+{
+ "A_T625_f0.01": {
+  "reps": 111,
+  "ghost_ancestry_in_YRI_mean_pct": [
+   1.0
+  ],
+  "any": {
+   "masked_pct_of_genome": 2.341,
+   "masked_Mb_total": 207.9,
+   "hi_all": 1.273,
+   "hi_all_CI": [
+    1.261,
+    1.285
+   ],
+   "hi_inside_shared": 2.392,
+   "hi_inside_CI": [
+    2.318,
+    2.469
+   ],
+   "hi_outside_shared": 1.244,
+   "inside_minus_outside": 1.148,
+   "inside_minus_outside_CI": [
+    1.073,
+    1.229
+   ],
+   "lo_all": 1.81,
+   "lo_inside": 2.458,
+   "lo_outside": 1.794,
+   "inside_sites_weighted": 109461.0,
+   "LL_real_S_under_inside": -99301.4,
+   "LL_real_S_under_outside": -98254.8,
+   "dilution_predicted_contrast": {
+    "0.1": 0.123,
+    "0.25": 0.305,
+    "0.5": 0.597,
+    "1.0": 1.148
+   },
+   "LL_real_R_under_outside": -88553.3
+  },
+  "freq": {
+   "masked_pct_of_genome": 1.039,
+   "masked_Mb_total": 92.2,
+   "hi_all": 1.273,
+   "hi_all_CI": [
+    1.262,
+    1.285
+   ],
+   "hi_inside_shared": 2.155,
+   "hi_inside_CI": [
+    2.062,
+    2.26
+   ],
+   "hi_outside_shared": 1.263,
+   "inside_minus_outside": 0.892,
+   "inside_minus_outside_CI": [
+    0.797,
+    0.996
+   ],
+   "lo_all": 1.81,
+   "lo_inside": 2.33,
+   "lo_outside": 1.804,
+   "inside_sites_weighted": 48470.0,
+   "LL_real_S_under_inside": -100248.2,
+   "LL_real_S_under_outside": -98255.8,
+   "dilution_predicted_contrast": {
+    "0.1": 0.1,
+    "0.25": 0.245,
+    "0.5": 0.474,
+    "1.0": 0.892
+   },
+   "LL_real_R_under_outside": -88534.7
+  },
+  "LL_real_ALL_under_all": -442835.5,
+  "LL_real_R_under_all": -88529.8,
+  "dLL_real_ALL_vs_best_sim_model": -0.4
+ },
+ "A_T830_f0.005": {
+  "reps": 111,
+  "ghost_ancestry_in_YRI_mean_pct": [
+   0.49
+  ],
+  "any": {
+   "masked_pct_of_genome": 1.092,
+   "masked_Mb_total": 96.9,
+   "hi_all": 1.219,
+   "hi_all_CI": [
+    1.209,
+    1.229
+   ],
+   "hi_inside_shared": 3.037,
+   "hi_inside_CI": [
+    2.915,
+    3.172
+   ],
+   "hi_outside_shared": 1.197,
+   "inside_minus_outside": 1.84,
+   "inside_minus_outside_CI": [
+    1.718,
+    1.974
+   ],
+   "lo_all": 1.695,
+   "lo_inside": 2.067,
+   "lo_outside": 1.69,
+   "inside_sites_weighted": 53518.0,
+   "LL_real_S_under_inside": -100072.6,
+   "LL_real_S_under_outside": -98246.9,
+   "dilution_predicted_contrast": {
+    "0.1": 0.201,
+    "0.25": 0.496,
+    "0.5": 0.967,
+    "1.0": 1.84
+   },
+   "LL_real_R_under_outside": -88637.1
+  },
+  "freq": {
+   "masked_pct_of_genome": 0.455,
+   "masked_Mb_total": 40.4,
+   "hi_all": 1.219,
+   "hi_all_CI": [
+    1.208,
+    1.23
+   ],
+   "hi_inside_shared": 2.745,
+   "hi_inside_CI": [
+    2.55,
+    2.955
+   ],
+   "hi_outside_shared": 1.211,
+   "inside_minus_outside": 1.534,
+   "inside_minus_outside_CI": [
+    1.336,
+    1.742
+   ],
+   "lo_all": 1.695,
+   "lo_inside": 1.829,
+   "lo_outside": 1.694,
+   "inside_sites_weighted": 22406.0,
+   "LL_real_S_under_inside": -101720.6,
+   "LL_real_S_under_outside": -98242.6,
+   "dilution_predicted_contrast": {
+    "0.1": 0.179,
+    "0.25": 0.435,
+    "0.5": 0.833,
+    "1.0": 1.534
+   },
+   "LL_real_R_under_outside": -88619.1
+  },
+  "LL_real_ALL_under_all": -442990.6,
+  "LL_real_R_under_all": -88617.7,
+  "dLL_real_ALL_vs_best_sim_model": -155.5
+ },
+ "A_T830_f0.01": {
+  "reps": 111,
+  "ghost_ancestry_in_YRI_mean_pct": [
+   0.96
+  ],
+  "any": {
+   "masked_pct_of_genome": 2.206,
+   "masked_Mb_total": 195.9,
+   "hi_all": 1.387,
+   "hi_all_CI": [
+    1.374,
+    1.401
+   ],
+   "hi_inside_shared": 2.895,
+   "hi_inside_CI": [
+    2.788,
+    3.002
+   ],
+   "hi_outside_shared": 1.349,
+   "inside_minus_outside": 1.546,
+   "inside_minus_outside_CI": [
+    1.444,
+    1.656
+   ],
+   "lo_all": 1.749,
+   "lo_inside": 2.115,
+   "lo_outside": 1.739,
+   "inside_sites_weighted": 109784.0,
+   "LL_real_S_under_inside": -99831.3,
+   "LL_real_S_under_outside": -98267.2,
+   "dilution_predicted_contrast": {
+    "0.1": 0.172,
+    "0.25": 0.422,
+    "0.5": 0.819,
+    "1.0": 1.546
+   },
+   "LL_real_R_under_outside": -88520.3
+  },
+  "freq": {
+   "masked_pct_of_genome": 0.95,
+   "masked_Mb_total": 84.3,
+   "hi_all": 1.387,
+   "hi_all_CI": [
+    1.376,
+    1.4
+   ],
+   "hi_inside_shared": 2.611,
+   "hi_inside_CI": [
+    2.459,
+    2.768
+   ],
+   "hi_outside_shared": 1.373,
+   "inside_minus_outside": 1.238,
+   "inside_minus_outside_CI": [
+    1.08,
+    1.398
+   ],
+   "lo_all": 1.749,
+   "lo_inside": 1.882,
+   "lo_outside": 1.747,
+   "inside_sites_weighted": 47165.0,
+   "LL_real_S_under_inside": -100965.6,
+   "LL_real_S_under_outside": -98276.6,
+   "dilution_predicted_contrast": {
+    "0.1": 0.146,
+    "0.25": 0.353,
+    "0.5": 0.675,
+    "1.0": 1.238
+   },
+   "LL_real_R_under_outside": -88508.7
+  },
+  "LL_real_ALL_under_all": -442835.1,
+  "LL_real_R_under_all": -88507.6,
+  "dLL_real_ALL_vs_best_sim_model": 0.0
+ },
+ "A_T830_f0.01_adm120": {
+  "reps": 111,
+  "ghost_ancestry_in_YRI_mean_pct": [
+   1.0
+  ],
+  "any": {
+   "masked_pct_of_genome": 2.547,
+   "masked_Mb_total": 226.2,
+   "hi_all": 1.26,
+   "hi_all_CI": [
+    1.249,
+    1.271
+   ],
+   "hi_inside_shared": 2.345,
+   "hi_inside_CI": [
+    2.275,
+    2.41
+   ],
+   "hi_outside_shared": 1.224,
+   "inside_minus_outside": 1.121,
+   "inside_minus_outside_CI": [
+    1.049,
+    1.187
+   ],
+   "lo_all": 1.738,
+   "lo_inside": 1.895,
+   "lo_outside": 1.733,
+   "inside_sites_weighted": 127456.0,
+   "LL_real_S_under_inside": -99184.0,
+   "LL_real_S_under_outside": -98261.7,
+   "dilution_predicted_contrast": {
+    "0.1": 0.137,
+    "0.25": 0.33,
+    "0.5": 0.623,
+    "1.0": 1.121
+   },
+   "LL_real_R_under_outside": -88624.3
+  },
+  "freq": {
+   "masked_pct_of_genome": 1.449,
+   "masked_Mb_total": 128.7,
+   "hi_all": 1.26,
+   "hi_all_CI": [
+    1.249,
+    1.27
+   ],
+   "hi_inside_shared": 2.046,
+   "hi_inside_CI": [
+    1.961,
+    2.131
+   ],
+   "hi_outside_shared": 1.244,
+   "inside_minus_outside": 0.802,
+   "inside_minus_outside_CI": [
+    0.716,
+    0.888
+   ],
+   "lo_all": 1.738,
+   "lo_inside": 1.673,
+   "lo_outside": 1.74,
+   "inside_sites_weighted": 72658.0,
+   "LL_real_S_under_inside": -100351.2,
+   "LL_real_S_under_outside": -98257.2,
+   "dilution_predicted_contrast": {
+    "0.1": 0.104,
+    "0.25": 0.248,
+    "0.5": 0.46,
+    "1.0": 0.802
+   },
+   "LL_real_R_under_outside": -88602.4
+  },
+  "LL_real_ALL_under_all": -442937.8,
+  "LL_real_R_under_all": -88607.5,
+  "dLL_real_ALL_vs_best_sim_model": -102.7
+ },
+ "A_T830_f0.02": {
+  "reps": 111,
+  "ghost_ancestry_in_YRI_mean_pct": [
+   2.0
+  ],
+  "any": {
+   "masked_pct_of_genome": 4.831,
+   "masked_Mb_total": 429.0,
+   "hi_all": 1.712,
+   "hi_all_CI": [
+    1.695,
+    1.73
+   ],
+   "hi_inside_shared": 2.978,
+   "hi_inside_CI": [
+    2.898,
+    3.059
+   ],
+   "hi_outside_shared": 1.64,
+   "inside_minus_outside": 1.338,
+   "inside_minus_outside_CI": [
+    1.257,
+    1.417
+   ],
+   "lo_all": 1.845,
+   "lo_inside": 2.141,
+   "lo_outside": 1.828,
+   "inside_sites_weighted": 244102.0,
+   "LL_real_S_under_inside": -99870.8,
+   "LL_real_S_under_outside": -98442.7,
+   "dilution_predicted_contrast": {
+    "0.1": 0.148,
+    "0.25": 0.363,
+    "0.5": 0.706,
+    "1.0": 1.338
+   },
+   "LL_real_R_under_outside": -88488.0
+  },
+  "freq": {
+   "masked_pct_of_genome": 2.311,
+   "masked_Mb_total": 205.2,
+   "hi_all": 1.712,
+   "hi_all_CI": [
+    1.695,
+    1.729
+   ],
+   "hi_inside_shared": 2.742,
+   "hi_inside_CI": [
+    2.649,
+    2.836
+   ],
+   "hi_outside_shared": 1.683,
+   "inside_minus_outside": 1.059,
+   "inside_minus_outside_CI": [
+    0.967,
+    1.153
+   ],
+   "lo_all": 1.845,
+   "lo_inside": 1.977,
+   "lo_outside": 1.841,
+   "inside_sites_weighted": 117962.0,
+   "LL_real_S_under_inside": -100654.7,
+   "LL_real_S_under_outside": -98483.4,
+   "dilution_predicted_contrast": {
+    "0.1": 0.123,
+    "0.25": 0.3,
+    "0.5": 0.575,
+    "1.0": 1.059
+   },
+   "LL_real_R_under_outside": -88498.3
+  },
+  "LL_real_ALL_under_all": -443230.6,
+  "LL_real_R_under_all": -88503.4,
+  "dLL_real_ALL_vs_best_sim_model": -395.5
+ },
+ "B_Y625f0.005_A830f0.005": {
+  "reps": 111,
+  "ghost_ancestry_in_YRI_mean_pct": [
+   0.45,
+   0.5
+  ],
+  "any": {
+   "masked_pct_of_genome": 1.329,
+   "masked_Mb_total": 118.0,
+   "hi_all": 1.42,
+   "hi_all_CI": [
+    1.406,
+    1.435
+   ],
+   "hi_inside_shared": 3.074,
+   "hi_inside_CI": [
+    2.941,
+    3.209
+   ],
+   "hi_outside_shared": 1.396,
+   "inside_minus_outside": 1.677,
+   "inside_minus_outside_CI": [
+    1.545,
+    1.813
+   ],
+   "lo_all": 1.833,
+   "lo_inside": 2.392,
+   "lo_outside": 1.825,
+   "inside_sites_weighted": 66726.0,
+   "LL_real_S_under_inside": -100094.3,
+   "LL_real_S_under_outside": -98308.3,
+   "dilution_predicted_contrast": {
+    "0.1": 0.181,
+    "0.25": 0.446,
+    "0.5": 0.873,
+    "1.0": 1.677
+   },
+   "LL_real_R_under_outside": -88477.7
+  },
+  "freq": {
+   "masked_pct_of_genome": 0.535,
+   "masked_Mb_total": 47.5,
+   "hi_all": 1.42,
+   "hi_all_CI": [
+    1.407,
+    1.434
+   ],
+   "hi_inside_shared": 2.744,
+   "hi_inside_CI": [
+    2.568,
+    2.932
+   ],
+   "hi_outside_shared": 1.412,
+   "inside_minus_outside": 1.331,
+   "inside_minus_outside_CI": [
+    1.155,
+    1.523
+   ],
+   "lo_all": 1.833,
+   "lo_inside": 2.206,
+   "lo_outside": 1.83,
+   "inside_sites_weighted": 27146.0,
+   "LL_real_S_under_inside": -100972.9,
+   "LL_real_S_under_outside": -98318.3,
+   "dilution_predicted_contrast": {
+    "0.1": 0.153,
+    "0.25": 0.373,
+    "0.5": 0.717,
+    "1.0": 1.331
+   },
+   "LL_real_R_under_outside": -88474.7
+  },
+  "LL_real_ALL_under_all": -443022.9,
+  "LL_real_R_under_all": -88472.5,
+  "dLL_real_ALL_vs_best_sim_model": -187.8
+ },
+ "B_Y625f0.01_A830f0.005": {
+  "reps": 111,
+  "ghost_ancestry_in_YRI_mean_pct": [
+   0.9,
+   0.48
+  ],
+  "any": {
+   "masked_pct_of_genome": 1.269,
+   "masked_Mb_total": 112.7,
+   "hi_all": 1.569,
+   "hi_all_CI": [
+    1.553,
+    1.587
+   ],
+   "hi_inside_shared": 3.111,
+   "hi_inside_CI": [
+    2.957,
+    3.287
+   ],
+   "hi_outside_shared": 1.548,
+   "inside_minus_outside": 1.562,
+   "inside_minus_outside_CI": [
+    1.411,
+    1.736
+   ],
+   "lo_all": 1.963,
+   "lo_inside": 2.472,
+   "lo_outside": 1.956,
+   "inside_sites_weighted": 64404.0,
+   "LL_real_S_under_inside": -100143.3,
+   "LL_real_S_under_outside": -98467.1,
+   "dilution_predicted_contrast": {
+    "0.1": 0.167,
+    "0.25": 0.413,
+    "0.5": 0.81,
+    "1.0": 1.562
+   },
+   "LL_real_R_under_outside": -88470.6
+  },
+  "freq": {
+   "masked_pct_of_genome": 0.495,
+   "masked_Mb_total": 43.9,
+   "hi_all": 1.569,
+   "hi_all_CI": [
+    1.552,
+    1.586
+   ],
+   "hi_inside_shared": 2.832,
+   "hi_inside_CI": [
+    2.605,
+    3.086
+   ],
+   "hi_outside_shared": 1.562,
+   "inside_minus_outside": 1.269,
+   "inside_minus_outside_CI": [
+    1.048,
+    1.521
+   ],
+   "lo_all": 1.963,
+   "lo_inside": 2.155,
+   "lo_outside": 1.962,
+   "inside_sites_weighted": 25048.0,
+   "LL_real_S_under_inside": -100881.7,
+   "LL_real_S_under_outside": -98481.1,
+   "dilution_predicted_contrast": {
+    "0.1": 0.144,
+    "0.25": 0.352,
+    "0.5": 0.68,
+    "1.0": 1.269
+   },
+   "LL_real_R_under_outside": -88473.9
+  },
+  "LL_real_ALL_under_all": -443526.0,
+  "LL_real_R_under_all": -88471.7,
+  "dLL_real_ALL_vs_best_sim_model": -690.9
+ },
+ "N_base": {
+  "reps": 111,
+  "ghost_ancestry_in_YRI_mean_pct": [],
+  "any": {
+   "masked_pct_of_genome": 0.0,
+   "masked_Mb_total": 0.0,
+   "hi_all": 1.013,
+   "hi_all_CI": [
+    1.007,
+    1.02
+   ],
+   "hi_inside_shared": NaN,
+   "hi_inside_CI": [
+    NaN,
+    NaN
+   ],
+   "hi_outside_shared": 1.013,
+   "inside_minus_outside": NaN,
+   "inside_minus_outside_CI": [
+    NaN,
+    NaN
+   ],
+   "lo_all": 1.635,
+   "lo_inside": NaN,
+   "lo_outside": 1.635,
+   "inside_sites_weighted": 0.0,
+   "LL_real_R_under_outside": -88928.3
+  },
+  "freq": {
+   "masked_pct_of_genome": 0.0,
+   "masked_Mb_total": 0.0,
+   "hi_all": 1.013,
+   "hi_all_CI": [
+    1.007,
+    1.019
+   ],
+   "hi_inside_shared": NaN,
+   "hi_inside_CI": [
+    NaN,
+    NaN
+   ],
+   "hi_outside_shared": 1.013,
+   "inside_minus_outside": NaN,
+   "inside_minus_outside_CI": [
+    NaN,
+    NaN
+   ],
+   "lo_all": 1.635,
+   "lo_inside": NaN,
+   "lo_outside": 1.635,
+   "inside_sites_weighted": 0.0,
+   "LL_real_R_under_outside": -88928.3
+  },
+  "LL_real_ALL_under_all": -443972.7,
+  "LL_real_R_under_all": -88928.3,
+  "dLL_real_ALL_vs_best_sim_model": -1137.6
+ },
+ "Y_T625_f0.01": {
+  "reps": 111,
+  "ghost_ancestry_in_YRI_mean_pct": [
+   0.91
+  ],
+  "any": {
+   "masked_pct_of_genome": 0.101,
+   "masked_Mb_total": 9.0,
+   "hi_all": 1.397,
+   "hi_all_CI": [
+    1.384,
+    1.409
+   ],
+   "hi_inside_shared": 2.782,
+   "hi_inside_CI": [
+    2.351,
+    3.332
+   ],
+   "hi_outside_shared": 1.395,
+   "inside_minus_outside": 1.387,
+   "inside_minus_outside_CI": [
+    0.957,
+    1.944
+   ],
+   "lo_all": 1.88,
+   "lo_inside": 2.665,
+   "lo_outside": 1.879,
+   "inside_sites_weighted": 4591.0,
+   "LL_real_S_under_inside": -101067.9,
+   "LL_real_S_under_outside": -98355.1,
+   "dilution_predicted_contrast": {
+    "0.1": 0.136,
+    "0.25": 0.341,
+    "0.5": 0.686,
+    "1.0": 1.387
+   },
+   "LL_real_R_under_outside": -88478.4
+  },
+  "freq": {
+   "masked_pct_of_genome": 0.023,
+   "masked_Mb_total": 2.0,
+   "hi_all": 1.397,
+   "hi_all_CI": [
+    1.384,
+    1.409
+   ],
+   "hi_inside_shared": 2.494,
+   "hi_inside_CI": [
+    1.874,
+    3.409
+   ],
+   "hi_outside_shared": 1.396,
+   "inside_minus_outside": 1.097,
+   "inside_minus_outside_CI": [
+    0.475,
+    2.02
+   ],
+   "lo_all": 1.88,
+   "lo_inside": 2.119,
+   "lo_outside": 1.88,
+   "inside_sites_weighted": 982.0,
+   "LL_real_S_under_inside": -Infinity,
+   "LL_real_S_under_outside": -98356.2,
+   "dilution_predicted_contrast": {
+    "0.1": 0.113,
+    "0.25": 0.282,
+    "0.5": 0.558,
+    "1.0": 1.097
+   },
+   "LL_real_R_under_outside": -88478.3
+  },
+  "LL_real_ALL_under_all": -443292.3,
+  "LL_real_R_under_all": -88478.1,
+  "dLL_real_ALL_vs_best_sim_model": -457.2
+ }
+}

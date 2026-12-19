@@ -1,0 +1,1 @@
+Stage Y done 17 Dec 2026. 298.49 MB downloaded (bytes_Y.log); 256.1 MB wasted by a liftover-span bug (fixed in ylib.py). Venv, indexes and chain deleted; compact haplotype slices kept in haplotype_slices/ (1.6 MB; copy to scratch/reg to rerun). Archaic (Den/Vin) comparison only for chr10 D.

@@ -1,0 +1,110 @@
+{
+ "n_ghost": 134,
+ "n_archaic_verified": 87,
+ "n_tier1_nonghost_background": 160,
+ "genome_fraction_within_50kb": {
+  "olfactory": 0.0071,
+  "mucin": 0.0007,
+  "immune": 0.0208,
+  "any": 0.028
+ },
+ "immune": {
+  "ghost": [
+   5,
+   134
+  ],
+  "archaic_verified": [
+   2,
+   87
+  ],
+  "tier1_nonghost": [
+   6,
+   160
+  ],
+  "fisher_p_ghost_vs_tier1_nonghost": 1.0
+ },
+ "mucin": {
+  "ghost": [
+   1,
+   134
+  ],
+  "archaic_verified": [
+   0,
+   87
+  ],
+  "tier1_nonghost": [
+   0,
+   160
+  ],
+  "fisher_p_ghost_vs_tier1_nonghost": 0.4558
+ },
+ "olfactory": {
+  "ghost": [
+   0,
+   134
+  ],
+  "archaic_verified": [
+   4,
+   87
+  ],
+  "tier1_nonghost": [
+   6,
+   160
+  ],
+  "fisher_p_ghost_vs_tier1_nonghost": 0.0333
+ },
+ "any": {
+  "ghost": [
+   6,
+   134
+  ],
+  "archaic_verified": [
+   5,
+   87
+  ],
+  "tier1_nonghost": [
+   11,
+   160
+  ],
+  "fisher_p_ghost_vs_tier1_nonghost": 0.4572
+ },
+ "ghost_loci_near_immune_mucin_olfactory": [
+  [
+   "20kb_afr10_ge42_chr19_46530000",
+   [
+    "PGLYRP1"
+   ]
+  ],
+  [
+   "20kb_afr10_ge42_chr22_50414000",
+   [
+    "IL17REL"
+   ]
+  ],
+  [
+   "34kb_afr10_ge50_chr19_50524000",
+   [
+    "SIGLEC16"
+   ]
+  ],
+  [
+   "34kb_afr10_ge50_chr19_49866000",
+   [
+    "CD37"
+   ]
+  ],
+  [
+   "34kb_afr10_ge50_chr19_50490000",
+   [
+    "SIGLEC11",
+    "SIGLEC16"
+   ]
+  ],
+  [
+   "CTRL_MUC7",
+   [
+    "MUC7"
+   ]
+  ]
+ ]
+}

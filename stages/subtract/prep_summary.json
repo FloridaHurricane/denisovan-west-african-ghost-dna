@@ -1,0 +1,38 @@
+{
+ "YRI": {
+  "windows": 53880,
+  "nhap_values": [
+   100
+  ],
+  "max_mask_sd": 0.0,
+  "mask>=0.7": 46431,
+  "freqmap_rows": 46409,
+  "matched": 46409,
+  "max_abs_diff_vs_freqmap": 0.84,
+  "corr_vs_freqmap": 0.16131731815498324
+ },
+ "MSL": {
+  "windows": 55932,
+  "nhap_values": [
+   100
+  ],
+  "max_mask_sd": 0.0,
+  "mask>=0.7": 46539,
+  "freqmap_rows": 46517,
+  "matched": 46517,
+  "max_abs_diff_vs_freqmap": 0.88,
+  "corr_vs_freqmap": 0.16409229185316004
+ },
+ "lift_status_counts": {
+  "ok": 53101,
+  "failed_all": 2028,
+  "failed_end": 402,
+  "ok_inverted": 140,
+  "split_chrom_or_strand": 136,
+  "len_change_gt10pct": 58,
+  "split_nonmonotone": 41,
+  "ok_internal_gap": 23,
+  "ok_internal_gap_inverted": 3
+ },
+ "lift_wrongchrom": 39
+}

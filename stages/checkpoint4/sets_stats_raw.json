@@ -1,0 +1,54 @@
+{
+ "TRACE_shared_any": {
+  "hg38_1kb_bins": 24820,
+  "lift_dropped": {
+   "unmapped": 3,
+   "otherchrom": 0,
+   "lenchange": 5
+  },
+  "hg19_bp": 24812032,
+  "segments": 514
+ },
+ "TRACE_shared_2pct": {
+  "hg38_1kb_bins": 5327,
+  "lift_dropped": {
+   "unmapped": 2,
+   "otherchrom": 0,
+   "lenchange": 2
+  },
+  "hg19_bp": 5322999,
+  "segments": 132
+ },
+ "TRACE_YRIonly_2pct": {
+  "hg38_1kb_bins": 56472,
+  "lift_dropped": {
+   "unmapped": 21,
+   "otherchrom": 0,
+   "lenchange": 2
+  },
+  "hg19_bp": 56449029,
+  "segments": 1779
+ },
+ "DS_YRI_ge0.05": {
+  "windows": 2086,
+  "hg19_bp_merged": 104301722
+ },
+ "DS_YRI_ge0.10": {
+  "windows": 894,
+  "hg19_bp_merged": 44700788
+ },
+ "DS_YRI_ge0.20": {
+  "windows": 278,
+  "hg19_bp_merged": 13900252
+ },
+ "DS_ge0.05_minus_shared": 103183433,
+ "DS_ge0.05_inter_shared": 1118289,
+ "DS_ge0.05_inter_TRACE_YRIonly2": 2916954,
+ "DS_ge0.10_minus_shared": 44362795,
+ "DS_ge0.10_inter_shared": 337993,
+ "DS_ge0.10_inter_TRACE_YRIonly2": 1369936,
+ "DS_ge0.20_minus_shared": 13895634,
+ "DS_ge0.20_inter_shared": 4618,
+ "DS_ge0.20_inter_TRACE_YRIonly2": 232469,
+ "shared_inter_YRIonly2": 0
+}

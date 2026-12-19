@@ -1,0 +1,922 @@
+{
+ "set_bp": {
+  "shared_all6_ghost_any1hap": 24820000,
+  "shared_all6_ghost_2pct": 5327000,
+  "shared_5_excl_OCN_ghost_any1hap": 56832000,
+  "shared_5_excl_OCN_ghost_2pct": 11080000,
+  "ghost_in_Afr_and_any_OOA": 488636000,
+  "ghost_Afr_only_absent_OOA": 763677000,
+  "ghost_wAFR_only_absent_eAFR_and_OOA": 416801000,
+  "anylabelafr_all6_any1hap": 97996000,
+  "anylabelafr_5_excl_OCN_any1hap": 161442000,
+  "anylabelafr_in_Afr_and_any_OOA": 1125678000,
+  "wafr_ghost_any": 1187090000,
+  "any_pop_ghost_any": 1562713000
+ },
+ "callable_bp": 2714361000,
+ "groups": {
+  "Denisovan-looking": {
+   "n": 34,
+   "shared_all6_ghost_any1hap": {
+    "stretches_any_overlap": 1,
+    "stretches_ge50pct": 1,
+    "bp_overlap_fraction": 0.0305
+   },
+   "shared_all6_ghost_2pct": {
+    "stretches_any_overlap": 1,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0113
+   },
+   "shared_5_excl_OCN_ghost_any1hap": {
+    "stretches_any_overlap": 3,
+    "stretches_ge50pct": 2,
+    "bp_overlap_fraction": 0.0637
+   },
+   "shared_5_excl_OCN_ghost_2pct": {
+    "stretches_any_overlap": 1,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0113
+   },
+   "ghost_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 10,
+    "stretches_ge50pct": 9,
+    "bp_overlap_fraction": 0.245
+   },
+   "ghost_Afr_only_absent_OOA": {
+    "stretches_any_overlap": 14,
+    "stretches_ge50pct": 11,
+    "bp_overlap_fraction": 0.3357
+   },
+   "ghost_wAFR_only_absent_eAFR_and_OOA": {
+    "stretches_any_overlap": 7,
+    "stretches_ge50pct": 6,
+    "bp_overlap_fraction": 0.1709
+   },
+   "anylabelafr_all6_any1hap": {
+    "stretches_any_overlap": 4,
+    "stretches_ge50pct": 3,
+    "bp_overlap_fraction": 0.0924
+   },
+   "anylabelafr_5_excl_OCN_any1hap": {
+    "stretches_any_overlap": 6,
+    "stretches_ge50pct": 4,
+    "bp_overlap_fraction": 0.1256
+   },
+   "anylabelafr_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 23,
+    "stretches_ge50pct": 20,
+    "bp_overlap_fraction": 0.5824
+   },
+   "wafr_ghost_any": {
+    "stretches_any_overlap": 23,
+    "stretches_ge50pct": 19,
+    "bp_overlap_fraction": 0.5582
+   },
+   "any_pop_ghost_any": {
+    "stretches_any_overlap": 26,
+    "stretches_ge50pct": 25,
+    "bp_overlap_fraction": 0.7061
+   },
+   "ghost_geo_class_hapcov50": {
+    "ghost_Africa_only": 16,
+    "no_ghost_hap_cov50": 9,
+    "ghost_Africa_and_outside": 9
+   },
+   "anylabelafr_geo_class_hapcov50": {
+    "archaicLabel_Africa_and_outside": 20,
+    "archaicLabel_Africa_only": 8,
+    "no_archaicLabel_hap_cov50": 4,
+    "archaicLabel_outside_Africa_only": 2
+   },
+   "wafr_ghost_haps_cov50_gt0": 19
+  },
+  "Denisovan-looking_ge34.15": {
+   "n": 12,
+   "shared_all6_ghost_any1hap": {
+    "stretches_any_overlap": 1,
+    "stretches_ge50pct": 1,
+    "bp_overlap_fraction": 0.0833
+   },
+   "shared_all6_ghost_2pct": {
+    "stretches_any_overlap": 1,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.031
+   },
+   "shared_5_excl_OCN_ghost_any1hap": {
+    "stretches_any_overlap": 2,
+    "stretches_ge50pct": 2,
+    "bp_overlap_fraction": 0.1667
+   },
+   "shared_5_excl_OCN_ghost_2pct": {
+    "stretches_any_overlap": 1,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.031
+   },
+   "ghost_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 5,
+    "stretches_ge50pct": 5,
+    "bp_overlap_fraction": 0.4167
+   },
+   "ghost_Afr_only_absent_OOA": {
+    "stretches_any_overlap": 2,
+    "stretches_ge50pct": 1,
+    "bp_overlap_fraction": 0.1071
+   },
+   "ghost_wAFR_only_absent_eAFR_and_OOA": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "anylabelafr_all6_any1hap": {
+    "stretches_any_overlap": 2,
+    "stretches_ge50pct": 2,
+    "bp_overlap_fraction": 0.1667
+   },
+   "anylabelafr_5_excl_OCN_any1hap": {
+    "stretches_any_overlap": 3,
+    "stretches_ge50pct": 3,
+    "bp_overlap_fraction": 0.25
+   },
+   "anylabelafr_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 7,
+    "stretches_ge50pct": 7,
+    "bp_overlap_fraction": 0.5833
+   },
+   "wafr_ghost_any": {
+    "stretches_any_overlap": 7,
+    "stretches_ge50pct": 6,
+    "bp_overlap_fraction": 0.5238
+   },
+   "any_pop_ghost_any": {
+    "stretches_any_overlap": 9,
+    "stretches_ge50pct": 8,
+    "bp_overlap_fraction": 0.669
+   },
+   "ghost_geo_class_hapcov50": {
+    "ghost_Africa_and_outside": 5,
+    "no_ghost_hap_cov50": 4,
+    "ghost_Africa_only": 3
+   },
+   "anylabelafr_geo_class_hapcov50": {
+    "archaicLabel_Africa_and_outside": 7,
+    "archaicLabel_Africa_only": 3,
+    "archaicLabel_outside_Africa_only": 1,
+    "no_archaicLabel_hap_cov50": 1
+   },
+   "wafr_ghost_haps_cov50_gt0": 6
+  },
+  "Neanderthal-only": {
+   "n": 20,
+   "shared_all6_ghost_any1hap": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "shared_all6_ghost_2pct": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "shared_5_excl_OCN_ghost_any1hap": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "shared_5_excl_OCN_ghost_2pct": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "ghost_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 2,
+    "stretches_ge50pct": 2,
+    "bp_overlap_fraction": 0.0846
+   },
+   "ghost_Afr_only_absent_OOA": {
+    "stretches_any_overlap": 8,
+    "stretches_ge50pct": 7,
+    "bp_overlap_fraction": 0.3883
+   },
+   "ghost_wAFR_only_absent_eAFR_and_OOA": {
+    "stretches_any_overlap": 5,
+    "stretches_ge50pct": 4,
+    "bp_overlap_fraction": 0.2162
+   },
+   "anylabelafr_all6_any1hap": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "anylabelafr_5_excl_OCN_any1hap": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "anylabelafr_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 3,
+    "stretches_ge50pct": 2,
+    "bp_overlap_fraction": 0.0862
+   },
+   "wafr_ghost_any": {
+    "stretches_any_overlap": 10,
+    "stretches_ge50pct": 9,
+    "bp_overlap_fraction": 0.4729
+   },
+   "any_pop_ghost_any": {
+    "stretches_any_overlap": 12,
+    "stretches_ge50pct": 9,
+    "bp_overlap_fraction": 0.4912
+   },
+   "ghost_geo_class_hapcov50": {
+    "no_ghost_hap_cov50": 11,
+    "ghost_Africa_only": 7,
+    "ghost_Africa_and_outside": 2
+   },
+   "anylabelafr_geo_class_hapcov50": {
+    "archaicLabel_Africa_only": 9,
+    "no_archaicLabel_hap_cov50": 9,
+    "archaicLabel_Africa_and_outside": 2
+   },
+   "wafr_ghost_haps_cov50_gt0": 9
+  },
+  "both": {
+   "n": 15,
+   "shared_all6_ghost_any1hap": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "shared_all6_ghost_2pct": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "shared_5_excl_OCN_ghost_any1hap": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "shared_5_excl_OCN_ghost_2pct": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "ghost_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 3,
+    "stretches_ge50pct": 2,
+    "bp_overlap_fraction": 0.0893
+   },
+   "ghost_Afr_only_absent_OOA": {
+    "stretches_any_overlap": 9,
+    "stretches_ge50pct": 6,
+    "bp_overlap_fraction": 0.4217
+   },
+   "ghost_wAFR_only_absent_eAFR_and_OOA": {
+    "stretches_any_overlap": 7,
+    "stretches_ge50pct": 5,
+    "bp_overlap_fraction": 0.3433
+   },
+   "anylabelafr_all6_any1hap": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "anylabelafr_5_excl_OCN_any1hap": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "anylabelafr_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 7,
+    "stretches_ge50pct": 5,
+    "bp_overlap_fraction": 0.3043
+   },
+   "wafr_ghost_any": {
+    "stretches_any_overlap": 9,
+    "stretches_ge50pct": 7,
+    "bp_overlap_fraction": 0.4716
+   },
+   "any_pop_ghost_any": {
+    "stretches_any_overlap": 10,
+    "stretches_ge50pct": 9,
+    "bp_overlap_fraction": 0.5733
+   },
+   "ghost_geo_class_hapcov50": {
+    "no_ghost_hap_cov50": 7,
+    "ghost_Africa_only": 6,
+    "ghost_Africa_and_outside": 2
+   },
+   "anylabelafr_geo_class_hapcov50": {
+    "archaicLabel_Africa_and_outside": 5,
+    "archaicLabel_outside_Africa_only": 4,
+    "archaicLabel_Africa_only": 4,
+    "no_archaicLabel_hap_cov50": 2
+   },
+   "wafr_ghost_haps_cov50_gt0": 7
+  },
+  "neither": {
+   "n": 134,
+   "shared_all6_ghost_any1hap": {
+    "stretches_any_overlap": 2,
+    "stretches_ge50pct": 2,
+    "bp_overlap_fraction": 0.0135
+   },
+   "shared_all6_ghost_2pct": {
+    "stretches_any_overlap": 1,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0028
+   },
+   "shared_5_excl_OCN_ghost_any1hap": {
+    "stretches_any_overlap": 8,
+    "stretches_ge50pct": 5,
+    "bp_overlap_fraction": 0.0413
+   },
+   "shared_5_excl_OCN_ghost_2pct": {
+    "stretches_any_overlap": 3,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0039
+   },
+   "ghost_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 42,
+    "stretches_ge50pct": 33,
+    "bp_overlap_fraction": 0.2395
+   },
+   "ghost_Afr_only_absent_OOA": {
+    "stretches_any_overlap": 74,
+    "stretches_ge50pct": 59,
+    "bp_overlap_fraction": 0.4497
+   },
+   "ghost_wAFR_only_absent_eAFR_and_OOA": {
+    "stretches_any_overlap": 37,
+    "stretches_ge50pct": 27,
+    "bp_overlap_fraction": 0.2046
+   },
+   "anylabelafr_all6_any1hap": {
+    "stretches_any_overlap": 20,
+    "stretches_ge50pct": 11,
+    "bp_overlap_fraction": 0.0901
+   },
+   "anylabelafr_5_excl_OCN_any1hap": {
+    "stretches_any_overlap": 26,
+    "stretches_ge50pct": 16,
+    "bp_overlap_fraction": 0.1298
+   },
+   "anylabelafr_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 86,
+    "stretches_ge50pct": 79,
+    "bp_overlap_fraction": 0.5728
+   },
+   "wafr_ghost_any": {
+    "stretches_any_overlap": 96,
+    "stretches_ge50pct": 92,
+    "bp_overlap_fraction": 0.6681
+   },
+   "any_pop_ghost_any": {
+    "stretches_any_overlap": 109,
+    "stretches_ge50pct": 104,
+    "bp_overlap_fraction": 0.7652
+   },
+   "ghost_geo_class_hapcov50": {
+    "ghost_Africa_only": 67,
+    "ghost_Africa_and_outside": 34,
+    "no_ghost_hap_cov50": 30,
+    "ghost_outside_Africa_only": 3
+   },
+   "anylabelafr_geo_class_hapcov50": {
+    "archaicLabel_Africa_and_outside": 78,
+    "archaicLabel_Africa_only": 26,
+    "no_archaicLabel_hap_cov50": 20,
+    "archaicLabel_outside_Africa_only": 10
+   },
+   "wafr_ghost_haps_cov50_gt0": 91
+  },
+  "ALL203": {
+   "n": 203,
+   "shared_all6_ghost_any1hap": {
+    "stretches_any_overlap": 3,
+    "stretches_ge50pct": 3,
+    "bp_overlap_fraction": 0.0142
+   },
+   "shared_all6_ghost_2pct": {
+    "stretches_any_overlap": 2,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0038
+   },
+   "shared_5_excl_OCN_ghost_any1hap": {
+    "stretches_any_overlap": 11,
+    "stretches_ge50pct": 7,
+    "bp_overlap_fraction": 0.0381
+   },
+   "shared_5_excl_OCN_ghost_2pct": {
+    "stretches_any_overlap": 4,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0045
+   },
+   "ghost_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 57,
+    "stretches_ge50pct": 46,
+    "bp_overlap_fraction": 0.2142
+   },
+   "ghost_Afr_only_absent_OOA": {
+    "stretches_any_overlap": 105,
+    "stretches_ge50pct": 83,
+    "bp_overlap_fraction": 0.4219
+   },
+   "ghost_wAFR_only_absent_eAFR_and_OOA": {
+    "stretches_any_overlap": 56,
+    "stretches_ge50pct": 42,
+    "bp_overlap_fraction": 0.21
+   },
+   "anylabelafr_all6_any1hap": {
+    "stretches_any_overlap": 24,
+    "stretches_ge50pct": 14,
+    "bp_overlap_fraction": 0.0751
+   },
+   "anylabelafr_5_excl_OCN_any1hap": {
+    "stretches_any_overlap": 32,
+    "stretches_ge50pct": 20,
+    "bp_overlap_fraction": 0.1068
+   },
+   "anylabelafr_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 119,
+    "stretches_ge50pct": 106,
+    "bp_overlap_fraction": 0.5068
+   },
+   "wafr_ghost_any": {
+    "stretches_any_overlap": 138,
+    "stretches_ge50pct": 127,
+    "bp_overlap_fraction": 0.6156
+   },
+   "any_pop_ghost_any": {
+    "stretches_any_overlap": 157,
+    "stretches_ge50pct": 147,
+    "bp_overlap_fraction": 0.7139
+   },
+   "ghost_geo_class_hapcov50": {
+    "ghost_Africa_only": 96,
+    "no_ghost_hap_cov50": 57,
+    "ghost_Africa_and_outside": 47,
+    "ghost_outside_Africa_only": 3
+   },
+   "anylabelafr_geo_class_hapcov50": {
+    "archaicLabel_Africa_and_outside": 105,
+    "archaicLabel_Africa_only": 47,
+    "no_archaicLabel_hap_cov50": 35,
+    "archaicLabel_outside_Africa_only": 16
+   },
+   "wafr_ghost_haps_cov50_gt0": 126
+  }
+ },
+ "blockD_exact_bins": {
+  "shared_all6_ghost_any1hap": {
+   "bins": 35,
+   "bins_in_set": 0
+  },
+  "shared_all6_ghost_2pct": {
+   "bins": 35,
+   "bins_in_set": 0
+  },
+  "shared_5_excl_OCN_ghost_any1hap": {
+   "bins": 35,
+   "bins_in_set": 35
+  },
+  "shared_5_excl_OCN_ghost_2pct": {
+   "bins": 35,
+   "bins_in_set": 0
+  },
+  "ghost_in_Afr_and_any_OOA": {
+   "bins": 35,
+   "bins_in_set": 35
+  },
+  "ghost_Afr_only_absent_OOA": {
+   "bins": 35,
+   "bins_in_set": 0
+  },
+  "ghost_wAFR_only_absent_eAFR_and_OOA": {
+   "bins": 35,
+   "bins_in_set": 0
+  },
+  "anylabelafr_all6_any1hap": {
+   "bins": 35,
+   "bins_in_set": 0
+  },
+  "anylabelafr_5_excl_OCN_any1hap": {
+   "bins": 35,
+   "bins_in_set": 35
+  },
+  "anylabelafr_in_Afr_and_any_OOA": {
+   "bins": 35,
+   "bins_in_set": 35
+  },
+  "wafr_ghost_any": {
+   "bins": 35,
+   "bins_in_set": 35
+  },
+  "any_pop_ghost_any": {
+   "bins": 35,
+   "bins_in_set": 35
+  }
+ },
+ "null": {
+  "shared_all6_ghost_any1hap": {
+   "Denisovan-looking": {
+    "obs_stretches_any": 1,
+    "null_mean_stretches_any": 0.61,
+    "null_95pct": [
+     0.0,
+     2.0
+    ],
+    "p_enrichment_any": 0.4635,
+    "obs_bp_fraction": 0.0305,
+    "null_mean_bp_fraction": 0.012,
+    "p_enrichment_bp": 0.2118
+   },
+   "Denisovan-looking_ge34.15": {
+    "obs_stretches_any": 1,
+    "null_mean_stretches_any": 0.32,
+    "null_95pct": [
+     0.0,
+     2.0
+    ],
+    "p_enrichment_any": 0.2787,
+    "obs_bp_fraction": 0.0833,
+    "null_mean_bp_fraction": 0.0187,
+    "p_enrichment_bp": 0.1319
+   },
+   "neither": {
+    "obs_stretches_any": 2,
+    "null_mean_stretches_any": 2.04,
+    "null_95pct": [
+     0.0,
+     5.0
+    ],
+    "p_enrichment_any": 0.6124,
+    "obs_bp_fraction": 0.0135,
+    "null_mean_bp_fraction": 0.0096,
+    "p_enrichment_bp": 0.2657
+   },
+   "ALL203": {
+    "obs_stretches_any": 3,
+    "null_mean_stretches_any": 3.07,
+    "null_95pct": [
+     0.0,
+     7.0
+    ],
+    "p_enrichment_any": 0.6104,
+    "obs_bp_fraction": 0.0142,
+    "null_mean_bp_fraction": 0.0098,
+    "p_enrichment_bp": 0.2498
+   }
+  },
+  "shared_all6_ghost_2pct": {
+   "Denisovan-looking": {
+    "obs_stretches_any": 1,
+    "null_mean_stretches_any": 0.17,
+    "null_95pct": [
+     0.0,
+     1.0
+    ],
+    "p_enrichment_any": 0.1508,
+    "obs_bp_fraction": 0.0113,
+    "null_mean_bp_fraction": 0.0032,
+    "p_enrichment_bp": 0.1109
+   },
+   "Denisovan-looking_ge34.15": {
+    "obs_stretches_any": 1,
+    "null_mean_stretches_any": 0.12,
+    "null_95pct": [
+     0.0,
+     1.0
+    ],
+    "p_enrichment_any": 0.1229,
+    "obs_bp_fraction": 0.031,
+    "null_mean_bp_fraction": 0.0066,
+    "p_enrichment_bp": 0.0869
+   },
+   "neither": {
+    "obs_stretches_any": 1,
+    "null_mean_stretches_any": 0.52,
+    "null_95pct": [
+     0.0,
+     2.0
+    ],
+    "p_enrichment_any": 0.4066,
+    "obs_bp_fraction": 0.0028,
+    "null_mean_bp_fraction": 0.0025,
+    "p_enrichment_bp": 0.3107
+   },
+   "ALL203": {
+    "obs_stretches_any": 2,
+    "null_mean_stretches_any": 0.8,
+    "null_95pct": [
+     0.0,
+     3.0
+    ],
+    "p_enrichment_any": 0.2028,
+    "obs_bp_fraction": 0.0038,
+    "null_mean_bp_fraction": 0.0025,
+    "p_enrichment_bp": 0.3227
+   }
+  },
+  "shared_5_excl_OCN_ghost_any1hap": {
+   "Denisovan-looking": {
+    "obs_stretches_any": 3,
+    "null_mean_stretches_any": 1.17,
+    "null_95pct": [
+     0.0,
+     3.0
+    ],
+    "p_enrichment_any": 0.1079,
+    "obs_bp_fraction": 0.0637,
+    "null_mean_bp_fraction": 0.0231,
+    "p_enrichment_bp": 0.0569
+   },
+   "Denisovan-looking_ge34.15": {
+    "obs_stretches_any": 2,
+    "null_mean_stretches_any": 0.59,
+    "null_95pct": [
+     0.0,
+     2.0
+    ],
+    "p_enrichment_any": 0.1149,
+    "obs_bp_fraction": 0.1667,
+    "null_mean_bp_fraction": 0.0326,
+    "p_enrichment_bp": 0.016
+   },
+   "neither": {
+    "obs_stretches_any": 8,
+    "null_mean_stretches_any": 4.55,
+    "null_95pct": [
+     1.0,
+     9.0
+    ],
+    "p_enrichment_any": 0.0809,
+    "obs_bp_fraction": 0.0413,
+    "null_mean_bp_fraction": 0.0218,
+    "p_enrichment_bp": 0.0589
+   },
+   "ALL203": {
+    "obs_stretches_any": 11,
+    "null_mean_stretches_any": 6.79,
+    "null_95pct": [
+     2.0,
+     12.024999999999977
+    ],
+    "p_enrichment_any": 0.0869,
+    "obs_bp_fraction": 0.0381,
+    "null_mean_bp_fraction": 0.0216,
+    "p_enrichment_bp": 0.048
+   }
+  },
+  "ghost_in_Afr_and_any_OOA": {
+   "Denisovan-looking": {
+    "obs_stretches_any": 10,
+    "null_mean_stretches_any": 7.88,
+    "null_95pct": [
+     3.0,
+     13.0
+    ],
+    "p_enrichment_any": 0.2677,
+    "obs_bp_fraction": 0.245,
+    "null_mean_bp_fraction": 0.1741,
+    "p_enrichment_bp": 0.1289
+   },
+   "Denisovan-looking_ge34.15": {
+    "obs_stretches_any": 5,
+    "null_mean_stretches_any": 3.25,
+    "null_95pct": [
+     1.0,
+     6.0
+    ],
+    "p_enrichment_any": 0.2068,
+    "obs_bp_fraction": 0.4167,
+    "null_mean_bp_fraction": 0.2026,
+    "p_enrichment_bp": 0.029
+   },
+   "neither": {
+    "obs_stretches_any": 42,
+    "null_mean_stretches_any": 30.74,
+    "null_95pct": [
+     21.0,
+     41.0
+    ],
+    "p_enrichment_any": 0.02,
+    "obs_bp_fraction": 0.2395,
+    "null_mean_bp_fraction": 0.172,
+    "p_enrichment_bp": 0.028
+   },
+   "ALL203": {
+    "obs_stretches_any": 57,
+    "null_mean_stretches_any": 47.31,
+    "null_95pct": [
+     36.0,
+     60.0
+    ],
+    "p_enrichment_any": 0.0699,
+    "obs_bp_fraction": 0.2142,
+    "null_mean_bp_fraction": 0.1734,
+    "p_enrichment_bp": 0.0619
+   }
+  },
+  "ghost_Afr_only_absent_OOA": {
+   "Denisovan-looking": {
+    "obs_stretches_any": 14,
+    "null_mean_stretches_any": 12.33,
+    "null_95pct": [
+     7.0,
+     18.0
+    ],
+    "p_enrichment_any": 0.3516,
+    "obs_bp_fraction": 0.3357,
+    "null_mean_bp_fraction": 0.2623,
+    "p_enrichment_bp": 0.1429
+   },
+   "Denisovan-looking_ge34.15": {
+    "obs_stretches_any": 2,
+    "null_mean_stretches_any": 4.54,
+    "null_95pct": [
+     1.0,
+     8.0
+    ],
+    "p_enrichment_any": 0.96,
+    "obs_bp_fraction": 0.1071,
+    "null_mean_bp_fraction": 0.2692,
+    "p_enrichment_bp": 0.9161
+   },
+   "neither": {
+    "obs_stretches_any": 74,
+    "null_mean_stretches_any": 48.31,
+    "null_95pct": [
+     37.0,
+     60.0
+    ],
+    "p_enrichment_any": 0.001,
+    "obs_bp_fraction": 0.4497,
+    "null_mean_bp_fraction": 0.2647,
+    "p_enrichment_bp": 0.001
+   },
+   "ALL203": {
+    "obs_stretches_any": 105,
+    "null_mean_stretches_any": 74.01,
+    "null_95pct": [
+     59.975,
+     87.0
+    ],
+    "p_enrichment_any": 0.001,
+    "obs_bp_fraction": 0.4219,
+    "null_mean_bp_fraction": 0.2668,
+    "p_enrichment_bp": 0.001
+   }
+  },
+  "anylabelafr_all6_any1hap": {
+   "Denisovan-looking": {
+    "obs_stretches_any": 4,
+    "null_mean_stretches_any": 2.02,
+    "null_95pct": [
+     0.0,
+     5.0
+    ],
+    "p_enrichment_any": 0.1548,
+    "obs_bp_fraction": 0.0924,
+    "null_mean_bp_fraction": 0.0383,
+    "p_enrichment_bp": 0.048
+   },
+   "Denisovan-looking_ge34.15": {
+    "obs_stretches_any": 2,
+    "null_mean_stretches_any": 0.88,
+    "null_95pct": [
+     0.0,
+     3.0
+    ],
+    "p_enrichment_any": 0.2298,
+    "obs_bp_fraction": 0.1667,
+    "null_mean_bp_fraction": 0.0482,
+    "p_enrichment_bp": 0.041
+   },
+   "neither": {
+    "obs_stretches_any": 20,
+    "null_mean_stretches_any": 7.31,
+    "null_95pct": [
+     3.0,
+     13.0
+    ],
+    "p_enrichment_any": 0.001,
+    "obs_bp_fraction": 0.0901,
+    "null_mean_bp_fraction": 0.0345,
+    "p_enrichment_bp": 0.001
+   },
+   "ALL203": {
+    "obs_stretches_any": 24,
+    "null_mean_stretches_any": 11.32,
+    "null_95pct": [
+     5.0,
+     18.0
+    ],
+    "p_enrichment_any": 0.002,
+    "obs_bp_fraction": 0.0751,
+    "null_mean_bp_fraction": 0.0355,
+    "p_enrichment_bp": 0.001
+   }
+  },
+  "wafr_ghost_any": {
+   "Denisovan-looking": {
+    "obs_stretches_any": 23,
+    "null_mean_stretches_any": 17.01,
+    "null_95pct": [
+     11.0,
+     23.0
+    ],
+    "p_enrichment_any": 0.028,
+    "obs_bp_fraction": 0.5582,
+    "null_mean_bp_fraction": 0.4221,
+    "p_enrichment_bp": 0.036
+   },
+   "Denisovan-looking_ge34.15": {
+    "obs_stretches_any": 7,
+    "null_mean_stretches_any": 6.38,
+    "null_95pct": [
+     3.0,
+     9.024999999999977
+    ],
+    "p_enrichment_any": 0.4825,
+    "obs_bp_fraction": 0.5238,
+    "null_mean_bp_fraction": 0.4496,
+    "p_enrichment_bp": 0.2837
+   },
+   "neither": {
+    "obs_stretches_any": 96,
+    "null_mean_stretches_any": 65.91,
+    "null_95pct": [
+     55.0,
+     77.02499999999998
+    ],
+    "p_enrichment_any": 0.001,
+    "obs_bp_fraction": 0.6681,
+    "null_mean_bp_fraction": 0.4168,
+    "p_enrichment_bp": 0.001
+   },
+   "ALL203": {
+    "obs_stretches_any": 138,
+    "null_mean_stretches_any": 100.87,
+    "null_95pct": [
+     86.0,
+     115.0
+    ],
+    "p_enrichment_any": 0.001,
+    "obs_bp_fraction": 0.6156,
+    "null_mean_bp_fraction": 0.4193,
+    "p_enrichment_bp": 0.001
+   }
+  },
+  "any_pop_ghost_any": {
+   "Denisovan-looking": {
+    "obs_stretches_any": 26,
+    "null_mean_stretches_any": 21.09,
+    "null_95pct": [
+     15.0,
+     27.0
+    ],
+    "p_enrichment_any": 0.0629,
+    "obs_bp_fraction": 0.7061,
+    "null_mean_bp_fraction": 0.5481,
+    "p_enrichment_bp": 0.026
+   },
+   "Denisovan-looking_ge34.15": {
+    "obs_stretches_any": 9,
+    "null_mean_stretches_any": 7.77,
+    "null_95pct": [
+     4.975000000000001,
+     11.0
+    ],
+    "p_enrichment_any": 0.3327,
+    "obs_bp_fraction": 0.669,
+    "null_mean_bp_fraction": 0.5749,
+    "p_enrichment_bp": 0.2368
+   },
+   "neither": {
+    "obs_stretches_any": 109,
+    "null_mean_stretches_any": 82.22,
+    "null_95pct": [
+     71.0,
+     94.0
+    ],
+    "p_enrichment_any": 0.001,
+    "obs_bp_fraction": 0.7652,
+    "null_mean_bp_fraction": 0.5447,
+    "p_enrichment_bp": 0.001
+   },
+   "ALL203": {
+    "obs_stretches_any": 157,
+    "null_mean_stretches_any": 125.59,
+    "null_95pct": [
+     112.0,
+     139.0
+    ],
+    "p_enrichment_any": 0.001,
+    "obs_bp_fraction": 0.7139,
+    "null_mean_bp_fraction": 0.549,
+    "p_enrichment_bp": 0.001
+   }
+  }
+ }
+}

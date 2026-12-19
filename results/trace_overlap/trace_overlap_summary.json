@@ -1,0 +1,2267 @@
+{
+ "title": "TRACE (Zhang et al. 2026) Zenodo archive vs our 1000G AFR catalog of deep Africa-only stretches",
+ "status": "UNTESTED HYPOTHESIS work (Hypothesis 1: subtract the shared-human ghost tracts and see what is left). Overlap only; not a rerun of the Durvasula & Sankararaman 2020 test.",
+ "date": "2026-12-18 ET",
+ "sources": [
+  "Zhang, Biddanda, Johnson, O'Dushlaine, Moorjani 2026, Recovering signatures of archaic hominin introgression using ancestral recombination graphs (TRACE), Science 393, doi:10.1126/science.aef8874. Data: Zenodo \"Trace_data\", doi:10.5281/zenodo.19685110, file trace_zenodo.tar.gz, 1,761,202,686 bytes, md5 098206d1efcf48c446996398a34932be (verified), license CC-BY-4.0.",
+  "Our catalog: /workspace/ghost-dna/catalog/results/catalog_full.tsv (34 Denisovan-looking, 20 Neanderthal-only, 15 both) + /workspace/ghost-dna/catalog/followup/results/check3b_neither_freq.jsonl (134 verified deep \"neither\"), coordinates hg19 pos0/pos1 and hg38 b38/e38.",
+  "Liftover check: UCSC hg19ToHg38.over.chain.gz via pyliftover 0.4."
+ ],
+ "download": {
+  "log": "download.log",
+  "bytes": 1761202686,
+  "md5_ok": true,
+  "note": "first curl was interrupted at 178,020,352 bytes and resumed with curl -C -; tarball deleted after selective extraction and gzip integrity check"
+ },
+ "archive": {
+  "genome_build": "GRCh38/hg38 (files named *.hg38.*; hg38.chrom.sizes; centromeres_grch38; deserts README says hg38)",
+  "chromosomes": "22 autosomes only; no chrX",
+  "top_level": [
+   "README.md",
+   "data/tables/ (per-haplotype archaic tract calls)",
+   "data/peaks/ (deserts and enrichment peaks, hg38)",
+   "data/metadata/ (hg38 sizes, SINGER exclude regions, strict mask, deserts, gencode)",
+   "data/sample_info/ (ARG node ID to sample/population)",
+   "data/images/ (per-window frequency CSVs for figure regions)",
+   "for_plotting/ (simulation model outputs, trace_t31500_nea, sample_info)"
+  ],
+  "tables": {
+   "trace_t15000_wafr.csv.gz": "75,652 tracts, 216 haplotypes (YRI; manuscript label wAFR)",
+   "trace_t15000_eafr.csv.gz": "55,671 tracts, 198 haplotypes (LWK; eAFR)",
+   "trace_t15000_eur.csv.gz": "68,924 tracts, 182 haplotypes (GBR)",
+   "trace_t15000_eas.csv.gz": "83,915 tracts, 206 haplotypes (CHB)",
+   "trace_t15000_sas.csv.gz": "65,827 tracts, 204 haplotypes (ITU)",
+   "trace_t15000_ocn.csv.gz": "72,462 tracts, 184 haplotypes (Oceania)",
+   "trace_t31500_den.csv.gz": "11,567 tracts (super-archaic within Denisovan segments, Oceania)",
+   "trace_t31500_nea.csv.gz": "10,890 tracts (link to for_plotting/)"
+  },
+  "labels": "assign_label = NEA, DEN, Ghost, NONE (t31500 tables: NONE/SUPER)",
+  "branch_times": "t1s/t2s = lower/upper end times of introgression branches per segment; unit not stated in archive README (values ~10^3-10^4, consistent with generations)",
+  "listing": "archive_listing.txt"
+ },
+ "coordinate_handling": {
+  "checked": 203,
+  "consistent": 199,
+  "notes": [
+   "34kb_afr10_ge50_chr12_132678000: end unmapped by pyliftover",
+   "20kb_afr10_ge42_chr22_50414000: start unmapped",
+   "34kb_afr10_ge50_chr12_132832000: start differs by 4.6 kb",
+   "34kb_afr10_ge50_chr7_70858000: end differs by 5.9 kb",
+   "catalog-stored hg38 coordinates (b38/e38) were used for all 203; block D exact coordinates lift exactly to hg38 64,664,651-64,698,911"
+  ]
+ },
+ "blockD": {
+  "exact_blockD": {
+   "hg19": "chr10:66,424,408-66,458,668",
+   "hg38": "chr10:64,664,651-64,698,911",
+   "trace": {
+    "wafr": {
+     "n_haplotypes": 216,
+     "labels": {
+      "DEN": {
+       "segments": 6,
+       "haps_any_overlap": 6,
+       "haps_cov_ge50pct": 6,
+       "hap_fraction_cov_ge50pct": 0.0278,
+       "median_posterior": 0.99,
+       "t1_median_of_segment_medians": 9096.8,
+       "t2_median_of_segment_medians": 67827.7,
+       "nd00_prop_median": 0.4864864864864865,
+       "nd01_prop_median": 0.5135135135135135,
+       "distinct_segment_coords": [
+        [
+         64664000,
+         64723000,
+         1
+        ],
+        [
+         64664000,
+         64724000,
+         5
+        ]
+       ]
+      },
+      "Ghost": {
+       "segments": 14,
+       "haps_any_overlap": 14,
+       "haps_cov_ge50pct": 14,
+       "hap_fraction_cov_ge50pct": 0.0648,
+       "median_posterior": 0.98,
+       "t1_median_of_segment_medians": 3205.65,
+       "t2_median_of_segment_medians": 26034.3,
+       "nd00_prop_median": 1.0,
+       "nd01_prop_median": 0.0,
+       "distinct_segment_coords": [
+        [
+         64644000,
+         64743000,
+         1
+        ],
+        [
+         64657000,
+         64723000,
+         3
+        ],
+        [
+         64657000,
+         64725000,
+         2
+        ],
+        [
+         64657000,
+         64728000,
+         2
+        ],
+        [
+         64657000,
+         64729000,
+         4
+        ],
+        [
+         64657000,
+         64734000,
+         1
+        ],
+        [
+         64680000,
+         64755000,
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "eafr": {
+     "n_haplotypes": 198,
+     "labels": {
+      "Ghost": {
+       "segments": 8,
+       "haps_any_overlap": 8,
+       "haps_cov_ge50pct": 8,
+       "hap_fraction_cov_ge50pct": 0.0404,
+       "median_posterior": 0.99,
+       "t1_median_of_segment_medians": 3474.2,
+       "t2_median_of_segment_medians": 26781.2,
+       "nd00_prop_median": 0.9545454545454546,
+       "nd01_prop_median": 0.0,
+       "distinct_segment_coords": [
+        [
+         64633000,
+         64697000,
+         1
+        ],
+        [
+         64641000,
+         64720000,
+         1
+        ],
+        [
+         64658000,
+         64724000,
+         2
+        ],
+        [
+         64658000,
+         64733000,
+         2
+        ],
+        [
+         64658000,
+         64757000,
+         1
+        ],
+        [
+         64669000,
+         64733000,
+         1
+        ]
+       ]
+      },
+      "NEA": {
+       "segments": 5,
+       "haps_any_overlap": 5,
+       "haps_cov_ge50pct": 0,
+       "hap_fraction_cov_ge50pct": 0.0,
+       "median_posterior": 0.96,
+       "t1_median_of_segment_medians": 7978.7,
+       "t2_median_of_segment_medians": 20785.0,
+       "nd00_prop_median": 0.7777777777777778,
+       "nd01_prop_median": 0.0,
+       "distinct_segment_coords": [
+        [
+         64607000,
+         64677000,
+         4
+        ],
+        [
+         64607000,
+         64678000,
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "eur": {
+     "n_haplotypes": 182,
+     "labels": {
+      "Ghost": {
+       "segments": 9,
+       "haps_any_overlap": 9,
+       "haps_cov_ge50pct": 5,
+       "hap_fraction_cov_ge50pct": 0.0275,
+       "median_posterior": 0.96,
+       "t1_median_of_segment_medians": 5097.5,
+       "t2_median_of_segment_medians": 28690.4,
+       "nd00_prop_median": 1.0,
+       "nd01_prop_median": 0.0,
+       "distinct_segment_coords": [
+        [
+         64656000,
+         64723000,
+         1
+        ],
+        [
+         64657000,
+         64723000,
+         2
+        ],
+        [
+         64658000,
+         64723000,
+         1
+        ],
+        [
+         64658000,
+         64753000,
+         1
+        ],
+        [
+         64695000,
+         64750000,
+         2
+        ],
+        [
+         64695000,
+         64779000,
+         2
+        ]
+       ]
+      },
+      "NEA": {
+       "segments": 1,
+       "haps_any_overlap": 1,
+       "haps_cov_ge50pct": 0,
+       "hap_fraction_cov_ge50pct": 0.0,
+       "median_posterior": 0.97,
+       "t1_median_of_segment_medians": 4769.4,
+       "t2_median_of_segment_medians": 27157.1,
+       "nd00_prop_median": 0.7333333333333333,
+       "nd01_prop_median": 0.0,
+       "distinct_segment_coords": [
+        [
+         64695000,
+         64779000,
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "eas": {
+     "n_haplotypes": 206,
+     "labels": {
+      "Ghost": {
+       "segments": 3,
+       "haps_any_overlap": 3,
+       "haps_cov_ge50pct": 1,
+       "hap_fraction_cov_ge50pct": 0.0049,
+       "median_posterior": 0.98,
+       "t1_median_of_segment_medians": 5823.4,
+       "t2_median_of_segment_medians": 31010.3,
+       "nd00_prop_median": 0.8666666666666667,
+       "nd01_prop_median": 0.0,
+       "distinct_segment_coords": [
+        [
+         64651000,
+         64733000,
+         1
+        ],
+        [
+         64696000,
+         64750000,
+         2
+        ]
+       ]
+      },
+      "NEA": {
+       "segments": 21,
+       "haps_any_overlap": 21,
+       "haps_cov_ge50pct": 9,
+       "hap_fraction_cov_ge50pct": 0.0437,
+       "median_posterior": 0.98,
+       "t1_median_of_segment_medians": 5740.4,
+       "t2_median_of_segment_medians": 26971.3,
+       "nd00_prop_median": 0.2738853503184713,
+       "nd01_prop_median": 0.0,
+       "distinct_segment_coords": [
+        [
+         64621000,
+         64750000,
+         1
+        ],
+        [
+         64629000,
+         64718000,
+         1
+        ],
+        [
+         64629000,
+         64753000,
+         1
+        ],
+        [
+         64630000,
+         64687000,
+         2
+        ],
+        [
+         64630000,
+         64719000,
+         1
+        ],
+        [
+         64630000,
+         64750000,
+         1
+        ],
+        [
+         64630000,
+         65131000,
+         1
+        ],
+        [
+         64650000,
+         64722000,
+         1
+        ],
+        [
+         64693000,
+         64749000,
+         1
+        ],
+        [
+         64693000,
+         64750000,
+         5
+        ],
+        [
+         64695000,
+         64750000,
+         1
+        ],
+        [
+         64695000,
+         65146000,
+         1
+        ],
+        [
+         64695000,
+         65223000,
+         2
+        ],
+        [
+         64696000,
+         64810000,
+         1
+        ],
+        [
+         64696000,
+         65223000,
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "sas": {
+     "n_haplotypes": 204,
+     "labels": {
+      "DEN": {
+       "segments": 1,
+       "haps_any_overlap": 1,
+       "haps_cov_ge50pct": 1,
+       "hap_fraction_cov_ge50pct": 0.0049,
+       "median_posterior": 0.98,
+       "t1_median_of_segment_medians": 4526.4,
+       "t2_median_of_segment_medians": 27391.8,
+       "nd00_prop_median": 0.7297297297297297,
+       "nd01_prop_median": 0.25,
+       "distinct_segment_coords": [
+        [
+         64657000,
+         64771000,
+         1
+        ]
+       ]
+      },
+      "Ghost": {
+       "segments": 51,
+       "haps_any_overlap": 51,
+       "haps_cov_ge50pct": 51,
+       "hap_fraction_cov_ge50pct": 0.25,
+       "median_posterior": 0.99,
+       "t1_median_of_segment_medians": 4513.8,
+       "t2_median_of_segment_medians": 26692.4,
+       "nd00_prop_median": 0.95,
+       "nd01_prop_median": 0.0,
+       "distinct_segment_coords": [
+        [
+         64657000,
+         64722000,
+         3
+        ],
+        [
+         64657000,
+         64723000,
+         19
+        ],
+        [
+         64657000,
+         64724000,
+         5
+        ],
+        [
+         64657000,
+         64727000,
+         3
+        ],
+        [
+         64657000,
+         64728000,
+         7
+        ],
+        [
+         64657000,
+         64729000,
+         2
+        ],
+        [
+         64657000,
+         64730000,
+         6
+        ],
+        [
+         64657000,
+         64752000,
+         3
+        ],
+        [
+         64657000,
+         64768000,
+         1
+        ],
+        [
+         64657000,
+         64769000,
+         1
+        ],
+        [
+         64658000,
+         64727000,
+         1
+        ]
+       ]
+      },
+      "NEA": {
+       "segments": 8,
+       "haps_any_overlap": 8,
+       "haps_cov_ge50pct": 8,
+       "hap_fraction_cov_ge50pct": 0.0392,
+       "median_posterior": 0.99,
+       "t1_median_of_segment_medians": 5528.700000000001,
+       "t2_median_of_segment_medians": 24865.45,
+       "nd00_prop_median": 0.2,
+       "nd01_prop_median": 0.0,
+       "distinct_segment_coords": [
+        [
+         64659000,
+         64730000,
+         1
+        ],
+        [
+         64660000,
+         64722000,
+         1
+        ],
+        [
+         64660000,
+         64723000,
+         3
+        ],
+        [
+         64660000,
+         64752000,
+         2
+        ],
+        [
+         64660000,
+         64772000,
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "ocn": {
+     "n_haplotypes": 184,
+     "labels": {}
+    }
+   }
+  },
+  "catalog_window": {
+   "id": "34kb_afr10_ge50_chr10_66426000",
+   "hg19": "chr10:66426000-66460000",
+   "hg38": "chr10:64666243-64700243",
+   "trace": {
+    "wafr": {
+     "n_haplotypes": 216,
+     "labels": {
+      "DEN": {
+       "segments": 6,
+       "haps_any_overlap": 6,
+       "haps_cov_ge50pct": 6,
+       "hap_fraction_cov_ge50pct": 0.0278,
+       "median_posterior": 0.99,
+       "t1_median_of_segment_medians": 9096.8,
+       "t2_median_of_segment_medians": 67827.7,
+       "nd00_prop_median": 0.4864864864864865,
+       "nd01_prop_median": 0.5135135135135135,
+       "distinct_segment_coords": [
+        [
+         64664000,
+         64723000,
+         1
+        ],
+        [
+         64664000,
+         64724000,
+         5
+        ]
+       ]
+      },
+      "Ghost": {
+       "segments": 14,
+       "haps_any_overlap": 14,
+       "haps_cov_ge50pct": 14,
+       "hap_fraction_cov_ge50pct": 0.0648,
+       "median_posterior": 0.98,
+       "t1_median_of_segment_medians": 3205.65,
+       "t2_median_of_segment_medians": 26034.3,
+       "nd00_prop_median": 1.0,
+       "nd01_prop_median": 0.0,
+       "distinct_segment_coords": [
+        [
+         64644000,
+         64743000,
+         1
+        ],
+        [
+         64657000,
+         64723000,
+         3
+        ],
+        [
+         64657000,
+         64725000,
+         2
+        ],
+        [
+         64657000,
+         64728000,
+         2
+        ],
+        [
+         64657000,
+         64729000,
+         4
+        ],
+        [
+         64657000,
+         64734000,
+         1
+        ],
+        [
+         64680000,
+         64755000,
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "eafr": {
+     "n_haplotypes": 198,
+     "labels": {
+      "Ghost": {
+       "segments": 8,
+       "haps_any_overlap": 8,
+       "haps_cov_ge50pct": 8,
+       "hap_fraction_cov_ge50pct": 0.0404,
+       "median_posterior": 0.99,
+       "t1_median_of_segment_medians": 3474.2,
+       "t2_median_of_segment_medians": 26781.2,
+       "nd00_prop_median": 0.9545454545454546,
+       "nd01_prop_median": 0.0,
+       "distinct_segment_coords": [
+        [
+         64633000,
+         64697000,
+         1
+        ],
+        [
+         64641000,
+         64720000,
+         1
+        ],
+        [
+         64658000,
+         64724000,
+         2
+        ],
+        [
+         64658000,
+         64733000,
+         2
+        ],
+        [
+         64658000,
+         64757000,
+         1
+        ],
+        [
+         64669000,
+         64733000,
+         1
+        ]
+       ]
+      },
+      "NEA": {
+       "segments": 5,
+       "haps_any_overlap": 5,
+       "haps_cov_ge50pct": 0,
+       "hap_fraction_cov_ge50pct": 0.0,
+       "median_posterior": 0.96,
+       "t1_median_of_segment_medians": 7978.7,
+       "t2_median_of_segment_medians": 20785.0,
+       "nd00_prop_median": 0.7777777777777778,
+       "nd01_prop_median": 0.0,
+       "distinct_segment_coords": [
+        [
+         64607000,
+         64677000,
+         4
+        ],
+        [
+         64607000,
+         64678000,
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "eur": {
+     "n_haplotypes": 182,
+     "labels": {
+      "Ghost": {
+       "segments": 10,
+       "haps_any_overlap": 10,
+       "haps_cov_ge50pct": 5,
+       "hap_fraction_cov_ge50pct": 0.0275,
+       "median_posterior": 0.965,
+       "t1_median_of_segment_medians": 5097.5,
+       "t2_median_of_segment_medians": 28690.4,
+       "nd00_prop_median": 1.0,
+       "nd01_prop_median": 0.0,
+       "distinct_segment_coords": [
+        [
+         64656000,
+         64723000,
+         1
+        ],
+        [
+         64657000,
+         64723000,
+         2
+        ],
+        [
+         64658000,
+         64723000,
+         1
+        ],
+        [
+         64658000,
+         64753000,
+         1
+        ],
+        [
+         64695000,
+         64750000,
+         2
+        ],
+        [
+         64695000,
+         64779000,
+         2
+        ],
+        [
+         64699000,
+         64750000,
+         1
+        ]
+       ]
+      },
+      "NEA": {
+       "segments": 1,
+       "haps_any_overlap": 1,
+       "haps_cov_ge50pct": 0,
+       "hap_fraction_cov_ge50pct": 0.0,
+       "median_posterior": 0.97,
+       "t1_median_of_segment_medians": 4769.4,
+       "t2_median_of_segment_medians": 27157.1,
+       "nd00_prop_median": 0.7333333333333333,
+       "nd01_prop_median": 0.0,
+       "distinct_segment_coords": [
+        [
+         64695000,
+         64779000,
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "eas": {
+     "n_haplotypes": 206,
+     "labels": {
+      "Ghost": {
+       "segments": 3,
+       "haps_any_overlap": 3,
+       "haps_cov_ge50pct": 1,
+       "hap_fraction_cov_ge50pct": 0.0049,
+       "median_posterior": 0.98,
+       "t1_median_of_segment_medians": 5823.4,
+       "t2_median_of_segment_medians": 31010.3,
+       "nd00_prop_median": 0.8666666666666667,
+       "nd01_prop_median": 0.0,
+       "distinct_segment_coords": [
+        [
+         64651000,
+         64733000,
+         1
+        ],
+        [
+         64696000,
+         64750000,
+         2
+        ]
+       ]
+      },
+      "NEA": {
+       "segments": 21,
+       "haps_any_overlap": 21,
+       "haps_cov_ge50pct": 9,
+       "hap_fraction_cov_ge50pct": 0.0437,
+       "median_posterior": 0.98,
+       "t1_median_of_segment_medians": 5740.4,
+       "t2_median_of_segment_medians": 26971.3,
+       "nd00_prop_median": 0.2738853503184713,
+       "nd01_prop_median": 0.0,
+       "distinct_segment_coords": [
+        [
+         64621000,
+         64750000,
+         1
+        ],
+        [
+         64629000,
+         64718000,
+         1
+        ],
+        [
+         64629000,
+         64753000,
+         1
+        ],
+        [
+         64630000,
+         64687000,
+         2
+        ],
+        [
+         64630000,
+         64719000,
+         1
+        ],
+        [
+         64630000,
+         64750000,
+         1
+        ],
+        [
+         64630000,
+         65131000,
+         1
+        ],
+        [
+         64650000,
+         64722000,
+         1
+        ],
+        [
+         64693000,
+         64749000,
+         1
+        ],
+        [
+         64693000,
+         64750000,
+         5
+        ],
+        [
+         64695000,
+         64750000,
+         1
+        ],
+        [
+         64695000,
+         65146000,
+         1
+        ],
+        [
+         64695000,
+         65223000,
+         2
+        ],
+        [
+         64696000,
+         64810000,
+         1
+        ],
+        [
+         64696000,
+         65223000,
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "sas": {
+     "n_haplotypes": 204,
+     "labels": {
+      "DEN": {
+       "segments": 1,
+       "haps_any_overlap": 1,
+       "haps_cov_ge50pct": 1,
+       "hap_fraction_cov_ge50pct": 0.0049,
+       "median_posterior": 0.98,
+       "t1_median_of_segment_medians": 4526.4,
+       "t2_median_of_segment_medians": 27391.8,
+       "nd00_prop_median": 0.7297297297297297,
+       "nd01_prop_median": 0.25,
+       "distinct_segment_coords": [
+        [
+         64657000,
+         64771000,
+         1
+        ]
+       ]
+      },
+      "Ghost": {
+       "segments": 51,
+       "haps_any_overlap": 51,
+       "haps_cov_ge50pct": 51,
+       "hap_fraction_cov_ge50pct": 0.25,
+       "median_posterior": 0.99,
+       "t1_median_of_segment_medians": 4513.8,
+       "t2_median_of_segment_medians": 26692.4,
+       "nd00_prop_median": 0.95,
+       "nd01_prop_median": 0.0,
+       "distinct_segment_coords": [
+        [
+         64657000,
+         64722000,
+         3
+        ],
+        [
+         64657000,
+         64723000,
+         19
+        ],
+        [
+         64657000,
+         64724000,
+         5
+        ],
+        [
+         64657000,
+         64727000,
+         3
+        ],
+        [
+         64657000,
+         64728000,
+         7
+        ],
+        [
+         64657000,
+         64729000,
+         2
+        ],
+        [
+         64657000,
+         64730000,
+         6
+        ],
+        [
+         64657000,
+         64752000,
+         3
+        ],
+        [
+         64657000,
+         64768000,
+         1
+        ],
+        [
+         64657000,
+         64769000,
+         1
+        ],
+        [
+         64658000,
+         64727000,
+         1
+        ]
+       ]
+      },
+      "NEA": {
+       "segments": 8,
+       "haps_any_overlap": 8,
+       "haps_cov_ge50pct": 8,
+       "hap_fraction_cov_ge50pct": 0.0392,
+       "median_posterior": 0.99,
+       "t1_median_of_segment_medians": 5528.700000000001,
+       "t2_median_of_segment_medians": 24865.45,
+       "nd00_prop_median": 0.2,
+       "nd01_prop_median": 0.0,
+       "distinct_segment_coords": [
+        [
+         64659000,
+         64730000,
+         1
+        ],
+        [
+         64660000,
+         64722000,
+         1
+        ],
+        [
+         64660000,
+         64723000,
+         3
+        ],
+        [
+         64660000,
+         64752000,
+         2
+        ],
+        [
+         64660000,
+         64772000,
+         1
+        ]
+       ]
+      }
+     }
+    },
+    "ocn": {
+     "n_haplotypes": 184,
+     "labels": {}
+    }
+   }
+  }
+ },
+ "blockD_bin_membership": {
+  "shared_all6_ghost_any1hap": {
+   "bins": 35,
+   "bins_in_set": 0
+  },
+  "shared_all6_ghost_2pct": {
+   "bins": 35,
+   "bins_in_set": 0
+  },
+  "shared_5_excl_OCN_ghost_any1hap": {
+   "bins": 35,
+   "bins_in_set": 35
+  },
+  "shared_5_excl_OCN_ghost_2pct": {
+   "bins": 35,
+   "bins_in_set": 0
+  },
+  "ghost_in_Afr_and_any_OOA": {
+   "bins": 35,
+   "bins_in_set": 35
+  },
+  "ghost_Afr_only_absent_OOA": {
+   "bins": 35,
+   "bins_in_set": 0
+  },
+  "ghost_wAFR_only_absent_eAFR_and_OOA": {
+   "bins": 35,
+   "bins_in_set": 0
+  },
+  "anylabelafr_all6_any1hap": {
+   "bins": 35,
+   "bins_in_set": 0
+  },
+  "anylabelafr_5_excl_OCN_any1hap": {
+   "bins": 35,
+   "bins_in_set": 35
+  },
+  "anylabelafr_in_Afr_and_any_OOA": {
+   "bins": 35,
+   "bins_in_set": 35
+  },
+  "wafr_ghost_any": {
+   "bins": 35,
+   "bins_in_set": 35
+  },
+  "any_pop_ghost_any": {
+   "bins": 35,
+   "bins_in_set": 35
+  }
+ },
+ "trace_sets": {
+  "definitions": {
+   "shared_all6_ghost_*": "1 kb bins where every one of the 6 TRACE groups (wAFR/YRI, eAFR/LWK, EUR, EAS, SAS, OCN) has a Ghost-labelled haplotype (any1hap) or >=2/5/10% of its haplotypes; SINGER-excluded bins dropped. Identical to the sets built on 16 Dec in ../overlap/results.",
+   "shared_5_excl_OCN_ghost_*": "same but Oceania not required",
+   "ghost_in_Afr_and_any_OOA": "wAFR or eAFR has >=1 Ghost haplotype AND at least one of EUR/EAS/SAS/OCN has >=1",
+   "ghost_Afr_only_absent_OOA": "wAFR >=1 Ghost haplotype and none in EUR/EAS/SAS/OCN",
+   "anylabelafr_*": "same as shared sets but counting Ghost+NEA+DEN labels"
+  },
+  "bp": {
+   "shared_all6_ghost_any1hap": 24820000,
+   "shared_all6_ghost_2pct": 5327000,
+   "shared_5_excl_OCN_ghost_any1hap": 56832000,
+   "shared_5_excl_OCN_ghost_2pct": 11080000,
+   "ghost_in_Afr_and_any_OOA": 488636000,
+   "ghost_Afr_only_absent_OOA": 763677000,
+   "ghost_wAFR_only_absent_eAFR_and_OOA": 416801000,
+   "anylabelafr_all6_any1hap": 97996000,
+   "anylabelafr_5_excl_OCN_any1hap": 161442000,
+   "anylabelafr_in_Afr_and_any_OOA": 1125678000,
+   "wafr_ghost_any": 1187090000,
+   "any_pop_ghost_any": 1562713000
+  },
+  "callable_bp": 2714361000,
+  "previous_bed_check": {
+   "any1hap": {
+    "prev_bins": 24820,
+    "recomputed_bins": 24820,
+    "common_bins": 24820
+   },
+   "2pct": {
+    "prev_bins": 5327,
+    "recomputed_bins": 5327,
+    "common_bins": 5327
+   },
+   "5pct": {
+    "prev_bins": 1646,
+    "recomputed_bins": 1646,
+    "common_bins": 1646
+   },
+   "10pct": {
+    "prev_bins": 554,
+    "recomputed_bins": 554,
+    "common_bins": 554
+   }
+  },
+  "n_haplotypes": {
+   "wafr": 216,
+   "eafr": 198,
+   "eur": 182,
+   "eas": 206,
+   "sas": 204,
+   "ocn": 184
+  }
+ },
+ "overlap_by_group": {
+  "Denisovan-looking": {
+   "n": 34,
+   "shared_all6_ghost_any1hap": {
+    "stretches_any_overlap": 1,
+    "stretches_ge50pct": 1,
+    "bp_overlap_fraction": 0.0305
+   },
+   "shared_all6_ghost_2pct": {
+    "stretches_any_overlap": 1,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0113
+   },
+   "shared_5_excl_OCN_ghost_any1hap": {
+    "stretches_any_overlap": 3,
+    "stretches_ge50pct": 2,
+    "bp_overlap_fraction": 0.0637
+   },
+   "shared_5_excl_OCN_ghost_2pct": {
+    "stretches_any_overlap": 1,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0113
+   },
+   "ghost_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 10,
+    "stretches_ge50pct": 9,
+    "bp_overlap_fraction": 0.245
+   },
+   "ghost_Afr_only_absent_OOA": {
+    "stretches_any_overlap": 14,
+    "stretches_ge50pct": 11,
+    "bp_overlap_fraction": 0.3357
+   },
+   "ghost_wAFR_only_absent_eAFR_and_OOA": {
+    "stretches_any_overlap": 7,
+    "stretches_ge50pct": 6,
+    "bp_overlap_fraction": 0.1709
+   },
+   "anylabelafr_all6_any1hap": {
+    "stretches_any_overlap": 4,
+    "stretches_ge50pct": 3,
+    "bp_overlap_fraction": 0.0924
+   },
+   "anylabelafr_5_excl_OCN_any1hap": {
+    "stretches_any_overlap": 6,
+    "stretches_ge50pct": 4,
+    "bp_overlap_fraction": 0.1256
+   },
+   "anylabelafr_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 23,
+    "stretches_ge50pct": 20,
+    "bp_overlap_fraction": 0.5824
+   },
+   "wafr_ghost_any": {
+    "stretches_any_overlap": 23,
+    "stretches_ge50pct": 19,
+    "bp_overlap_fraction": 0.5582
+   },
+   "any_pop_ghost_any": {
+    "stretches_any_overlap": 26,
+    "stretches_ge50pct": 25,
+    "bp_overlap_fraction": 0.7061
+   },
+   "ghost_geo_class_hapcov50": {
+    "ghost_Africa_only": 16,
+    "no_ghost_hap_cov50": 9,
+    "ghost_Africa_and_outside": 9
+   },
+   "anylabelafr_geo_class_hapcov50": {
+    "archaicLabel_Africa_and_outside": 20,
+    "archaicLabel_Africa_only": 8,
+    "no_archaicLabel_hap_cov50": 4,
+    "archaicLabel_outside_Africa_only": 2
+   },
+   "wafr_ghost_haps_cov50_gt0": 19
+  },
+  "Denisovan-looking_ge34.15": {
+   "n": 12,
+   "shared_all6_ghost_any1hap": {
+    "stretches_any_overlap": 1,
+    "stretches_ge50pct": 1,
+    "bp_overlap_fraction": 0.0833
+   },
+   "shared_all6_ghost_2pct": {
+    "stretches_any_overlap": 1,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.031
+   },
+   "shared_5_excl_OCN_ghost_any1hap": {
+    "stretches_any_overlap": 2,
+    "stretches_ge50pct": 2,
+    "bp_overlap_fraction": 0.1667
+   },
+   "shared_5_excl_OCN_ghost_2pct": {
+    "stretches_any_overlap": 1,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.031
+   },
+   "ghost_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 5,
+    "stretches_ge50pct": 5,
+    "bp_overlap_fraction": 0.4167
+   },
+   "ghost_Afr_only_absent_OOA": {
+    "stretches_any_overlap": 2,
+    "stretches_ge50pct": 1,
+    "bp_overlap_fraction": 0.1071
+   },
+   "ghost_wAFR_only_absent_eAFR_and_OOA": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "anylabelafr_all6_any1hap": {
+    "stretches_any_overlap": 2,
+    "stretches_ge50pct": 2,
+    "bp_overlap_fraction": 0.1667
+   },
+   "anylabelafr_5_excl_OCN_any1hap": {
+    "stretches_any_overlap": 3,
+    "stretches_ge50pct": 3,
+    "bp_overlap_fraction": 0.25
+   },
+   "anylabelafr_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 7,
+    "stretches_ge50pct": 7,
+    "bp_overlap_fraction": 0.5833
+   },
+   "wafr_ghost_any": {
+    "stretches_any_overlap": 7,
+    "stretches_ge50pct": 6,
+    "bp_overlap_fraction": 0.5238
+   },
+   "any_pop_ghost_any": {
+    "stretches_any_overlap": 9,
+    "stretches_ge50pct": 8,
+    "bp_overlap_fraction": 0.669
+   },
+   "ghost_geo_class_hapcov50": {
+    "ghost_Africa_and_outside": 5,
+    "no_ghost_hap_cov50": 4,
+    "ghost_Africa_only": 3
+   },
+   "anylabelafr_geo_class_hapcov50": {
+    "archaicLabel_Africa_and_outside": 7,
+    "archaicLabel_Africa_only": 3,
+    "archaicLabel_outside_Africa_only": 1,
+    "no_archaicLabel_hap_cov50": 1
+   },
+   "wafr_ghost_haps_cov50_gt0": 6
+  },
+  "Neanderthal-only": {
+   "n": 20,
+   "shared_all6_ghost_any1hap": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "shared_all6_ghost_2pct": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "shared_5_excl_OCN_ghost_any1hap": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "shared_5_excl_OCN_ghost_2pct": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "ghost_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 2,
+    "stretches_ge50pct": 2,
+    "bp_overlap_fraction": 0.0846
+   },
+   "ghost_Afr_only_absent_OOA": {
+    "stretches_any_overlap": 8,
+    "stretches_ge50pct": 7,
+    "bp_overlap_fraction": 0.3883
+   },
+   "ghost_wAFR_only_absent_eAFR_and_OOA": {
+    "stretches_any_overlap": 5,
+    "stretches_ge50pct": 4,
+    "bp_overlap_fraction": 0.2162
+   },
+   "anylabelafr_all6_any1hap": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "anylabelafr_5_excl_OCN_any1hap": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "anylabelafr_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 3,
+    "stretches_ge50pct": 2,
+    "bp_overlap_fraction": 0.0862
+   },
+   "wafr_ghost_any": {
+    "stretches_any_overlap": 10,
+    "stretches_ge50pct": 9,
+    "bp_overlap_fraction": 0.4729
+   },
+   "any_pop_ghost_any": {
+    "stretches_any_overlap": 12,
+    "stretches_ge50pct": 9,
+    "bp_overlap_fraction": 0.4912
+   },
+   "ghost_geo_class_hapcov50": {
+    "no_ghost_hap_cov50": 11,
+    "ghost_Africa_only": 7,
+    "ghost_Africa_and_outside": 2
+   },
+   "anylabelafr_geo_class_hapcov50": {
+    "archaicLabel_Africa_only": 9,
+    "no_archaicLabel_hap_cov50": 9,
+    "archaicLabel_Africa_and_outside": 2
+   },
+   "wafr_ghost_haps_cov50_gt0": 9
+  },
+  "both": {
+   "n": 15,
+   "shared_all6_ghost_any1hap": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "shared_all6_ghost_2pct": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "shared_5_excl_OCN_ghost_any1hap": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "shared_5_excl_OCN_ghost_2pct": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "ghost_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 3,
+    "stretches_ge50pct": 2,
+    "bp_overlap_fraction": 0.0893
+   },
+   "ghost_Afr_only_absent_OOA": {
+    "stretches_any_overlap": 9,
+    "stretches_ge50pct": 6,
+    "bp_overlap_fraction": 0.4217
+   },
+   "ghost_wAFR_only_absent_eAFR_and_OOA": {
+    "stretches_any_overlap": 7,
+    "stretches_ge50pct": 5,
+    "bp_overlap_fraction": 0.3433
+   },
+   "anylabelafr_all6_any1hap": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "anylabelafr_5_excl_OCN_any1hap": {
+    "stretches_any_overlap": 0,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0
+   },
+   "anylabelafr_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 7,
+    "stretches_ge50pct": 5,
+    "bp_overlap_fraction": 0.3043
+   },
+   "wafr_ghost_any": {
+    "stretches_any_overlap": 9,
+    "stretches_ge50pct": 7,
+    "bp_overlap_fraction": 0.4716
+   },
+   "any_pop_ghost_any": {
+    "stretches_any_overlap": 10,
+    "stretches_ge50pct": 9,
+    "bp_overlap_fraction": 0.5733
+   },
+   "ghost_geo_class_hapcov50": {
+    "no_ghost_hap_cov50": 7,
+    "ghost_Africa_only": 6,
+    "ghost_Africa_and_outside": 2
+   },
+   "anylabelafr_geo_class_hapcov50": {
+    "archaicLabel_Africa_and_outside": 5,
+    "archaicLabel_outside_Africa_only": 4,
+    "archaicLabel_Africa_only": 4,
+    "no_archaicLabel_hap_cov50": 2
+   },
+   "wafr_ghost_haps_cov50_gt0": 7
+  },
+  "neither": {
+   "n": 134,
+   "shared_all6_ghost_any1hap": {
+    "stretches_any_overlap": 2,
+    "stretches_ge50pct": 2,
+    "bp_overlap_fraction": 0.0135
+   },
+   "shared_all6_ghost_2pct": {
+    "stretches_any_overlap": 1,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0028
+   },
+   "shared_5_excl_OCN_ghost_any1hap": {
+    "stretches_any_overlap": 8,
+    "stretches_ge50pct": 5,
+    "bp_overlap_fraction": 0.0413
+   },
+   "shared_5_excl_OCN_ghost_2pct": {
+    "stretches_any_overlap": 3,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0039
+   },
+   "ghost_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 42,
+    "stretches_ge50pct": 33,
+    "bp_overlap_fraction": 0.2395
+   },
+   "ghost_Afr_only_absent_OOA": {
+    "stretches_any_overlap": 74,
+    "stretches_ge50pct": 59,
+    "bp_overlap_fraction": 0.4497
+   },
+   "ghost_wAFR_only_absent_eAFR_and_OOA": {
+    "stretches_any_overlap": 37,
+    "stretches_ge50pct": 27,
+    "bp_overlap_fraction": 0.2046
+   },
+   "anylabelafr_all6_any1hap": {
+    "stretches_any_overlap": 20,
+    "stretches_ge50pct": 11,
+    "bp_overlap_fraction": 0.0901
+   },
+   "anylabelafr_5_excl_OCN_any1hap": {
+    "stretches_any_overlap": 26,
+    "stretches_ge50pct": 16,
+    "bp_overlap_fraction": 0.1298
+   },
+   "anylabelafr_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 86,
+    "stretches_ge50pct": 79,
+    "bp_overlap_fraction": 0.5728
+   },
+   "wafr_ghost_any": {
+    "stretches_any_overlap": 96,
+    "stretches_ge50pct": 92,
+    "bp_overlap_fraction": 0.6681
+   },
+   "any_pop_ghost_any": {
+    "stretches_any_overlap": 109,
+    "stretches_ge50pct": 104,
+    "bp_overlap_fraction": 0.7652
+   },
+   "ghost_geo_class_hapcov50": {
+    "ghost_Africa_only": 67,
+    "ghost_Africa_and_outside": 34,
+    "no_ghost_hap_cov50": 30,
+    "ghost_outside_Africa_only": 3
+   },
+   "anylabelafr_geo_class_hapcov50": {
+    "archaicLabel_Africa_and_outside": 78,
+    "archaicLabel_Africa_only": 26,
+    "no_archaicLabel_hap_cov50": 20,
+    "archaicLabel_outside_Africa_only": 10
+   },
+   "wafr_ghost_haps_cov50_gt0": 91
+  },
+  "ALL203": {
+   "n": 203,
+   "shared_all6_ghost_any1hap": {
+    "stretches_any_overlap": 3,
+    "stretches_ge50pct": 3,
+    "bp_overlap_fraction": 0.0142
+   },
+   "shared_all6_ghost_2pct": {
+    "stretches_any_overlap": 2,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0038
+   },
+   "shared_5_excl_OCN_ghost_any1hap": {
+    "stretches_any_overlap": 11,
+    "stretches_ge50pct": 7,
+    "bp_overlap_fraction": 0.0381
+   },
+   "shared_5_excl_OCN_ghost_2pct": {
+    "stretches_any_overlap": 4,
+    "stretches_ge50pct": 0,
+    "bp_overlap_fraction": 0.0045
+   },
+   "ghost_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 57,
+    "stretches_ge50pct": 46,
+    "bp_overlap_fraction": 0.2142
+   },
+   "ghost_Afr_only_absent_OOA": {
+    "stretches_any_overlap": 105,
+    "stretches_ge50pct": 83,
+    "bp_overlap_fraction": 0.4219
+   },
+   "ghost_wAFR_only_absent_eAFR_and_OOA": {
+    "stretches_any_overlap": 56,
+    "stretches_ge50pct": 42,
+    "bp_overlap_fraction": 0.21
+   },
+   "anylabelafr_all6_any1hap": {
+    "stretches_any_overlap": 24,
+    "stretches_ge50pct": 14,
+    "bp_overlap_fraction": 0.0751
+   },
+   "anylabelafr_5_excl_OCN_any1hap": {
+    "stretches_any_overlap": 32,
+    "stretches_ge50pct": 20,
+    "bp_overlap_fraction": 0.1068
+   },
+   "anylabelafr_in_Afr_and_any_OOA": {
+    "stretches_any_overlap": 119,
+    "stretches_ge50pct": 106,
+    "bp_overlap_fraction": 0.5068
+   },
+   "wafr_ghost_any": {
+    "stretches_any_overlap": 138,
+    "stretches_ge50pct": 127,
+    "bp_overlap_fraction": 0.6156
+   },
+   "any_pop_ghost_any": {
+    "stretches_any_overlap": 157,
+    "stretches_ge50pct": 147,
+    "bp_overlap_fraction": 0.7139
+   },
+   "ghost_geo_class_hapcov50": {
+    "ghost_Africa_only": 96,
+    "no_ghost_hap_cov50": 57,
+    "ghost_Africa_and_outside": 47,
+    "ghost_outside_Africa_only": 3
+   },
+   "anylabelafr_geo_class_hapcov50": {
+    "archaicLabel_Africa_and_outside": 105,
+    "archaicLabel_Africa_only": 47,
+    "no_archaicLabel_hap_cov50": 35,
+    "archaicLabel_outside_Africa_only": 16
+   },
+   "wafr_ghost_haps_cov50_gt0": 126
+  }
+ },
+ "subtraction_hypothesis1": {
+  "shared_all6_ghost_any1hap_frac": {
+   "definition": "primary: TRACE ghost label in all 6 groups (>=1 haplotype each)",
+   "Denisovan-looking_34": {
+    "any_overlap": {
+     "removed": 1,
+     "remaining": 33,
+     "n": 34
+    },
+    "ge50pct": {
+     "removed": 1,
+     "remaining": 33,
+     "n": 34
+    }
+   },
+   "Denisovan-looking_ge34.15_12": {
+    "any_overlap": {
+     "removed": 1,
+     "remaining": 11,
+     "n": 12
+    },
+    "ge50pct": {
+     "removed": 1,
+     "remaining": 11,
+     "n": 12
+    }
+   },
+   "Neanderthal-only_20": {
+    "any_overlap": {
+     "removed": 0,
+     "remaining": 20,
+     "n": 20
+    },
+    "ge50pct": {
+     "removed": 0,
+     "remaining": 20,
+     "n": 20
+    }
+   },
+   "both_15": {
+    "any_overlap": {
+     "removed": 0,
+     "remaining": 15,
+     "n": 15
+    },
+    "ge50pct": {
+     "removed": 0,
+     "remaining": 15,
+     "n": 15
+    }
+   },
+   "neither_134": {
+    "any_overlap": {
+     "removed": 2,
+     "remaining": 132,
+     "n": 134
+    },
+    "ge50pct": {
+     "removed": 2,
+     "remaining": 132,
+     "n": 134
+    }
+   },
+   "ALL_203": {
+    "any_overlap": {
+     "removed": 3,
+     "remaining": 200,
+     "n": 203
+    },
+    "ge50pct": {
+     "removed": 3,
+     "remaining": 200,
+     "n": 203
+    }
+   }
+  },
+  "shared_all6_ghost_2pct_frac": {
+   "definition": "TRACE ghost label >=2% of haplotypes in all 6 groups",
+   "Denisovan-looking_34": {
+    "any_overlap": {
+     "removed": 1,
+     "remaining": 33,
+     "n": 34
+    },
+    "ge50pct": {
+     "removed": 0,
+     "remaining": 34,
+     "n": 34
+    }
+   },
+   "Denisovan-looking_ge34.15_12": {
+    "any_overlap": {
+     "removed": 1,
+     "remaining": 11,
+     "n": 12
+    },
+    "ge50pct": {
+     "removed": 0,
+     "remaining": 12,
+     "n": 12
+    }
+   },
+   "Neanderthal-only_20": {
+    "any_overlap": {
+     "removed": 0,
+     "remaining": 20,
+     "n": 20
+    },
+    "ge50pct": {
+     "removed": 0,
+     "remaining": 20,
+     "n": 20
+    }
+   },
+   "both_15": {
+    "any_overlap": {
+     "removed": 0,
+     "remaining": 15,
+     "n": 15
+    },
+    "ge50pct": {
+     "removed": 0,
+     "remaining": 15,
+     "n": 15
+    }
+   },
+   "neither_134": {
+    "any_overlap": {
+     "removed": 1,
+     "remaining": 133,
+     "n": 134
+    },
+    "ge50pct": {
+     "removed": 0,
+     "remaining": 134,
+     "n": 134
+    }
+   },
+   "ALL_203": {
+    "any_overlap": {
+     "removed": 2,
+     "remaining": 201,
+     "n": 203
+    },
+    "ge50pct": {
+     "removed": 0,
+     "remaining": 203,
+     "n": 203
+    }
+   }
+  },
+  "shared_5_excl_OCN_ghost_any1hap_frac": {
+   "definition": "sensitivity: ghost label in wAFR, eAFR, EUR, EAS, SAS (Oceania not required)",
+   "Denisovan-looking_34": {
+    "any_overlap": {
+     "removed": 3,
+     "remaining": 31,
+     "n": 34
+    },
+    "ge50pct": {
+     "removed": 2,
+     "remaining": 32,
+     "n": 34
+    }
+   },
+   "Denisovan-looking_ge34.15_12": {
+    "any_overlap": {
+     "removed": 2,
+     "remaining": 10,
+     "n": 12
+    },
+    "ge50pct": {
+     "removed": 2,
+     "remaining": 10,
+     "n": 12
+    }
+   },
+   "Neanderthal-only_20": {
+    "any_overlap": {
+     "removed": 0,
+     "remaining": 20,
+     "n": 20
+    },
+    "ge50pct": {
+     "removed": 0,
+     "remaining": 20,
+     "n": 20
+    }
+   },
+   "both_15": {
+    "any_overlap": {
+     "removed": 0,
+     "remaining": 15,
+     "n": 15
+    },
+    "ge50pct": {
+     "removed": 0,
+     "remaining": 15,
+     "n": 15
+    }
+   },
+   "neither_134": {
+    "any_overlap": {
+     "removed": 8,
+     "remaining": 126,
+     "n": 134
+    },
+    "ge50pct": {
+     "removed": 5,
+     "remaining": 129,
+     "n": 134
+    }
+   },
+   "ALL_203": {
+    "any_overlap": {
+     "removed": 11,
+     "remaining": 192,
+     "n": 203
+    },
+    "ge50pct": {
+     "removed": 7,
+     "remaining": 196,
+     "n": 203
+    }
+   }
+  },
+  "anylabelafr_all6_any1hap_frac": {
+   "definition": "sensitivity: any archaic label (Ghost/NEA/DEN) in all 6 groups",
+   "Denisovan-looking_34": {
+    "any_overlap": {
+     "removed": 4,
+     "remaining": 30,
+     "n": 34
+    },
+    "ge50pct": {
+     "removed": 3,
+     "remaining": 31,
+     "n": 34
+    }
+   },
+   "Denisovan-looking_ge34.15_12": {
+    "any_overlap": {
+     "removed": 2,
+     "remaining": 10,
+     "n": 12
+    },
+    "ge50pct": {
+     "removed": 2,
+     "remaining": 10,
+     "n": 12
+    }
+   },
+   "Neanderthal-only_20": {
+    "any_overlap": {
+     "removed": 0,
+     "remaining": 20,
+     "n": 20
+    },
+    "ge50pct": {
+     "removed": 0,
+     "remaining": 20,
+     "n": 20
+    }
+   },
+   "both_15": {
+    "any_overlap": {
+     "removed": 0,
+     "remaining": 15,
+     "n": 15
+    },
+    "ge50pct": {
+     "removed": 0,
+     "remaining": 15,
+     "n": 15
+    }
+   },
+   "neither_134": {
+    "any_overlap": {
+     "removed": 20,
+     "remaining": 114,
+     "n": 134
+    },
+    "ge50pct": {
+     "removed": 11,
+     "remaining": 123,
+     "n": 134
+    }
+   },
+   "ALL_203": {
+    "any_overlap": {
+     "removed": 24,
+     "remaining": 179,
+     "n": 203
+    },
+    "ge50pct": {
+     "removed": 14,
+     "remaining": 189,
+     "n": 203
+    }
+   }
+  }
+ },
+ "shift_null": {
+  "method": "circular shift of each TRACE bin track within chromosome, 1000 shifts, seed 20261218",
+  "results": {
+   "shared_all6_ghost_any1hap": {
+    "Denisovan-looking": {
+     "obs_stretches_any": 1,
+     "null_mean_stretches_any": 0.61,
+     "null_95pct": [
+      0.0,
+      2.0
+     ],
+     "p_enrichment_any": 0.4635,
+     "obs_bp_fraction": 0.0305,
+     "null_mean_bp_fraction": 0.012,
+     "p_enrichment_bp": 0.2118
+    },
+    "Denisovan-looking_ge34.15": {
+     "obs_stretches_any": 1,
+     "null_mean_stretches_any": 0.32,
+     "null_95pct": [
+      0.0,
+      2.0
+     ],
+     "p_enrichment_any": 0.2787,
+     "obs_bp_fraction": 0.0833,
+     "null_mean_bp_fraction": 0.0187,
+     "p_enrichment_bp": 0.1319
+    },
+    "neither": {
+     "obs_stretches_any": 2,
+     "null_mean_stretches_any": 2.04,
+     "null_95pct": [
+      0.0,
+      5.0
+     ],
+     "p_enrichment_any": 0.6124,
+     "obs_bp_fraction": 0.0135,
+     "null_mean_bp_fraction": 0.0096,
+     "p_enrichment_bp": 0.2657
+    },
+    "ALL203": {
+     "obs_stretches_any": 3,
+     "null_mean_stretches_any": 3.07,
+     "null_95pct": [
+      0.0,
+      7.0
+     ],
+     "p_enrichment_any": 0.6104,
+     "obs_bp_fraction": 0.0142,
+     "null_mean_bp_fraction": 0.0098,
+     "p_enrichment_bp": 0.2498
+    }
+   },
+   "shared_all6_ghost_2pct": {
+    "Denisovan-looking": {
+     "obs_stretches_any": 1,
+     "null_mean_stretches_any": 0.17,
+     "null_95pct": [
+      0.0,
+      1.0
+     ],
+     "p_enrichment_any": 0.1508,
+     "obs_bp_fraction": 0.0113,
+     "null_mean_bp_fraction": 0.0032,
+     "p_enrichment_bp": 0.1109
+    },
+    "Denisovan-looking_ge34.15": {
+     "obs_stretches_any": 1,
+     "null_mean_stretches_any": 0.12,
+     "null_95pct": [
+      0.0,
+      1.0
+     ],
+     "p_enrichment_any": 0.1229,
+     "obs_bp_fraction": 0.031,
+     "null_mean_bp_fraction": 0.0066,
+     "p_enrichment_bp": 0.0869
+    },
+    "neither": {
+     "obs_stretches_any": 1,
+     "null_mean_stretches_any": 0.52,
+     "null_95pct": [
+      0.0,
+      2.0
+     ],
+     "p_enrichment_any": 0.4066,
+     "obs_bp_fraction": 0.0028,
+     "null_mean_bp_fraction": 0.0025,
+     "p_enrichment_bp": 0.3107
+    },
+    "ALL203": {
+     "obs_stretches_any": 2,
+     "null_mean_stretches_any": 0.8,
+     "null_95pct": [
+      0.0,
+      3.0
+     ],
+     "p_enrichment_any": 0.2028,
+     "obs_bp_fraction": 0.0038,
+     "null_mean_bp_fraction": 0.0025,
+     "p_enrichment_bp": 0.3227
+    }
+   },
+   "shared_5_excl_OCN_ghost_any1hap": {
+    "Denisovan-looking": {
+     "obs_stretches_any": 3,
+     "null_mean_stretches_any": 1.17,
+     "null_95pct": [
+      0.0,
+      3.0
+     ],
+     "p_enrichment_any": 0.1079,
+     "obs_bp_fraction": 0.0637,
+     "null_mean_bp_fraction": 0.0231,
+     "p_enrichment_bp": 0.0569
+    },
+    "Denisovan-looking_ge34.15": {
+     "obs_stretches_any": 2,
+     "null_mean_stretches_any": 0.59,
+     "null_95pct": [
+      0.0,
+      2.0
+     ],
+     "p_enrichment_any": 0.1149,
+     "obs_bp_fraction": 0.1667,
+     "null_mean_bp_fraction": 0.0326,
+     "p_enrichment_bp": 0.016
+    },
+    "neither": {
+     "obs_stretches_any": 8,
+     "null_mean_stretches_any": 4.55,
+     "null_95pct": [
+      1.0,
+      9.0
+     ],
+     "p_enrichment_any": 0.0809,
+     "obs_bp_fraction": 0.0413,
+     "null_mean_bp_fraction": 0.0218,
+     "p_enrichment_bp": 0.0589
+    },
+    "ALL203": {
+     "obs_stretches_any": 11,
+     "null_mean_stretches_any": 6.79,
+     "null_95pct": [
+      2.0,
+      12.024999999999977
+     ],
+     "p_enrichment_any": 0.0869,
+     "obs_bp_fraction": 0.0381,
+     "null_mean_bp_fraction": 0.0216,
+     "p_enrichment_bp": 0.048
+    }
+   },
+   "ghost_in_Afr_and_any_OOA": {
+    "Denisovan-looking": {
+     "obs_stretches_any": 10,
+     "null_mean_stretches_any": 7.88,
+     "null_95pct": [
+      3.0,
+      13.0
+     ],
+     "p_enrichment_any": 0.2677,
+     "obs_bp_fraction": 0.245,
+     "null_mean_bp_fraction": 0.1741,
+     "p_enrichment_bp": 0.1289
+    },
+    "Denisovan-looking_ge34.15": {
+     "obs_stretches_any": 5,
+     "null_mean_stretches_any": 3.25,
+     "null_95pct": [
+      1.0,
+      6.0
+     ],
+     "p_enrichment_any": 0.2068,
+     "obs_bp_fraction": 0.4167,
+     "null_mean_bp_fraction": 0.2026,
+     "p_enrichment_bp": 0.029
+    },
+    "neither": {
+     "obs_stretches_any": 42,
+     "null_mean_stretches_any": 30.74,
+     "null_95pct": [
+      21.0,
+      41.0
+     ],
+     "p_enrichment_any": 0.02,
+     "obs_bp_fraction": 0.2395,
+     "null_mean_bp_fraction": 0.172,
+     "p_enrichment_bp": 0.028
+    },
+    "ALL203": {
+     "obs_stretches_any": 57,
+     "null_mean_stretches_any": 47.31,
+     "null_95pct": [
+      36.0,
+      60.0
+     ],
+     "p_enrichment_any": 0.0699,
+     "obs_bp_fraction": 0.2142,
+     "null_mean_bp_fraction": 0.1734,
+     "p_enrichment_bp": 0.0619
+    }
+   },
+   "ghost_Afr_only_absent_OOA": {
+    "Denisovan-looking": {
+     "obs_stretches_any": 14,
+     "null_mean_stretches_any": 12.33,
+     "null_95pct": [
+      7.0,
+      18.0
+     ],
+     "p_enrichment_any": 0.3516,
+     "obs_bp_fraction": 0.3357,
+     "null_mean_bp_fraction": 0.2623,
+     "p_enrichment_bp": 0.1429
+    },
+    "Denisovan-looking_ge34.15": {
+     "obs_stretches_any": 2,
+     "null_mean_stretches_any": 4.54,
+     "null_95pct": [
+      1.0,
+      8.0
+     ],
+     "p_enrichment_any": 0.96,
+     "obs_bp_fraction": 0.1071,
+     "null_mean_bp_fraction": 0.2692,
+     "p_enrichment_bp": 0.9161
+    },
+    "neither": {
+     "obs_stretches_any": 74,
+     "null_mean_stretches_any": 48.31,
+     "null_95pct": [
+      37.0,
+      60.0
+     ],
+     "p_enrichment_any": 0.001,
+     "obs_bp_fraction": 0.4497,
+     "null_mean_bp_fraction": 0.2647,
+     "p_enrichment_bp": 0.001
+    },
+    "ALL203": {
+     "obs_stretches_any": 105,
+     "null_mean_stretches_any": 74.01,
+     "null_95pct": [
+      59.975,
+      87.0
+     ],
+     "p_enrichment_any": 0.001,
+     "obs_bp_fraction": 0.4219,
+     "null_mean_bp_fraction": 0.2668,
+     "p_enrichment_bp": 0.001
+    }
+   },
+   "anylabelafr_all6_any1hap": {
+    "Denisovan-looking": {
+     "obs_stretches_any": 4,
+     "null_mean_stretches_any": 2.02,
+     "null_95pct": [
+      0.0,
+      5.0
+     ],
+     "p_enrichment_any": 0.1548,
+     "obs_bp_fraction": 0.0924,
+     "null_mean_bp_fraction": 0.0383,
+     "p_enrichment_bp": 0.048
+    },
+    "Denisovan-looking_ge34.15": {
+     "obs_stretches_any": 2,
+     "null_mean_stretches_any": 0.88,
+     "null_95pct": [
+      0.0,
+      3.0
+     ],
+     "p_enrichment_any": 0.2298,
+     "obs_bp_fraction": 0.1667,
+     "null_mean_bp_fraction": 0.0482,
+     "p_enrichment_bp": 0.041
+    },
+    "neither": {
+     "obs_stretches_any": 20,
+     "null_mean_stretches_any": 7.31,
+     "null_95pct": [
+      3.0,
+      13.0
+     ],
+     "p_enrichment_any": 0.001,
+     "obs_bp_fraction": 0.0901,
+     "null_mean_bp_fraction": 0.0345,
+     "p_enrichment_bp": 0.001
+    },
+    "ALL203": {
+     "obs_stretches_any": 24,
+     "null_mean_stretches_any": 11.32,
+     "null_95pct": [
+      5.0,
+      18.0
+     ],
+     "p_enrichment_any": 0.002,
+     "obs_bp_fraction": 0.0751,
+     "null_mean_bp_fraction": 0.0355,
+     "p_enrichment_bp": 0.001
+    }
+   },
+   "wafr_ghost_any": {
+    "Denisovan-looking": {
+     "obs_stretches_any": 23,
+     "null_mean_stretches_any": 17.01,
+     "null_95pct": [
+      11.0,
+      23.0
+     ],
+     "p_enrichment_any": 0.028,
+     "obs_bp_fraction": 0.5582,
+     "null_mean_bp_fraction": 0.4221,
+     "p_enrichment_bp": 0.036
+    },
+    "Denisovan-looking_ge34.15": {
+     "obs_stretches_any": 7,
+     "null_mean_stretches_any": 6.38,
+     "null_95pct": [
+      3.0,
+      9.024999999999977
+     ],
+     "p_enrichment_any": 0.4825,
+     "obs_bp_fraction": 0.5238,
+     "null_mean_bp_fraction": 0.4496,
+     "p_enrichment_bp": 0.2837
+    },
+    "neither": {
+     "obs_stretches_any": 96,
+     "null_mean_stretches_any": 65.91,
+     "null_95pct": [
+      55.0,
+      77.02499999999998
+     ],
+     "p_enrichment_any": 0.001,
+     "obs_bp_fraction": 0.6681,
+     "null_mean_bp_fraction": 0.4168,
+     "p_enrichment_bp": 0.001
+    },
+    "ALL203": {
+     "obs_stretches_any": 138,
+     "null_mean_stretches_any": 100.87,
+     "null_95pct": [
+      86.0,
+      115.0
+     ],
+     "p_enrichment_any": 0.001,
+     "obs_bp_fraction": 0.6156,
+     "null_mean_bp_fraction": 0.4193,
+     "p_enrichment_bp": 0.001
+    }
+   },
+   "any_pop_ghost_any": {
+    "Denisovan-looking": {
+     "obs_stretches_any": 26,
+     "null_mean_stretches_any": 21.09,
+     "null_95pct": [
+      15.0,
+      27.0
+     ],
+     "p_enrichment_any": 0.0629,
+     "obs_bp_fraction": 0.7061,
+     "null_mean_bp_fraction": 0.5481,
+     "p_enrichment_bp": 0.026
+    },
+    "Denisovan-looking_ge34.15": {
+     "obs_stretches_any": 9,
+     "null_mean_stretches_any": 7.77,
+     "null_95pct": [
+      4.975000000000001,
+      11.0
+     ],
+     "p_enrichment_any": 0.3327,
+     "obs_bp_fraction": 0.669,
+     "null_mean_bp_fraction": 0.5749,
+     "p_enrichment_bp": 0.2368
+    },
+    "neither": {
+     "obs_stretches_any": 109,
+     "null_mean_stretches_any": 82.22,
+     "null_95pct": [
+      71.0,
+      94.0
+     ],
+     "p_enrichment_any": 0.001,
+     "obs_bp_fraction": 0.7652,
+     "null_mean_bp_fraction": 0.5447,
+     "p_enrichment_bp": 0.001
+    },
+    "ALL203": {
+     "obs_stretches_any": 157,
+     "null_mean_stretches_any": 125.59,
+     "null_95pct": [
+      112.0,
+      139.0
+     ],
+     "p_enrichment_any": 0.001,
+     "obs_bp_fraction": 0.7139,
+     "null_mean_bp_fraction": 0.549,
+     "p_enrichment_bp": 0.001
+    }
+   }
+  }
+ },
+ "caveats": [
+  "TRACE recall is incomplete (preprint ~50%), so a stretch with no TRACE tract is not evidence of absence.",
+  "TRACE sometimes labels the same stretch DEN or NEA rather than Ghost (e.g. 6 wAFR haplotypes at block D are labelled DEN), so Ghost-only sets undercount shared archaic tracts.",
+  "Overlap is computed on 1 kb bins; catalog stretches are 20-34 kb.",
+  "Catalog stretches are Africa-only by construction (outside-Africa frequency ~0 in 1000G), while TRACE assigns labels per haplotype inside its ARG; the two definitions of \"shared\" differ."
+ ]
+}

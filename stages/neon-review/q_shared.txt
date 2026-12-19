@@ -1,0 +1,9 @@
+You are reviewing an exploratory population-genetics analysis (public data only; all results are untested hypotheses). Answer in plain language for a non-scientist, under 250 words, then a 3-line technical note.
+
+Background: Durvasula & Sankararaman 2020 (Sci Adv) inferred a West-African-specific ghost archaic introgression (~2-19%, ~43 ka) from an excess of high-frequency derived alleles in Yoruba (YRI) relative to models without introgression (conditional SFS). Zhang et al. 2026 (Science, TRACE method) report ghost-archaic tracts shared by all humans.
+
+Our results:
+(B) TRACE "all-human" tracts in YRI show LESS of the D&S high-frequency excess (1.18, 95% CI 1.03-1.35) than 10x matched controls (1.39, 1.34-1.45; matched on length, recombination, mappability, SNP density, Yoruba diversity, Neanderthal-sharing). Diff -0.21, p=0.016. msprime simulations of an all-human ghost predict tracts should show +1.2 to +1.8 MORE, not less.
+(C) Genome-wide 2D joint SFS YRI x GBR and YRI x CHB (Neanderthal-masked using TRACE calls): best model is an all-human ghost (pulse 120 ka, split 830 ka, 1%) in all 8 settings; West-Africa-only ghost trails by 114-162 log-lik units; adding a West-Africa-only component to the all-human ghost does not improve fit. BUT no model fits the non-African side: observed non-African excess 1.63/1.71 vs 1.15-1.24 in all simulations; masking only reduced it from 1.95/1.90, suggesting leftover undetected Neanderthal ancestry inflates it and may mimic a shared ghost.
+
+Question: Do these results show the "West African ghost" signal is actually shared by all humans? How should B and C be reconciled? What is the most likely interpretation, and what single test would best resolve it?

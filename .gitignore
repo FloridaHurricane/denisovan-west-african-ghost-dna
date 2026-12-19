@@ -1,0 +1,25 @@
+# Raw and large data files are not stored in this repository
+*.vcf
+*.vcf.gz
+*.bcf
+*.bam
+*.bai
+*.cram
+*.crai
+*.tbi
+*.csi
+*.npz
+*.npy
+*.pkl
+*.gz
+*.zip
+*.bed
+*.so
+*.log
+*.out
+__pycache__/
+*.pyc
+scratch/
+tmp/
+.env
+*.key

@@ -1,0 +1,15 @@
+License overview
+================
+
+This repository uses two open licenses:
+
+1. Code (all .py and .sh files): MIT License. Full text: LICENSE-CODE
+
+2. Text, tables, figures and the manuscript (README files, .md, .json, .tsv, .csv,
+   .png, .jpg, .pdf): Creative Commons Attribution 4.0 International (CC-BY-4.0).
+   Full text: LICENSE-TEXT (identical copy: LICENSE-CC-BY-4.0.txt).
+
+Copyright (c) 2026 R. Taylor (Independent Researcher)
+
+Third-party data and publications keep their own licenses (see README.md,
+"Data sources"). Nothing in this repository has been submitted to Zenodo or OSF.

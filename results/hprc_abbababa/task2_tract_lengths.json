@@ -1,0 +1,512 @@
+{
+ "chr13_105866000": {
+  "locus": "chr13_105866000",
+  "chrom": "chr13",
+  "core_hg38": [
+   105213649,
+   105233649
+  ],
+  "n_deep_haps": 254,
+  "n_ordinary_haps": 1690,
+  "n_papuan_carrier_haps": 12,
+  "n_deep_vs_ordinary_marker_sites_in_window": 75,
+  "n_strong_markers": 75,
+  "strong_marker_clusters": [
+   {
+    "start": 105073062,
+    "end": 105074717,
+    "n": 2,
+    "denisovan": {
+     "uncalled": 1,
+     "deep": 1
+    },
+    "ballito": {
+     "deep": 2
+    },
+    "papuan": {
+     "ordinary": 2
+    }
+   },
+   {
+    "start": 105080815,
+    "end": 105080815,
+    "n": 1,
+    "denisovan": {
+     "ordinary": 1
+    },
+    "ballito": {
+     "ordinary": 1
+    },
+    "papuan": {
+     "ordinary": 1
+    }
+   },
+   {
+    "start": 105145177,
+    "end": 105145305,
+    "n": 3,
+    "denisovan": {
+     "ordinary": 3
+    },
+    "ballito": {
+     "ordinary": 3
+    },
+    "papuan": {
+     "ordinary": 3
+    }
+   },
+   {
+    "start": 105159533,
+    "end": 105159941,
+    "n": 6,
+    "denisovan": {
+     "uncalled": 4,
+     "ordinary": 2
+    },
+    "ballito": {
+     "low depth": 2,
+     "ordinary": 4
+    },
+    "papuan": {
+     "ordinary": 6
+    }
+   },
+   {
+    "start": 105186133,
+    "end": 105186133,
+    "n": 1,
+    "denisovan": {
+     "deep": 1
+    },
+    "ballito": {
+     "ordinary": 1
+    },
+    "papuan": {
+     "deep": 1
+    }
+   },
+   {
+    "start": 105215270,
+    "end": 105231963,
+    "n": 51,
+    "denisovan": {
+     "uncalled": 12,
+     "deep": 39
+    },
+    "ballito": {
+     "low depth": 2,
+     "deep": 38,
+     "mixed": 9,
+     "ordinary": 2
+    },
+    "papuan": {
+     "deep": 51
+    }
+   },
+   {
+    "start": 105238407,
+    "end": 105245462,
+    "n": 7,
+    "denisovan": {
+     "uncalled": 1,
+     "deep": 6
+    },
+    "ballito": {
+     "deep": 1,
+     "mixed": 6
+    },
+    "papuan": {
+     "deep": 6,
+     "ordinary": 1
+    }
+   },
+   {
+    "start": 105251989,
+    "end": 105255131,
+    "n": 2,
+    "denisovan": {
+     "ordinary": 2
+    },
+    "ballito": {
+     "mixed": 1,
+     "ordinary": 1
+    },
+    "papuan": {
+     "ordinary": 2
+    }
+   },
+   {
+    "start": 105272883,
+    "end": 105272883,
+    "n": 1,
+    "denisovan": {
+     "ordinary": 1
+    },
+    "ballito": {
+     "mixed": 1
+    },
+    "papuan": {
+     "ordinary": 1
+    }
+   },
+   {
+    "start": 105330699,
+    "end": 105330699,
+    "n": 1,
+    "denisovan": {
+     "ordinary": 1
+    },
+    "ballito": {
+     "ordinary": 1
+    },
+    "papuan": {
+     "deep": 1
+    }
+   }
+  ],
+  "main_cluster_first_marker": 105215270,
+  "main_cluster_last_marker": 105231963,
+  "marker_span_bp": 16694,
+  "n_markers_main": 51,
+  "support_in_main_cluster": {
+   "denisovan": {
+    "deep": 39,
+    "uncalled": 12
+   },
+   "ballito": {
+    "deep": 38,
+    "low depth": 2,
+    "mixed": 9,
+    "ordinary": 2
+   },
+   "papuan": {
+    "deep": 51
+   }
+  },
+  "outer_left_deep_marker_before": 105186133,
+  "outer_right_deep_marker_after": 105238407,
+  "denisovan_mismatch_nearest_left": 105212019,
+  "denisovan_mismatch_nearest_right": 105234427,
+  "papuan_mismatch_nearest_left": 105214884,
+  "papuan_mismatch_nearest_right": 105232691,
+  "left_breakpoint_interval_hg38": [
+   105214884,
+   105215270
+  ],
+  "right_breakpoint_interval_hg38": [
+   105231963,
+   105232691
+  ],
+  "lengths": {
+   "marker_span": {
+    "start_hg38": 105215270,
+    "end_hg38": 105231963,
+    "length_bp": 16694,
+    "length_kb": 16.694,
+    "decode2019_cM": 0.01391,
+    "pyrhoYRI_cM": 0.01923,
+    "decode_mean_cM_per_Mb": 0.834,
+    "pyrho_mean_cM_per_Mb": 1.152,
+    "expected_age_gen_decode": 7187.0,
+    "expected_age_years_decode_at29y": 208411.0,
+    "expected_age_gen_pyrho": 5201.0,
+    "expected_age_years_pyrho_at29y": 150832.0
+   },
+   "outer_bracket_mismatch_to_mismatch": {
+    "start_hg38": 105214884,
+    "end_hg38": 105232691,
+    "length_bp": 17808,
+    "length_kb": 17.808,
+    "decode2019_cM": 0.0191,
+    "pyrhoYRI_cM": 0.05312,
+    "decode_mean_cM_per_Mb": 1.072,
+    "pyrho_mean_cM_per_Mb": 2.983,
+    "expected_age_gen_decode": 5236.0,
+    "expected_age_years_decode_at29y": 151853.0,
+    "expected_age_gen_pyrho": 1883.0,
+    "expected_age_years_pyrho_at29y": 54595.0
+   },
+   "midpoint_estimate": {
+    "start_hg38": 105215077,
+    "end_hg38": 105232327,
+    "length_bp": 17251,
+    "length_kb": 17.251,
+    "decode2019_cM": 0.01579,
+    "pyrhoYRI_cM": 0.03617,
+    "decode_mean_cM_per_Mb": 0.915,
+    "pyrho_mean_cM_per_Mb": 2.097,
+    "expected_age_gen_decode": 6333.0,
+    "expected_age_years_decode_at29y": 183659.0,
+    "expected_age_gen_pyrho": 2765.0,
+    "expected_age_years_pyrho_at29y": 80173.0
+   }
+  },
+  "divergence": {
+   "deep_vs_denisovan": {
+    "inside_per_kb": 0.216,
+    "inside_called_bp": 13917,
+    "left_flank_20kb_per_kb": 0.866,
+    "right_flank_20kb_per_kb": 1.071
+   },
+   "deep_vs_ordinary": {
+    "inside_per_kb": 3.644,
+    "inside_called_bp": 13994,
+    "left_flank_20kb_per_kb": 0.0,
+    "right_flank_20kb_per_kb": 0.436
+   },
+   "ordinary_vs_denisovan": {
+    "inside_per_kb": 3.018,
+    "inside_called_bp": 13917,
+    "left_flank_20kb_per_kb": 0.866,
+    "right_flank_20kb_per_kb": 1.449
+   },
+   "deep_vs_papuan": {
+    "inside_per_kb": 0.286,
+    "inside_called_bp": 13994,
+    "left_flank_20kb_per_kb": 0.922,
+    "right_flank_20kb_per_kb": 0.748
+   }
+  }
+ },
+ "chr10_66426000": {
+  "locus": "chr10_66426000",
+  "chrom": "chr10",
+  "core_hg38": [
+   64666243,
+   64700243
+  ],
+  "n_deep_haps": 254,
+  "n_ordinary_haps": 1698,
+  "n_papuan_carrier_haps": 0,
+  "n_deep_vs_ordinary_marker_sites_in_window": 164,
+  "n_strong_markers": 164,
+  "strong_marker_clusters": [
+   {
+    "start": 64577039,
+    "end": 64584850,
+    "n": 4,
+    "denisovan": {
+     "uncalled": 3,
+     "ordinary": 1
+    },
+    "ballito": {
+     "deep": 2,
+     "mixed": 1,
+     "ordinary": 1
+    },
+    "papuan": {
+     "no Papuan carriers": 4
+    }
+   },
+   {
+    "start": 64593037,
+    "end": 64599814,
+    "n": 5,
+    "denisovan": {
+     "deep": 5
+    },
+    "ballito": {
+     "deep": 5
+    },
+    "papuan": {
+     "no Papuan carriers": 5
+    }
+   },
+   {
+    "start": 64605153,
+    "end": 64605153,
+    "n": 1,
+    "denisovan": {
+     "deep": 1
+    },
+    "ballito": {
+     "ordinary": 1
+    },
+    "papuan": {
+     "no Papuan carriers": 1
+    }
+   },
+   {
+    "start": 64616959,
+    "end": 64629681,
+    "n": 7,
+    "denisovan": {
+     "uncalled": 1,
+     "deep": 1,
+     "ordinary": 5
+    },
+    "ballito": {
+     "deep": 5,
+     "ordinary": 2
+    },
+    "papuan": {
+     "no Papuan carriers": 7
+    }
+   },
+   {
+    "start": 64643269,
+    "end": 64707924,
+    "n": 116,
+    "denisovan": {
+     "uncalled": 49,
+     "deep": 52,
+     "ordinary": 15
+    },
+    "ballito": {
+     "low depth": 2,
+     "deep": 106,
+     "ordinary": 8
+    },
+    "papuan": {
+     "no Papuan carriers": 116
+    }
+   },
+   {
+    "start": 64727212,
+    "end": 64748245,
+    "n": 22,
+    "denisovan": {
+     "uncalled": 12,
+     "deep": 10
+    },
+    "ballito": {
+     "low depth": 2,
+     "deep": 19,
+     "mixed": 1
+    },
+    "papuan": {
+     "no Papuan carriers": 22
+    }
+   },
+   {
+    "start": 64830461,
+    "end": 64837997,
+    "n": 6,
+    "denisovan": {
+     "uncalled": 2,
+     "ordinary": 4
+    },
+    "ballito": {
+     "low depth": 1,
+     "deep": 3,
+     "mixed": 2
+    },
+    "papuan": {
+     "no Papuan carriers": 6
+    }
+   },
+   {
+    "start": 64844744,
+    "end": 64845345,
+    "n": 3,
+    "denisovan": {
+     "ordinary": 3
+    },
+    "ballito": {
+     "mixed": 2,
+     "ordinary": 1
+    },
+    "papuan": {
+     "no Papuan carriers": 3
+    }
+   }
+  ],
+  "main_cluster_first_marker": 64643269,
+  "main_cluster_last_marker": 64707924,
+  "marker_span_bp": 64656,
+  "n_markers_main": 116,
+  "support_in_main_cluster": {
+   "denisovan": {
+    "deep": 52,
+    "ordinary": 15,
+    "uncalled": 49
+   },
+   "ballito": {
+    "deep": 106,
+    "low depth": 2,
+    "ordinary": 8
+   },
+   "papuan": {
+    "no Papuan carriers": 116
+   }
+  },
+  "outer_left_deep_marker_before": 64629681,
+  "outer_right_deep_marker_after": 64727212,
+  "denisovan_mismatch_nearest_left": 64639409,
+  "denisovan_mismatch_nearest_right": 64709206,
+  "papuan_mismatch_nearest_left": null,
+  "papuan_mismatch_nearest_right": null,
+  "left_breakpoint_interval_hg38": [
+   64639409,
+   64643269
+  ],
+  "right_breakpoint_interval_hg38": [
+   64707924,
+   64709206
+  ],
+  "lengths": {
+   "marker_span": {
+    "start_hg38": 64643269,
+    "end_hg38": 64707924,
+    "length_bp": 64656,
+    "length_kb": 64.656,
+    "decode2019_cM": 0.00503,
+    "pyrhoYRI_cM": 0.02131,
+    "decode_mean_cM_per_Mb": 0.078,
+    "pyrho_mean_cM_per_Mb": 0.33,
+    "expected_age_gen_decode": 19883.0,
+    "expected_age_years_decode_at29y": 576613.0,
+    "expected_age_gen_pyrho": 4693.0,
+    "expected_age_years_pyrho_at29y": 136095.0
+   },
+   "outer_bracket_mismatch_to_mismatch": {
+    "start_hg38": 64639409,
+    "end_hg38": 64709206,
+    "length_bp": 69798,
+    "length_kb": 69.798,
+    "decode2019_cM": 0.01534,
+    "pyrhoYRI_cM": 0.02736,
+    "decode_mean_cM_per_Mb": 0.22,
+    "pyrho_mean_cM_per_Mb": 0.392,
+    "expected_age_gen_decode": 6518.0,
+    "expected_age_years_decode_at29y": 189014.0,
+    "expected_age_gen_pyrho": 3655.0,
+    "expected_age_years_pyrho_at29y": 105986.0
+   },
+   "midpoint_estimate": {
+    "start_hg38": 64641339,
+    "end_hg38": 64708565,
+    "length_bp": 67227,
+    "length_kb": 67.227,
+    "decode2019_cM": 0.01531,
+    "pyrhoYRI_cM": 0.02587,
+    "decode_mean_cM_per_Mb": 0.228,
+    "pyrho_mean_cM_per_Mb": 0.385,
+    "expected_age_gen_decode": 6531.0,
+    "expected_age_years_decode_at29y": 189391.0,
+    "expected_age_gen_pyrho": 3866.0,
+    "expected_age_years_pyrho_at29y": 112106.0
+   }
+  },
+  "divergence": {
+   "deep_vs_denisovan": {
+    "inside_per_kb": 1.457,
+    "inside_called_bp": 43228,
+    "left_flank_20kb_per_kb": 0.615,
+    "right_flank_20kb_per_kb": 0.568
+   },
+   "deep_vs_ordinary": {
+    "inside_per_kb": 2.629,
+    "inside_called_bp": 43747,
+    "left_flank_20kb_per_kb": 0.136,
+    "right_flank_20kb_per_kb": 0.376
+   },
+   "ordinary_vs_denisovan": {
+    "inside_per_kb": 2.313,
+    "inside_called_bp": 43228,
+    "left_flank_20kb_per_kb": 0.546,
+    "right_flank_20kb_per_kb": 0.568
+   }
+  }
+ }
+}

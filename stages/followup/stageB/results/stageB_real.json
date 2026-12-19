@@ -1,0 +1,388 @@
+{
+ "n_S_units": 514,
+ "S_Mb": 24.81,
+ "covariates": [
+  "log recomb cM/Mb",
+  "Vindija-callable fraction (mappability)",
+  "log 1000G SNPs per kb",
+  "YRI-polymorphic SNPs per callable kb (genealogy-resolution proxy)",
+  "Vindija-derived SNPs per callable kb"
+ ],
+ "tiers": {
+  "M0_length_only_genomewide": {
+   "ctrl_excess": 1.4,
+   "ctrl_ci": [
+    1.344,
+    1.455
+   ],
+   "diff": -0.219,
+   "diff_ci": [
+    -0.384,
+    -0.038
+   ],
+   "p_two_sided": 0.015,
+   "hiconf_diff": -0.2,
+   "hiconf_diff_ci": [
+    -0.348,
+    -0.042
+   ],
+   "ctrl_mid_sites_per_bin": 841.7,
+   "balance": {
+    "log recomb cM/Mb": {
+     "S": 0.499,
+     "ctrl": -0.945,
+     "std_diff": 1.5
+    },
+    "Vindija-callable fraction (mappability)": {
+     "S": 0.695,
+     "ctrl": 0.601,
+     "std_diff": 0.774
+    },
+    "log 1000G SNPs per kb": {
+     "S": 3.621,
+     "ctrl": 3.094,
+     "std_diff": 2.292
+    },
+    "YRI-polymorphic SNPs per callable kb (genealogy-resolution proxy)": {
+     "S": 16.057,
+     "ctrl": 155.839,
+     "std_diff": -15.647
+    },
+    "Vindija-derived SNPs per callable kb": {
+     "S": 1.893,
+     "ctrl": 93.932,
+     "std_diff": -63.152
+    }
+   }
+  },
+  "M1_length+recomb+mappability+genealogy": {
+   "ctrl_excess": 1.392,
+   "ctrl_ci": [
+    1.338,
+    1.446
+   ],
+   "diff": -0.211,
+   "diff_ci": [
+    -0.37,
+    -0.036
+   ],
+   "p_two_sided": 0.016,
+   "hiconf_diff": -0.174,
+   "hiconf_diff_ci": [
+    -0.318,
+    -0.023
+   ],
+   "ctrl_mid_sites_per_bin": 1411.8,
+   "balance": {
+    "log recomb cM/Mb": {
+     "S": 0.499,
+     "ctrl": 0.47,
+     "std_diff": 0.03
+    },
+    "Vindija-callable fraction (mappability)": {
+     "S": 0.695,
+     "ctrl": 0.694,
+     "std_diff": 0.011
+    },
+    "log 1000G SNPs per kb": {
+     "S": 3.621,
+     "ctrl": 3.576,
+     "std_diff": 0.194
+    },
+    "YRI-polymorphic SNPs per callable kb (genealogy-resolution proxy)": {
+     "S": 16.057,
+     "ctrl": 14.65,
+     "std_diff": 0.157
+    },
+    "Vindija-derived SNPs per callable kb": {
+     "S": 1.893,
+     "ctrl": 1.708,
+     "std_diff": 0.127
+    }
+   }
+  },
+  "M2_M1+Vindija-sharing_density": {
+   "ctrl_excess": 1.408,
+   "ctrl_ci": [
+    1.355,
+    1.464
+   ],
+   "diff": -0.227,
+   "diff_ci": [
+    -0.382,
+    -0.065
+   ],
+   "p_two_sided": 0.01,
+   "hiconf_diff": -0.189,
+   "hiconf_diff_ci": [
+    -0.332,
+    -0.045
+   ],
+   "ctrl_mid_sites_per_bin": 1404.8,
+   "balance": {
+    "log recomb cM/Mb": {
+     "S": 0.499,
+     "ctrl": 0.49,
+     "std_diff": 0.009
+    },
+    "Vindija-callable fraction (mappability)": {
+     "S": 0.695,
+     "ctrl": 0.693,
+     "std_diff": 0.015
+    },
+    "log 1000G SNPs per kb": {
+     "S": 3.621,
+     "ctrl": 3.574,
+     "std_diff": 0.205
+    },
+    "YRI-polymorphic SNPs per callable kb (genealogy-resolution proxy)": {
+     "S": 16.057,
+     "ctrl": 14.501,
+     "std_diff": 0.174
+    },
+    "Vindija-derived SNPs per callable kb": {
+     "S": 1.893,
+     "ctrl": 1.701,
+     "std_diff": 0.131
+    }
+   }
+  },
+  "L_local_flanks_length_only": {
+   "ctrl_excess": 1.466,
+   "ctrl_ci": [
+    1.43,
+    1.504
+   ],
+   "diff": -0.285,
+   "diff_ci": [
+    -0.447,
+    -0.116
+   ],
+   "p_two_sided": 0.001,
+   "hiconf_diff": -0.265,
+   "hiconf_diff_ci": [
+    -0.41,
+    -0.115
+   ],
+   "ctrl_mid_sites_per_bin": 939.1,
+   "balance": {
+    "log recomb cM/Mb": {
+     "S": 0.499,
+     "ctrl": -0.064,
+     "std_diff": 0.585
+    },
+    "Vindija-callable fraction (mappability)": {
+     "S": 0.695,
+     "ctrl": 0.71,
+     "std_diff": -0.118
+    },
+    "log 1000G SNPs per kb": {
+     "S": 3.621,
+     "ctrl": 3.652,
+     "std_diff": -0.137
+    },
+    "YRI-polymorphic SNPs per callable kb (genealogy-resolution proxy)": {
+     "S": 16.057,
+     "ctrl": 16.812,
+     "std_diff": -0.085
+    },
+    "Vindija-derived SNPs per callable kb": {
+     "S": 1.893,
+     "ctrl": 2.25,
+     "std_diff": -0.245
+    }
+   }
+  },
+  "L1_local_flanks+M1": {
+   "ctrl_excess": 1.448,
+   "ctrl_ci": [
+    1.412,
+    1.482
+   ],
+   "diff": -0.267,
+   "diff_ci": [
+    -0.423,
+    -0.096
+   ],
+   "p_two_sided": 0.002,
+   "hiconf_diff": -0.24,
+   "hiconf_diff_ci": [
+    -0.379,
+    -0.094
+   ],
+   "ctrl_mid_sites_per_bin": 968.5,
+   "balance": {
+    "log recomb cM/Mb": {
+     "S": 0.499,
+     "ctrl": 0.301,
+     "std_diff": 0.206
+    },
+    "Vindija-callable fraction (mappability)": {
+     "S": 0.695,
+     "ctrl": 0.709,
+     "std_diff": -0.117
+    },
+    "log 1000G SNPs per kb": {
+     "S": 3.621,
+     "ctrl": 3.681,
+     "std_diff": -0.262
+    },
+    "YRI-polymorphic SNPs per callable kb (genealogy-resolution proxy)": {
+     "S": 16.057,
+     "ctrl": 16.238,
+     "std_diff": -0.02
+    },
+    "Vindija-derived SNPs per callable kb": {
+     "S": 1.893,
+     "ctrl": 2.076,
+     "std_diff": -0.125
+    }
+   }
+  }
+ },
+ "S_excess": 1.181,
+ "S_excess_hiconfAA": 1.221,
+ "S_excess_ci": [
+  1.027,
+  1.346
+ ],
+ "S_mid_sites_per_bin": 186.7,
+ "pool_excess_all": 1.383,
+ "pool_quintiles": {
+  "Vindija_sharing_density": [
+   {
+    "lo": 0.111,
+    "hi": 0.796,
+    "excess": 1.633,
+    "bins": 1845
+   },
+   {
+    "lo": 0.796,
+    "hi": 1.169,
+    "excess": 1.631,
+    "bins": 1845
+   },
+   {
+    "lo": 1.169,
+    "hi": 1.613,
+    "excess": 1.483,
+    "bins": 1845
+   },
+   {
+    "lo": 1.613,
+    "hi": 2.435,
+    "excess": 1.384,
+    "bins": 1845
+   },
+   {
+    "lo": 2.435,
+    "hi": 1000.0,
+    "excess": 1.193,
+    "bins": 1845
+   }
+  ],
+  "recomb_rate": [
+   {
+    "lo": 0.0,
+    "hi": 0.076,
+    "excess": 1.051,
+    "bins": 1845
+   },
+   {
+    "lo": 0.076,
+    "hi": 0.239,
+    "excess": 1.573,
+    "bins": 1845
+   },
+   {
+    "lo": 0.239,
+    "hi": 0.535,
+    "excess": 1.391,
+    "bins": 1845
+   },
+   {
+    "lo": 0.535,
+    "hi": 1.611,
+    "excess": 1.417,
+    "bins": 1845
+   },
+   {
+    "lo": 1.611,
+    "hi": 40.832,
+    "excess": 1.341,
+    "bins": 1845
+   }
+  ],
+  "YRI_poly_density": [
+   {
+    "lo": 0.111,
+    "hi": 8.442,
+    "excess": 1.849,
+    "bins": 1845
+   },
+   {
+    "lo": 8.442,
+    "hi": 10.505,
+    "excess": 1.589,
+    "bins": 1845
+   },
+   {
+    "lo": 10.505,
+    "hi": 13.094,
+    "excess": 1.458,
+    "bins": 1845
+   },
+   {
+    "lo": 13.094,
+    "hi": 19.142,
+    "excess": 1.271,
+    "bins": 1845
+   },
+   {
+    "lo": 19.142,
+    "hi": 92000.0,
+    "excess": 1.054,
+    "bins": 1845
+   }
+  ],
+  "callable_frac": [
+   {
+    "lo": 0.0,
+    "hi": 0.473,
+    "excess": 1.084,
+    "bins": 1846
+   },
+   {
+    "lo": 0.473,
+    "hi": 0.66,
+    "excess": 1.339,
+    "bins": 1846
+   },
+   {
+    "lo": 0.66,
+    "hi": 0.756,
+    "excess": 1.372,
+    "bins": 1847
+   },
+   {
+    "lo": 0.756,
+    "hi": 0.826,
+    "excess": 1.437,
+    "bins": 1849
+   },
+   {
+    "lo": 0.826,
+    "hi": 1.0,
+    "excess": 1.455,
+    "bins": 1847
+   }
+  ]
+ },
+ "S_covariates_mean": {
+  "log recomb cM/Mb": 0.499,
+  "Vindija-callable fraction (mappability)": 0.695,
+  "log 1000G SNPs per kb": 3.621,
+  "YRI-polymorphic SNPs per callable kb (genealogy-resolution proxy)": 16.057,
+  "Vindija-derived SNPs per callable kb": 1.893
+ }
+}

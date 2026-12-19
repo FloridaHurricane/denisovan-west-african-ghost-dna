@@ -1,0 +1,1452 @@
+{
+ "n_diagnostic_sites": 95,
+ "n_afrD_haps": 200,
+ "n_afrNonD_haps": 1299,
+ "vcf_blockD": {
+  "bases_listed": 20746,
+  "bases_called": 20746,
+  "called_fraction_of_span": 0.6055,
+  "dp_mean": 35.29,
+  "dp_median": 35.0,
+  "dp_min": 1,
+  "frac_dp_ge20": 0.9717,
+  "gq_median": 141.0,
+  "frac_gq_ge30": 0.9996,
+  "het_sites": 10,
+  "frac_het": 0.00048
+ },
+ "vcf_left_flank_100kb": {
+  "bases_listed": 70646,
+  "bases_called": 70646,
+  "called_fraction_of_span": 0.7065,
+  "dp_mean": 34.83,
+  "dp_median": 34.0,
+  "dp_min": 1,
+  "frac_dp_ge20": 0.981,
+  "gq_median": 140.0,
+  "frac_gq_ge30": 0.9999,
+  "het_sites": 39,
+  "frac_het": 0.00055
+ },
+ "vcf_right_flank_100kb": {
+  "bases_listed": 71544,
+  "bases_called": 71544,
+  "called_fraction_of_span": 0.7154,
+  "dp_mean": 35.45,
+  "dp_median": 35.0,
+  "dp_min": 1,
+  "frac_dp_ge20": 0.9817,
+  "gq_median": 142.0,
+  "frac_gq_ge30": 0.9998,
+  "het_sites": 13,
+  "frac_het": 0.00018
+ },
+ "diagnostic_rows": [
+  {
+   "pos19": 66424408,
+   "D": "C",
+   "ord": "T",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66425711,
+   "D": "G",
+   "ord": "C",
+   "den_alleles": "GG",
+   "copies_D": 2,
+   "dp": 39,
+   "gq": 152,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66426105,
+   "D": "C",
+   "ord": "T",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66426708,
+   "D": "C",
+   "ord": "T",
+   "den_alleles": "CC",
+   "copies_D": 2,
+   "dp": 28,
+   "gq": 119,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66426823,
+   "D": "A",
+   "ord": "G",
+   "den_alleles": "AA",
+   "copies_D": 2,
+   "dp": 33,
+   "gq": 141,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66426958,
+   "D": "C",
+   "ord": "T",
+   "den_alleles": "CC",
+   "copies_D": 2,
+   "dp": 32,
+   "gq": 131,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66427176,
+   "D": "T",
+   "ord": "C",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66427369,
+   "D": "A",
+   "ord": "G",
+   "den_alleles": "AA",
+   "copies_D": 2,
+   "dp": 34,
+   "gq": 144,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66428096,
+   "D": "G",
+   "ord": "A",
+   "den_alleles": "AA",
+   "copies_D": 0,
+   "dp": 50,
+   "gq": 192,
+   "slice_copies_D": 0
+  },
+  {
+   "pos19": 66428193,
+   "D": "A",
+   "ord": "T",
+   "den_alleles": "TT",
+   "copies_D": 0,
+   "dp": 31,
+   "gq": 129,
+   "slice_copies_D": 0
+  },
+  {
+   "pos19": 66428410,
+   "D": "G",
+   "ord": "A",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66428464,
+   "D": "G",
+   "ord": "A",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66428771,
+   "D": "C",
+   "ord": "A",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66429143,
+   "D": "A",
+   "ord": "G",
+   "den_alleles": "AA",
+   "copies_D": 2,
+   "dp": 30,
+   "gq": 130,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66429370,
+   "D": "A",
+   "ord": "G",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66429844,
+   "D": "T",
+   "ord": "C",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66429964,
+   "D": "G",
+   "ord": "C",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66430778,
+   "D": "A",
+   "ord": "G",
+   "den_alleles": "AA",
+   "copies_D": 2,
+   "dp": 32,
+   "gq": 98,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66432884,
+   "D": "G",
+   "ord": "T",
+   "den_alleles": "GG",
+   "copies_D": 2,
+   "dp": 27,
+   "gq": 116,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66433324,
+   "D": "G",
+   "ord": "A",
+   "den_alleles": "AA",
+   "copies_D": 0,
+   "dp": 32,
+   "gq": 137,
+   "slice_copies_D": 0
+  },
+  {
+   "pos19": 66435733,
+   "D": "G",
+   "ord": "C",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66436094,
+   "D": "A",
+   "ord": "G",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66437550,
+   "D": "G",
+   "ord": "A",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66437761,
+   "D": "A",
+   "ord": "T",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66439744,
+   "D": "T",
+   "ord": "A",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66439825,
+   "D": "A",
+   "ord": "G",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66440415,
+   "D": "A",
+   "ord": "C",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66440666,
+   "D": "T",
+   "ord": "G",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66440680,
+   "D": "A",
+   "ord": "T",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66440790,
+   "D": "T",
+   "ord": "C",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66440875,
+   "D": "T",
+   "ord": "A",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66440876,
+   "D": "T",
+   "ord": "A",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66440909,
+   "D": "G",
+   "ord": "A",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66441132,
+   "D": "C",
+   "ord": "G",
+   "den_alleles": "CC",
+   "copies_D": 2,
+   "dp": 38,
+   "gq": 149,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66441169,
+   "D": "A",
+   "ord": "G",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66441230,
+   "D": "G",
+   "ord": "A",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66441232,
+   "D": "G",
+   "ord": "A",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66441379,
+   "D": "C",
+   "ord": "T",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66441774,
+   "D": "T",
+   "ord": "C",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66441855,
+   "D": "C",
+   "ord": "T",
+   "den_alleles": "CC",
+   "copies_D": 2,
+   "dp": 25,
+   "gq": 110,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66441901,
+   "D": "G",
+   "ord": "A",
+   "den_alleles": "GG",
+   "copies_D": 2,
+   "dp": 19,
+   "gq": 92,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66442023,
+   "D": "C",
+   "ord": "T",
+   "den_alleles": "CC",
+   "copies_D": 2,
+   "dp": 19,
+   "gq": 80,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66442033,
+   "D": "G",
+   "ord": "A",
+   "den_alleles": "GG",
+   "copies_D": 2,
+   "dp": 20,
+   "gq": 95,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66442149,
+   "D": "G",
+   "ord": "A",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66442389,
+   "D": "G",
+   "ord": "C",
+   "den_alleles": "GG",
+   "copies_D": 2,
+   "dp": 33,
+   "gq": 104,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66442759,
+   "D": "A",
+   "ord": "G",
+   "den_alleles": "AA",
+   "copies_D": 2,
+   "dp": 29,
+   "gq": 129,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66442839,
+   "D": "A",
+   "ord": "G",
+   "den_alleles": "AA",
+   "copies_D": 2,
+   "dp": 26,
+   "gq": 119,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66442841,
+   "D": "A",
+   "ord": "G",
+   "den_alleles": "AA",
+   "copies_D": 2,
+   "dp": 26,
+   "gq": 120,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66443093,
+   "D": "T",
+   "ord": "C",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66443564,
+   "D": "G",
+   "ord": "T",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66444120,
+   "D": "T",
+   "ord": "A",
+   "den_alleles": "TT",
+   "copies_D": 2,
+   "dp": 41,
+   "gq": 159,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66444413,
+   "D": "C",
+   "ord": "A",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66444512,
+   "D": "A",
+   "ord": "G",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66445207,
+   "D": "G",
+   "ord": "A",
+   "den_alleles": "GG",
+   "copies_D": 2,
+   "dp": 24,
+   "gq": 107,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66445517,
+   "D": "T",
+   "ord": "G",
+   "den_alleles": "TT",
+   "copies_D": 2,
+   "dp": 54,
+   "gq": 194,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66445746,
+   "D": "A",
+   "ord": "G",
+   "den_alleles": "GG",
+   "copies_D": 0,
+   "dp": 49,
+   "gq": 182,
+   "slice_copies_D": 0
+  },
+  {
+   "pos19": 66446061,
+   "D": "C",
+   "ord": "T",
+   "den_alleles": "TT",
+   "copies_D": 0,
+   "dp": 33,
+   "gq": 135,
+   "slice_copies_D": 0
+  },
+  {
+   "pos19": 66446505,
+   "D": "A",
+   "ord": "G",
+   "den_alleles": "AA",
+   "copies_D": 2,
+   "dp": 41,
+   "gq": 164,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66446557,
+   "D": "T",
+   "ord": "C",
+   "den_alleles": "TT",
+   "copies_D": 2,
+   "dp": 44,
+   "gq": 167,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66446627,
+   "D": "T",
+   "ord": "G",
+   "den_alleles": "TT",
+   "copies_D": 2,
+   "dp": 41,
+   "gq": 159,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66446685,
+   "D": "T",
+   "ord": "C",
+   "den_alleles": "TT",
+   "copies_D": 2,
+   "dp": 36,
+   "gq": 144,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66447502,
+   "D": "T",
+   "ord": "G",
+   "den_alleles": "TT",
+   "copies_D": 2,
+   "dp": 29,
+   "gq": 123,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66447515,
+   "D": "G",
+   "ord": "T",
+   "den_alleles": "GG",
+   "copies_D": 2,
+   "dp": 31,
+   "gq": 128,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66447942,
+   "D": "A",
+   "ord": "C",
+   "den_alleles": "AA",
+   "copies_D": 2,
+   "dp": 53,
+   "gq": 201,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66448207,
+   "D": "C",
+   "ord": "T",
+   "den_alleles": "CC",
+   "copies_D": 2,
+   "dp": 32,
+   "gq": 131,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66448264,
+   "D": "G",
+   "ord": "A",
+   "den_alleles": "GG",
+   "copies_D": 2,
+   "dp": 38,
+   "gq": 124,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66448297,
+   "D": "T",
+   "ord": "G",
+   "den_alleles": "TT",
+   "copies_D": 2,
+   "dp": 38,
+   "gq": 150,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66448912,
+   "D": "G",
+   "ord": "A",
+   "den_alleles": "GG",
+   "copies_D": 2,
+   "dp": 48,
+   "gq": 179,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66449229,
+   "D": "G",
+   "ord": "A",
+   "den_alleles": "GG",
+   "copies_D": 2,
+   "dp": 37,
+   "gq": 135,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66449493,
+   "D": "G",
+   "ord": "A",
+   "den_alleles": "GG",
+   "copies_D": 2,
+   "dp": 46,
+   "gq": 173,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66449811,
+   "D": "T",
+   "ord": "C",
+   "den_alleles": "TT",
+   "copies_D": 2,
+   "dp": 44,
+   "gq": 168,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66450158,
+   "D": "G",
+   "ord": "A",
+   "den_alleles": "GG",
+   "copies_D": 2,
+   "dp": 26,
+   "gq": 113,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66450222,
+   "D": "C",
+   "ord": "T",
+   "den_alleles": "CC",
+   "copies_D": 2,
+   "dp": 26,
+   "gq": 107,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66450588,
+   "D": "A",
+   "ord": "G",
+   "den_alleles": "AA",
+   "copies_D": 2,
+   "dp": 36,
+   "gq": 148,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66451244,
+   "D": "T",
+   "ord": "C",
+   "den_alleles": "TT",
+   "copies_D": 2,
+   "dp": 46,
+   "gq": 174,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66451263,
+   "D": "A",
+   "ord": "C",
+   "den_alleles": "AA",
+   "copies_D": 2,
+   "dp": 42,
+   "gq": 167,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66451305,
+   "D": "G",
+   "ord": "T",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66451347,
+   "D": "A",
+   "ord": "C",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66451476,
+   "D": "T",
+   "ord": "C",
+   "den_alleles": "CC",
+   "copies_D": 0,
+   "dp": 32,
+   "gq": 131,
+   "slice_copies_D": 0
+  },
+  {
+   "pos19": 66452000,
+   "D": "G",
+   "ord": "C",
+   "den_alleles": "GG",
+   "copies_D": 2,
+   "dp": 31,
+   "gq": 128,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66452113,
+   "D": "G",
+   "ord": "A",
+   "den_alleles": "GG",
+   "copies_D": 2,
+   "dp": 31,
+   "gq": 128,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66452194,
+   "D": "C",
+   "ord": "A",
+   "den_alleles": "CC",
+   "copies_D": 2,
+   "dp": 40,
+   "gq": 155,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66452735,
+   "D": "C",
+   "ord": "A",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66453286,
+   "D": "G",
+   "ord": "C",
+   "den_alleles": "GG",
+   "copies_D": 2,
+   "dp": 29,
+   "gq": 122,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66453617,
+   "D": "T",
+   "ord": "C",
+   "den_alleles": "TT",
+   "copies_D": 2,
+   "dp": 38,
+   "gq": 150,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66454037,
+   "D": "A",
+   "ord": "G",
+   "den_alleles": "AA",
+   "copies_D": 2,
+   "dp": 30,
+   "gq": 130,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66454355,
+   "D": "T",
+   "ord": "A",
+   "den_alleles": "TT",
+   "copies_D": 2,
+   "dp": 29,
+   "gq": 122,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66454593,
+   "D": "A",
+   "ord": "C",
+   "den_alleles": "AA",
+   "copies_D": 2,
+   "dp": 27,
+   "gq": 121,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66454775,
+   "D": "A",
+   "ord": "G",
+   "den_alleles": "AA",
+   "copies_D": 2,
+   "dp": 43,
+   "gq": 169,
+   "slice_copies_D": 2
+  },
+  {
+   "pos19": 66457101,
+   "D": "G",
+   "ord": "T",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66457324,
+   "D": "A",
+   "ord": "G",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66457405,
+   "D": "A",
+   "ord": "G",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66458223,
+   "D": "G",
+   "ord": "C",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66458224,
+   "D": "A",
+   "ord": "G",
+   "vcf": "not_listed"
+  },
+  {
+   "pos19": 66458668,
+   "D": "C",
+   "ord": "A",
+   "den_alleles": "CC",
+   "copies_D": 2,
+   "dp": 20,
+   "gq": 94,
+   "slice_copies_D": 2
+  }
+ ],
+ "diagnostic_den_copies_of_D": {
+  "None": 40,
+  "2": 49,
+  "0": 6
+ },
+ "bam_blockD": {
+  "mean_depth": 31.41,
+  "median_depth": 31.0,
+  "mean_depth_mapq25": 29.96,
+  "frac_bases_depth_ge10": 0.9984,
+  "reads": 16020,
+  "mapq_mean": 35.1,
+  "frac_reads_mapq_ge25": 0.9319,
+  "frac_reads_mapq0": 0.0355
+ },
+ "bam_left_flank_100kb": {
+  "mean_depth": 31.75,
+  "median_depth": 31.0,
+  "mean_depth_mapq25": 30.1,
+  "frac_bases_depth_ge10": 0.9975,
+  "reads": 47358,
+  "mapq_mean": 34.82,
+  "frac_reads_mapq_ge25": 0.9314,
+  "frac_reads_mapq0": 0.0466
+ },
+ "bam_right_flank_100kb": {
+  "mean_depth": 31.59,
+  "median_depth": 31.0,
+  "mean_depth_mapq25": 30.0,
+  "frac_bases_depth_ge10": 0.9965,
+  "reads": 47261,
+  "mapq_mean": 34.98,
+  "frac_reads_mapq_ge25": 0.9325,
+  "frac_reads_mapq0": 0.0383
+ },
+ "bam_diagnostic_reads": [
+  {
+   "pos19": 66424408,
+   "D_reads": 30,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66425711,
+   "D_reads": 34,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66426105,
+   "D_reads": 34,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66426708,
+   "D_reads": 28,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66426823,
+   "D_reads": 32,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66426958,
+   "D_reads": 38,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66427176,
+   "D_reads": 40,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66427369,
+   "D_reads": 27,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66428096,
+   "D_reads": 0,
+   "ord_reads": 44,
+   "other": 0
+  },
+  {
+   "pos19": 66428193,
+   "D_reads": 0,
+   "ord_reads": 29,
+   "other": 0
+  },
+  {
+   "pos19": 66428410,
+   "D_reads": 30,
+   "ord_reads": 4,
+   "other": 0
+  },
+  {
+   "pos19": 66428464,
+   "D_reads": 9,
+   "ord_reads": 18,
+   "other": 0
+  },
+  {
+   "pos19": 66428771,
+   "D_reads": 41,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66429143,
+   "D_reads": 29,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66429370,
+   "D_reads": 26,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66429844,
+   "D_reads": 25,
+   "ord_reads": 4,
+   "other": 0
+  },
+  {
+   "pos19": 66429964,
+   "D_reads": 28,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66430778,
+   "D_reads": 29,
+   "ord_reads": 1,
+   "other": 0
+  },
+  {
+   "pos19": 66432884,
+   "D_reads": 26,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66433324,
+   "D_reads": 0,
+   "ord_reads": 26,
+   "other": 0
+  },
+  {
+   "pos19": 66435733,
+   "D_reads": 0,
+   "ord_reads": 39,
+   "other": 0
+  },
+  {
+   "pos19": 66436094,
+   "D_reads": 0,
+   "ord_reads": 42,
+   "other": 0
+  },
+  {
+   "pos19": 66437550,
+   "D_reads": 0,
+   "ord_reads": 34,
+   "other": 0
+  },
+  {
+   "pos19": 66437761,
+   "D_reads": 0,
+   "ord_reads": 33,
+   "other": 0
+  },
+  {
+   "pos19": 66439744,
+   "D_reads": 0,
+   "ord_reads": 38,
+   "other": 0
+  },
+  {
+   "pos19": 66439825,
+   "D_reads": 0,
+   "ord_reads": 29,
+   "other": 0
+  },
+  {
+   "pos19": 66440415,
+   "D_reads": 27,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66440666,
+   "D_reads": 39,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66440680,
+   "D_reads": 41,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66440790,
+   "D_reads": 44,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66440875,
+   "D_reads": 34,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66440876,
+   "D_reads": 34,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66440909,
+   "D_reads": 34,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66441132,
+   "D_reads": 32,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66441169,
+   "D_reads": 33,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66441230,
+   "D_reads": 0,
+   "ord_reads": 32,
+   "other": 0
+  },
+  {
+   "pos19": 66441232,
+   "D_reads": 30,
+   "ord_reads": 1,
+   "other": 0
+  },
+  {
+   "pos19": 66441379,
+   "D_reads": 22,
+   "ord_reads": 3,
+   "other": 0
+  },
+  {
+   "pos19": 66441774,
+   "D_reads": 18,
+   "ord_reads": 0,
+   "other": 1
+  },
+  {
+   "pos19": 66441855,
+   "D_reads": 24,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66441901,
+   "D_reads": 17,
+   "ord_reads": 0,
+   "other": 1
+  },
+  {
+   "pos19": 66442023,
+   "D_reads": 19,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66442033,
+   "D_reads": 18,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66442149,
+   "D_reads": 28,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66442389,
+   "D_reads": 28,
+   "ord_reads": 0,
+   "other": 1
+  },
+  {
+   "pos19": 66442759,
+   "D_reads": 27,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66442839,
+   "D_reads": 22,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66442841,
+   "D_reads": 21,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66443093,
+   "D_reads": 35,
+   "ord_reads": 1,
+   "other": 0
+  },
+  {
+   "pos19": 66443564,
+   "D_reads": 48,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66444120,
+   "D_reads": 32,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66444413,
+   "D_reads": 30,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66444512,
+   "D_reads": 27,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66445207,
+   "D_reads": 22,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66445517,
+   "D_reads": 41,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66445746,
+   "D_reads": 0,
+   "ord_reads": 40,
+   "other": 0
+  },
+  {
+   "pos19": 66446061,
+   "D_reads": 0,
+   "ord_reads": 33,
+   "other": 0
+  },
+  {
+   "pos19": 66446505,
+   "D_reads": 40,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66446557,
+   "D_reads": 35,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66446627,
+   "D_reads": 38,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66446685,
+   "D_reads": 35,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66447502,
+   "D_reads": 28,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66447515,
+   "D_reads": 34,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66447942,
+   "D_reads": 48,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66448207,
+   "D_reads": 28,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66448264,
+   "D_reads": 34,
+   "ord_reads": 0,
+   "other": 1
+  },
+  {
+   "pos19": 66448297,
+   "D_reads": 26,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66448912,
+   "D_reads": 47,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66449229,
+   "D_reads": 32,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66449493,
+   "D_reads": 46,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66449811,
+   "D_reads": 36,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66450158,
+   "D_reads": 17,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66450222,
+   "D_reads": 22,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66450588,
+   "D_reads": 29,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66451244,
+   "D_reads": 35,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66451263,
+   "D_reads": 36,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66451305,
+   "D_reads": 33,
+   "ord_reads": 0,
+   "other": 1
+  },
+  {
+   "pos19": 66451347,
+   "D_reads": 35,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66451476,
+   "D_reads": 0,
+   "ord_reads": 30,
+   "other": 0
+  },
+  {
+   "pos19": 66452000,
+   "D_reads": 27,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66452113,
+   "D_reads": 34,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66452194,
+   "D_reads": 35,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66452735,
+   "D_reads": 23,
+   "ord_reads": 0,
+   "other": 1
+  },
+  {
+   "pos19": 66453286,
+   "D_reads": 33,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66453617,
+   "D_reads": 37,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66454037,
+   "D_reads": 27,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66454355,
+   "D_reads": 29,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66454593,
+   "D_reads": 21,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66454775,
+   "D_reads": 39,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66457101,
+   "D_reads": 0,
+   "ord_reads": 35,
+   "other": 0
+  },
+  {
+   "pos19": 66457324,
+   "D_reads": 13,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66457405,
+   "D_reads": 30,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66458223,
+   "D_reads": 0,
+   "ord_reads": 24,
+   "other": 0
+  },
+  {
+   "pos19": 66458224,
+   "D_reads": 27,
+   "ord_reads": 0,
+   "other": 0
+  },
+  {
+   "pos19": 66458668,
+   "D_reads": 12,
+   "ord_reads": 0,
+   "other": 0
+  }
+ ],
+ "bam_totals": {
+  "D_reads": 2434,
+  "ord_reads": 540,
+  "other": 6,
+  "sites_all_reads_D": 73,
+  "sites_mixed": 7,
+  "sites_all_reads_ord": 15,
+  "sites_no_coverage": 0
+ }
+}
